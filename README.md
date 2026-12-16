@@ -8,6 +8,10 @@ Vilnius Tycoon is a 3D reconstruction of Lithuania’s capital and a transport s
 
 [Visit Town Hall in daylight](https://thevilnius.com/?cam=25.28747,54.67895,185,206,59&time=14:30&season=summer) · [Return after dark](https://thevilnius.com/?cam=25.28747,54.67895,185,206,59&time=22:20&season=summer)
 
+## Spot a building we got wrong?
+
+Some buildings are approximations, especially their heights, roofs and façades. Sorry if we got your favourite Vilnius landmark (or your own house) wrong! If you know how to fix it, we’d love a [pull request](https://github.com/shalenchanka/TheVilnius/compare). A street address and a link to a reference photo would help us check the details.
+
 ## Build a district
 
 Start with Town Hall Square. Use Git, Python 3.14, Node.js 24, npm and curl on a system with POSIX file locking and symlinks. The first build downloads geographic inputs from external providers. Allow space for a multi-gigabyte source cache. Service availability and source revisions can affect the result.
