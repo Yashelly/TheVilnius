@@ -1,0 +1,57 @@
+[
+  {
+    "target": "osm-way-230033484-memorial-0",
+    "name": "Naujoji Vilnia Deportation Memorial Train",
+    "recipe": "memorial_train",
+    "ground_anchor": {
+      "location": [
+        25.409921,
+        54.693451
+      ],
+      "offset_m": 0.12
+    },
+    "evidence": "Mapped enclosure perimeter and orientation. The community photograph documents a static locomotive and wooden wagons under dark steel frames and glazing. Frame spacing, rolling-stock profiles and dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Community description",
+        "url": "https://naujojivilnia.lt/objektas/tremtiniu-memorialas/"
+      },
+      {
+        "name": "Community exterior photograph",
+        "url": "https://naujojivilnia.lt/wp-content/uploads/2020/11/4-22-scaled.jpg"
+      },
+      {
+        "name": "Municipal commemoration",
+        "url": "https://vilnius.lt/naujienos/naujosios-vilnios-memoriale-atminimo-valanda-su-tremtiniu-liudijimais"
+      },
+      {
+        "name": "Mapped exhibition enclosure",
+        "url": "https://www.openstreetmap.org/way/230033484"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-214087011",
+    "recipe": "passenger_station",
+    "name": "Naujoji Vilnia Passenger Station",
+    "evidence": "The rail stop is marked between the tracks. The present red two-storey passenger building stands beside the platform. Flat roof, horizontal cornice and platform windows follow photographs; the earlier station hall was demolished.",
+    "sources": [
+      {
+        "name": "Architectural or institutional source",
+        "url": "https://naujojivilnia.lt/objektas/naujosios-vilnios-gelezinkelio-stotis/"
+      },
+      {
+        "name": "Exterior or historical reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Naujoji_Vilnia_train_station.JPG"
+      },
+      {
+        "name": "Mapped location",
+        "url": "https://www.openstreetmap.org/way/214087011"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

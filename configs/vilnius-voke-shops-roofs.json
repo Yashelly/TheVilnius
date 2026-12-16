@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-256998184": {
+      "color": "#777d8a",
+      "finish": "felt",
+      "evidence": "Grey shop roof with scattered fittings. Reference shops. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.10929791,
+              54.62409999
+            ],
+            [
+              25.10994961,
+              54.62425296
+            ]
+          ],
+          "width_m": 1.85,
+          "rise_m": 0.56
+        }
+      ]
+    },
+    "building-osm-way-764600568": {
+      "color": "#dedfdc",
+      "finish": "felt",
+      "evidence": "Light store roof with dark module fields. Reference shops. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.11118807,
+              54.62533805
+            ],
+            [
+              25.11156048,
+              54.62492413
+            ]
+          ],
+          "width_m": 7,
+          "rise_m": 0.31
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.11134324,
+              54.62533805
+            ],
+            [
+              25.11171564,
+              54.62492413
+            ]
+          ],
+          "width_m": 7,
+          "rise_m": 0.31
+        }
+      ]
+    }
+  }
+}

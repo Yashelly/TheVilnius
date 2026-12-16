@@ -1,0 +1,62 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "panorama",
+  "title": "Panorama Shopping Centre",
+  "bbox": [
+    25.253913,
+    54.698424,
+    25.261113,
+    54.702424
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "panorama",
+      "name": "Panorama Shopping Centre",
+      "lon": 25.257513,
+      "lat": 54.700424,
+      "camera": {
+        "eye": [
+          25.25999,
+          54.69798
+        ],
+        "eye_height_m": 117,
+        "look_at": [
+          25.25744,
+          54.70014
+        ],
+        "target_height_m": 8.6,
+        "min_distance_m": 4
+      },
+      "host_building": {
+        "id": "building-osm-way-55904666",
+        "name": "Panorama Shopping Centre"
+      },
+      "approach": {
+        "eye": [
+          25.25915,
+          54.69894
+        ],
+        "eye_height_m": 4.2,
+        "look_at": [
+          25.25864,
+          54.69924
+        ],
+        "target_height_m": 7.4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-panorama-architecture.json",
+  "building_overrides": {
+    "building-osm-way-55904666": {
+      "name": "Panorama Shopping Centre",
+      "height_m": 17.1,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://group.merko.ee/en/project/shopping-and-entertainment-centre-panorama/"
+    }
+  }
+}

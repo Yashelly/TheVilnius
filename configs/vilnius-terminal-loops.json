@@ -1,0 +1,46 @@
+[
+  {
+    "arrival": "6931",
+    "departure": "7603",
+    "serviceWays": [
+      516499246,
+      5042664,
+      549804943,
+      1461845739,
+      1295834112,
+      353905683,
+      353905685,
+      516499247
+    ],
+    "evidence": "Skalvių st., 13 December 2026. The matched incoming and outgoing JUDU shapes meet inside the mapped bus-only loop. OSM service centrelines carry trolley wires in the city scene. Use only the itinerary belonging to that vehicle, with estimated waiting positions. No change to public car permissions.",
+    "noWaitBounds": [
+      25.219704,
+      54.734197,
+      25.220263,
+      54.734458
+    ],
+    "noWaitEvidence": "Estimated junction interior between mapped pedestrian crossings. Keep parked vehicles outside the whole rectangle, including the narrow centre link between the two carriageways."
+  },
+  {
+    "arrival": "900",
+    "departure": "6239",
+    "serviceWays": [1212227017, 26283179, 353643723, 1005341947, 353643720],
+    "accessWays": [1484356970, 1212227015, 1212227016, 1212227019, 516499252],
+    "unnumberedAccess": ["Saulėtekio al."],
+    "waitingSection": [[25.3412223, 54.7252061], [25.3403987, 54.7242808]],
+    "sidings": [
+      {
+        "ways": [1005341944, 1005341943],
+        "via": [[25.3412223, 54.7252061], [25.3410235, 54.7246883], [25.3407049, 54.7244791], [25.3403987, 54.7242808]],
+        "waitingSection": [[25.3412223, 54.7252061], [25.3407049, 54.7244791]]
+      },
+      {
+        "ways": [1005341945, 1005341943],
+        "via": [[25.3409562, 54.7250163], [25.3407049, 54.7244791], [25.3403987, 54.7242808]],
+        "waitingSection": [[25.3409562, 54.7250163], [25.3407049, 54.7244791]]
+      }
+    ],
+    "sidingEvidence": "The two estimated internal routes follow OSM service paths with trolleyWire in the 3 December scene. Coordinates are the mapped vertices in WGS84. Only the outer path appears in the scheduled geometry. Individual stand assignments, wire switches, permissions for particular fleets and current road occupancy are unverified. Keep these transfers internal to the terminal.",
+    "evidence": "Senoji plytinė, 13 December 2026. The JUDU shape tail and prefix meet on wired service way 1005341947. The outer loop connects to Saulėtekio al. and Plytinės g. Allow driving only on the wired street links. In the 14 December scene the formerly unnumbered Saulėtekio al. segment is wired way 1212227016. Retain the named fallback for older stitched scenes. Require the exact name, direction and agreement with the matched path there. Waiting positions are estimates on the service roads only."
+  }
+]

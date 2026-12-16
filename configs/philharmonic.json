@@ -1,0 +1,67 @@
+{
+  "id": "philharmonic",
+  "title": "Lithuanian National Philharmonic Society",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.285564,
+    54.67509,
+    25.289964,
+    54.67749
+  ],
+  "landmarks": [
+    {
+      "id": "philharmonic",
+      "name": "Lithuanian National Philharmonic Society",
+      "lon": 25.287764,
+      "lat": 54.67629,
+      "camera": {
+        "eye": [
+          25.28924,
+          54.67656
+        ],
+        "eye_height_m": 58,
+        "look_at": [
+          25.28785,
+          54.67629
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.28872,
+          54.67631
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.28802,
+          54.67633
+        ],
+        "target_height_m": 9
+      }
+    }
+  ],
+  "architecture_file": "vilnius-philharmonic-architecture.json",
+  "building_overrides": {
+    "building-osm-way-112746040": {
+      "name": "Lithuanian National Philharmonic Society",
+      "height_m": 20,
+      "height_method": "Estimated roof crown from the four visible facade tiers and the roof study.",
+      "url": "https://www.openhousevilnius.lt/en/atlas/lithuanian-national-philharmonic-society/"
+    },
+    "building-osm-way-112743076": {
+      "height_m": 11.5,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0353.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0353.las"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-1519526052"
+    ]
+  },
+  "roof_plans_file": "vilnius-philharmonic-roofs.json"
+}

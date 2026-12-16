@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-125239869": {
+      "color": "#646774",
+      "finish": "felt",
+      "evidence": "Long slab over the north-south block with repeated small units. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27234672,
+              54.74063006
+            ],
+            [
+              25.27242453,
+              54.74097199
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-125239884": {
+      "color": "#6a6d78",
+      "finish": "felt",
+      "evidence": "Short east-west wing with a narrow service line. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2726614,
+              54.741023
+            ],
+            [
+              25.27306599,
+              54.740996
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.52
+        }
+      ]
+    },
+    "building-osm-way-1206772932": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Light and dark service roofs west of the slab. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-570671967": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Light and dark service roofs west of the slab. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1206772931": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Light and dark service roofs west of the slab. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-79725027": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Light and dark service roofs west of the slab. Reference maumedziu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

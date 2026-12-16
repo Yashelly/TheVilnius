@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Genių Market Main Hall",
+    "target": "building-osm-way-749863636",
+    "recipe": "geniu_market",
+    "anchors": {
+      "dark_roof": [
+        25.42222,
+        54.68731
+      ],
+      "east_nw": [
+        25.42211572,
+        54.68704057
+      ],
+      "east_ne": [
+        25.4224349,
+        54.68704367
+      ],
+      "east_se": [
+        25.42243222,
+        54.68693359
+      ],
+      "east_sw": [
+        25.42211572,
+        54.68693049
+      ],
+      "cross_nw": [
+        25.42206208,
+        54.68711189
+      ],
+      "cross_ne": [
+        25.42238126,
+        54.68711499
+      ],
+      "cross_se": [
+        25.42238394,
+        54.68706228
+      ],
+      "cross_sw": [
+        25.42206208,
+        54.68705918
+      ],
+      "south_nw": [
+        25.421877,
+        54.6869832
+      ],
+      "south_ne": [
+        25.42211304,
+        54.68698476
+      ],
+      "south_se": [
+        25.42211304,
+        54.68693359
+      ],
+      "south_sw": [
+        25.42187432,
+        54.68693204
+      ],
+      "central_nw": [
+        25.42214791,
+        54.68726383
+      ],
+      "central_ne": [
+        25.42236517,
+        54.68726383
+      ],
+      "central_se": [
+        25.42236785,
+        54.68719561
+      ],
+      "central_sw": [
+        25.42214791,
+        54.68719561
+      ]
+    },
+    "evidence": "The neighbourhood market occupies a trading parcel on Genių Street. Three permanent halls have mapped footprints. A row of small roofed stalls around a trading yard distinguishes the parcel from an enclosed mall. The three modeled halls follow addresses 19, 19A and 19B. Smaller temporary structures and exact stalls are uncertain. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openstreetmap.org/way/749863636"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/749863637"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/702373629"
+      },
+      {
+        "name": "Mapped site",
+        "url": "https://www.openstreetmap.org/way/392137167"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Genių Market North Pavilion",
+    "target": "building-osm-way-749863637",
+    "recipe": "geniu_market",
+    "anchors": {},
+    "evidence": "The neighbourhood market occupies a trading parcel on Genių Street. Three permanent halls have mapped footprints. A row of small roofed stalls around a trading yard distinguishes the parcel from an enclosed mall. The three modeled halls follow addresses 19, 19A and 19B. Smaller temporary structures and exact stalls are uncertain. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openstreetmap.org/way/749863636"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/749863637"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/702373629"
+      },
+      {
+        "name": "Mapped site",
+        "url": "https://www.openstreetmap.org/way/392137167"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Genių Market West Pavilion",
+    "target": "building-osm-way-702373629",
+    "recipe": "geniu_market",
+    "anchors": {},
+    "evidence": "The neighbourhood market occupies a trading parcel on Genių Street. Three permanent halls have mapped footprints. A row of small roofed stalls around a trading yard distinguishes the parcel from an enclosed mall. The three modeled halls follow addresses 19, 19A and 19B. Smaller temporary structures and exact stalls are uncertain. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openstreetmap.org/way/749863636"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/749863637"
+      },
+      {
+        "name": "Additional site reference",
+        "url": "https://www.openstreetmap.org/way/702373629"
+      },
+      {
+        "name": "Mapped site",
+        "url": "https://www.openstreetmap.org/way/392137167"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

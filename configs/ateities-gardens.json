@@ -1,0 +1,61 @@
+{
+  "id": "ateities-gardens",
+  "title": "Ateities gardens and Palydovo Street",
+  "bbox": [
+    25.394,
+    54.703,
+    25.423,
+    54.715
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "ateities-gardens",
+      "name": "Ateities gardens and Palydovo Street",
+      "lon": 25.408108,
+      "lat": 54.708921,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "woodland_stride": 2,
+  "roof_plans_file": "vilnius-ateities-gardens-roofs.json",
+  "building_overrides": {
+    "building-osm-way-220778048": {
+      "height_m": 7.2,
+      "height_status": "Estimated",
+      "height_method": "Mean of the measured Lidl roofs; the municipal LAS does not cover the site; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/220778048"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-220778048"
+    ]
+  }
+}

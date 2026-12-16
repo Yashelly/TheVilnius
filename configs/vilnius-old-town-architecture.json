@@ -1,0 +1,1104 @@
+[
+  {
+    "name": "MO Museum",
+    "recipe": "mo_museum",
+    "target": "building-osm-way-25963535",
+    "evidence": "Studio Libeskind publishes the 17 m height and describes the public terrace and cantilever. Mapped paths locate the passage from Pylimo Street, the 30-step flight to the intermediate terrace and the 27-step flight at its southwest edge. The roof cut follows overhead imagery. Tread rises, widths, handrails, doors and terrace boundaries are estimated.",
+    "sources": [
+      {
+        "name": "Studio Libeskind, MO Modern Art Museum",
+        "url": "https://libeskind.com/work/modern-art-center-vilnius/"
+      },
+      {
+        "name": "MO Museum, building and collection",
+        "url": "https://mo.lt/en/about/"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/25963535"
+      },
+      {
+        "name": "Mapped stair on the southwest corner",
+        "url": "https://www.openstreetmap.org/way/1111640494"
+      },
+      {
+        "name": "Esri World Imagery, open terrace location",
+        "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+      },
+      {
+        "name": "Mapped 30-step ascent from the street passage",
+        "url": "https://www.openstreetmap.org/way/1111640496"
+      },
+      {
+        "name": "Mapped upper terrace walk",
+        "url": "https://www.openstreetmap.org/way/1111640491"
+      }
+    ],
+    "ground_anchor": {
+      "location": [
+        25.2776152,
+        54.6795307
+      ],
+      "offset_m": 0.43
+    },
+    "mapped_paths": {
+      "street_passage": "osm-way-1444529285-path-0",
+      "hall_entry": "osm-way-1444449470-path-0",
+      "lower_flight": "osm-way-1111640496-path-0",
+      "half_landing": "osm-way-1111640495-path-0",
+      "upper_approach": "osm-way-1422146234-path-0",
+      "upper_flight": "osm-way-1111640494-path-0",
+      "roof_terrace": "osm-way-1111640491-path-0"
+    }
+  },
+  {
+    "target": "building-osm-way-111866535",
+    "name": "Vilnius Town Hall",
+    "recipe": "town_hall",
+    "anchors": {
+      "body_nw": [
+        25.2867439,
+        54.6783389
+      ],
+      "body_ne": [
+        25.2873169,
+        54.6781873
+      ],
+      "body_sw": [
+        25.2864748,
+        54.6780018
+      ],
+      "body_se": [
+        25.287047,
+        54.6778491
+      ],
+      "portico_w": [
+        25.2868587,
+        54.6783698
+      ],
+      "portico_e": [
+        25.2872791,
+        54.6782584
+      ]
+    },
+    "evidence": "A recessed entrance and six-column portico face the public square. The main roof slopes down behind the pediment. Plan and orientation use the OSM footprint. Heights, spacing and colours are estimated from exterior and aerial references.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/town-hall-of-vilnius"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://lublin4.eu/"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/111866535"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-relation-3630209",
+    "name": "Kazys Varnelis House-Museum",
+    "recipe": "varnelis_museum",
+    "anchors": {
+      "street_south": [
+        25.2876765,
+        54.6782466
+      ],
+      "street_north": [
+        25.2877177,
+        54.6784731
+      ]
+    },
+    "evidence": "The Old Town visitor point lies inside the mapped courtyard relation. The gray Masalskis frontage and longer cream Small Guild frontage face Town Hall Square beneath separate red tile roof volumes. The street entrance is placed in the cream range. The division within the common footprint and the roof heights are estimated.",
+    "sources": [
+      {
+        "name": "National Museum of Lithuania",
+        "url": "https://lnm.lt/muziejai/kazio-varnelio-namai-muziejus/"
+      },
+      {
+        "name": "Open House Vilnius architectural entry and exterior",
+        "url": "https://www.openhousevilnius.lt/programa/kazio-varnelio-namai-muziejus/"
+      },
+      {
+        "name": "OpenStreetMap museum point",
+        "url": "https://www.openstreetmap.org/node/3259752814"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/relation/3630209"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-112386499",
+    "name": "Church of St Catherine",
+    "recipe": "tiered_tower",
+    "anchors": {
+      "north_tower": [
+        25.28105085,
+        54.68197115
+      ],
+      "south_tower": [
+        25.28086534,
+        54.68187129
+      ],
+      "chapel": [
+        25.28092911,
+        54.6817308
+      ]
+    },
+    "params": {
+      "body": {
+        "height_m": 20.6,
+        "color": "#fffaf1",
+        "roof": {
+          "kind": "gable",
+          "height_m": 10.7,
+          "color": "#a84c2c",
+          "gable_color": "#fffaf1",
+          "start_m": 11.0,
+          "end_m": 5.6,
+          "width_m": 26.2,
+          "offset_m": -1.4
+        },
+        "front": {
+          "height_m": 29.9,
+          "color": "#fffaf1",
+          "depth_m": 2.6,
+          "setback_m": -0.2,
+          "width_m": 5.98,
+          "offset_m": -1.05,
+          "top": {
+            "kind": "curved",
+            "height_m": 3.1,
+            "color": "#eea187",
+            "width_m": 5.0
+          },
+          "openings": [
+            {
+              "width_m": 2.85,
+              "height_m": 5.4,
+              "sill_m": 0,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 1.65,
+              "height_m": 4.55,
+              "sill_m": 13,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 1.45,
+              "height_m": 5.6,
+              "sill_m": 22.65,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 0.36,
+              "height_m": 29,
+              "sill_m": 0,
+              "across_m": [
+                -2.47,
+                2.47
+              ],
+              "color": "#eea187"
+            },
+            {
+              "width_m": 4.5,
+              "height_m": 0.53,
+              "sill_m": 11.74,
+              "across_m": [
+                0
+              ],
+              "color": "#eea187"
+            },
+            {
+              "width_m": 4.5,
+              "height_m": 0.77,
+              "sill_m": 20.24,
+              "across_m": [
+                0
+              ],
+              "color": "#eea187"
+            }
+          ],
+          "at": [
+            "north_tower",
+            "south_tower"
+          ]
+        },
+        "wings": {
+          "height_m": 13.0,
+          "color": "#fffaf1",
+          "roof": {
+            "kind": "hip",
+            "height_m": 4.0,
+            "color": "#a84c2c"
+          }
+        }
+      },
+      "towers": [
+        {
+          "at": "north_tower"
+        },
+        {
+          "at": "south_tower"
+        }
+      ],
+      "tiers": [
+        {
+          "plan": "square",
+          "width_m": 11.2,
+          "height_m": 12.3,
+          "color": "#fffaf1",
+          "cornice": {
+            "height_m": 0.56,
+            "overhang_m": 0.26,
+            "color": "#ef9c82"
+          },
+          "openings": {
+            "width_m": 1.85,
+            "height_m": 4.1,
+            "sill_m": 6.0,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 11.1,
+          "height_m": 8.8,
+          "color": "#f8ddcd",
+          "cornice": {
+            "height_m": 0.88,
+            "overhang_m": 0.45,
+            "color": "#f3ad93"
+          },
+          "openings": {
+            "width_m": 1.7,
+            "height_m": 4.9,
+            "sill_m": 1.5,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 10.65,
+          "height_m": 10.0,
+          "color": "#fffaf1",
+          "cornice": {
+            "height_m": 0.96,
+            "overhang_m": 0.58,
+            "color": "#ef987f"
+          },
+          "openings": {
+            "width_m": 2.0,
+            "height_m": 5.9,
+            "sill_m": 1.64,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "octagon",
+          "width_m": 7.3,
+          "height_m": 9.25,
+          "color": "#fff1dd",
+          "cornice": {
+            "height_m": 0.68,
+            "overhang_m": 0.41,
+            "color": "#ffebd7"
+          },
+          "openings": {
+            "width_m": 1.5,
+            "height_m": 6.7,
+            "sill_m": 1.08,
+            "color": "#503c34"
+          }
+        },
+        {
+          "plan": "octagon",
+          "width_m": 5.54,
+          "height_m": 3.15,
+          "color": "#eea187",
+          "cornice": {
+            "height_m": 0.43,
+            "overhang_m": 0.28,
+            "color": "#ffebd7"
+          },
+          "openings": {
+            "width_m": 1.05,
+            "height_m": 1.55,
+            "sill_m": 0.56,
+            "color": "#352c2a"
+          }
+        }
+      ],
+      "cap": {
+        "kind": "baroque",
+        "width_m": 5.9,
+        "height_m": 5.35,
+        "color": "#503b30",
+        "lantern_color": "#e6ae8b"
+      },
+      "finial": {
+        "height_m": 3.4,
+        "color": "#66431e",
+        "radius_m": 0.105,
+        "orb_m": 0.64,
+        "cross": true,
+        "cross_yaw": -2.39885
+      },
+      "domes": [
+        {
+          "at": "chapel",
+          "base_m": 13,
+          "drum": {
+            "plan": "round",
+            "width_m": 8.25,
+            "height_m": 5.35,
+            "color": "#fffaf1",
+            "cornice": {
+              "height_m": 0.5,
+              "overhang_m": 0.28,
+              "color": "#fae4be"
+            },
+            "openings": {
+              "width_m": 1.07,
+              "height_m": 2.08,
+              "sill_m": 2.56,
+              "color": "#3f312d",
+              "count": 8
+            }
+          },
+          "dome": {
+            "profile": "hemisphere",
+            "height_m": 2.95,
+            "color": "#505955"
+          },
+          "lantern": {
+            "width_m": 3.32,
+            "height_m": 2.7,
+            "color": "#fff0d7",
+            "cap": {
+              "kind": "dome",
+              "width_m": 3.8,
+              "height_m": 1.8,
+              "color": "#434b46",
+              "lantern_color": "#fff1db"
+            },
+            "openings": {
+              "width_m": 0.68,
+              "height_m": 1.7,
+              "sill_m": 0.45,
+              "color": "#402e22"
+            }
+          },
+          "finial": {
+            "height_m": 2.55,
+            "cross": true,
+            "radius_m": 0.105,
+            "orb_m": 0.48,
+            "color": "#795025"
+          }
+        }
+      ],
+      "round_sides": 16
+    },
+    "evidence": "Observed twin belfries, pale plaster with salmon accents, tile ridge and lower domed chapel in the Vilniaus Street photograph. West tower centres derived from two clusters of high returns. Estimated 52 m peaks above local ground. The short nave roof starts behind the towers. Chapel cap, cornices, window rhythm and coloured strips on the central front are illustrative.",
+    "sources": [
+      {
+        "name": "Augustas Didžgalvis, 12 August 2023, Wikimedia Commons, CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Church_of_St._Catherine_in_Vilnius_by_Augustas_Did%C5%BEgalvis.jpg"
+      },
+      {
+        "name": "OpenStreetMap contributors, mapped footprint (ODbL 1.0)",
+        "url": "https://www.openstreetmap.org/way/112386499"
+      },
+      {
+        "name": "Vilnius municipal LiDAR, local point elevations above interpolated ground. Estimated, no classified roof returns.",
+        "url": "https://maps.vilnius.lt/lt"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-29503660",
+    "name": "Church of St Casimir",
+    "recipe": "domed_drum",
+    "anchors": {
+      "north_tower": [
+        25.28820906,
+        54.67773473
+      ],
+      "south_tower": [
+        25.2882541,
+        54.67755983
+      ],
+      "crossing": [
+        25.28873967,
+        54.67769378
+      ]
+    },
+    "params": {
+      "body": {
+        "height_m": 21,
+        "color": "#f0b697",
+        "roof": {
+          "kind": "gable",
+          "height_m": 12,
+          "color": "#ae5137",
+          "gable_color": "#f0b697",
+          "start_m": 16.5,
+          "end_m": 3.0,
+          "width_m": 25.6,
+          "offset_m": -0.25
+        },
+        "front": {
+          "height_m": 30.1,
+          "color": "#efb696",
+          "depth_m": 3.6,
+          "setback_m": 0.0,
+          "width_m": 16.6,
+          "offset_m": -0.7,
+          "top": {
+            "kind": "curved",
+            "height_m": 5.9,
+            "color": "#ffdfbe",
+            "width_m": 9.6
+          },
+          "openings": [
+            {
+              "width_m": 3.25,
+              "height_m": 5.6,
+              "sill_m": 0,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 1.45,
+              "height_m": 3.2,
+              "sill_m": 1.35,
+              "across_m": [
+                -5.3,
+                5.3
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 2.9,
+              "height_m": 5.8,
+              "sill_m": 12,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 1.5,
+              "height_m": 4.0,
+              "sill_m": 12.5,
+              "across_m": [
+                -5.3,
+                5.3
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 3.8,
+              "height_m": 6.3,
+              "sill_m": 22.6,
+              "across_m": [
+                0
+              ],
+              "color": "#413332"
+            },
+            {
+              "width_m": 0.58,
+              "height_m": 30,
+              "sill_m": 0,
+              "across_m": [
+                -7.42,
+                -3.2,
+                3.2,
+                7.42
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 5.8,
+              "height_m": 0.6,
+              "sill_m": 10.78,
+              "across_m": [
+                0
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 3.62,
+              "height_m": 0.6,
+              "sill_m": 10.78,
+              "across_m": [
+                -5.3,
+                5.3
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 5.8,
+              "height_m": 0.6,
+              "sill_m": 20.1,
+              "across_m": [
+                0
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 3.62,
+              "height_m": 0.6,
+              "sill_m": 20.1,
+              "across_m": [
+                -5.3,
+                5.3
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 5.8,
+              "height_m": 0.6,
+              "sill_m": 29.4,
+              "across_m": [
+                0
+              ],
+              "color": "#fff1d7"
+            },
+            {
+              "width_m": 3.62,
+              "height_m": 0.6,
+              "sill_m": 29.4,
+              "across_m": [
+                -5.3,
+                5.3
+              ],
+              "color": "#fff1d7"
+            }
+          ]
+        },
+        "wings": {
+          "height_m": 21,
+          "color": "#f0b697",
+          "roof": {
+            "kind": "flat",
+            "color": "#ae5137"
+          }
+        }
+      },
+      "towers": [
+        {
+          "at": "north_tower"
+        },
+        {
+          "at": "south_tower"
+        }
+      ],
+      "round_sides": 20,
+      "tiers": [
+        {
+          "plan": "square",
+          "width_m": 9.2,
+          "height_m": 11.7,
+          "color": "#d8997c",
+          "cornice": {
+            "height_m": 0.64,
+            "overhang_m": 0.35,
+            "color": "#f8ecd6"
+          },
+          "openings": {
+            "width_m": 1.25,
+            "height_m": 2.35,
+            "sill_m": 3.9,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 9.15,
+          "height_m": 9.2,
+          "color": "#e5ad90",
+          "cornice": {
+            "height_m": 0.82,
+            "overhang_m": 0.39,
+            "color": "#f8ecd6"
+          },
+          "openings": {
+            "width_m": 1.7,
+            "height_m": 4.3,
+            "sill_m": 2.1,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 8.75,
+          "height_m": 9.25,
+          "color": "#efbaa1",
+          "cornice": {
+            "height_m": 0.82,
+            "overhang_m": 0.47,
+            "color": "#f8ecd6"
+          },
+          "openings": {
+            "width_m": 2.3,
+            "height_m": 5.95,
+            "sill_m": 1.48,
+            "color": "#352c2a"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 7.1,
+          "height_m": 2.15,
+          "color": "#e4a383",
+          "cornice": {
+            "height_m": 0.35,
+            "overhang_m": 0.25,
+            "color": "#f8ecd6"
+          },
+          "openings": {
+            "width_m": 1.12,
+            "height_m": 1.06,
+            "sill_m": 0.34,
+            "color": "#352c2a"
+          }
+        }
+      ],
+      "cap": {
+        "kind": "lantern",
+        "height_m": 5.5,
+        "width_m": 7.8,
+        "color": "#a43829",
+        "lantern_color": "#f8ecd6"
+      },
+      "finial": {
+        "height_m": 1.9,
+        "color": "#66431e",
+        "radius_m": 0.105,
+        "orb_m": 0.33,
+        "cross": true,
+        "cross_yaw": -1.43295
+      },
+      "domes": [
+        {
+          "at": "crossing",
+          "base_m": 28,
+          "drum": {
+            "plan": "round",
+            "width_m": 18.9,
+            "height_m": 9,
+            "color": "#f4c7ab",
+            "cornice": {
+              "height_m": 0.9,
+              "overhang_m": 0.45,
+              "color": "#f8ecd6"
+            },
+            "openings": {
+              "width_m": 1.85,
+              "height_m": 2.93,
+              "sill_m": 5.12,
+              "count": 10,
+              "color": "#352c2a"
+            }
+          },
+          "dome": {
+            "profile": "hemisphere",
+            "height_m": 7.3,
+            "color": "#3b504d",
+            "ribs": {
+              "count": 8,
+              "segments": 8,
+              "color": "#9aa79c",
+              "radius_m": 0.22
+            }
+          },
+          "lantern": {
+            "width_m": 6.55,
+            "height_m": 5.25,
+            "color": "#f8ecd6",
+            "cap": {
+              "kind": "dome",
+              "height_m": 2.5,
+              "color": "#35413d",
+              "width_m": 7.35
+            },
+            "openings": {
+              "width_m": 1.42,
+              "height_m": 3.82,
+              "sill_m": 0.6,
+              "color": "#352c2a"
+            }
+          },
+          "crown": {
+            "height_m": 3.6,
+            "width_m": 5.98,
+            "arches": 8,
+            "color": "#e6ad37",
+            "orb_m": 0.68,
+            "core": {
+              "color": "#22292a"
+            },
+            "arch_radius_m": 0.19
+          },
+          "finial": {
+            "height_m": 2,
+            "color": "#66431e",
+            "radius_m": 0.105,
+            "orb_m": 0,
+            "cross": true,
+            "cross_yaw": -1.43295
+          }
+        }
+      ]
+    },
+    "evidence": "Observed pink and cream screen, short red caps, dark ribbed cupola, pierced lantern and dark crown with gold bands. Anchors derived from spatial clusters above the footprint. Front peaks near 40 m and cross near 58 m are estimates. The solid crown, openings and ribs simplify the detail. Narrow coloured strips on the front depict pilasters and cornices. The nave begins behind the two towers.",
+    "sources": [
+      {
+        "name": "DV, 30 December 2012, Wikimedia Commons, CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Church_of_St._Casimir,_Vilnius,_Lithuania.JPG"
+      },
+      {
+        "name": "xorge, 24 April 2013, Wikimedia Commons, CC BY-SA 2.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Church_of_St._Casimir_in_Vilnius,_Lithuania_in_2013.jpg"
+      },
+      {
+        "name": "OpenStreetMap contributors, mapped footprint (ODbL 1.0)",
+        "url": "https://www.openstreetmap.org/way/29503660"
+      },
+      {
+        "name": "Vilnius municipal LiDAR, local point elevations above interpolated ground. Estimated, no classified roof returns.",
+        "url": "https://maps.vilnius.lt/lt"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-531861485",
+    "name": "St Johns bell tower",
+    "recipe": "tiered_tower",
+    "anchors": {},
+    "params": {
+      "towers": [
+        {}
+      ],
+      "tiers": [
+        {
+          "plan": "square",
+          "width_m": 12.7,
+          "height_m": 16.8,
+          "color": "#eee0c7",
+          "cornice": {
+            "height_m": 0.72,
+            "overhang_m": 0.38,
+            "color": "#fff0d7"
+          },
+          "openings": {
+            "width_m": 1.45,
+            "height_m": 2.8,
+            "sill_m": 6.3,
+            "color": "#423635"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 12.2,
+          "height_m": 12.2,
+          "color": "#f7e7c8",
+          "cornice": {
+            "height_m": 0.72,
+            "overhang_m": 0.38,
+            "color": "#fff0d7"
+          },
+          "openings": {
+            "width_m": 1.8,
+            "height_m": 5.3,
+            "sill_m": 3.1,
+            "color": "#423635"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 11.6,
+          "height_m": 11.5,
+          "color": "#f7e4bd",
+          "cornice": {
+            "height_m": 0.72,
+            "overhang_m": 0.38,
+            "color": "#fff0d7"
+          },
+          "openings": {
+            "width_m": 2.2,
+            "height_m": 6.6,
+            "sill_m": 2.21,
+            "color": "#423635"
+          }
+        },
+        {
+          "plan": "square",
+          "width_m": 10.9,
+          "height_m": 10.9,
+          "color": "#fae7c1",
+          "cornice": {
+            "height_m": 0.72,
+            "overhang_m": 0.38,
+            "color": "#fff0d7"
+          },
+          "openings": {
+            "width_m": 2.75,
+            "height_m": 7.0,
+            "sill_m": 1.76,
+            "color": "#423635"
+          }
+        },
+        {
+          "plan": "octagon",
+          "width_m": 9.4,
+          "height_m": 8.3,
+          "color": "#f2dbb0",
+          "cornice": {
+            "height_m": 0.72,
+            "overhang_m": 0.38,
+            "color": "#fff0d7"
+          },
+          "openings": {
+            "width_m": 1.6,
+            "height_m": 4.75,
+            "sill_m": 1.6,
+            "color": "#423635"
+          }
+        }
+      ],
+      "cap": {
+        "kind": "baroque",
+        "width_m": 9.9,
+        "height_m": 6.1,
+        "color": "#514437",
+        "lantern_color": "#fff1db"
+      },
+      "finial": {
+        "height_m": 2.8,
+        "cross": true,
+        "radius_m": 0.105,
+        "orb_m": 0.48,
+        "color": "#795025"
+      }
+    },
+    "sources": [
+      {
+        "name": "Diliff, 2014-09-10, CC BY-SA 3.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vilnius_University_Great_Courtyard_2,_Vilnius,_Lithuania_-_Diliff.jpg"
+      },
+      {
+        "name": "OpenStreetMap contributors, mapped outline, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/531861485"
+      },
+      {
+        "name": "Vilnius municipal LiDAR, local high returns relative to surrounding class 2 samples. Estimated height.",
+        "url": "https://maps.vilnius.lt/lt"
+      }
+    ],
+    "evidence": "The Great Courtyard photograph shows a freestanding pale belfry with diminishing stages, long dark openings and a dark helm. Mapped centroid retained. The upper cluster is near 69 m. Estimated stage heights, octagonal upper plan and cross. Cornices and apertures are synthetic."
+  },
+  {
+    "target": "building-osm-way-24570013",
+    "name": "Church of St Johns",
+    "recipe": "tiered_tower",
+    "anchors": {
+      "west": [
+        25.28803116,
+        54.6826217
+      ],
+      "crest": [
+        25.28807264,
+        54.68262534
+      ]
+    },
+    "params": {
+      "body": {
+        "height_m": 21.7,
+        "color": "#ffe9bc",
+        "front": {
+          "at": "west",
+          "width_m": 28.5,
+          "height_m": 22.9,
+          "depth_m": 3.3,
+          "setback_m": -0.03,
+          "offset_m": 2.7,
+          "top": {
+            "kind": "stepped",
+            "height_m": 11.2,
+            "width_m": 23,
+            "steps": 3,
+            "color": "#ffe9bc"
+          },
+          "color": "#ffe9bc",
+          "openings": [
+            {
+              "width_m": 3.35,
+              "height_m": 5.0,
+              "sill_m": 0,
+              "across_m": [
+                0
+              ],
+              "color": "#453633"
+            },
+            {
+              "width_m": 2.3,
+              "height_m": 9.4,
+              "sill_m": 11.0,
+              "across_m": [
+                0
+              ],
+              "color": "#453633"
+            },
+            {
+              "width_m": 1.76,
+              "height_m": 8.72,
+              "sill_m": 11.1,
+              "across_m": [
+                -11.2,
+                -8,
+                -4.55,
+                4.55,
+                8,
+                11.2
+              ],
+              "color": "#453633"
+            },
+            {
+              "width_m": 0.55,
+              "height_m": 21.72,
+              "sill_m": 0,
+              "across_m": [
+                -13.36,
+                -9.65,
+                -6.3,
+                -2.35,
+                2.35,
+                6.3,
+                9.65,
+                13.36
+              ],
+              "color": "#fff6df"
+            },
+            {
+              "width_m": 25.88,
+              "height_m": 0.53,
+              "sill_m": 22.04,
+              "across_m": [
+                0
+              ],
+              "color": "#fff6df"
+            },
+            {
+              "width_m": 3.9,
+              "height_m": 0.64,
+              "sill_m": 9.43,
+              "across_m": [
+                0
+              ],
+              "color": "#fff6df"
+            }
+          ]
+        },
+        "roof": {
+          "kind": "gable",
+          "width_m": 29.45,
+          "offset_m": 2.7,
+          "height_m": 11.3,
+          "color": "#a24d33",
+          "start_m": 3.2,
+          "end_m": 3.7,
+          "gable_color": "#ffe9bc"
+        },
+        "wings": {
+          "height_m": 8.6,
+          "color": "#e8d2b2",
+          "roof": {
+            "kind": "flat",
+            "color": "#a0583b"
+          }
+        }
+      },
+      "towers": [
+        {
+          "at": "crest",
+          "base_m": 33.45,
+          "tiers": [
+            {
+              "plan": "square",
+              "width_m": 5.42,
+              "height_m": 4.15,
+              "color": "#ffe9bc",
+              "cornice": {
+                "height_m": 0.46,
+                "overhang_m": 0.38,
+                "color": "#fff6df"
+              },
+              "openings": {
+                "width_m": 1.52,
+                "height_m": 2.58,
+                "sill_m": 0.71,
+                "color": "#423635"
+              }
+            }
+          ],
+          "cap": {
+            "kind": "dome",
+            "width_m": 5.82,
+            "height_m": 2.5,
+            "color": "#eac799",
+            "lantern_color": "#fff1db"
+          },
+          "finial": {
+            "height_m": 2.25,
+            "cross": true,
+            "radius_m": 0.105,
+            "orb_m": 0.48,
+            "color": "#795025"
+          }
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "Diliff, 2014-09-10, CC BY-SA 3.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vilnius_University_Great_Courtyard_2,_Vilnius,_Lithuania_-_Diliff.jpg"
+      },
+      {
+        "name": "OpenStreetMap contributors, mapped outline, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/24570013"
+      },
+      {
+        "name": "Vilnius municipal LiDAR, local high returns relative to surrounding class 2 samples. Estimated height.",
+        "url": "https://maps.vilnius.lt/lt"
+      }
+    ],
+    "evidence": "The Great Courtyard photograph shows a tall pale screen stepped up to a central crest with a cross. Estimated west screen near 42 m and nave ridge near 33 m from high returns. The raised central stage is part of the front, separate from the freestanding belfry. The lower side roofs, rectangular openings and plaster strips simplify the photograph."
+  }
+]

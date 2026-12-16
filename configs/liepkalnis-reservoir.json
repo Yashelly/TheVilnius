@@ -1,0 +1,33 @@
+{
+  "id": "liepkalnis-reservoir",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Liepkalnis Reservoir",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.297368,
+    54.666568,
+    25.301168,
+    54.668768
+  ],
+  "landmarks": [
+    {
+      "id": "liepkalnis-reservoir",
+      "name": "Liepkalnis Reservoir",
+      "lon": 25.299268,
+      "lat": 54.667668,
+      "camera": {
+        "offset": [
+          -52,
+          27,
+          42
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ]
+}

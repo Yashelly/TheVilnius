@@ -1,0 +1,49 @@
+{
+  "fountains_file": "vilnius-fountains.json",
+  "id": "st-anne",
+  "title": "Church of St Anne",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.291314,
+    54.681874,
+    25.295114,
+    54.684174
+  ],
+  "landmarks": [
+    {
+      "id": "st-anne",
+      "name": "Church of St Anne",
+      "lon": 25.29311,
+      "lat": 54.683123,
+      "camera": {
+        "eye": [
+          25.29234,
+          54.68297
+        ],
+        "eye_height_m": 31,
+        "look_at": [
+          25.29318,
+          54.6831
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.29246507,
+          54.68309025
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.29318,
+          54.6831
+        ],
+        "target_height_m": 13.2
+      }
+    }
+  ],
+  "architecture_file": "vilnius-st-anne-architecture.json"
+}

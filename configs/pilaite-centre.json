@@ -1,0 +1,195 @@
+{
+  "id": "pilaite-centre",
+  "title": "Pilaitė · Parish and Residential Centre",
+  "bbox": [
+    25.15975,
+    54.69849,
+    25.1875,
+    54.71109
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-pilaite-centre-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "pilaite-chapel",
+      "name": "St Joseph’s Chapel",
+      "lon": 25.180373,
+      "lat": 54.709486,
+      "camera": {
+        "eye": [
+          25.18002,
+          54.70914
+        ],
+        "eye_height_m": 16,
+        "look_at": [
+          25.180373,
+          54.709486
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "st-joseph-church",
+      "name": "St Joseph Church",
+      "lon": 25.18138,
+      "lat": 54.709406,
+      "camera": {
+        "eye": [
+          25.18257,
+          54.71042
+        ],
+        "eye_height_m": 34,
+        "look_at": [
+          25.18138,
+          54.709406
+        ],
+        "target_height_m": 17,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "pilaite-gymnasium",
+      "name": "Pilaitė Gymnasium",
+      "lon": 25.18088,
+      "lat": 54.70768,
+      "camera": {
+        "eye": [
+          25.18199,
+          54.70693
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.18088,
+          54.70768
+        ],
+        "target_height_m": 6.6,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "pilaites-prayer-house",
+      "name": "Vilnius Evangelical Church and Christian Gymnasium",
+      "lon": 25.172173,
+      "lat": 54.702776,
+      "camera": {
+        "eye": [
+          25.17288,
+          54.70235
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.17217,
+          54.70277
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "pilaite-football-dome",
+      "name": "Pilaitė football dome",
+      "lon": 25.180994,
+      "lat": 54.702444,
+      "camera": {
+        "eye": [
+          25.179094,
+          54.701764
+        ],
+        "eye_height_m": 63,
+        "look_at": [
+          25.180994,
+          54.702444
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 5
+      }
+    },
+    {
+      "id": "pupa",
+      "name": "Pupa Shopping Centre",
+      "lon": 25.187429,
+      "lat": 54.709945,
+      "camera": {
+        "offset": [
+          -58,
+          34,
+          72
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "architecture_file": "vilnius-pilaite-centre-architecture.json",
+  "building_overrides": {
+    "building-osm-way-713892906": {
+      "name": "St Joseph Church",
+      "height_m": 29.3,
+      "height_method": "Estimated nave ridge. The separate bell tower and cross reach 47 m.",
+      "url": "https://www.pilaitesparapija.lt/nuotraukos",
+      "top_height_m": 47
+    },
+    "building-osm-way-69079365": {
+      "name": "Vilnius Evangelical Church and Christian Gymnasium",
+      "height_m": 10,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://vilnius.evangelija.lt/"
+    },
+    "building-osm-way-69056160": {
+      "name": "St Joseph’s Chapel",
+      "height_m": 8,
+      "height_method": "Estimated high gable, with a lower 6.6 m wing and separate cross.",
+      "url": "https://www.pilaitesparapija.lt/nuotraukos",
+      "top_height_m": 9.5
+    },
+    "building-osm-way-970720241": {
+      "name": "Pilaitė Gymnasium",
+      "height_m": 14.4,
+      "height_method": "Four classroom levels estimated from the school study. Terrace rails above the parapet.",
+      "url": "https://www.doarchitects.lt/pilaites-gimnazija"
+    },
+    "building-osm-way-1086180825": {
+      "name": "Pilaitė football dome",
+      "height_m": 19,
+      "height_method": "Municipality reports 19 m for the inflated winter roof.",
+      "url": "https://vilnius.lt/naujienos/atidaromas-isskirtinis-futbolo-maniezas-pilaiteje",
+      "height_status": "Observed"
+    },
+    "building-osm-way-63564344": {
+      "name": "Pupa Shopping Centre",
+      "height_m": 9.25,
+      "height_method": "Estimated main parapet of the two-storey retail building from the 2020 municipal elevations.",
+      "url": "https://vilnius.lt/rest/assets/750fd5b7-f852-4cf6-a296-6c22d154d394#page=11"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-pupa-architecture.json": [
+      "building-osm-way-63564344"
+    ]
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "id": "central-blocks",
+  "title": "Southern Old Town Courtyards",
+  "bbox": [
+    25.2745,
+    54.6725,
+    25.293,
+    54.6845
+  ],
+  "architecture_file": "vilnius-central-blocks-architecture.json",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "existing_building_shells": {
+      "building-osm-relation-13463808": [
+        "building-grpk-69ea663f-4e98-436c-a67e-570d844a2650"
+      ],
+      "building-osm-relation-15284189": [
+        "building-grpk-9e3c79c5-3e10-46b5-a504-d03a95d4e7a7",
+        "building-grpk-a1dc89b1-fb2c-4f9f-a31d-df625b4ddd0f",
+        "building-grpk-b10465b9-1058-4cb2-8f39-44bb07edf620",
+        "building-grpk-e1a7bddf-4db6-4be1-98ab-89562b432857",
+        "building-grpk-e52f723f-aaec-4f4a-9041-199943543231"
+      ],
+      "building-osm-relation-15284190": [
+        "building-grpk-a9e60ee2-d642-4670-aa0b-6bd0e22f846b"
+      ],
+      "building-osm-relation-1573892": [
+        "building-grpk-6cfef76a-b45a-4ac5-a54d-182e63ce7568",
+        "building-grpk-b4799da6-73bb-46d4-9c28-c79264563cc5"
+      ],
+      "building-osm-relation-571284": [
+        "building-grpk-0909f4a4-f8bc-4ed8-b973-7e8770119010",
+        "building-grpk-e1d39a67-d97e-41cd-ae71-7faa3163607d"
+      ],
+      "building-osm-relation-7643346": [
+        "building-grpk-fabeb472-3b08-4256-a795-bf6af8805da0"
+      ],
+      "building-osm-way-1090775905": [
+        "building-grpk-131e35e3-7e6a-4148-af23-489aaa4b615e",
+        "building-grpk-e52f723f-aaec-4f4a-9041-199943543231"
+      ],
+      "building-osm-way-1090775913": [
+        "building-grpk-8ddd3d26-fa15-48db-acf2-6a09a6184326"
+      ],
+      "building-osm-way-1090775914": [
+        "building-grpk-e869965f-e30b-46e5-8e9c-cb696e21131e"
+      ],
+      "building-osm-way-1091759871": [
+        "building-grpk-11b61be4-c246-413b-a7ec-a94589b0ed8b"
+      ],
+      "building-osm-way-111860600": [
+        "building-grpk-80d01948-43d3-4440-8cc9-3e8f2548bcef"
+      ],
+      "building-osm-way-111860602": [
+        "building-grpk-fb630216-21b0-49fd-bd79-c3a801bf9473"
+      ],
+      "building-osm-way-111860603": [
+        "building-grpk-7bbdb419-96c0-4d51-9005-b4dd686d4c2c"
+      ],
+      "building-osm-way-111860604": [
+        "building-grpk-80d01948-43d3-4440-8cc9-3e8f2548bcef",
+        "building-grpk-8831eef2-13a9-4557-b6c5-a70c4eec109d"
+      ],
+      "building-osm-way-111860605": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d"
+      ],
+      "building-osm-way-111860606": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d",
+        "building-grpk-7bbdb419-96c0-4d51-9005-b4dd686d4c2c"
+      ],
+      "building-osm-way-111860607": [
+        "building-grpk-eb70325f-d128-4610-98ab-8b504fd25974",
+        "building-grpk-f60c2a6b-0f26-42d4-b636-20a9c25a0bc5"
+      ],
+      "building-osm-way-111860610": [
+        "building-grpk-e1d39a67-d97e-41cd-ae71-7faa3163607d"
+      ],
+      "building-osm-way-111860612": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d",
+        "building-grpk-b4799da6-73bb-46d4-9c28-c79264563cc5",
+        "building-grpk-f60c2a6b-0f26-42d4-b636-20a9c25a0bc5"
+      ],
+      "building-osm-way-112185039": [
+        "building-grpk-c5c76f8c-3de6-4aa2-ac4e-2ff7a03dbd40",
+        "building-grpk-f5369203-fd9d-47c9-a968-ebbaf209272f"
+      ],
+      "building-osm-way-112185041": [
+        "building-grpk-68bf668f-6d83-4f87-a284-a1a70fb8466d"
+      ],
+      "building-osm-way-112185043": [
+        "building-grpk-ee27a199-804f-48bd-bb6d-2e0e2244fdbf"
+      ],
+      "building-osm-way-112185044": [
+        "building-grpk-4b3063ea-f897-4e5f-9e37-aef05310636b"
+      ],
+      "building-osm-way-112185046": [
+        "building-grpk-b10465b9-1058-4cb2-8f39-44bb07edf620",
+        "building-grpk-e1a7bddf-4db6-4be1-98ab-89562b432857"
+      ],
+      "building-osm-way-112185048": [
+        "building-grpk-55ce136e-66ff-4fdf-914e-7180987ce2cc"
+      ],
+      "building-osm-way-112185051": [
+        "building-grpk-255b8717-9d5e-4e20-9af9-933783520f5e"
+      ],
+      "building-osm-way-112185052": [
+        "building-grpk-4b3063ea-f897-4e5f-9e37-aef05310636b",
+        "building-grpk-968e0be0-9108-4457-a42c-c714f1b5051d"
+      ],
+      "building-osm-way-112185056": [
+        "building-grpk-760369a9-7936-415b-bc61-71e08778bfd8"
+      ],
+      "building-osm-way-112185059": [
+        "building-grpk-4b3063ea-f897-4e5f-9e37-aef05310636b"
+      ],
+      "building-osm-way-112185060": [
+        "building-grpk-7f9c1c64-7d43-43b3-a08b-c09005a45fb7"
+      ],
+      "building-osm-way-112185062": [
+        "building-grpk-c9550616-24f1-49d7-b483-dddf6cfbb4e8"
+      ],
+      "building-osm-way-112185069": [
+        "building-grpk-364733ac-1cc3-4bf3-9fc6-bb600da213c6",
+        "building-grpk-82d1bc71-b1c1-45e9-9bb8-fc4f37816aa2"
+      ],
+      "building-osm-way-112187503": [
+        "building-grpk-15363916-82b5-4be9-9a45-b0204583e478",
+        "building-grpk-47f645b0-b0e0-4bce-80a6-cf1670d81a81",
+        "building-grpk-82d1bc71-b1c1-45e9-9bb8-fc4f37816aa2",
+        "building-grpk-a1dc89b1-fb2c-4f9f-a31d-df625b4ddd0f",
+        "building-grpk-ab63b654-ad10-4e30-855d-f310cacb16f2"
+      ],
+      "building-osm-way-112261486": [
+        "building-grpk-93e13a48-e2fa-4cd8-9181-a3efbf648348"
+      ],
+      "building-osm-way-112262512": [
+        "building-grpk-08b340fb-27d7-4fa1-b618-a92c1e2a41f2",
+        "building-grpk-865e7300-c6ff-481b-9ee0-8cf4c121967a"
+      ],
+      "building-osm-way-112262515": [
+        "building-grpk-b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8"
+      ],
+      "building-osm-way-112262516": [
+        "building-grpk-b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8"
+      ],
+      "building-osm-way-112262517": [
+        "building-grpk-22cba0e6-e7c9-4d0f-92f7-8dc1fa97b159",
+        "building-grpk-8f7e92e5-8cc0-4062-a6c8-587df45423e0"
+      ],
+      "building-osm-way-112965963": [
+        "building-grpk-23dea7a6-8a1e-4e1d-8669-c190ca39b391"
+      ],
+      "building-osm-way-1131089116": [
+        "building-grpk-497e099a-4adf-4aff-a25d-e38ee8910406",
+        "building-grpk-86f8c4ee-a605-47f9-86dd-7a9635e61aa7"
+      ],
+      "building-osm-way-1131091815": [
+        "building-grpk-4317e083-30f3-409b-880c-f552aef2c6ac",
+        "building-grpk-f682b30c-7ea4-423c-ad2d-90d8652caa65"
+      ],
+      "building-osm-way-1131529729": [
+        "building-grpk-c5c76f8c-3de6-4aa2-ac4e-2ff7a03dbd40"
+      ],
+      "building-osm-way-1131529730": [
+        "building-grpk-0e633366-f842-411c-a6ab-1153a6d64bb5",
+        "building-grpk-c9550616-24f1-49d7-b483-dddf6cfbb4e8"
+      ],
+      "building-osm-way-1131926086": [
+        "building-grpk-81b4f147-0689-44c3-a810-c6eec2527c16"
+      ],
+      "building-osm-way-1132102677": [
+        "building-grpk-3c45b77c-6270-49b8-a52a-adaee9f6dc52",
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-c499ce1e-5b4d-4967-b66f-bb89da5b1b7d"
+      ],
+      "building-osm-way-1132102684": [
+        "building-grpk-81b4f147-0689-44c3-a810-c6eec2527c16"
+      ],
+      "building-osm-way-1132690830": [
+        "building-grpk-5e076d5b-9926-4e91-859d-75faf2e23bbb"
+      ],
+      "building-osm-way-1132690834": [
+        "building-grpk-81034a50-3caf-4160-81e8-027dee1898f3"
+      ],
+      "building-osm-way-133074546": [
+        "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d",
+        "building-grpk-f5b18078-a2da-4bb4-b784-8aeded0cb807"
+      ],
+      "building-osm-way-158175730": [
+        "building-grpk-8507ad31-b429-47bd-88dd-76b532b66889"
+      ],
+      "building-osm-way-220677563": [
+        "building-grpk-3516b4cf-1162-40bc-bf0e-8be5f50c18fa"
+      ],
+      "building-osm-way-225888971": [
+        "building-grpk-c499ce1e-5b4d-4967-b66f-bb89da5b1b7d"
+      ],
+      "building-osm-way-225888972": [
+        "building-grpk-9fc92f4e-c16f-4a8c-9681-42b155c3a66b",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2",
+        "building-grpk-c499ce1e-5b4d-4967-b66f-bb89da5b1b7d"
+      ],
+      "building-osm-way-225888973": [
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-225888974": [
+        "building-grpk-6a09ca23-2492-406f-b35e-276144081a73",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-228198520": [
+        "building-grpk-c55f7602-c0f9-42c4-8b7f-e724b0f3cf8d",
+        "building-grpk-c5c76f8c-3de6-4aa2-ac4e-2ff7a03dbd40"
+      ],
+      "building-osm-way-25963155": [
+        "building-grpk-c475087f-0a3f-428e-9952-1ecefd7dcddb"
+      ],
+      "building-osm-way-29493645": [
+        "building-grpk-b3a9e089-ccea-49a6-8d09-5d6f88571e06"
+      ],
+      "building-osm-way-301674011": [
+        "building-grpk-55ce136e-66ff-4fdf-914e-7180987ce2cc"
+      ],
+      "building-osm-way-328146593": [
+        "building-grpk-8bc3faf9-11b8-44f8-b339-e17d2868a53b"
+      ],
+      "building-osm-way-328146594": [
+        "building-grpk-9d3636df-4e59-48c0-a4bd-5c069358d186"
+      ],
+      "building-osm-way-328146595": [
+        "building-grpk-5a8e16bc-d899-43ae-a227-d06235d83c0d",
+        "building-grpk-ab63b654-ad10-4e30-855d-f310cacb16f2"
+      ],
+      "building-osm-way-328146596": [
+        "building-grpk-c5c76f8c-3de6-4aa2-ac4e-2ff7a03dbd40",
+        "building-grpk-c9550616-24f1-49d7-b483-dddf6cfbb4e8"
+      ],
+      "building-osm-way-391141310": [
+        "building-grpk-c475087f-0a3f-428e-9952-1ecefd7dcddb"
+      ],
+      "building-osm-way-391141311": [
+        "building-grpk-c475087f-0a3f-428e-9952-1ecefd7dcddb"
+      ],
+      "building-osm-way-395934340": [
+        "building-grpk-9f443c25-a0ca-4718-b7e7-5eeaf6509048"
+      ],
+      "building-osm-way-401526615": [
+        "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d"
+      ],
+      "building-osm-way-437509993": [
+        "building-grpk-e5786f37-fb17-4088-bec0-6ec70cdb1112"
+      ],
+      "building-osm-way-495729673": [
+        "building-grpk-8e605c43-f554-442d-96fc-aa0e0e4a64b4"
+      ],
+      "building-osm-way-531738991": [
+        "building-grpk-3c45b77c-6270-49b8-a52a-adaee9f6dc52"
+      ],
+      "building-osm-way-532027229": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-d5de9370-f2e1-441d-85da-3c315c0bc1d0"
+      ],
+      "building-osm-way-532027230": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2",
+        "building-grpk-d5de9370-f2e1-441d-85da-3c315c0bc1d0"
+      ],
+      "building-osm-way-532027231": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-fabeb472-3b08-4256-a795-bf6af8805da0"
+      ],
+      "building-osm-way-532027233": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-fabeb472-3b08-4256-a795-bf6af8805da0"
+      ],
+      "building-osm-way-532027234": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-c824c7ec-f0dd-4403-ab29-3f7dcb661a82",
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c"
+      ],
+      "building-osm-way-532027235": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027236": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027237": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027239": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027240": [
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c"
+      ],
+      "building-osm-way-532027241": [
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c",
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027242": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532141516": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-532529707": [
+        "building-grpk-78738623-dfd3-445f-aa19-ac93979133f8"
+      ],
+      "building-osm-way-532529708": [
+        "building-grpk-09f0051a-fec1-4bf0-a95e-2bcee544aa5a"
+      ],
+      "building-osm-way-532529709": [
+        "building-grpk-207cdc3d-2488-4b15-b042-b79f4d7e4314"
+      ],
+      "building-osm-way-554107986": [
+        "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d"
+      ],
+      "building-osm-way-564031166": [
+        "building-grpk-86f8c4ee-a605-47f9-86dd-7a9635e61aa7",
+        "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d"
+      ],
+      "building-osm-way-61490494": [
+        "building-grpk-497e099a-4adf-4aff-a25d-e38ee8910406"
+      ],
+      "building-osm-way-61490497": [
+        "building-grpk-113bd93c-7bde-4a63-ba48-e2761451a236"
+      ],
+      "building-osm-way-61490565": [
+        "building-grpk-1602d2c3-85b8-4358-99f9-46c7cac484da",
+        "building-grpk-497e099a-4adf-4aff-a25d-e38ee8910406"
+      ],
+      "building-osm-way-61490566": [
+        "building-grpk-86f8c4ee-a605-47f9-86dd-7a9635e61aa7"
+      ],
+      "building-osm-way-61490567": [
+        "building-grpk-13177ef1-16f4-4889-9935-91c4a59ce7a0"
+      ],
+      "building-osm-way-61491436": [
+        "building-grpk-0b3bcbfe-6af6-43a0-893a-db73b994bdfe"
+      ],
+      "building-osm-way-61651219": [
+        "building-grpk-8f7e92e5-8cc0-4062-a6c8-587df45423e0",
+        "building-grpk-a25d1b6b-cc70-4293-9358-d42e8f7ac53d"
+      ],
+      "building-osm-way-61676567": [
+        "building-grpk-2749e6d8-47f3-4ceb-9218-4d9a24e54e29",
+        "building-grpk-33a305e4-31ff-43b8-88af-1bea226823b3",
+        "building-grpk-7aa65d4c-ca8f-40b0-a550-3503dbefd6f9"
+      ],
+      "building-osm-way-61692041": [
+        "building-grpk-ab63b654-ad10-4e30-855d-f310cacb16f2"
+      ],
+      "building-osm-way-61692045": [
+        "building-grpk-b3a9e089-ccea-49a6-8d09-5d6f88571e06"
+      ],
+      "building-osm-way-61697489": [
+        "building-grpk-37f90ffc-9fcc-41f7-ae99-231e20b3e489",
+        "building-grpk-4ee6e097-bc34-4dd3-bce0-f3d5c1ada952"
+      ],
+      "building-osm-way-81303383": [
+        "building-grpk-b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8"
+      ],
+      "building-osm-way-89594111": [
+        "building-grpk-4317e083-30f3-409b-880c-f552aef2c6ac"
+      ],
+      "building-osm-way-89594122": [
+        "building-grpk-5474bc82-1be5-4153-8ab4-eed7426a5109"
+      ],
+      "building-osm-way-89594166": [
+        "building-grpk-52f00d9b-0ea9-4c36-be3e-26c523b61364"
+      ],
+      "building-osm-way-89594167": [
+        "building-grpk-3d8b69d0-92b1-4326-be72-efd5441f7470"
+      ],
+      "building-osm-way-89594192": [
+        "building-grpk-c53cc72d-7ea2-47d9-b990-6fffdbf0b887"
+      ]
+    }
+  },
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "old-town-south-roofs",
+      "name": "Southern Old Town courtyards",
+      "lon": 25.2822,
+      "lat": 54.6757,
+      "camera": {
+        "eye": [
+          25.2797,
+          54.6738
+        ],
+        "eye_height_m": 91,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "kablys",
+      "name": "Kablys Cultural Centre",
+      "lon": 25.277436,
+      "lat": 54.673325,
+      "camera": {
+        "eye": [
+          25.27716,
+          54.67371
+        ],
+        "eye_height_m": 6,
+        "look_at": [
+          25.27738,
+          54.67358
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-55443728": {
+      "height_m": 28.0,
+      "height_status": "Estimated",
+      "height_method": "Nave ridge: the recipe's body height 18.95 m plus a 9.05 m gable (architecture entry params.body). The offset belfry, 42.5 m, is top_height_m: approximate height relative to nearby ground samples from municipal LiDAR. No surveyed architectural dimensions.",
+      "top_height_m": 42.5,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-48954340": {
+      "height_m": 24.25,
+      "height_status": "Estimated",
+      "height_method": "Nave ridge: the recipe's body height 15.2 m plus a 9.05 m gable (architecture entry params.body). The cross over the crossing, 48.4 m, is top_height_m: approximate height relative to nearby ground samples from municipal LiDAR. No surveyed architectural dimensions.",
+      "top_height_m": 48.4,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-69976649": {
+      "name": "Kablys Cultural Centre",
+      "height_m": 13,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://www.openhousevilnius.lt/atlasas/kablys-buv-gelezinkelininku-kulturos-rumai/"
+    },
+    "building-osm-way-24569579": {
+      "height_m": 17.2,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0272.las, 76_32-0292.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0272.las"
+    },
+    "building-osm-way-56038164": {
+      "height_m": 16.7,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0293.las, 76_32-0294.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0293.las"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-kablys-architecture.json": [
+      "building-osm-way-69976649"
+    ],
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-342104825",
+      "building-osm-way-343751993"
+    ]
+  },
+  "roof_plans_file": "vilnius-central-blocks-roofs.json"
+}

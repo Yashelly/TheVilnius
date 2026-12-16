@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-207079052": {
+      "color": "#94888b",
+      "finish": "felt",
+      "evidence": "Longitudinal plant near the edge of the service court. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.34005093,
+              54.68158628
+            ],
+            [
+              25.34011308,
+              54.68130733
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.51
+        }
+      ]
+    },
+    "building-osm-way-306499104": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A light hangar roof and a darker adjoining garden row. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-674915360": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "A light hangar roof and a darker adjoining garden row. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-674915364": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "A light hangar roof and a darker adjoining garden row. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-674915363": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "A light hangar roof and a darker adjoining garden row. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-207079051": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "A light hangar roof and a darker adjoining garden row. Reference tolimosios-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

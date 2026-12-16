@@ -1,0 +1,44 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "id": "gariunai",
+  "title": "Gariūnai Market",
+  "terrain_source": "skadi",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.1506,
+    54.6569,
+    25.1582,
+    54.6608
+  ],
+  "landmarks": [
+    {
+      "id": "gariunai-hall",
+      "name": "Gariūnai Market Hall",
+      "lon": 25.15345,
+      "lat": 54.65898,
+      "camera": {
+        "offset": [
+          219,
+          141,
+          214
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-gariunai-architecture.json",
+  "building_overrides": {
+    "building-osm-way-251592947": {
+      "name": "Gariūnai Market Hall",
+      "height_m": 13.8,
+      "height_method": "Two published retail floors with raised street frontage. Deck elevation estimated from operator exterior photograph.",
+      "url": "https://gariunai.lt/wp-content/uploads/Gariunai-originalus-dydis-70-1024x683.jpg"
+    }
+  }
+}

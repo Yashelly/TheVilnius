@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-226050074": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Red house at the woodland edge and grey outbuildings. Reference kuckuriskes-join. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1328520233": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Red house at the woodland edge and grey outbuildings. Reference kuckuriskes-join. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-991467465": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Red house at the woodland edge and grey outbuildings. Reference kuckuriskes-join. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226050080": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Red house at the woodland edge and grey outbuildings. Reference kuckuriskes-join. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1180528442": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Red house at the woodland edge and grey outbuildings. Reference kuckuriskes-join. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

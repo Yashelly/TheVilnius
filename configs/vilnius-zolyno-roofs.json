@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-56977699": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330334027": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-154356343": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-582218487": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330334016": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-154356362": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Dark low wings under the wooded ridge. Reference zolyno. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Raguvų dugnų Footbridge",
+    "recipe": "raguva_footbridge",
+    "target": "osm-way-1053533676-footbridge-deck-0",
+    "evidence": "The woodland span follows the mapped footway between its two approaches. Deck dimensions are estimated. Railings, deck width and surface material are estimated.",
+    "sources": [
+      {
+        "name": "Mapped detail or site reference",
+        "url": "https://neriesparkas.lt/irengti-nauji-karoliniskiu-krastovaizdzio-draustinio-ribozenkliai/"
+      },
+      {
+        "name": "Mapped detail or site reference",
+        "url": "https://www.openstreetmap.org/way/1053533676"
+      }
+    ]
+  }
+]

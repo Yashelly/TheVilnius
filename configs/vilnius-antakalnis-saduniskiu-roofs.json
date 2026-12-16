@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1112227176": {
+      "color": "#6b778a",
+      "finish": "tile",
+      "evidence": "Median of 269 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-saduniskiu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1112227177": {
+      "color": "#8590a0",
+      "finish": "tile",
+      "evidence": "Median of 272 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-saduniskiu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1112227178": {
+      "color": "#627085",
+      "finish": "tile",
+      "evidence": "Median of 166 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-saduniskiu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1112227179": {
+      "color": "#5e6a78",
+      "finish": "tile",
+      "evidence": "Median of 38 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-saduniskiu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1368040021": {
+      "color": "#617587",
+      "finish": "tile",
+      "evidence": "Median of 200 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-saduniskiu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-211361159": {
+      "color": "#52677d",
+      "finish": "tile",
+      "evidence": "Median of 131 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference antakalnis-saduniskiu-10. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "target": "building-osm-way-55469274",
+    "name": "Ministry of Foreign Affairs",
+    "recipe": "foreign_ministry",
+    "anchors": {
+      "front_s": [
+        25.2688589,
+        54.6896234
+      ],
+      "front_n": [
+        25.2692434,
+        54.6901919
+      ]
+    },
+    "evidence": "The four-storey stone range frames the square. A deep cornice and paired entrance supports distinguish the street elevation from the modern rear wings. Plan and orientation use the OSM footprint. Heights, spacing and colours are estimated from exterior and aerial references.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-respublikos-uzsienio-reikalu-ministerija/"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://www.vle.lt/straipsnis/lietuvos-respublikos-uzsienio-reikalu-ministerija/"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/55469274"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

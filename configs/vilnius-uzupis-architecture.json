@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-81426541",
+    "name": "Church of St Bartholomew",
+    "recipe": "gable_belfry",
+    "evidence": "Pale plaster nave, four high window bays, clay-tile gable, square belfry with a dark lantern and a smaller ridge turret. The apse and sacristy retain the mapped low outline. The rear roof junction is simplified. Reviewed 2026-12-13. Plan and axes from OSM in EPSG:4326. Heights, spacing and colours estimated from exterior photographs. No imagery is embedded.",
+    "anchors": {
+      "west": [
+        25.2974769,
+        54.6803938
+      ],
+      "east": [
+        25.2976646,
+        54.6803839
+      ]
+    },
+    "sources": [
+      {
+        "name": "Mapped outline · OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/81426541"
+      },
+      {
+        "name": "Bell tower detail · LTvirtovė",
+        "url": "https://www.ltvirtove.lt/foto/baznycios/t/vilniaus_sv_apastalo_baltramiejaus_baznycia.jpg"
+      },
+      {
+        "name": "Nave and tower · Qedata",
+        "url": "https://www.qedata.se/bilder/gallerier/litauiskt-galleri/vilnius-uzupio/uzupio-kyrka-exterior.jpg"
+      }
+    ]
+  }
+]

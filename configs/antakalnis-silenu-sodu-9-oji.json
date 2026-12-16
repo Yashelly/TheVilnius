@@ -1,0 +1,46 @@
+{
+  "id": "antakalnis-silenu-sodu-9-oji",
+  "title": "Near Šilėnų Sodų 9-oji street, Antakalnis",
+  "bbox": [
+    25.4425,
+    54.7481,
+    25.4512,
+    54.7579
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-antakalnis-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "antakalnis-silenu-sodu-9-oji",
+      "name": "Near Šilėnų Sodų 9-oji street, Antakalnis",
+      "lon": 25.44685,
+      "lat": 54.753,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true
+}

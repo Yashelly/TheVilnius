@@ -1,0 +1,134 @@
+{
+  "sources": {
+    "g9": {
+      "name": "G9 renovation architects",
+      "url": "https://www.wester-elsner.se/en/projects/g09"
+    },
+    "corner": {
+      "name": "Heritage inspection photographs, Gediminas Avenue 10",
+      "url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/66BF717D-3AF7-4531-AF90-A377FDFA5AE9"
+    },
+    "banks": {
+      "name": "Bank of Lithuania Money Museum, bank buildings on Gediminas Avenue",
+      "url": "https://www.pinigumuziejus.lt/en/news/bank-buildings-on-gediminas-avenue"
+    },
+    "europa": {
+      "name": "Europa architect's project gallery and plan",
+      "url": "https://www.ambrasas.lt/works/europa"
+    },
+    "municipality": {
+      "name": "Vilnius City Municipality building, architecture photographs",
+      "url": "https://archmap.lt/en/objects/building-of-vilnius-city-municipality/"
+    },
+    "restoration": {
+      "name": "G9 facade restoration and front elevation photograph",
+      "url": "https://www.caparol.lt/objektai/prekybos-centrai/prekybos-centras-gedimino9"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-grpk-6e23b88e-edd4-4a39-874e-abdd2ea1e6c9",
+      "name": "G9, former city hall",
+      "family": "Gediminas Avenue historic frontage",
+      "variant": "ornamented",
+      "facing_deg": 160,
+      "depth_m": 17,
+      "display_floors": 4,
+      "secondary_elevations": true,
+      "body_color": "#CFBDA1",
+      "sources": [
+        "g9",
+        "restoration"
+      ],
+      "map": "https://www.openstreetmap.org/way/24569871",
+      "evidence": "The restoration photograph documents a fifteen-bay frontage with an arched central pediment, a projected three-bay entrance, a dentilled cornice, arched middle-storey windows and a rusticated base. Profiles and vertical proportions fit the inherited 9.6 m estimated height.",
+      "silhouette": "curved-pediment"
+    },
+    {
+      "target": "building-grpk-8924ce8e-1f62-44ec-910c-cbd1478afd3d",
+      "name": "Gediminas Avenue 10",
+      "family": "Gediminas Avenue historic frontage",
+      "variant": "ornamented",
+      "facing_deg": 343,
+      "depth_m": 13,
+      "display_floors": 3,
+      "secondary_elevations": true,
+      "body_color": "#CE987D",
+      "sources": [
+        "corner"
+      ],
+      "map": "https://www.openstreetmap.org/way/37945030",
+      "evidence": "Heritage inspection photographs (June 2003, p. 8) document warm rusticated shopfronts and framed corner bays on Totorių Street. Dark storefront glazing, light cornices and window trim are approximate. Ornament stays below the inherited hipped roof.",
+      "additional_fronts": [
+        {
+          "facing_deg": 88,
+          "depth_m": 6
+        }
+      ]
+    },
+    {
+      "target": "building-grpk-cf2d6fe1-93ed-4d59-bdbf-db7294c110c3",
+      "name": "Former Postal Savings Bank",
+      "family": "Gediminas Avenue historic frontage",
+      "variant": "interwar",
+      "facing_deg": 343,
+      "depth_m": 14,
+      "display_floors": 4,
+      "secondary_elevations": true,
+      "body_color": "#D3C4A9",
+      "sources": [
+        "banks"
+      ],
+      "map": "https://www.openstreetmap.org/way/37945027",
+      "evidence": "The 1936–37 bank has sandstone cladding and a granite plinth. The restrained bays are estimated. Generated height and floor records are retained."
+    },
+    {
+      "target": "building-grpk-8d64b972-3775-4d10-bcff-d7591bd90411",
+      "name": "Congress Avenue Hotel",
+      "family": "Gediminas Avenue historic frontage",
+      "variant": "interwar",
+      "facing_deg": 343,
+      "depth_m": 12,
+      "display_floors": 4,
+      "secondary_elevations": true,
+      "body_color": "#D5CABB",
+      "sources": [
+        "banks"
+      ],
+      "map": "https://www.openstreetmap.org/node/1276020230",
+      "evidence": "The hotel occupies the residential building built alongside the interwar bank. Window spacing and material tones are illustrative."
+    },
+    {
+      "target": "building-grpk-1e0b2460-69f3-4059-805f-039e322aca12",
+      "name": "Former State Economy Bank",
+      "family": "Gediminas Avenue historic frontage",
+      "variant": "interwar",
+      "facing_deg": 343,
+      "depth_m": 10,
+      "display_floors": 4,
+      "secondary_elevations": true,
+      "body_color": "#C5AD92",
+      "sources": [
+        "banks"
+      ],
+      "map": "https://www.openstreetmap.org/way/112187500",
+      "evidence": "The 1937–38 bank has a symmetrical sandstone avenue frontage set back behind a square. The model approximates the rhythm and retains the setback."
+    },
+    {
+      "target": "building-grpk-63843aa0-66ee-42ac-a298-a29567085a5b",
+      "name": "Europa Square 1 offices",
+      "family": "Europa Square contemporary frontage",
+      "variant": "office",
+      "facing_deg": 221,
+      "depth_m": 35,
+      "display_floors": 7,
+      "body_color": "#93A0A3",
+      "sources": [
+        "europa",
+        "municipality"
+      ],
+      "map": "https://www.openstreetmap.org/way/25489008",
+      "evidence": "Mapped seven-storey office frontage near the square. Glazing and metal spandrels interpret the square ensemble. Individual panel divisions and hues are illustrative."
+    }
+  ]
+}

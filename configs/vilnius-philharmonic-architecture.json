@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Lithuanian National Philharmonic Society",
+    "target": "building-osm-way-112746040",
+    "recipe": "philharmonic",
+    "anchors": {
+      "hall0": [
+        25.28726678,
+        54.67628194
+      ],
+      "hall1": [
+        25.28788067,
+        54.67638183
+      ],
+      "hall2": [
+        25.28808067,
+        54.67612567
+      ],
+      "hall3": [
+        25.28739178,
+        54.67603706
+      ],
+      "rear0": [
+        25.28712511,
+        54.67625456
+      ],
+      "rear1": [
+        25.28735844,
+        54.67629322
+      ],
+      "rear2": [
+        25.28746122,
+        54.67606122
+      ],
+      "rear3": [
+        25.28712233,
+        54.67599356
+      ],
+      "north0": [
+        25.28770844,
+        54.67647367
+      ],
+      "north1": [
+        25.28812233,
+        54.6765365
+      ],
+      "north2": [
+        25.28822511,
+        54.67628194
+      ],
+      "north3": [
+        25.28780567,
+        54.6762175
+      ],
+      "south0": [
+        25.28778344,
+        54.67621428
+      ],
+      "south1": [
+        25.28828622,
+        54.67628356
+      ],
+      "south2": [
+        25.28837233,
+        54.67603706
+      ],
+      "south3": [
+        25.287914,
+        54.67596778
+      ],
+      "foyer0": [
+        25.28738344,
+        54.67610956
+      ],
+      "foyer1": [
+        25.28788344,
+        54.67617722
+      ],
+      "foyer2": [
+        25.287964,
+        54.67592428
+      ],
+      "foyer3": [
+        25.287489,
+        54.67586144
+      ],
+      "front": [
+        25.288039,
+        54.67630933
+      ],
+      "main_s": [
+        25.28809733,
+        54.67618044
+      ],
+      "main_n": [
+        25.28789178,
+        54.67638667
+      ]
+    },
+    "evidence": "OSM provides the perimeter. The overhead view shows a red roof broken into wings around the main hall. The public elevation has forward end pavilions, triangular pediments, a recessed centre and arched openings. Ridge heights, facade details and cladding colours are visual estimates.",
+    "sources": [
+      {
+        "name": "Open House Vilnius architectural atlas",
+        "url": "https://www.openhousevilnius.lt/en/atlas/lithuanian-national-philharmonic-society/"
+      },
+      {
+        "name": "Official heritage reserve facade photograph",
+        "url": "https://vilniauspilys.lrv.lt/lt/naujienos/vilniaus-pilys-lanke-lietuvos-nacionaline-filharmonija/"
+      },
+      {
+        "name": "Esri World Imagery",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/112746040"
+      }
+    ]
+  }
+]

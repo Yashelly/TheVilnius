@@ -1,0 +1,53 @@
+{
+  "id": "tyzenhauz-eye-hospital",
+  "title": "Former Tyzenhauz Eye Hospital",
+  "bbox": [
+    25.28965,
+    54.66718,
+    25.29345,
+    54.66955
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "tyzenhauz-eye-hospital",
+      "name": "Former Tyzenhauz Eye Hospital",
+      "lon": 25.291466,
+      "lat": 54.668317,
+      "camera": {
+        "eye": [
+          25.29226,
+          54.66798
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.291466,
+          54.668317
+        ],
+        "target_height_m": 4.7,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.291729,
+          54.667977
+        ],
+        "eye_height_m": 3,
+        "look_at": [
+          25.291497,
+          54.66828
+        ],
+        "target_height_m": 5.2
+      }
+    }
+  ],
+  "architecture_file": "vilnius-tyzenhauz-eye-hospital-architecture.json",
+  "architecture_imports": {
+    "vilnius-liepkalnis-architecture.json": [
+      "building-osm-way-231806525"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "target": "building-osm-way-396423196",
+    "name": "Vingis Hothouse Boiler House",
+    "recipe": "vingis_boiler_house",
+    "evidence": "The university identifies the gabled brick hall, chimney and link to the exhibition hothouse. OSM supplies the footprint. The roof orientation follows the plan and exterior photographs. Heights, glazing and material colours are visually estimated.",
+    "sources": [
+      {
+        "name": "University site history and photos",
+        "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius"
+      },
+      {
+        "name": "University site plan, location 10",
+        "url": "https://www.botanikos-sodas.vu.lt/uploads/KORNELIJOS/2025/%C5%BDEM%C4%96LAPIAI%20TINKLALAPIUI/VINGIS/VU%20BS%20%C5%BEem%C4%97lapis%20Vingyje%20ENG%202025.pdf"
+      },
+      {
+        "name": "University exterior photograph",
+        "url": "https://www.botanikos-sodas.vu.lt/uploads/AIDOS/STRAIPSNIAMS/Paveiksl%C4%97lis4.jpg"
+      },
+      {
+        "name": "Mapped brick wing",
+        "url": "https://www.openstreetmap.org/way/396423196"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-396423193",
+    "name": "Vingis First Hothouse",
+    "recipe": "vingis_hothouse",
+    "evidence": "The lower glazed exhibition range meets the boiler house at a right angle. OSM and aerial imagery establish its footprint and longitudinal ridge. The university photographs show a masonry base, narrow repetitive glazing frames and a pitched roof. Bay count, heights and colours are estimated.",
+    "sources": [
+      {
+        "name": "University exhibition photos",
+        "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius"
+      },
+      {
+        "name": "University site plan, location 10",
+        "url": "https://www.botanikos-sodas.vu.lt/uploads/KORNELIJOS/2025/%C5%BDEM%C4%96LAPIAI%20TINKLALAPIUI/VINGIS/VU%20BS%20%C5%BEem%C4%97lapis%20Vingyje%20ENG%202025.pdf"
+      },
+      {
+        "name": "Mapped hothouse range",
+        "url": "https://www.openstreetmap.org/way/396423193"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

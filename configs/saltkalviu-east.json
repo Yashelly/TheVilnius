@@ -1,0 +1,67 @@
+{
+  "id": "saltkalviu-east",
+  "title": "Šaltkalvių and Dariaus ir Girėno",
+  "bbox": [
+    25.264,
+    54.654,
+    25.276417,
+    54.6647
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-central-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "saltkalviu-east",
+      "name": "Šaltkalvių and Dariaus ir Girėno",
+      "lon": 25.272697,
+      "lat": 54.661243,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-saltkalviu-east-roofs.json",
+  "building_overrides": {
+    "building-osm-way-309067019": {
+      "height_m": 8.11,
+      "height_status": "Observed",
+      "height_method": "Roof highest corner 8.11 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/309067019"
+    },
+    "building-osm-way-29183440": {
+      "height_m": 7.5,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.5 m, body 4.0 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/29183440"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-309067019",
+      "building-osm-way-29183440"
+    ]
+  }
+}

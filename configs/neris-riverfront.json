@@ -1,0 +1,333 @@
+{
+  "id": "neris-riverfront",
+  "title": "Žirmūnai and Antakalnis Riverfront",
+  "bbox": [
+    25.292,
+    54.689,
+    25.317,
+    54.708
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-neris-riverfront-building-fabric.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "water_file": "vilnius-water.json",
+  "water_names": {
+    "968968": "Neris",
+    "3678462": "Neris"
+  },
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "landmarks": [
+    {
+      "id": "neris-both-banks",
+      "name": "Žirmūnai and Antakalnis riverfront",
+      "lon": 25.3025,
+      "lat": 54.6955,
+      "camera": {
+        "eye": [
+          25.3091,
+          54.692
+        ],
+        "eye_height_m": 310,
+        "look_at": [
+          25.3015,
+          54.6975
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 12
+      }
+    },
+    {
+      "id": "zirmunai-bridge",
+      "name": "Žirmūnai Bridge",
+      "lon": 25.301851,
+      "lat": 54.694603,
+      "osm_bridge_way": "98430420",
+      "osm_bridge_outline": "422271676",
+      "road_deck": {
+        "walkways": [
+          "1274707029",
+          "1274707031"
+        ],
+        "carriageway_width_m": 12.8,
+        "surface": "asphalt",
+        "deck_lift_m": 0.1
+      },
+      "deck": "osm-way-422271676-bridge-0",
+      "camera": {
+        "eye": [
+          25.2992,
+          54.6937
+        ],
+        "eye_height_m": 52,
+        "look_at": [
+          25.302,
+          54.6946
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 8
+      },
+      "approach": {
+        "eye": [
+          25.3030504,
+          54.6942053
+        ],
+        "look_at": [
+          25.3022,
+          54.69454
+        ],
+        "eye_height_m": 2.2,
+        "target_height_m": 2.0
+      }
+    },
+    {
+      "id": "silo-bridge",
+      "name": "Šilo Bridge",
+      "lon": 25.306815,
+      "lat": 54.705496,
+      "osm_bridge_way": "98385405",
+      "osm_bridge_outline": "463695100",
+      "road_deck": {
+        "additional_ways": [
+          "1225925732"
+        ],
+        "walkways": [
+          "248365933",
+          "610032463"
+        ],
+        "carriageway_width_m": 16.0,
+        "surface": "asphalt",
+        "deck_lift_m": 0.1
+      },
+      "deck": "osm-way-463695100-bridge-0",
+      "camera": {
+        "eye": [
+          25.3091,
+          54.7044
+        ],
+        "eye_height_m": 62,
+        "look_at": [
+          25.3069,
+          54.70548
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 8
+      },
+      "approach": {
+        "eye": [
+          25.3082672,
+          54.705255
+        ],
+        "look_at": [
+          25.30693,
+          54.705396
+        ],
+        "eye_height_m": 2.2,
+        "target_height_m": 2.0
+      }
+    },
+    {
+      "id": "peter-paul-church",
+      "name": "St. Peter and St. Paul's Church",
+      "lon": 25.306207,
+      "lat": 54.694119,
+      "camera": {
+        "eye": [
+          25.30525847,
+          54.69382205
+        ],
+        "eye_height_m": 28,
+        "look_at": [
+          25.30616,
+          54.69411
+        ],
+        "target_height_m": 12,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "sapieha-palace",
+      "name": "Sapieha Palace",
+      "lon": 25.313979,
+      "lat": 54.698608,
+      "camera": {
+        "offset": [
+          -25,
+          12,
+          -49
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "neris-kosciuskos-bank",
+      "name": "T. Kosciuškos Street beside the Neris",
+      "lon": 25.2981038,
+      "lat": 54.6907139,
+      "source_way": 340061242,
+      "camera": {
+        "eye": [
+          25.2994,
+          54.68985
+        ],
+        "eye_height_m": 92,
+        "look_at": [
+          25.29745,
+          54.69068
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "neris-antakalnio-blocks",
+      "name": "Antakalnio Street blocks and river approach",
+      "lon": 25.3088321,
+      "lat": 54.6990937,
+      "source_way": 4946674,
+      "camera": {
+        "eye": [
+          25.31035,
+          54.69815
+        ],
+        "eye_height_m": 105,
+        "look_at": [
+          25.30795,
+          54.6998
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "neris-minties-junction",
+      "name": "Žirmūnų and Minties streets",
+      "lon": 25.3045035,
+      "lat": 54.7057044,
+      "source_way": 104020535,
+      "camera": {
+        "eye": [
+          25.306,
+          54.7045
+        ],
+        "eye_height_m": 95,
+        "look_at": [
+          25.3043,
+          54.7056
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "terrain_seam_blend_m": 90,
+  "atlas_join": {
+    "terrain_edge_margin_m": 90,
+    "continue_streets": true,
+    "existing_building_shells": {
+      "building-osm-relation-9970342": [
+        "building-grpk-33950716-60ad-4551-9db5-361ff7419940",
+        "building-grpk-f13c93d2-d50d-40ed-b297-ccef35a35ac2"
+      ],
+      "building-osm-way-110022848": [
+        "building-grpk-f32613a3-d8fe-49be-ac3c-4777f461b975"
+      ],
+      "building-osm-way-110022851": [
+        "building-grpk-3da2eed3-c2a1-4844-be7a-26b47189ab81"
+      ],
+      "building-osm-way-110022878": [
+        "building-grpk-b801ab33-9915-4818-a622-e339aecf126a"
+      ],
+      "building-osm-way-229260289": [
+        "building-grpk-45ea2f21-7035-44e8-a64e-ddae44672e46"
+      ],
+      "building-osm-way-52074012": [
+        "building-grpk-387a0989-1db2-4bb5-8b7a-7f87ee00da0c"
+      ],
+      "building-osm-way-572846152": [
+        "building-grpk-833bead3-9dfc-4b96-8f32-e025b0b5d072"
+      ],
+      "building-osm-way-62270161": [
+        "building-grpk-28acacf5-5b09-4b85-a97a-2ef220f94b36"
+      ],
+      "building-osm-way-850606013": [
+        "building-grpk-75d70e6b-21ca-40e0-8a2b-8a89731262f5"
+      ],
+      "building-osm-way-850606016": [
+        "building-grpk-8a74b449-d677-4fd3-a9c1-5e18493dbbf6"
+      ],
+      "building-osm-way-850606018": [
+        "building-grpk-ef39f206-c16b-40a6-8557-383cd65a99cb"
+      ],
+      "building-osm-way-96820251": [
+        "building-grpk-87c9e3d2-9dc8-4c8f-ac69-fabd42be2da0",
+        "building-grpk-bbebafa4-4311-474d-b01c-4bfa63211fd6",
+        "building-grpk-ce2409be-f4ab-4eb1-9c70-6bef946affd3"
+      ]
+    },
+    "water_surface": {
+      "id": "neris",
+      "name": "Neris",
+      "source_ids": [
+        "osm-relation-968968",
+        "osm-relation-3678462"
+      ],
+      "level": {
+        "origin": [
+          25.274750069117907,
+          54.6920297
+        ],
+        "elevation": 86.846,
+        "east": 0.00033,
+        "north": 0.00014,
+        "evidence": "Estimated from the Pilot and Tuskulėnai lidar water profiles. Vertical datum unverified."
+      },
+      "bbox": [
+        25.292,
+        54.689,
+        25.317,
+        54.708
+      ]
+    }
+  },
+  "architecture_file": "vilnius-peter-paul-architecture.json",
+  "architecture_imports": {
+    "vilnius-sapieha-architecture.json": [
+      "building-osm-way-51998637"
+    ],
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-1069092503",
+      "building-osm-way-1069096010"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-51772977"
+    ]
+  },
+  "roof_plans_file": "vilnius-neris-riverfront-roofs.json",
+  "building_overrides": {
+    "building-osm-way-28162310": {
+      "height_m": 11.7,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0197.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0197.las"
+    },
+    "building-osm-way-28137387": {
+      "height_m": 12.4,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0177.las, 76_32-0197.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0177.las"
+    },
+    "building-osm-way-51772977": {
+      "height_m": 5.1,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 5.1 m, body 5.1 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/51772977"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "fabijoniskes-pool",
+  "title": "Fabijoniškės Swimming Pool",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "bbox": [
+    25.232965,
+    54.735923,
+    25.236265,
+    54.737823
+  ],
+  "landmarks": [
+    {
+      "id": "fabijoniskes-pool",
+      "name": "Fabijoniškės Swimming Pool",
+      "lon": 25.234615,
+      "lat": 54.736873,
+      "camera": {
+        "eye": [
+          25.23386,
+          54.73738
+        ],
+        "eye_height_m": 17,
+        "look_at": [
+          25.23461,
+          54.73692
+        ],
+        "target_height_m": 3.7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-fabijoniskes-pool-architecture.json"
+}

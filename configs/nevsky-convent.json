@@ -1,0 +1,48 @@
+{
+  "id": "nevsky-convent",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "St Alexander Nevsky Convent",
+  "bbox": [
+    25.285089,
+    54.664684,
+    25.289089,
+    54.667084
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "nevsky-convent",
+      "name": "Church of St Alexander Nevsky",
+      "lon": 25.287089,
+      "lat": 54.665884,
+      "camera": {
+        "eye": [
+          25.28652,
+          54.66534
+        ],
+        "eye_height_m": 24,
+        "look_at": [
+          25.287089,
+          54.665884
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-nevsky-convent-architecture.json",
+  "building_overrides": {
+    "building-osm-way-56160343": {
+      "name": "Church of St Alexander Nevsky",
+      "height_m": 26.2,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://naujininkai.org/wp-content/uploads/2023/08/Apie-mus.pdf#page=3"
+    }
+  }
+}

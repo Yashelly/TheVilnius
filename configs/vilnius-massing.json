@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-09",
+  "method": "City-wide rules for the massing level (docs/TILE-PIPELINE.md 6, 12; docs/MASSING-FORMAT.md). Buildings owned by a detailed scene keep that scene's decisions; these rules apply to every other building. Values are illustrative choices, not survey results.",
+  "chunk_size_m": 2000,
+  "context": {
+    "status": "Synthetic",
+    "default": "mixed",
+    "rules": [
+      {
+        "building": [
+          "apartments",
+          "residential",
+          "dormitory"
+        ],
+        "min_height_m": 12,
+        "context": "estate"
+      },
+      {
+        "building": [
+          "office",
+          "commercial"
+        ],
+        "context": "office"
+      },
+      {
+        "building": [
+          "retail",
+          "supermarket",
+          "warehouse",
+          "industrial",
+          "hangar"
+        ],
+        "context": "market"
+      }
+    ]
+  },
+  "simplify_m": {
+    "m1": 1.5,
+    "landmarks": 0.5,
+    "m2": 6.0,
+    "canopy": 4.0
+  },
+  "blocks": {
+    "highway": [
+      "motorway",
+      "trunk",
+      "primary",
+      "secondary",
+      "tertiary",
+      "unclassified",
+      "residential",
+      "living_street",
+      "pedestrian",
+      "motorway_link",
+      "trunk_link",
+      "primary_link",
+      "secondary_link",
+      "tertiary_link"
+    ],
+    "railway": [
+      "rail",
+      "tram",
+      "light_rail"
+    ],
+    "waterway": [
+      "river",
+      "canal"
+    ],
+    "merge_m": 15,
+    "fallback_cell_m": 200
+  },
+  "importance": {
+    "landmark_threshold": 0.6,
+    "identity_tier": {
+      "C": 1.0,
+      "B": 0.6,
+      "pending": 0.4,
+      "A": 0.2
+    },
+    "named_kinds": [
+      "church",
+      "cathedral",
+      "chapel",
+      "synagogue",
+      "mosque",
+      "temple",
+      "tower",
+      "castle",
+      "palace",
+      "government",
+      "university",
+      "train_station",
+      "stadium",
+      "museum",
+      "theatre",
+      "hospital"
+    ],
+    "named_kind_score": 0.5,
+    "relative_height": {
+      "from": 1.5,
+      "span": 3.0,
+      "weight": 0.6
+    },
+    "absolute_height_m": {
+      "from": 30,
+      "span": 60
+    },
+    "area_m2": {
+      "from": 3000,
+      "span": 20000,
+      "weight": 0.6
+    },
+    "roof_rarity": {
+      "max_share": 0.15,
+      "min_area_m2": 200,
+      "score": 0.3
+    }
+  },
+  "canopy": {
+    "status": "Estimated",
+    "woods": {
+      "landuse": [
+        "forest"
+      ],
+      "natural": [
+        "wood"
+      ],
+      "height_m": 11,
+      "color": "#7d9a5c"
+    },
+    "trees": {
+      "crown_radius_m": 4,
+      "height_m": 10,
+      "color": "#88a463",
+      "min_cluster": 3
+    },
+    "edge_run_m": 6,
+    "decision": "Viktoryia 2026-12-09: lower and lighter, sloped edge (option B)"
+  },
+  "facade_tone": {
+    "status": "Synthetic",
+    "factor": 0.9,
+    "method": "Mean of the D facade texture (glazing and bands) approximated as 90 % of the wall colour"
+  },
+  "roof_tone": {
+    "status": "Derived",
+    "tile": 0.955,
+    "metal": 0.99,
+    "felt": 0.985,
+    "method": "Mean of the D roof textures (game/src/fabric-materials.js paintRoof): white with #555555 at alpha 0x44 stripes"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-200591271": {
+      "color": "#8c9298",
+      "finish": "felt",
+      "evidence": "Light grey roof with short equipment banks. Reference clinic. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.33844686,
+              54.73537174
+            ],
+            [
+              25.3386958,
+              54.73553371
+            ]
+          ],
+          "width_m": 3.1,
+          "rise_m": 0.95
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.33864913,
+              54.73561469
+            ],
+            [
+              25.33875804,
+              54.73567768
+            ]
+          ],
+          "width_m": 4.4,
+          "rise_m": 1.1
+        }
+      ]
+    }
+  }
+}

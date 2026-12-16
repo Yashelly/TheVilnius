@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-482458093": {
+      "color": "#62696c",
+      "finish": "tile",
+      "evidence": "Median of 130 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633688974": {
+      "color": "#b87175",
+      "finish": "tile",
+      "evidence": "Median of 104 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633688975": {
+      "color": "#6c636a",
+      "finish": "tile",
+      "evidence": "Median of 65 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

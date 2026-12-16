@@ -1,0 +1,140 @@
+[
+ {
+  "premise": "node/266514235",
+  "name": "Svajone",
+  "address": "Gedimino pr. 15",
+  "host": "building-grpk-8ed6c1c2-74ba-42db-8362-1f5db697b776",
+  "window": "pilot",
+  "locator": "https://mcd.lt/location/svajone-vilnius/",
+  "drive_through": "no",
+  "hold": "a street unit in a historic building: the frontage sign needs a verified exterior"
+ },
+ {
+  "premise": "node/3266885275",
+  "name": "Akropolis",
+  "address": "Ozo g. 25",
+  "host": "building-osm-way-5097813",
+  "window": "akropolis",
+  "locator": "https://mcd.lt/location/akropolis-vilnius/",
+  "drive_through": null,
+  "hold": "a mall food-court or tenant unit: no freestanding model, no sign on the mall (tenant negative)"
+ },
+ {
+  "premise": "node/3705246062",
+  "name": "Panorama",
+  "address": "Saltoniškių g. 9",
+  "host": "building-osm-way-55904666",
+  "window": "panorama",
+  "locator": "https://mcd.lt/location/panorama-vilnius/",
+  "drive_through": "no",
+  "hold": "a mall food-court or tenant unit: no freestanding model, no sign on the mall (tenant negative)"
+ },
+ {
+  "premise": "node/3756205355",
+  "name": "Nordika",
+  "address": "Vikingų g. 3",
+  "host": "building-osm-way-371850727",
+  "window": "nordika",
+  "locator": "https://mcd.lt/location/nordika-vilnius/",
+  "drive_through": null,
+  "hold": "a mall food-court or tenant unit: no freestanding model, no sign on the mall (tenant negative)"
+ },
+ {
+  "premise": "node/7070694015",
+  "name": "Neris",
+  "address": "Maksimiškių g. 4",
+  "host": "building-osm-way-752055575",
+  "window": "paneriai-gariunu-2",
+  "locator": "https://mcd.lt/location/neris-vilnius/",
+  "drive_through": null
+ },
+ {
+  "premise": "way/29359744",
+  "name": "Parkas",
+  "address": "Seinų g. 3",
+  "host": "building-osm-way-29359744",
+  "window": "stotis",
+  "locator": "https://mcd.lt/location/parkas-vilnius/",
+  "drive_through": null,
+  "entrance": [
+   25.2851208,
+   54.6715197
+  ],
+  "entrance_osm": "node/3581096007"
+ },
+ {
+  "premise": "way/79865348",
+  "name": "Iki",
+  "address": "Kareivių g. 15",
+  "host": "building-osm-way-79865348",
+  "window": "zirmunai-north",
+  "locator": "https://mcd.lt/location/iki-vilnius/",
+  "drive_through": null,
+  "entrance": [
+   25.3013827,
+   54.7191202
+  ],
+  "entrance_osm": "node/932259171",
+  "hold": "window not rebuildable on 2026-12-16 (municipal mowing service 400): deferred, entry in deferred-sites.json"
+ },
+ {
+  "premise": "way/164397652",
+  "name": "Ranga",
+  "address": "Ukmergės g. 229",
+  "host": "building-osm-way-164397652",
+  "window": "staneviciaus",
+  "locator": "https://mcd.lt/location/ranga-vilnius/",
+  "drive_through": null,
+  "entrance": [
+   25.2466819,
+   54.7200383
+  ],
+  "entrance_osm": "node/3227410239"
+ },
+ {
+  "premise": "way/590959884",
+  "name": "Vingis",
+  "address": "Kedrų g. 2A",
+  "host": "building-osm-way-590959884",
+  "window": "naujamiestis-blocks",
+  "locator": "https://mcd.lt/location/vingis-vilnius/",
+  "drive_through": "yes",
+  "entrance": [
+   25.2565684,
+   54.6763783
+  ],
+  "entrance_osm": "node/13675588001",
+  "pylon": {
+   "at": [
+    25.2569213,
+    54.6763707
+   ],
+   "yaw_deg": 180,
+   "note": "photographed 2019; position Estimated from the photograph and the orthophoto"
+  }
+ },
+ {
+  "premise": "way/874676100",
+  "name": "Pilaite",
+  "address": "Pilaitės pr. 18",
+  "host": "building-osm-way-874676100",
+  "window": "karoliniskes-blocks",
+  "locator": "https://mcd.lt/location/pilaite-vilnius/",
+  "drive_through": "yes",
+  "entrance": [
+   25.2122994,
+   54.6992165
+  ],
+  "entrance_osm": "node/10997686018"
+ },
+ {
+  "premise": "way/1455231348",
+  "name": "Perkunas",
+  "address": "Pavilnionių g. 55A",
+  "host": "building-osm-way-1455231348",
+  "window": "pasilaiciai-south",
+  "locator": "https://mcd.lt/location/perkunas-vilnius/",
+  "drive_through": null,
+  "hold": "not yet built on ORT10LT 2025-06-15 (an empty plot); listed by the chain and mapped in OSM: a newly built site, tracked separately"
+ }
+]

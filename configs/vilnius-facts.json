@@ -1,0 +1,42 @@
+{
+  "area": "vilnius",
+  "cards": "vilnius-cards.json",
+  "scene": "vilnius-tiles",
+  "frame": "vilnius",
+  "inventory": "vilnius-inventory.json",
+  "adapters": {
+    "osm": {},
+    "gtfs": {},
+    "districts": {
+      "kind": "polygons",
+      "source": "districts",
+      "name_field": "SENIUNIJA",
+      "name": "Vilnius elderships (municipal district polygons)"
+    },
+    "addresses": {
+      "kind": "lt-address-register",
+      "keys": {
+        "points": "addresses/adr_gra_13.json",
+        "streets": "addresses/adr_gatves.csv",
+        "numbers": "addresses/adr_stat_lr.csv"
+      }
+    },
+    "buildings": {
+      "kind": "lt-building-register",
+      "key": "buildings/registru-centras-vilnius-points.zip",
+      "labels_key": "buildings/ntr-purpose-types.json"
+    },
+    "wikidata": {"supplemental_ids": ["Q616849", "Q12663431", "Q115104365", "Q14956897", "Q15782514", "Q16476385", "Q16476436", "Q25393216", "Q1355626", "Q2091687", "Q121291943", "Q16452152", "Q938599", "Q4130435", "Q15115554", "Q12677592", "Q82514045", "Q4948445", "Q31199161", "Q25497236", "Q7931192", "Q4344582", "Q115439725", "Q2115906", "Q1247342", "Q15712003", "Q111123205", "Q4235771", "Q4411431", "Q84225973", "Q61380714"]}
+  },
+  "details_file": "vilnius-details.json",
+  "curiosities_file": "vilnius-curiosities.json",
+  "night": {
+    "route_id_contains": "_nightbus_"
+  },
+  "localities": {
+    "31003": "Vilnius",
+    "15345": "Grigiškės"
+  },
+  "default_locality": "Vilnius",
+  "alias_receipts": "vilnius"
+}

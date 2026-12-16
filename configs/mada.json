@@ -1,0 +1,51 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "mada",
+  "title": "Mada Reconstruction",
+  "bbox": [
+    25.225699,
+    54.707074,
+    25.230699,
+    54.710074
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "mada",
+      "name": "Mada Shopping Centre Reconstruction",
+      "lon": 25.228199,
+      "lat": 54.708574,
+      "camera": {
+        "eye": [
+          25.22613,
+          54.7094
+        ],
+        "eye_height_m": 35,
+        "look_at": [
+          25.22816,
+          54.70849
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-mada-architecture.json",
+  "building_overrides": {
+    "building-osm-way-77103757": {
+      "name": "Mada Shopping Centre Reconstruction",
+      "height_m": 9.3,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+    },
+    "building-osm-way-228422738": {
+      "name": "Mada Construction · South Block",
+      "height_m": 13.5,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+    }
+  }
+}

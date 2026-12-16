@@ -1,0 +1,44 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "taxi-park",
+  "title": "Vilnius Taxi Park",
+  "building_source": "osm",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.271217,
+    54.663409,
+    25.276417,
+    54.666709
+  ],
+  "landmarks": [
+    {
+      "id": "automuseum",
+      "name": "Vilnius Auto Museum",
+      "lon": 25.273817,
+      "lat": 54.665059,
+      "camera": {
+        "offset": [
+          -61,
+          43,
+          117
+        ],
+        "target_height_m": 9
+      }
+    }
+  ],
+  "architecture_file": "vilnius-taxi-park-architecture.json",
+  "building_overrides": {
+    "building-osm-way-29497613": {
+      "name": "Vilnius Auto Museum at the former Taxi Park",
+      "height_m": 22.4,
+      "height_method": "Seven mapped storeys at an estimated 3.2 m per storey",
+      "url": "https://www.openstreetmap.org/way/1270314192"
+    }
+  }
+}

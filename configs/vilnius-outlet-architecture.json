@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Vilnius Outlet",
+    "target": "building-osm-way-943478631",
+    "recipe": "vilnius_outlet",
+    "anchors": {
+      "roof_n": [
+        25.20636878,
+        54.70462455
+      ],
+      "roof_s": [
+        25.20621544,
+        54.7024568
+      ],
+      "entry_s": [
+        25.20737183,
+        54.70283847
+      ],
+      "entry_n": [
+        25.20764017,
+        54.70350177
+      ]
+    },
+    "evidence": "OSM supplies the curved and chamfered retail shell. Imagery shows a charcoal flat roof, solar banks, low plant rooms and a row of white rooflights. The forecourt and glass entrance band face east. Roof levels and the individual panels and storefront bays are estimates. Photographs show suspended ties above the projecting entrance canopy, two levels of blue glazing and pale wall panels. Cable spacing, colour variation and door positions estimated. No tenant signage.",
+    "sources": [
+      {
+        "name": "Poliprojektas building profile",
+        "url": "https://www.poliprojektas.lt/en/projektai/vilnius-outlet/"
+      },
+      {
+        "name": "Lithuanian Architects Association exhibition",
+        "url": "https://www.laskaunas.lt/paroda2022/prekybos-centras-vilnius-outlet/"
+      },
+      {
+        "name": "Esri World Imagery",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/943478631"
+      },
+      {
+        "name": "Vilnius Outlet entrance, reviewed 13 December 2026",
+        "url": "https://www.15min.lt/verslas/naujiena/pranesimai/si-savaitgali-vilnius-outlet-paskyre-tam-be-ko-neisivaizduojame-siltojo-sezono-bestseleriai-ypac-geromis-kainomis-231-2429680"
+      }
+    ]
+  },
+  {
+    "name": "Vilnius Outlet Parking Deck",
+    "target": "building-osm-way-943478633",
+    "recipe": "vilnius_outlet_parking",
+    "anchors": {
+      "parking_n": [
+        25.20811,
+        54.70359
+      ],
+      "parking_s": [
+        25.2083,
+        54.70243
+      ],
+      "cover_n": [
+        25.207714,
+        54.703332
+      ],
+      "cover_s": [
+        25.207581,
+        54.70265
+      ]
+    },
+    "evidence": "The OSM parking building is the open-sided concrete deck in design photographs. Current aerial imagery identifies its open roof parking. Deck heights and stall positions are illustrative estimates. Four adjoining blue roof bays mark the approach to the entrance in ORT10LT 2024–2026. Individual trusses and support heights are estimates.",
+    "sources": [
+      {
+        "name": "Lithuanian Architects Association exhibition",
+        "url": "https://www.laskaunas.lt/paroda2022/prekybos-centras-vilnius-outlet/"
+      },
+      {
+        "name": "OpenStreetMap parking outline",
+        "url": "https://www.openstreetmap.org/way/943478633"
+      },
+      {
+        "name": "ORT10LT 2024–2026, reviewed in EPSG:3857 on 13 December 2026",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

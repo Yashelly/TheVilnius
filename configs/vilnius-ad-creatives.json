@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "locale": "lt-LT",
+  "evidence_status": "observed local themes and selected operator case studies; synthetic copy and original artwork",
+  "reviewed_on": "2026-12-05",
+  "creatives": [
+    {
+      "id": "vilnius-by-bike",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Vilnius",
+        "dviračiu"
+      ],
+      "eyebrow": "MIESTAS ANT DVIEJŲ RATŲ",
+      "caption": "Nuo Žvėryno iki Vingio parko",
+      "motif": "bicycle",
+      "palette": [
+        "#162C22",
+        "#E1F47E",
+        "#A6E5B3"
+      ],
+      "source": {
+        "publisher": "JUDU",
+        "url": "https://judu.lt/en/for-cyclists/",
+        "terms": "cycling infrastructure",
+        "observation": "The city's mobility service publishes a cycling network and route resources."
+      }
+    },
+    {
+      "id": "city-behind-doors",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Miestas",
+        "už durų"
+      ],
+      "eyebrow": "VILNIAUS ARCHITEKTŪRA",
+      "caption": "Žvilgsnis į miesto pastatus",
+      "motif": "arch",
+      "palette": [
+        "#FFDAD3",
+        "#631E32",
+        "#EC5D59"
+      ],
+      "source": {
+        "publisher": "Open House Vilnius",
+        "url": "https://www.openhousevilnius.lt/en/about/",
+        "terms": "architecture festival",
+        "observation": "The festival opens architecturally significant buildings to visitors."
+      }
+    },
+    {
+      "id": "cinema-after-dark",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Kinas",
+        "sutemus"
+      ],
+      "eyebrow": "VILNIAUS KINO VAKARAI",
+      "caption": "Didelis ekranas. Lėtas vakaras.",
+      "motif": "cinema",
+      "palette": [
+        "#1C1A3E",
+        "#FFDF98",
+        "#BF9BEC"
+      ],
+      "source": {
+        "publisher": "Skalvija Cinema Centre",
+        "url": "https://skalvija.lt/repertuaras/",
+        "terms": "Repertuaras - Skalvija",
+        "observation": "An independent Vilnius cinema publishes evening film screenings."
+      }
+    },
+    {
+      "id": "market-morning",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Rytas",
+        "turguje"
+      ],
+      "eyebrow": "HALĖS • VILNIUS",
+      "caption": "Kava, duona ir šurmulys",
+      "motif": "market",
+      "palette": [
+        "#FBE6AD",
+        "#672821",
+        "#E45845"
+      ],
+      "source": {
+        "publisher": "Go Vilnius",
+        "url": "https://www.govilnius.lt/aplankykite/rekomenduojame/gastronominiai-ir-kiti-vilniaus-atradimai-su-robert-makowicz",
+        "terms": "Halės turgus",
+        "observation": "The city's tourism office features the historic indoor market."
+      }
+    },
+    {
+      "id": "river-weekend",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Palei",
+        "Nerį"
+      ],
+      "eyebrow": "SAVAITGALIS VILNIUJE",
+      "caption": "Pasivaikščiokime krantine",
+      "motif": "river",
+      "palette": [
+        "#D8E9FC",
+        "#183C71",
+        "#488AAB"
+      ],
+      "source": {
+        "publisher": "Go Vilnius",
+        "url": "https://www.govilnius.lt/visit-vilnius/latest-tips/discovering-vilnius-on-foot",
+        "terms": "Neris River Bank",
+        "observation": "The city's tourism office documents a walking route along the river."
+      }
+    },
+    {
+      "id": "local-stage",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Miesto",
+        "scena"
+      ],
+      "eyebrow": "VILNIUS • GYVAI",
+      "caption": "Teatras. Šokis. Cirkas.",
+      "motif": "stage",
+      "palette": [
+        "#28163B",
+        "#FBCCEC",
+        "#F773A8"
+      ],
+      "source": {
+        "publisher": "Arts Printing House",
+        "url": "https://www.menuspaustuve.lt/lt/apie-mus/apie-mus/",
+        "terms": "scenos menų",
+        "observation": "The centre hosts contemporary theatre, dance and circus in Vilnius."
+      }
+    },
+    {
+      "id": "chocolate-break",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Šokolado",
+        "pertrauka"
+      ],
+      "eyebrow": "KAKAVOS SKERSGATVIS",
+      "caption": "Juodasis šokoladas su lazdynų riešutais",
+      "motif": "chocolate",
+      "palette": [
+        "#F8D8C2",
+        "#4D2030",
+        "#DB7756"
+      ],
+      "source": {
+        "publisher": "JCDecaux",
+        "url": "https://www.jcdecaux.com/blog/best-creative-campaigns-november-dynamic-content-bonding-strangers-and-chocolate-treats",
+        "terms": "bus shelter in central Vilnius",
+        "observation": "The operator documents a chocolate brand campaign at a central Vilnius bus shelter."
+      }
+    },
+    {
+      "id": "home-in-vilnius",
+      "kinds": [
+        "billboard",
+        "panel",
+        "banner",
+        "poster-column"
+      ],
+      "title": [
+        "Jauku",
+        "namuose"
+      ],
+      "eyebrow": "ŠILTO LANGO BALDAI",
+      "caption": "Šviesa ir vieta poilsiui",
+      "motif": "home",
+      "palette": [
+        "#0C3D54",
+        "#FCFFD7",
+        "#F1AC42"
+      ],
+      "source": {
+        "publisher": "JCDecaux",
+        "url": "https://www.jcdecaux.com/brands/creative-ooh/ikea-vilnius",
+        "terms": "advertising columns",
+        "observation": "The operator documents an IKEA retail campaign on five Vilnius advertising columns."
+      }
+    }
+  ],
+  "discovery": [
+    {
+      "publisher": "JCDecaux Lietuva",
+      "url": "https://www.jcdecaux.lt/naujienos",
+      "article_path_prefix": "/naujienos/",
+      "place_terms": [
+        "Vilnius",
+        "Vilniaus",
+        "Vilniuje"
+      ],
+      "themes": {
+        "food and drink": [
+          "kava",
+          "desertas",
+          "pietūs",
+          "šokoladas"
+        ],
+        "mobility": [
+          "dviračių",
+          "judumas"
+        ],
+        "culture": [
+          "menas",
+          "kultūra",
+          "festivalis"
+        ],
+        "retail": [
+          "parduotuv",
+          "prekyb",
+          "baldai"
+        ]
+      }
+    },
+    {
+      "publisher": "JCDecaux Creative Solutions",
+      "url": "https://www.jcdecaux.com/brands/creative-ooh?page=10",
+      "article_path_prefix": "/brands/creative-ooh/",
+      "place_terms": [
+        "Vilnius"
+      ],
+      "themes": {
+        "retail": [
+          "ikea",
+          "shop"
+        ],
+        "sports": [
+          "zalgiris",
+          "žalgiris",
+          "basketball"
+        ],
+        "food and drink": [
+          "chocolate",
+          "coffee",
+          "food"
+        ],
+        "culture": [
+          "cinema",
+          "theatre",
+          "festival"
+        ]
+      }
+    }
+  ]
+}

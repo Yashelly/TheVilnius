@@ -1,0 +1,69 @@
+[
+  {
+    "window": "saltoniskiu-roundabout",
+    "target": "osm-way-360817443-memorial-0",
+    "id": "art-360817443",
+    "name": "Laisvės kelias · Baltic Way Memorial",
+    "recipe": "pierced_wall",
+    "reviewed": "2026-12-16",
+    "observed": "Tadas Gutauskas's gently curved tricolor donor-brick wall recalls the Baltic Way. Linked figures are openings through the brick and concrete structure, lined with steel. The upper yellow band is broader than the two lower bands.",
+    "estimated": "The mapped path supplies the curve and the city terrain provides the footing. Individual figures, brick colors, profiles and joints are reconstructed from published views. Dimensions use the reported 3.5 m height and 0.5 m thickness.",
+    "sources": [
+      {"name": "OpenStreetMap footprint", "url": "https://www.openstreetmap.org/way/360817443"},
+      {"name": "Lithuania Travel UNESCO visitor guide, p. 43", "url": "https://lithuania.travel/other_files/leidiniai/downloads/UNESCO%20EN.pdf#page=45"},
+      {"name": "Wide photograph by Eglė Burbaitė", "url": "https://welovelithuania.com/baltijos-kelias-siandien-virtualus-marsrutas/"},
+      {"name": "Contemporaneous sculpture construction report", "url": "https://klaipeda.diena.lt/naujienos/vilnius/miesto-pulsas/laisves-kelias-igauna-forma-523503"},
+      {"name": "Reported wall thickness", "url": "https://www.tv3.lt/naujiena/lietuva/vilniuje-atidengta-skulptura-laisves-kelias-n507700"}
+    ],
+    "geography": {
+      "kind": "memorial",
+      "name": "Laisvės kelias",
+      "public_art": "sculpture",
+      "osmId": 360817443,
+      "osmType": "way",
+      "attribution": "© OpenStreetMap contributors",
+      "sourceUrl": "https://www.openstreetmap.org/copyright",
+      "sourceTimestamp": "2023-08-22"
+    },
+    "camera": {"eye": [25.264315, 54.69894], "eye_height_m": 2.8, "target_height_m": 1.65, "min_distance_m": 1.2},
+    "footprint_edges": [
+      [[25.2642911, 54.6993034], [25.2643872, 54.6992277], [25.2644935, 54.6991659], [25.2645904, 54.6991173], [25.2646748, 54.6990692], [25.2648143, 54.6989828], [25.2649429, 54.6988915]],
+      [[25.2642849, 54.6993007], [25.2643815, 54.6992246], [25.2644883, 54.6991625], [25.2645850, 54.6991126], [25.2646693, 54.6990660], [25.2648085, 54.6989798], [25.2649369, 54.6988886]]
+    ],
+    "height_m": 3.5,
+    "thickness_m": 0.5,
+    "figures": 50,
+    "figures_per_panel": 5,
+    "bands": [
+      {"range_m": [-0.20, 1.08], "color": "#ad3228", "accents": ["#bc4933", "#913227", "#9b3928", "#c34834"]},
+      {"range_m": [1.08, 1.95], "color": "#3d6046", "accents": ["#315336", "#496c46", "#56714e", "#38513a"]},
+      {"range_m": [1.95, 3.5], "color": "#dcb447", "accents": ["#e5bf53", "#c69632", "#d58d3b", "#e9c764"]}
+    ],
+    "cap": "#cda448",
+    "edge": "#8f5243",
+    "reveal": "#929b96"
+  },
+  {
+    "window": "pilot",
+    "target": "osm-node-2523981388-memorial-0",
+    "id": "art-2523981388",
+    "name": "Krantinės arka · Embankment Arch",
+    "recipe": "embankment_pipe",
+    "reviewed": "2026-12-16",
+    "observed": "Vladas Urbanavičius's 2009 reclaimed gas-pipe sculpture crosses the Neris north embankment, with a higher landward neck, a long diagonal span and a lower stepped elbow by the water. Raised seams mark angular mitered joints.",
+    "estimated": "The OSM point locates the work. The modeled axis follows the nearby bank and paths, with estimated support positions, terrain-sampled bases and a photo-derived profile within the published 20 by 14 by 1.4 metre envelope.",
+    "sources": [
+      {"name": "OpenStreetMap monument point", "url": "https://www.openstreetmap.org/node/2523981388"},
+      {"name": "Vilnius Academy of Arts, Acta 91, p. 61", "url": "https://leidykla.vda.lt/Files/file/Acta_91/04_Monika_Gimbutaite_Acta_91.pdf#page=6"},
+      {"name": "Early profile photograph, 7 meno dienos", "url": "https://archyvas.7md.lt/lt/2009-03-06/daile_2/ar_miestui_reikia_siuolaikinio_meno.html"},
+      {"name": "Modern riverbank photograph, trip.lt", "url": "https://trip.lt/place/krantines-arka-neries-vamzdis"}
+    ],
+    "camera": {"eye": [25.2850776, 54.6911761], "eye_height_m": 1.7, "target_height_m": 4.1, "min_distance_m": 1.2},
+    "direction_from_river_deg": 28,
+    "lower_foot_station_m": -11.2,
+    "section_m": [[0, 0], [0, 4.35], [0.85, 6.05], [2.4, 7.3], [4.1, 7.3], [12.5, 12.85], [14.85, 13.25], [17.45, 12.1], [19.25, 9.9], [19.25, 0]],
+    "diameter_m": 1.4,
+    "rust": ["#82472f", "#764330", "#8a4c31", "#794231", "#89503a", "#754733"],
+    "joint": "#522e23"
+  }
+]

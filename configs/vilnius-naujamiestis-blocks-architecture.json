@@ -1,0 +1,68 @@
+[
+  {
+    "target": "building-osm-way-108039492",
+    "name": "Helios City A",
+    "recipe": "glazed_highrise",
+    "params": {
+      "wall": "#90a6ae",
+      "roof": "#6f797e",
+      "panes": [
+        "#305570",
+        "#457592",
+        "#38637d"
+      ],
+      "shade": "#364956",
+      "rail": "#aeb8bc",
+      "podium_rows": 5,
+      "bay_m": 2.2
+    },
+    "evidence": "Mapped curved outlines and storey counts. Blue glass, thin mullions and stacked balconies from a street photograph of the complex. The shorter tower shares the estimated palette. Balcony positions and podium transition are schematic.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/108039492"
+      },
+      {
+        "name": "Helios Group, project page",
+        "url": "https://helios.lt/projektai/savanoriu-1/"
+      },
+      {
+        "name": "Vilnius21 street photograph, reference only",
+        "url": "https://nuotraukos.vilnius21.lt/namai/etc/helios.jpg"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-108039499",
+    "name": "Helios City B",
+    "recipe": "glazed_highrise",
+    "params": {
+      "wall": "#90a6ae",
+      "roof": "#6f797e",
+      "panes": [
+        "#305570",
+        "#457592",
+        "#38637d"
+      ],
+      "shade": "#364956",
+      "rail": "#aeb8bc",
+      "podium_rows": 5,
+      "bay_m": 2.2
+    },
+    "evidence": "Mapped curved outlines and storey counts. Blue glass, thin mullions and stacked balconies from a street photograph of the complex. The shorter tower shares the estimated palette. Balcony positions and podium transition are schematic.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/108039499"
+      },
+      {
+        "name": "Helios Group, project page",
+        "url": "https://helios.lt/projektai/savanoriu-1/"
+      },
+      {
+        "name": "Vilnius21 street photograph, reference only",
+        "url": "https://nuotraukos.vilnius21.lt/namai/etc/helios.jpg"
+      }
+    ]
+  }
+]

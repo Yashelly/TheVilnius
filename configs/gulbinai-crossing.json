@@ -1,0 +1,48 @@
+{
+  "id": "gulbinai-crossing",
+  "title": "Didžiųjų Gulbinų Street Bridge",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.293917,
+    54.79688,
+    25.297917,
+    54.79928
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gulbinai-crossing",
+      "name": "Didžiųjų Gulbinų Street Bridge",
+      "lon": 25.295917,
+      "lat": 54.79808,
+      "camera": {
+        "eye": [
+          25.29531,
+          54.79837
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.295917,
+          54.79808
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "36963228"
+      ],
+      "straight_deck_rise_m": {
+        "36963228": [
+          0,
+          0.7,
+          0
+        ]
+      },
+      "join_approaches": true,
+      "profile_method": "Mapped two-lane road and Riešė stream centreline. Deck width, rise and parapet dimensions are estimates."
+    }
+  ]
+}

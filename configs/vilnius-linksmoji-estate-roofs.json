@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1227191525": {
+      "color": "#68717a",
+      "finish": "felt",
+      "evidence": "Angular roof with two light equipment rows and dark panel strips. Approximate colour and dimensions from the rimi view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.43096815,
+              54.68658004
+            ],
+            [
+              25.43120126,
+              54.68653505
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.95
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.43104585,
+              54.68648106
+            ],
+            [
+              25.43120126,
+              54.68644507
+            ]
+          ],
+          "width_m": 2,
+          "rise_m": 0.73
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.43082829,
+              54.68647206
+            ],
+            [
+              25.43092153,
+              54.68648106
+            ]
+          ],
+          "width_m": 3,
+          "rise_m": 0.4
+        }
+      ]
+    }
+  }
+}

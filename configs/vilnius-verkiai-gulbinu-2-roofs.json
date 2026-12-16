@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1240733137": {
+      "color": "#4d5c6f",
+      "finish": "tile",
+      "evidence": "Median of 134 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-gulbinu-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-157354040": {
+      "color": "#3f5168",
+      "finish": "tile",
+      "evidence": "Median of 78 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-157354041": {
+      "color": "#657381",
+      "finish": "tile",
+      "evidence": "Median of 98 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-157354046": {
+      "color": "#9b9a9d",
+      "finish": "tile",
+      "evidence": "Median of 86 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-gulbinu-2-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-157354067": {
+      "color": "#7d8286",
+      "finish": "tile",
+      "evidence": "Median of 71 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-gulbinu-2-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-639608182": {
+      "color": "#2b3e54",
+      "finish": "tile",
+      "evidence": "Median of 26 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-gulbinu-2-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-639608184": {
+      "color": "#627385",
+      "finish": "tile",
+      "evidence": "Median of 42 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-639608187": {
+      "color": "#657282",
+      "finish": "tile",
+      "evidence": "Median of 390 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-gulbinu-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-749167925": {
+      "color": "#666568",
+      "finish": "tile",
+      "evidence": "Median of 48 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-749167926": {
+      "color": "#788493",
+      "finish": "tile",
+      "evidence": "Median of 125 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-749167927": {
+      "color": "#32465c",
+      "finish": "tile",
+      "evidence": "Median of 86 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-gulbinu-2-01. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

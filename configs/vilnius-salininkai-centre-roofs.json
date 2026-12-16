@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-293186195": {
+      "color": "#787984",
+      "finish": "felt",
+      "evidence": "West store, scattered light roof equipment and a larger east service box. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26230588,
+              54.60556534
+            ],
+            [
+              25.26292626,
+              54.60553475
+            ]
+          ],
+          "width_m": 1.3,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.26280218,
+              54.60548436
+            ],
+            [
+              25.26295727,
+              54.60547626
+            ]
+          ],
+          "width_m": 3.7,
+          "rise_m": 1.15
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2623369,
+              54.60538537
+            ],
+            [
+              25.26281769,
+              54.60536198
+            ]
+          ],
+          "width_m": 0.95,
+          "rise_m": 0.36
+        }
+      ]
+    },
+    "building-osm-way-1087564960": {
+      "color": "#93939a",
+      "finish": "felt",
+      "evidence": "East store, three dark banks separated by narrow service aisles. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.26397189,
+              54.60529778
+            ],
+            [
+              25.26404944,
+              54.60549574
+            ]
+          ],
+          "width_m": 5.2,
+          "rise_m": 0.23
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.26412698,
+              54.60527978
+            ],
+            [
+              25.26420453,
+              54.60547775
+            ]
+          ],
+          "width_m": 5.2,
+          "rise_m": 0.23
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.26429759,
+              54.60525999
+            ],
+            [
+              25.26437513,
+              54.60545795
+            ]
+          ],
+          "width_m": 5.2,
+          "rise_m": 0.23
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26440615,
+              54.60538776
+            ],
+            [
+              25.26443717,
+              54.60545975
+            ]
+          ],
+          "width_m": 1.5,
+          "rise_m": 0.9
+        }
+      ]
+    },
+    "building-osm-way-446168625": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Muted pitched roofs south of the stores. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-446168602": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Muted pitched roofs south of the stores. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-446168657": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Muted pitched roofs south of the stores. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1226134621": {
+      "color": "#474855",
+      "finish": "tile",
+      "evidence": "Muted pitched roofs south of the stores. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-62094924": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "The long shed on the north side of the service court. Reference salininkai-centre. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "id": "liepkalnis",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Liepkalnis Football Ground",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.2929,
+    54.66735,
+    25.2965,
+    54.66965
+  ],
+  "landmarks": [
+    {
+      "id": "lff-stadium",
+      "name": "Žalgiris Stadium (former LFF Stadium)",
+      "lon": 25.294657,
+      "lat": 54.668534,
+      "camera": {
+        "offset": [
+          98,
+          84,
+          86
+        ],
+        "target_height_m": 2
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "8591790",
+    "240236431"
+  ],
+  "architecture_file": "vilnius-liepkalnis-architecture.json"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Church of St John Bosco",
+    "target": "building-osm-way-52032186",
+    "recipe": "don_bosco",
+    "anchors": {
+      "west": [
+        25.211242,
+        54.678858
+      ],
+      "east": [
+        25.21065,
+        54.67874
+      ],
+      "tower": [
+        25.210895,
+        54.678756
+      ]
+    },
+    "evidence": "The Salesian parish church marks the Lazdynai walking route with a white curving nave, paired circular windows and a slender cross-topped bell tower. Heights, materials and secondary details are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior and significance",
+        "url": "https://neakivaizdinisvilnius.lt/en/routes/lazdynai/"
+      },
+      {
+        "name": "Aerial roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/52032186"
+      }
+    ]
+  }
+]

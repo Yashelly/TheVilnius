@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1288916005": {
+      "color": "#787783",
+      "finish": "tile",
+      "evidence": "Median of 62 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference minsko-karvelu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1288916006": {
+      "color": "#6d788a",
+      "finish": "tile",
+      "evidence": "Median of 48 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference minsko-karvelu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-336094824": {
+      "color": "#dde0d6",
+      "finish": "tile",
+      "evidence": "Median of 92 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference minsko-karvelu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-336094843": {
+      "color": "#485864",
+      "finish": "tile",
+      "evidence": "Median of 52 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference minsko-karvelu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-336094851": {
+      "color": "#6b6c76",
+      "finish": "tile",
+      "evidence": "Median of 67 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference minsko-karvelu-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

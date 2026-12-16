@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-292062142": {
+      "color": "#3f5168",
+      "finish": "tile",
+      "evidence": "Median of 195 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-292062143": {
+      "color": "#63787e",
+      "finish": "tile",
+      "evidence": "Median of 194 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-292062146": {
+      "color": "#2a3e54",
+      "finish": "tile",
+      "evidence": "Median of 32 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-660711408": {
+      "color": "#6c777f",
+      "finish": "tile",
+      "evidence": "Median of 60 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-660711409": {
+      "color": "#a2a9af",
+      "finish": "tile",
+      "evidence": "Median of 98 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-660711410": {
+      "color": "#5a7187",
+      "finish": "tile",
+      "evidence": "Median of 52 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-misko-basin-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

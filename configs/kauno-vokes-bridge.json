@@ -1,0 +1,50 @@
+{
+  "id": "kauno-vokes-bridge",
+  "title": "Kauno Vokės Street Bridge",
+  "bbox": [
+    25.074146,
+    54.677589,
+    25.078546,
+    54.680389
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "kauno-vokes-bridge",
+      "name": "Kauno Vokės Street Bridge",
+      "lon": 25.076346,
+      "lat": 54.678989,
+      "camera": {
+        "eye": [
+          25.0758,
+          54.67918
+        ],
+        "eye_height_m": 39,
+        "look_at": [
+          25.076346,
+          54.678989
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "54417566"
+      ],
+      "straight_deck_rise_m": {
+        "54417566": [
+          0,
+          0.65,
+          1.05,
+          0.65,
+          0
+        ]
+      },
+      "join_approaches": true,
+      "profile_method": "Mapped two-lane road axis and Vokė channel. Deck rise above the coarse terrain is estimated. Local abutment and rail dimensions are unsurveyed."
+    }
+  ]
+}

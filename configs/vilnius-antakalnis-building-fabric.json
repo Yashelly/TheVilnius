@@ -1,0 +1,304 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-14",
+  "method": "Estimated per-block contexts in EPSG:4326. Mapped use and roof attributes take precedence. Terrain from the existing Skadi cache.",
+  "areas": {
+    "antakalnis-maudyklos": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-vaidilutes": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-antakalnio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-valakupiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-pasaku": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-turniskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-latezerio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-v-sezemano": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-plytines": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-lauksargio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-rokantiskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-v-sezemano-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-plytines-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-plytines-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-4": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-5": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-rudausiu-sodu-9-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-lauru-woods": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-lauru": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kranto": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-rokantiskiu-sodu-14-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-pupoju-sodu-14-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-keramiku": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-plytines-4": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-gvazdiku-sodu-4-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-6": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-konservatorijos-sodu-4-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kranto-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-rokantiskiu-sodu-1-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-saduniskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-vanagu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kairenes-sodu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kairenes-sodu-1-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-vinciuniskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kairenu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-7": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-konservatorijos-sodu-2-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-m-husoviano": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-m-husoviano-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-barsukynes": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-pieniu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-plytines-5": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-vinciuniskiu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-balzio-houses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-lazdynu-peledos": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-m-husoviano-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-metu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kairenu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-kairenu-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-verzuvos-sodu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-balzio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-balzio-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-8": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-9": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-klumpaiciu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-svendru": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-karaciunu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-karaciunu-sodu-13-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-skarbelio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-skarbelio-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-nemencines-10": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-meiriskiu-meadows": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-aviliu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-silenu-sodu-9-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-meiriskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-smiltyno-houses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-open": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-tapeliu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-tapeliu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-balzio-basin": {
+      "default": "mixed",
+      "zones": []
+    },
+    "antakalnis-balzio-3": {
+      "default": "mixed",
+      "zones": []
+    }
+  }
+}

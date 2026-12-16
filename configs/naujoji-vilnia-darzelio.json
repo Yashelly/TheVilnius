@@ -1,0 +1,50 @@
+{
+  "id": "naujoji-vilnia-darzelio",
+  "title": "Naujoji Vilnia around Darželio street",
+  "bbox": [
+    25.4062,
+    54.6777,
+    25.4236,
+    54.695
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-naujoji-vilnia-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "replace_geography": [
+      "osm-way-948255538-bridge-0"
+    ]
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "naujoji-vilnia-darzelio",
+      "name": "Naujoji Vilnia around Darželio street",
+      "lon": 25.4149,
+      "lat": 54.68635,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-naujoji-vilnia-darzelio-roofs.json"
+}

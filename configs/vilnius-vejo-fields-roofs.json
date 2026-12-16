@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-711001080": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-711001079": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-711001081": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-711001078": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1296270502": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1296270503": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Two new subdivisions with continuous dark roof groups. Reference vejo-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "/generated/vilnius-tiles/scene.json": {
+    "opening": {
+      "absence_days": 14,
+      "greetings": [
+        {
+          "from": "05:00",
+          "text": "Labas rytas"
+        },
+        {
+          "from": "11:00",
+          "text": "Laba diena"
+        },
+        {
+          "from": "18:00",
+          "text": "Labas vakaras"
+        }
+      ],
+      "language": "lt",
+      "shots": [
+        {
+          "id": "gediminas",
+          "assessment": "proposed",
+          "landmark": {
+            "ground_m": 139.76,
+            "height_m": 25.3,
+            "lat": 54.68675,
+            "lon": 25.29068,
+            "target": "building-grpk-5f630807-1418-432b-a2dd-06f2c399b242",
+            "visible_height_m": 73.5
+          }
+        }
+      ],
+      "title": "Vilnius",
+      "version": 1
+    },
+    "studies": [
+      {
+        "aim": 0.18,
+        "bearing": 165,
+        "distance": 5.75,
+        "eye": 0.02,
+        "greeting_y": 0.729,
+        "offset": -0.04,
+        "shot": "gediminas",
+        "style": "postcard",
+        "title_y": 0.296
+      }
+    ],
+    "version": 1
+  }
+}

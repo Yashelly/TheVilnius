@@ -1,0 +1,146 @@
+{
+  "sources": {
+    "heritage": {
+      "name": "UNESCO World Heritage Centre, Vilnius Historic Centre",
+      "url": "https://whc.unesco.org/en/list/541/"
+    },
+    "vilnius-lidar": {
+      "name": "Vilnius municipal LiDAR, estimated profiles above local ground from unclassified and non-roof returns",
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "observatory-courtyard": {
+      "name": "Sandro Neskine, 11 May 2023, Wikimedia Commons, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilnius_University_Observatory.jpg"
+    },
+    "st-nicholas-front": {
+      "name": "Julius, 16 February 2007, Wikimedia Commons, CC BY 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Front_façade_of_the_Church_of_Saint_Nicholas_in_Vilnius,_Lithuania.jpg"
+    },
+    "observatory-bays": {
+      "name": "Algirdas, 8 August 2006, Wikimedia Commons, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilnius_University.Observatory.jpg"
+    },
+    "university-gallery": {
+      "name": "Vilnius University Library, observatory courtyard, reviewed 13 December 2026",
+      "url": "https://galerija.biblioteka.vu.lt/en/galleries/vilnius-university-observatory-courtyard"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-112500525",
+      "name": "Gaono Street 4",
+      "family": "Old Town courtyard frontages",
+      "variant": "courtyard",
+      "facing_deg": 284,
+      "depth_m": 4,
+      "display_floors": 2,
+      "body_color": "#C5AD99",
+      "map": "https://www.openstreetmap.org/way/112500525",
+      "sources": [
+        "heritage"
+      ],
+      "roof_color": "#9B674E",
+      "evidence": "The mapped footprint follows the east frontage of Gaono Street. Grouped street walls and retained yards express the historic street pattern. Storeys, pitched roof profiles, plaster colors and opening rhythms are estimated family details."
+    },
+    {
+      "target": "building-osm-way-112500528",
+      "name": "Gaono Street 6",
+      "family": "Old Town courtyard frontages",
+      "variant": "courtyard",
+      "facing_deg": 284,
+      "depth_m": 4,
+      "display_floors": 2,
+      "body_color": "#DFD1B5",
+      "map": "https://www.openstreetmap.org/way/112500528",
+      "sources": [
+        "heritage"
+      ],
+      "roof_color": "#9C6B53",
+      "evidence": "The mapped footprint follows the east frontage of Gaono Street. Grouped street walls and retained yards express the historic street pattern. Storeys, pitched roof profiles, plaster colors and opening rhythms are estimated family details."
+    },
+    {
+      "target": "building-osm-relation-1579069",
+      "name": "Gaono Street 8",
+      "family": "Old Town courtyard frontages",
+      "variant": "courtyard",
+      "facing_deg": 296,
+      "depth_m": 6,
+      "display_floors": 2,
+      "body_color": "#C6B9A5",
+      "map": "https://www.openstreetmap.org/relation/1579069",
+      "sources": [
+        "heritage"
+      ],
+      "roof_color": "#A27358",
+      "evidence": "The mapped footprint follows the east frontage of Gaono Street. Grouped street walls and retained yards express the historic street pattern. Storeys, pitched roof profiles, plaster colors and opening rhythms are estimated family details."
+    },
+    {
+      "target": "building-osm-way-112500536",
+      "name": "Gaono Street 10",
+      "family": "Old Town courtyard frontages",
+      "variant": "courtyard",
+      "facing_deg": 305,
+      "depth_m": 5,
+      "display_floors": 2,
+      "body_color": "#D6C7AB",
+      "map": "https://www.openstreetmap.org/way/112500536",
+      "sources": [
+        "heritage"
+      ],
+      "roof_color": "#93654F",
+      "evidence": "The mapped footprint follows the east frontage of Gaono Street. Grouped street walls and retained yards express the historic street pattern. Storeys, pitched roof profiles, plaster colors and opening rhythms are estimated family details."
+    },
+    {
+      "target": "building-osm-way-532202141",
+      "name": "Vilnius University Observatory",
+      "family": "Old Town academic court",
+      "variant": "interwar",
+      "facing_deg": 175,
+      "depth_m": 8.5,
+      "display_floors": 3,
+      "body_color": "#eac8ba",
+      "map": "https://www.openstreetmap.org/way/532202141",
+      "sources": [
+        "observatory-courtyard",
+        "vilnius-lidar",
+        "observatory-bays",
+        "university-gallery"
+      ],
+      "evidence": "The courtyard photograph shows pale pink plaster and two projecting round bays. Retain both mapped outlines. Estimated eaves and upper range follow the broad elevation bands. Synthetic window rhythm. The east end has a pale clock turret and a dark metal cap in the courtyard views. ORT10LT informs the approximate position. The upper stages, dial hands, finial and hidden faces are illustrative.",
+      "secondary_elevations": true,
+      "clock_turret": {
+        "centre": [
+          25.2870108,
+          54.6826413
+        ],
+        "bearing_deg": 5,
+        "width_m": 4.22,
+        "rise_m": 10.1,
+        "wall_color": "#edd6a3",
+        "trim_color": "#fff2d6",
+        "roof_color": "#494a50"
+      }
+    },
+    {
+      "target": "building-osm-way-55447268",
+      "name": "Church of St Nicholas",
+      "family": "Old Town churches",
+      "variant": "timber",
+      "facing_deg": 53,
+      "depth_m": 0.5,
+      "display_floors": 1,
+      "body_color": "#d07b56",
+      "map": "https://www.openstreetmap.org/way/55447268",
+      "sources": [
+        "st-nicholas-front",
+        "vilnius-lidar"
+      ],
+      "roof_color": "#90432d",
+      "eaves_m": 9.5,
+      "roof_rise_m": 7.5,
+      "evidence": "The street photograph shows red brick and a steep Gothic front. Estimated ridge height and colours. Openings and roof planes are illustrative. The timber variant supplies the clipped roof and trim on one narrow rear wall. The masonry is brick. Four overlapping brick runs approximate the stepped west parapet. No bell tower in this pass.",
+      "shutter_color": "#c67353",
+      "secondary_elevations": true
+    }
+  ]
+}

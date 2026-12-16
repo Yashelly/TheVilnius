@@ -1,0 +1,22 @@
+[
+  {
+    "recipe": "silo_church",
+    "target": "building-osm-way-274279226",
+    "name": "St Vladimir Church, Antakalnis Cemetery",
+    "evidence": "OSM supplies the notched plan. The November 2017 photographs show buff brick, a projecting entrance with a steep pointed belfry and dark arch, pairs of arched side windows and stone wall tablets. The entrance is assigned to the mapped south projection. Heights, pitch, rear details, cross and colours are estimates. Current use is unverified.",
+    "sources": [
+      {
+        "name": "Mapped footprint and address",
+        "url": "https://www.openstreetmap.org/way/274279226"
+      },
+      {
+        "name": "2017 visit and photographs DSC 1248, 1216, 1208. Viewed 2026-12-14, visual comparison only.",
+        "url": "https://www.orthodoxy.lt/novosti/poisk-pravoslavnyh-hramov"
+      },
+      {
+        "name": "Antakalnis cemetery, Lithuanian encyclopaedia",
+        "url": "https://www.vle.lt/straipsnis/antakalnio-kapines/"
+      }
+    ]
+  }
+]

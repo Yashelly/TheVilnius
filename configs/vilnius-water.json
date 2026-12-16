@@ -1,0 +1,14 @@
+{
+  "registry": "https://gis.biip.lt/qgisserver/uetk_geoportal",
+  "registry_bbox_3346": [560000,6045000,603000,6085000],
+  "summer_feed": "https://storage.googleapis.com/download/storage/v1/b/mdb-latest/o/lt-vilniaus-apskritis-vilnius-transport-gtfs-1044.zip?generation=1780535707933374&alt=media",
+  "route_id": "vilnius_ferry_L1",
+  "service_date": "2026-06-04",
+  "navigation_signs": "https://services-eu1.arcgis.com/TdQYzNPO65ThPtKJ/arcgis/rest/services/%C5%BDenklai_Vilnius/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+  "operator": "https://judu.lt/en/for-public-transport-passengers/shipping-on-the-neris-river/",
+  "navigation_map": "https://vvkd.lt/en/inland-waterways/interactive-navigational-maps/",
+  "river": "Neris",
+  "view": "neris-ferry",
+  "start_near": [25.28095,54.69142],
+  "appearance": {"Neris": {"base":"#454d37","sky":"#788d98","glint":0.16}}
+}

@@ -1,0 +1,36 @@
+{
+  "id": "calvary-sorrows",
+  "title": "Chapel of Our Lady of Sorrows",
+  "bbox": [
+    25.282822,
+    54.727741,
+    25.287022,
+    54.730141
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "calvary-sorrows",
+      "name": "Chapel of Our Lady of Sorrows",
+      "lon": 25.284922,
+      "lat": 54.728941,
+      "camera": {
+        "eye": [
+          25.285342,
+          54.728992999999996
+        ],
+        "eye_height_m": 18,
+        "look_at": [
+          25.284922,
+          54.728941
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-calvary-sorrows-architecture.json"
+}

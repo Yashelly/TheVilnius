@@ -1,0 +1,211 @@
+[
+  {
+    "target": "building-grpk-e07c8eee-ee8b-4776-baf4-ab595a537c77",
+    "name": "Novotel Vilnius Centre",
+    "recipe": "street_hotel",
+    "areas": [
+      "pilot"
+    ],
+    "params": {
+      "style": "capped",
+      "word": "NOVOTEL",
+      "outward": [
+        0.285,
+        -0.959
+      ],
+      "wall": "#e4d6b9",
+      "roof": "#727d7b",
+      "podium_m": 12,
+      "wings": [
+        {
+          "front": true,
+          "height_m": 35,
+          "clip": [
+            [
+              -26,
+              -50
+            ],
+            [
+              30,
+              -50
+            ],
+            [
+              22,
+              -11
+            ],
+            [
+              -25,
+              -19
+            ]
+          ]
+        },
+        {
+          "height_m": 29,
+          "clip": [
+            [
+              -16,
+              -17.47
+            ],
+            [
+              12,
+              -12.7
+            ],
+            [
+              5,
+              18
+            ],
+            [
+              0,
+              34
+            ],
+            [
+              -20,
+              34
+            ]
+          ]
+        },
+        {
+          "height_m": 28,
+          "clip": [
+            [
+              5,
+              18
+            ],
+            [
+              40,
+              29
+            ],
+            [
+              40,
+              42
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        }
+      ],
+      "plant": [
+        [
+          -2,
+          36.35,
+          -27,
+          11,
+          2.7,
+          9
+        ],
+        [
+          -6,
+          30,
+          4,
+          8,
+          2,
+          23
+        ]
+      ]
+    },
+    "evidence": "Cream bays, vertical glazing, a metal upper band, canopies and a freestanding roof name. The older roof plan remains in the source record. Roof levels follow the municipal point cloud. Facade proportions, colour, glazing, roof details and room lights are illustrative. Height estimates use local ground and roof returns from LAS headers dated 2019-06-10.",
+    "sources": [
+      {
+        "name": "Facade reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Novotel_in_Vilnius,_Lithuania.JPG"
+      },
+      {
+        "name": "Side view",
+        "url": "https://commons.wikimedia.org/wiki/File:Novotel_Vilnius_Centre,_Vilnius,_April_2015.JPG"
+      },
+      {
+        "name": "Municipal LAS",
+        "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0250.las"
+      },
+      {
+        "name": "Municipal LAS",
+        "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0251.las"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-107fb65d-8c04-41ad-8821-1a9f697c1673",
+    "name": "Neringa Hotel",
+    "recipe": "street_hotel",
+    "areas": [
+      "pilot"
+    ],
+    "params": {
+      "style": "stair",
+      "outward": [
+        -0.286,
+        0.958
+      ],
+      "wall": "#f1ede0",
+      "roof": "#8796a2",
+      "wings": [
+        {
+          "height_m": 20.4,
+          "front": true
+        }
+      ],
+      "plant": [
+        [
+          3,
+          22.3,
+          6,
+          16,
+          3.8,
+          7
+        ]
+      ]
+    },
+    "evidence": "Paired windows, glazed stair, stepped central crown and projecting entrance from the hotel gallery. The LAS predates the completed renovation. High outliers excluded. Facade proportions, colour, glazing, roof details and room lights are illustrative. Height estimates use local ground and roof returns from LAS headers dated 2019-06-10.",
+    "sources": [
+      {
+        "name": "Facade reference",
+        "url": "https://neringavilnius.com/hotel/#gallery"
+      },
+      {
+        "name": "Municipal LAS",
+        "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0229.las"
+      },
+      {
+        "name": "Municipal LAS",
+        "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0230.las"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-ec9c70ef-f3f0-4fdf-8bc2-6a375225681c",
+    "name": "Hotel Congress",
+    "recipe": "street_hotel",
+    "areas": [
+      "pilot"
+    ],
+    "params": {
+      "style": "mansard",
+      "word": "CONGRESS",
+      "outward": [
+        -1,
+        -0.05
+      ],
+      "wall": "#e4d6ba",
+      "roof": "#505969",
+      "wings": [
+        {
+          "height_m": 21.5,
+          "front": true
+        }
+      ]
+    },
+    "evidence": "Chamfered corner, balconies, glazed upper floor, dark metal roof, red lettering and lantern from Go Vilnius. Facade proportions, colour, glazing, roof details and room lights are illustrative. Height estimates use local ground and roof returns from LAS headers dated 2019-06-10.",
+    "sources": [
+      {
+        "name": "Facade reference",
+        "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/congress-hotel"
+      },
+      {
+        "name": "Municipal LAS",
+        "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0211.las"
+      }
+    ]
+  }
+]

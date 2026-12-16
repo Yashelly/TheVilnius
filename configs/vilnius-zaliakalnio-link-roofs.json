@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-114689794": {
+      "color": "#586074",
+      "finish": "felt",
+      "evidence": "Lighter eastern bay and rooftop fittings beside the river. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.40034538,
+              54.69176074
+            ],
+            [
+              25.40031429,
+              54.69159877
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.45
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.40015887,
+              54.69173375
+            ],
+            [
+              25.40012779,
+              54.69158978
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.38
+        }
+      ]
+    },
+    "building-osm-way-114689807": {
+      "color": "#795b56",
+      "finish": "felt",
+      "evidence": "Industrial roofs on the opposite side of the service lane. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-486095944": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Industrial roofs on the opposite side of the service lane. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-627758567": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Industrial roofs on the opposite side of the service lane. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-360988169": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Industrial roofs on the opposite side of the service lane. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-114689804": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Industrial roofs on the opposite side of the service lane. Reference zaliakalnio-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

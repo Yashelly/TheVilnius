@@ -1,0 +1,55 @@
+{
+  "id": "choral-synagogue",
+  "title": "Vilnius Choral Synagogue",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2792,
+    54.6748,
+    25.2836,
+    54.6774
+  ],
+  "landmarks": [
+    {
+      "id": "choral-synagogue",
+      "name": "Vilnius Choral Synagogue",
+      "lon": 25.281423,
+      "lat": 54.676055,
+      "camera": {
+        "eye": [
+          25.2818,
+          54.6764
+        ],
+        "eye_height_m": 10.4,
+        "look_at": [
+          25.281565,
+          54.676133
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "choral-synagogue-roof",
+      "name": "Choral Synagogue Roof",
+      "lon": 25.281423,
+      "lat": 54.676017,
+      "camera": {
+        "eye": [
+          25.28238,
+          54.67604
+        ],
+        "eye_height_m": 35,
+        "look_at": [
+          25.281423,
+          54.676017
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-choral-synagogue-architecture.json"
+}

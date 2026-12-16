@@ -1,0 +1,51 @@
+{
+  "id": "santaros-east",
+  "title": "Santariškės medical and residential blocks",
+  "bbox": [
+    25.275238,
+    54.7485,
+    25.287,
+    54.7593
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-outer-three-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "santaros-east",
+      "name": "Santariškės medical and residential blocks",
+      "lon": 25.281119,
+      "lat": 54.7539,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-santaros-east-roofs.json",
+  "architecture_imports": {
+    "vilnius-santariskes-chapel-architecture.json": [
+      "building-osm-way-1138104829"
+    ]
+  }
+}

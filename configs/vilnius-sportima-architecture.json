@@ -1,0 +1,86 @@
+[
+  {
+    "recipe": "sportima",
+    "name": "Sportima Arena",
+    "target": "building-osm-way-5974324",
+    "anchors": {
+      "nw": [
+        25.2358129,
+        54.7085965
+      ],
+      "ne": [
+        25.2372956,
+        54.7082693
+      ],
+      "sw": [
+        25.235212,
+        54.7076876
+      ]
+    },
+    "evidence": "OSM maps the hall separately from the north wings. The aerial view establishes wing orientation. The photographer's exterior study supplies the vault, glazed screen, inclined pale supports and roof cladding. Profile, dimensions, glazing divisions and wing setback are estimated.",
+    "sources": [
+      {
+        "name": "Hall outline",
+        "url": "https://www.openstreetmap.org/way/5974324"
+      },
+      {
+        "name": "Arena operator",
+        "url": "https://www.sportima.lt/"
+      },
+      {
+        "name": "Exterior photograph by Augustas Didzgalvis",
+        "url": "https://commons.wikimedia.org/wiki/File:Sportima_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "North end exterior photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Sportima_Arena.JPG"
+      },
+      {
+        "name": "Aerial orientation, Esri World Imagery",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "recipe": "sportima_wings",
+    "name": "Sportima Arena North Wings",
+    "target": "building-osm-way-297892394",
+    "anchors": {
+      "east_vent": [
+        25.23712,
+        54.70848
+      ],
+      "west_vent": [
+        25.23607,
+        54.70861
+      ],
+      "east_vent_2": [
+        25.23721,
+        54.70846
+      ]
+    },
+    "evidence": "OSM maps the stepped wings separately from the hall, with a shared north wall. Aerial imagery and an exterior photograph show light roofs, blue cladding and window ribbons. Height, bay spacing, vent dimensions and positions are estimated.",
+    "sources": [
+      {
+        "name": "North service wing outline",
+        "url": "https://www.openstreetmap.org/way/297892394"
+      },
+      {
+        "name": "Arena operator",
+        "url": "https://www.sportima.lt/"
+      },
+      {
+        "name": "Exterior photograph by Augustas Didzgalvis",
+        "url": "https://commons.wikimedia.org/wiki/File:Sportima_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "North end exterior photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Sportima_Arena.JPG"
+      },
+      {
+        "name": "Aerial orientation, Esri World Imagery",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "sniegenu-bridge",
+  "title": "Sniegenų Street Bridge",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.104792,
+    54.6664,
+    25.108592,
+    54.6686
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "sniegenu-bridge",
+      "name": "Sniegenų Street Bridge",
+      "lon": 25.106692,
+      "lat": 54.6675,
+      "camera": {
+        "offset": [
+          32,
+          18,
+          72
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "16211391"
+      ]
+    }
+  ]
+}

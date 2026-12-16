@@ -1,0 +1,19 @@
+# Two gallery addresses and the Cathedral’s southeast chapel
+
+Reviewed on December 5, 2026. The three inventory points use WGS 84 (EPSG:4326). Point-in-polygon checks against the pilot’s GRPK outlines place each point inside its host building. The gallery points identify uses within street blocks. Their cadastral IDs describe entire buildings. [GRPK dataset](https://data.gov.lt/datasets/1302/) · [OpenStreetMap attribution and data terms](https://www.openstreetmap.org/copyright)
+
+## Armen Babayan’s gallery
+
+The contemporary report of the 2012 opening identifies A. Stulginskio Street 5. The artist’s 2013 interview describes the gallery as his painting studio looking onto the street junction. The map point falls inside GRPK building `7a271a42-1c60-43ab-bb2d-823be064d819`. The pilot represents this five-storey block with its ordinary avenue frontage and an estimated hipped roof. Keep the historical gallery as a mapped destination. The available primary sources establish its earlier occupancy. Current operation and the precise extent of the studio remain unconfirmed. [Opening report](https://www.penki.tv/Video?oid=243186&rid=8206) · [Artist interview](https://lmka.lt/gyvenimas-tarp-spalvu/) · [Mapped gallery](https://www.openstreetmap.org/node/6916586621)
+
+## AV17 Gallery
+
+The operator gives Totorių Street 5 as its address. The 2026 Vilnius Gallery Weekend programme specifies unit 5–5. The gallery point falls inside GRPK building `bef3d0f8-f86d-42be-a9c5-e203f6384095`. The existing two-storey street range and its estimated hipped roof represent the host structure. Retain the gallery as a destination within this block. Its exhibition rooms have no separately established exterior envelope. [Operator’s contact page](https://www.av17gallery.com/en/contacts/) · [2026 exhibition listing](https://vilniausgalerijusavaitgalis.lt/galerija/av17-galerija/) · [Mapped gallery](https://www.openstreetmap.org/node/4702086694)
+
+## Chapel of Saint Casimir
+
+The chapel occupies the southeastern corner of Vilnius Cathedral, GRPK `dfa25394-3e0c-4a7c-a7ff-895c887cfc0a`. Its counterpart to the north houses the sacristy. Geometrically, the chapel and cathedral share a single selectable exterior. The cathedral’s western portico retains its original camera. The new `casimir-chapel` camera looks northwest across the southeastern bay from the square. [Basilica architecture](https://www.katedra.lt/architektura) · [Mapped chapel](https://www.openstreetmap.org/node/9836974419) · [Cathedral plan and west view](cathedral.md)
+
+Kęstutis Paulius Žygas’s southeast photograph from 2019 shows a square pale stone base, pilasters, a high arched opening above the foundation plaque, a windowed drum, dark metal dome and small lantern. The square-side colonnade runs into the chapel at the left of the photograph. The new geometry follows the southeastern corners of the cadastral ring. Its dome and arcade proportions, window spacing, stone tones and plaque are visual estimates. Only original exterior geometry ships in the scene. The publication’s photograph and measured interior plan served as references. [Exterior photograph, fig. 1](https://etalpykla.lituanistika.lt/object/LT-LDB-0001%3AJ.04~2022~1679244846295/J.04~2022~1679244846295.pdf#page=2) · [Study and publication record](https://etalpykla.lituanistika.lt/object/LT-LDB-0001%3AJ.04~2022~1679244846295/) · [Cathedral outline](https://www.openstreetmap.org/way/4870323)
+
+At noon in the normal gameplay camera with labels hidden, the dark dome and lantern rise above the long nave roof. The square chapel base, plaque and lighter colonnade remain visible against the Palace of the Grand Dukes and the farther historic blocks. At 1320 × 840 and 390 × 844, selecting the chapel opens the Vilnius Cathedral reconstruction and sources. Both checks ran with no browser errors or external requests. Game view from the square

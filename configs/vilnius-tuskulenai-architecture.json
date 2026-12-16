@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Tuskulėnai Manor House",
+    "recipe": "tuskulenai_manor",
+    "target": "building-osm-way-109190230",
+    "evidence": "Mapped two-storey, 12 m manor footprint. The museum photograph documents the lower side bays, raised main roof, columns, projecting balcony and triangular pediment. Their dimensions and finish are visual estimates. The fine sculpture of the river elevation is omitted.",
+    "sources": [
+      {
+        "name": "Manor house and officina, history and exterior photographs",
+        "url": "https://www.tuskulenumemorialas.lt/en/about-us/pastatai/tuskulenu-dvaro-rumai-ir-oficina/"
+      },
+      {
+        "name": "Memorial and visitor information",
+        "url": "https://www.tuskulenumemorialas.lt/en/visitor-information/"
+      },
+      {
+        "name": "Aerial orientation",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped manor house",
+        "url": "https://www.openstreetmap.org/way/109190230"
+      }
+    ]
+  },
+  {
+    "name": "Tuskulėnai Manor Officina",
+    "recipe": "tuskulenai_officina",
+    "target": "building-osm-way-109190224",
+    "evidence": "Mapped officina outline and 9 m height. The operator photograph shows closely spaced tall windows, layered cornices, a triangular eaves pediment and the paired coach-house end bays. Detail heights, openings and roof splits are estimated.",
+    "sources": [
+      {
+        "name": "Manor house and officina, history and exterior photographs",
+        "url": "https://www.tuskulenumemorialas.lt/en/about-us/pastatai/tuskulenu-dvaro-rumai-ir-oficina/"
+      },
+      {
+        "name": "Memorial and visitor information",
+        "url": "https://www.tuskulenumemorialas.lt/en/visitor-information/"
+      },
+      {
+        "name": "Aerial orientation",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped officina and conference building",
+        "url": "https://www.openstreetmap.org/way/109190224"
+      }
+    ]
+  },
+  {
+    "name": "Tuskulėnai St Teresa Chapel",
+    "recipe": "tuskulenai_teresa",
+    "target": "building-osm-way-973355587",
+    "evidence": "Mapped concrete chapel footprint and 4 m height. Operator photographs show the projecting tiled gable, paired portal supports, and a cross above a small belfry. Trim dimensions and the portal orientation are visual estimates.",
+    "sources": [
+      {
+        "name": "Memorial operator and photographs",
+        "url": "https://www.tuskulenumemorialas.lt/apie-mus/pastatai/baltasis-dvarelis-ir-sv-tereses-koplytele/"
+      },
+      {
+        "name": "Cultural property record",
+        "url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/7d96131d-c5c8-4082-b68c-6c66a663d277#page=22"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/973355587"
+      }
+    ],
+    "anchors": {
+      "portal_w": [
+        25.3027075,
+        54.6974637
+      ],
+      "portal_e": [
+        25.3026634,
+        54.6974769
+      ]
+    }
+  },
+  {
+    "target": "building-osm-way-29496969",
+    "name": "Žirmūnai Culture and Sports Palace",
+    "recipe": "zirmunai_palace",
+    "anchors": {
+      "theatre_nw": [
+        25.30042535,
+        54.6968957
+      ],
+      "theatre_ne": [
+        25.30099935,
+        54.69671899
+      ],
+      "theatre_se": [
+        25.30082769,
+        54.69653609
+      ],
+      "theatre_sw": [
+        25.30025369,
+        54.69671279
+      ],
+      "fly_nw": [
+        25.30067748,
+        54.696812
+      ],
+      "fly_ne": [
+        25.30098862,
+        54.69671899
+      ],
+      "fly_se": [
+        25.30082769,
+        54.69656089
+      ],
+      "fly_sw": [
+        25.30052191,
+        54.69665699
+      ],
+      "gym_nw": [
+        25.30111736,
+        54.69743201
+      ],
+      "gym_ne": [
+        25.30160016,
+        54.69727391
+      ],
+      "gym_se": [
+        25.30146605,
+        54.69713441
+      ],
+      "gym_sw": [
+        25.30098862,
+        54.69729251
+      ]
+    },
+    "evidence": "The 1980 palace has separate performance and sports blocks connected across the sloping site. The glazed base, stacked concrete auditorium and tall stage volume mark the approach to Žirmūnai. Secondary dimensions, glazing divisions, materials and roof heights are estimated.",
+    "sources": [
+      {
+        "name": "Architectural reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-kulturos-pramogu-ir-sporto-rumai/"
+      },
+      {
+        "name": "Site and exterior",
+        "url": "https://www.archfondas.lt/wp-content/uploads/2022/12/AEF_Sovietmecio_modernizmas_Vilnius-1.pdf"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/29496969"
+      }
+    ]
+  }
+]

@@ -1,0 +1,216 @@
+[
+  {
+    "name": "Vilnius Railway Station",
+    "recipe": "railway_station",
+    "target": "building-osm-way-4871081",
+    "evidence": "The mapped outline fixes the two wings and the projecting forecourt entrance. The raised pediment, paired columns, single tall arched window and clock follow Vaidas Petrulis's 2012 photograph. Ridge and wing elevations, spacing and colours are estimated. The OSM station point is on a platform canopy.",
+    "sources": [
+      {
+        "name": "Railway station footprint and entrances",
+        "url": "https://www.openstreetmap.org/way/4871081"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre, 2012 facade photograph",
+        "url": "https://autc.lt/architekturos-objektas/?id=740"
+      }
+    ]
+  },
+  {
+    "name": "Vilnius Bus Station",
+    "recipe": "bus_station",
+    "target": "building-osm-way-24571032",
+    "anchors": {
+      "entrance_west": [
+        25.2815237,
+        54.6706614
+      ],
+      "entrance_middle": [
+        25.2816336,
+        54.6705576
+      ],
+      "entrance_east": [
+        25.2818642,
+        54.6703396
+      ],
+      "street_door_north": [
+        25.2820572,
+        54.6708542
+      ],
+      "street_door_south": [
+        25.2821676,
+        54.6707499
+      ]
+    },
+    "evidence": "The two mapped storeys and mapped entrances connect the street forecourt with the coach boarding side. The bands of plate glass between pale fascias and three blue roof fins follow photographs from 2014 and 2022. Heights and spacing are estimates.",
+    "sources": [
+      {
+        "name": "Mapped concourse and entrances",
+        "url": "https://www.openstreetmap.org/way/24571032"
+      },
+      {
+        "name": "Main entrance photograph, September 2022",
+        "url": "https://commons.wikimedia.org/wiki/File:Vilnius_bus_station_September_2022.jpg"
+      },
+      {
+        "name": "Italas, main building photograph, May 2014",
+        "url": "https://commons.wikimedia.org/wiki/File:Vilnius_bus_station.JPG"
+      }
+    ]
+  },
+  {
+    "name": "Halė Market",
+    "recipe": "hales_market",
+    "target": "building-osm-way-26282639",
+    "anchors": {
+      "pylimo_north": [
+        25.2855519,
+        54.6738482
+      ],
+      "pylimo_south": [
+        25.286096,
+        54.6732753
+      ]
+    },
+    "evidence": "The mapped outline includes a large rear extension. The historic hall occupies the northwestern range fronting Pylimo Street. Its three-part arched glazing, raised clerestory, paired roof lights and lower aisles follow architectural documentation. Individual roof elevations and the extent of the roof parking deck are approximate.",
+    "sources": [
+      {
+        "name": "Market footprint and two mapped entrances",
+        "url": "https://www.openstreetmap.org/way/26282639"
+      },
+      {
+        "name": "Market Hall architectural survey",
+        "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/turgaus-hale/"
+      },
+      {
+        "name": "Market operator's history",
+        "url": "https://halesturgaviete.lt/en/about-us/"
+      },
+      {
+        "name": "Esri World Imagery, overhead roof arrangement",
+        "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9"
+      }
+    ]
+  },
+  {
+    "name": "Coach bay canopy",
+    "recipe": "coach_platform",
+    "target": "building-osm-way-42752935",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated. Two unbranded parked coaches are synthetic illustrations of boarding. Occupancy, liveries and dimensions are illustrative.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/42752935"
+      },
+      {
+        "name": "Mapped intercity coach boarding point",
+        "url": "https://www.openstreetmap.org/node/5042002954"
+      }
+    ],
+    "anchors": {
+      "coach_a": [
+        25.28103,
+        54.67059
+      ],
+      "coach_b": [
+        25.281125,
+        54.670315
+      ],
+      "direction": [
+        25.28118,
+        54.670644
+      ]
+    }
+  },
+  {
+    "name": "Coach bay canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-222790322",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/222790322"
+      }
+    ]
+  },
+  {
+    "name": "Station entrance platform canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-1144795281",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/1144795281"
+      }
+    ]
+  },
+  {
+    "name": "Rail platform canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-1395913272",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/1395913272"
+      }
+    ]
+  },
+  {
+    "name": "Rail platform canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-1395913273",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/1395913273"
+      }
+    ]
+  },
+  {
+    "name": "Rail platform canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-1395913274",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/1395913274"
+      }
+    ]
+  },
+  {
+    "name": "Rail platform canopy",
+    "recipe": "platform_canopy",
+    "target": "building-osm-way-1395913283",
+    "evidence": "Mapped canopy outline. Roof clearance, support spacing and materials are estimated.",
+    "sources": [
+      {
+        "name": "Mapped roof outline",
+        "url": "https://www.openstreetmap.org/way/1395913283"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-55386214",
+    "name": "Panorama Hotel",
+    "recipe": "panorama_station_hotel",
+    "evidence": "The mapped polygon and seven mapped storeys set the hotel slab envelope. Exterior photographs show a reddish-brown brick facade, regular rectangular window bays, and a glazed ground-floor lobby. Window spacing and color are interpreted from photographs; exact construction heights and signage dimensions are not independently surveyed.",
+    "sources": [
+      {
+        "name": "OpenStreetMap hotel footprint and storeys",
+        "url": "https://www.openstreetmap.org/way/55386214"
+      },
+      {
+        "name": "Panorama Hotel official site",
+        "url": "https://panoramahotel.lt/about/"
+      },
+      {
+        "name": "Exterior photograph, EurobuildCEE",
+        "url": "https://eurobuildcee.com/en/news/17641-bigger-welcome-to-the-hotel-panorama"
+      }
+    ]
+  }
+]

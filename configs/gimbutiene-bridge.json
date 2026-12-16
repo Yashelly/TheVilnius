@@ -1,0 +1,38 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "gimbutiene-bridge",
+  "title": "Marija Gimbutienė Bridge Construction",
+  "bbox": [
+    25.257712,
+    54.692768,
+    25.263912,
+    54.696168
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "gimbutiene-bridge",
+      "name": "Marija Gimbutienė Bridge Construction",
+      "lon": 25.260812,
+      "lat": 54.694468,
+      "camera": {
+        "eye": [
+          25.262198,
+          54.6946396
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.260812,
+          54.694468
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 3.5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-gimbutiene-bridge-architecture.json",
+  "roof_plans_file": "vilnius-gimbutiene-bridge-roofs.json"
+}

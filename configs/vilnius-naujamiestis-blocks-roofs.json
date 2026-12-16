@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-15",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-136114838": {
+      "color": "#484949",
+      "finish": "metal",
+      "evidence": "Median of 22720 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-24570238": {
+      "color": "#8b717a",
+      "finish": "metal",
+      "evidence": "Median of 31661 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-24714070": {
+      "color": "#936b58",
+      "finish": "tile",
+      "evidence": "Median of 15731 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-259916367": {
+      "color": "#574c51",
+      "finish": "metal",
+      "evidence": "Median of 7566 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-37641470": {
+      "color": "#b6785f",
+      "finish": "tile",
+      "evidence": "Median of 5370 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-53836351": {
+      "color": "#cdcfd1",
+      "finish": "metal",
+      "evidence": "Median of 13297 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-55991082": {
+      "color": "#324845",
+      "finish": "metal",
+      "evidence": "Median of 11261 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-61696506": {
+      "color": "#4c474c",
+      "finish": "metal",
+      "evidence": "Median of 11052 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-815635238": {
+      "color": "#cdcfd1",
+      "finish": "metal",
+      "evidence": "Median of 608 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-89613987": {
+      "color": "#45464d",
+      "finish": "metal",
+      "evidence": "Median of 13151 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    }
+  }
+}

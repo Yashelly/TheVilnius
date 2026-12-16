@@ -1,0 +1,11 @@
+{
+  "scene": "/generated/vilnius-tiles/scene.json",
+  "city": "Vilnius",
+  "address_credit": "Address Register · Registrų centras · CC BY 4.0",
+  "facts": "vilnius-facts.json",
+  "street_pairs": [
+    ["Žiemos g.", "Vasaros g."],
+    ["Tylos g.", "Trimitų g."],
+    ["Upės g.", "Vėjo g."]
+  ]
+}

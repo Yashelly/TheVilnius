@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-1088155600",
+    "recipe": "sorrows_chapel",
+    "name": "Chapel of Our Lady of Sorrows",
+    "anchors": {
+      "left": [
+        25.285018,
+        54.7289814
+      ],
+      "right": [
+        25.2850138,
+        54.7289045
+      ]
+    },
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://vilniauskalvarijos.lt/kryziaus-kelias/marijos-takeliai/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://cityofmercy.lt/lt_LT/marsrutai/vilniaus-kalvariju-kryziaus-kelias/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/1088155600"
+      }
+    ],
+    "evidence": "The Calvary parish identifies the chapel as an early station on the Marian route. Its modest silhouette marks the pilgrimage approach. Compact tiled gable with a lower side projection · Pale end wall marked with a tall cross. Secondary measurements and colours are estimated."
+  }
+]

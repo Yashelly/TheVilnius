@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-64689950": {
+      "color": "#595c6a",
+      "finish": "felt",
+      "evidence": "Dark roof and pale rooftop plant on the forest side. Reference santaros. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26962723,
+              54.75766198
+            ],
+            [
+              25.26962723,
+              54.75784195
+            ]
+          ],
+          "width_m": 2,
+          "rise_m": 0.86
+        }
+      ]
+    }
+  }
+}

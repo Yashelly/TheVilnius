@@ -1,0 +1,199 @@
+# Ordinary buildings in detailed scenes
+
+The December 5, 2026 scene build assigns an architectural family to each footprint without an individually authored building or frontage. Three cameras show ordinary properties outside the reviewed ensembles.
+
+| Preview | Camera under Street frontages | In-game example |
+| --- | --- | --- |
+| `./city preview old-town` | Vokiečių Street rooftops | Plastered courtyard ranges, tile and sheet roofs |
+| `./city preview snipiskes` | Daugėliškio Street houses | Board siding, sash windows, shutters and gables |
+| `./city preview west` | Architektų Street apartments | Panel seams, stacked balconies and flat roofs |
+
+Run `npm --prefix game run build` and `./city build AREA` before opening the preview. Use `./city build AREA --offline` to reproduce a scene from its recorded inputs. Select a building to inspect its height, roof and source records. **Color by height evidence** switches the ordinary shells to the survey palette.
+
+The [Kudirka Square review](references/kudirka-square.md) documents the underground-garage correction, memorial and individual roof layouts in the central block.
+
+## Roof recognition review
+
+Apply this check when adding or revising a landmark, a frontage or a district building family.
+
+1. Compare the block with a dated aerial image or mapped roof outlines. Use an oblique photograph for features whose height or profile matters. Trace the above-ground wings, open courts, ridge directions and changes in roof level. Check the mapped use of any apparent roof spanning a public square.
+2. Choose the cues visible at playing scale. For a distinctive building these might be a glazed vault, a stepped service wing or a particular arrangement of ridges. For ordinary buildings, look for the repeated roof shapes and finishes that identify the district. Carry mapped attributes into the scene and record which shapes, heights and finishes come from family estimates.
+3. Use the existing district family where it reproduces those cues. When a specific building needs its own layout, bind a plan to its stable footprint ID through the area's `roof_plans_file`, or include the roof in its architectural recipe. The [central roof catalog](../configs/vilnius-central-roofs.json) shows how adjacent wings can have distinct finishes while sharing one footprint.
+4. Open the normal oblique game view with labels hidden and the surrounding block visible. Compare it with the reference at that scale. Record the camera, capture, source, which cues are legible, and any unresolved discrepancy in the area review. If the distinctive cue disappears at this distance, revise the geometry or finish and repeat the check.
+
+For example, the Kudirka view should show the G9 glazed strip beside its green pitched wing, the government building's open court and the open surface of the square in the same frame. On Vokiečių Street, pitched ranges should follow the street and turn around the courtyards across several properties.
+
+## Roof geometry budget
+
+Irregular hipped ranges (courtyard blocks, bent wings) are cut on a metre grid so that neighbouring triangles share
+slopes. Most of those cells lie on one plane: a slope band rising from one straight eave, or the plateau above the
+hip run. `fabricRoof` merges them (`mergeCoplanarCells` in `game/src/fabric-roofs.js`). It groups triangles whose
+three vertices share one normal and one height plane, walks each group's outline and triangulates it again. Every
+outline vertex is kept, so the edges the neighbouring cells see do not change. Height, normal, planar UV and colour
+are linear on a plane, so the merge is lossless. A group whose outline cannot be walked into closed loops, or whose
+new triangles do not cover the same area, keeps its cells. Far parents from L2 up also coarsen the grid
+(`roofGrid`); that is not lossless and is reviewed at their distance (docs/evidence/ux-mobile/REPORT.md 23–24).
+
+Measured on the old-town leaves (December 2026 bundle):
+
+- vertices 32–37 % lower on the heavy leaves (4,3: 793 k → 537 k; 3,3: 705 k → 456 k);
+- geometry arrays 35–38 % smaller (4,3: 40 → 26 MB);
+- L1:2,1 output 62 → 47 MB;
+- leaf build time about the same, from +0 to +23 %.
+
+Acceptance for every detailed area, and again when the roof generator changes:
+
+1. **Lossless.** `game/tests/building-fabric.test.js` compares heights and normals of merged and unmerged roofs at
+   regular points. A pixel diff of the normal gameplay camera against the build before the change stays below
+   0.1 / 255 mean.
+2. **Roof recognition** (section above), unchanged at the gameplay camera.
+3. **Leaf budget on the phone profile:** at most 600 k vertices and 30 MB of geometry arrays per leaf (the
+   `computeTile` output). Measure it with the viewer's own generator in Node, as `game/scripts/bake-parents.mjs`
+   does. A leaf over budget means the district needs a coarser family or a split tile before it ships, not after
+   the phone has been killed.
+
+The budget is checked whenever a tile bundle is made: `./city build AREA --tiles` and `./city export-tiles`. They run
+`game/scripts/tile-budget.mjs <bundle>`, which builds every leaf with the viewer's `computeTile` in Node, with the
+phone's lean settings, on worker threads. It writes vertices, geometry MB and build time per leaf into `scene.json`
+as `metrics.tile_geometry`, prints the heaviest leaf, and lists every leaf over budget and every leaf the generator
+could not build. `--strict-tile-budget` turns those lists into a failed build. `--no-tile-budget` skips the check.
+
+Checked on December 7, 2026, after the merge. No leaf is over budget.
+
+| Bundle | Leaves | Heaviest leaf | Time |
+|---|---|---|---|
+| City (`vilnius-tiles`) | 289 | 4,3: 537 k vertices, 22.1 MB | 4 s on four threads |
+| Pilot | 16 | 315 k, 13.3 MB | |
+| West | 8 | 135 k, 7.1 MB | |
+| Akropolis, exported with `--strict-tile-budget` | 4 | 30 k, 1.2 MB | |
+
+
+The [Vilnius area rules](../configs/vilnius-building-fabric.json) describe local architectural contexts. Area defaults and hand-drawn WGS84 zones resolve once during the build. They approximate the transitions between street fabrics. Footprint area comes from the source adapter in Lithuania TM (EPSG:3346). Mapped building type, wall material, area and existing height refine the choice within a zone. A new detailed area can start with the mixed context. The game reads the resulting family and roof from each feature in the version 1 scene.
+
+- GRPK or OSM supplies the footprint, including interior rings. OSM roof shape and available exterior finish tags retain their source links. GRPK scenes use their existing conservative one-to-one OSM attribute matches. Source terms and acquisition receipts are recorded with each scene. [GRPK catalog](https://data.gov.lt/datasets/1302/?resource_version=1684) · [OSM attribution and ODbL](https://www.openstreetmap.org/copyright)
+- A missing roof shape gets a family estimate. A stable feature ID selects illustrative finishes where the map lacks them. The viewer generates windows, doors, balcony stacks, panel joints, roof surfaces and small roof fixtures in local metres. These details represent visual character. Individual openings, roof pitches, equipment and entrance locations are synthetic. Door positions carry no routing evidence. The architectural references come from the project’s earlier [residential](references/residential-ensembles.md) and [central street](references/streetscapes.md) studies.
+- Pitched surfaces are clipped to each polygon and its holes. On irregular hipped ranges the slope rises from the nearest street or courtyard eave. Flat office and apartment roofs can carry a small plant enclosure. All parts stay selectable with their parent footprint. The height filter uses the existing height evidence.
+- The twelve detailed scenes contained 2,906 ordinary building instances at the checked snapshot. Of these, 456 had a recorded roof shape and 2,450 received an estimated shape. Mapped exterior finish tags were available on 171. The municipal street atlas opens these models inside its detailed scene footprints. Additional municipal street tiles have street geometry only.
+
+The browser checks selected an ordinary building in each of the three named views and the pilot, switched the height palette, and hid and restored buildings. The Old Town scene and source manifest rebuilt byte for byte from the external cache.
+
+## Significance and recognition
+
+Assess who uses a place as a visual reference before choosing its geometry. A city visitor guide, a published photographic itinerary, a repeated skyline view or a principal civic gathering place can support city-wide significance. An architectural atlas, a district history or an operator’s description can establish a district anchor. Ordinary stops, playing fields, interior collections and congregations in shared premises often have local significance. Record the source, the scale of significance and the visible cues separately from the A/B/C construction decision. An institution can have city-wide importance while sharing an ordinary exterior.
+
+For a city landmark, identify its familiar public approach and at least two features that distinguish it from neighbouring buildings. Inspect the outline, roof profile and the relationship between the building and its surroundings with names hidden. Check a second approach or wider view to see whether those features survive the change in scale. For a district anchor, check the roof and the entrance, material or massing that residents would use for orientation. For a local site, match its footprint, use and position in the block. Spend detail on a feature when losing it would make the place look like a different building. Record uncertain dimensions and any unverified cue.
+
+The Vilnius inventory can reserve one of the next review slots for a sourced city landmark through `recognition_leads`. Each entry specifies the mapped candidate, precedence, rationale and references. The other slots still draw on churches, shopping centres, architecture catalogues and district coverage. Recognition is an editorial assessment until tested with independent players.
+
+Education exteriors use the same footprint and roof renderer. The [education guide](EDUCATION.md) records site matching, local references and the game-camera review.
+
+## Generic towers and domes
+
+Most landmark recipes are written for one building, with its colours and proportions in code. Two recipes take everything from data, so any city can model a church silhouette without writing code: `tiered_tower` and `domed_drum` (`harness/landmark_generic.py`). Name one as the `recipe` of an architecture entry and put its values under `params`. Either recipe draws both `towers` and `domes` when both lists are given, as for a twin-tower front with a dome over the crossing. The model replaces the target building, so give it a `body` unless the target is a freestanding tower.
+
+**Common keys**
+- `body` (optional): `height_m`, `color`, and `roof` with `kind` `flat`, `gable` or `hip`, plus `height_m`, `color`, optional `ridge` (`long` or `short`) and `gable_color`. The walls follow the mapped footprint. A pitched roof covers the footprint's oriented rectangle (Estimated).
+- A church body usually needs a nave of its own, a front and lower wings. Any of these keys switches the body to that form; without them it stays as above.
+  - **Axis.** `s` runs along the ridge from the front end inwards; `c` runs across it, positive to the right of a viewer facing the front. The front end is the end of the oriented rectangle nearer the `front.at` anchor or anchors, else the towers' anchors.
+  - **Roof extent:** `roof.start_m`, `roof.end_m`, `roof.width_m` and `roof.offset_m`. The pitched roof covers `s` from `start_m` to the length less `end_m`, `width_m` wide about `offset_m`. Start it behind the front towers, so they stand clear of the roof and keep their openings.
+  - **Nave walls** are the footprint inside that width, from the front to the roof's end, at `height_m`.
+  - **Wings.** Every other substantial piece of the footprint is a wing: a side chapel, a sacristy, an apse. `wings` sets their `height_m`, `color` and `roof` (`flat`, `gable` or `hip`, each pitched over its own piece). A small dome over a wing is one more `towers` entry, with one drum tier and a `dome` cap, at an anchor on the wing.
+  - **Front:** `front` with `height_m`, `color`, `depth_m` (2), `setback_m` (0), `width_m` and `offset_m` (the roof's by default). It is a wall across the nave at the front end, between or in front of the towers. `top` crowns it: `kind` `flat`, `pediment`, `stepped` (`steps`, 3) or `curved` (`segments`, 8), with `height_m` and optional `color` and `width_m`. `openings` is a list of rows, each with `width_m`, `height_m`, `sill_m`, `color` and `across_m` (offsets from the front's centre), drawn on the outer face.
+- `at`: an anchor name from the entry's `anchors`. Without it the part stands on the footprint centroid.
+- `yaw_deg`: overrides the default orientation, which is the footprint's long side.
+- Colours are six-digit hex values. Any unknown kind or missing key stops the build with the target's id.
+
+**`tiered_tower`**
+- `towers` is a list of towers. A key given at the top level (`tiers`, `cap`, `finial`, `base_m`) is the default for every tower.
+- Each tier in `tiers` has:
+  - `plan`: `square`, `octagon` or `round`;
+  - `width_m` (across the flats) and `height_m`;
+  - `color`;
+  - optional: `top_width_m` for a taper, `cornice` (`height_m`, `overhang_m`, `color`) and `openings` (`width_m`, `height_m`, `color`, `sill_m`), one per face, or on `count` evenly spaced faces (required on a round plan).
+- `cap`:
+  - `kind`: `spire`, `cone`, `pyramid`, `dome`, `onion`, `lantern` (dome, open drum, small dome), `baroque` (helm, open drum, small onion) or `flat`;
+  - `height_m` and `color`;
+  - optional: `width_m`, `sides` and `lantern_color`.
+- `finial` (optional): `height_m`, `color`, and optionally `cross`, `orb_m` and `radius_m`.
+- `base_m` lifts a tower onto a roof or a facade; at 0 the first tier starts below ground, as walls do.
+
+**`domed_drum`**
+- `domes` is a list of domes. Each has:
+  - `base_m`, the drum's foot above ground;
+  - `drum`: `plan` `round` or `octagon`, `width_m`, `height_m`, `color`, and optionally `cornice` (`height_m`, `overhang_m`, `color`: a ring at the drum's top) and `openings` (as on a tier; `count` on a round drum);
+  - `dome`: `profile` `hemisphere`, `onion` or `pointed`, `height_m`, `color`, and optionally `ribs` (`count`, `color`, `segments` (8), `radius_m` (0.14, half the rib's base), `top`). Each rib is a raised ridge that follows the true profile and stands clear of the shell's facets;
+  - optional: `lantern` (`width_m`, `height_m`, `color`, `openings` one per face of its eight, and a `cap` like a tower cap), `crown` and `finial`;
+  - `crown`: `height_m`, `width_m`, `arches`, `color`, `orb_m`, optionally `arch_radius_m` (0.07) and `band_m`: a band with arches closing on an orb. `core` (`color`, optional `width_m`, `height_m`, `sides`) fills it with a solid bulb inside the bands.
+- A cap wider than what it stands on (`width_m` over the tier or lantern below) closes as a hemisphere mesh with an eave, `sides × max(3, sides / 4) + 2` vertices (38 on 12 sides), instead of a sphere whose lower half would hang below in a sawtooth. A cap no wider keeps its sphere.
+- A round drum turns with the dome's sphere, so its top ring is the dome's equator and nothing of the dome's lower half shows. A round drum therefore needs a `round_sides` that is a multiple of 4.
+- `round_sides`, at the top level of `params`, sets the smoothness of round parts: 16 for towers and 20 for domes by default.
+
+**`heritage_block`** (`harness/landmark_heritage.py`): palaces, monasteries, chapels and courtyard buildings whose silhouette is the body itself.
+- **Walls** follow the mapped outline and its courtyards. Required: `height_m` (eave) and `color`. Optional: `trim`, a `base` (`height_m`, `color`) and `storeys`.
+- **`windows`**: `bay_m`, `width_m`, `height_m`, `color` and `arched`, drawn in rows per storey on every side longer than 2.2 m.
+- **`roof`**: `pitch_deg`, `max_rise_m`, `color` and `top_color`. The roof is a distance field: each point rises with its distance to the nearest wall. That gives a true hipped roof on a convex plan, sensible slopes on L, U and courtyard plans, and a flat top where the rise reaches `max_rise_m`. Rings of the inward buffer every 0.9 m carry planar facets, so the cost grows with the perimeter, not the area. An L plan of 40 × 30 m costs about 1,300 vertices.
+- **`murals`** (`toward` an anchor, `colors`, `panel_m`) replaces the windows of the sides facing that anchor with painted panels, for example a courtyard of street art.
+- **`walls`**: free-standing walls along anchor polylines (`line`, `height_m`, `thickness_m`, `colors`), for example roofless ruins.
+- **Far city:** the recipe declares a hipped body at `height_m` plus its rise.
+
+**Facade family in office quarters (2026-12-15).**
+- **Large homes.** An `apartments`, `residential` or `dormitory` building that is large enough for the office family in an office quarter (15 m or more, or 500 m² or more) gets the plaster family with its flat roof. It no longer gets a curtain wall: 55 homes, among them 24-storey residential towers, had read as office glass.
+- **Hotels** of 20 m or more get the office family, as offices do.
+- **A sourced exception** is a `wall_material` on the building's landmark entry (`glass` maps to the office family), as for Europa Square Apartments.
+
+**Vertex cost per instance.** These are the vertices the game builds, from the formulas in `part_vertices`, which match three.js. Tests in `tests/test_landmark_generic.py` check them.
+- **A tiered tower: 615 vertices** with:
+  - two square tiers with one cornice;
+  - an octagonal tier;
+  - four openings;
+  - a baroque cap;
+  - a finial with a cross.
+- **A domed drum: 550 vertices** with:
+  - a hemisphere on a 20-sided drum;
+  - a lantern with a small dome;
+  - a finial with a cross.
+- **The same dome with 8 eight-segment ribs and an 8-arch crown: 1,359 vertices.** The ribs are one mesh of 3 × (segments + 1) vertices per rib (216 here); the crown's arches are 448. Use crowns only where they are the recognisable cue.
+- Further costs:
+  - a drum cornice is one more drum cylinder (124 on 20 sides);
+  - each opening is 24;
+  - a crown core is a sphere (153 on 16 sides).
+- A gable body adds 4 vertices per footprint edge plus a few for the roof.
+- A nave body adds the wings' walls (4 per edge) and roofs, and a front:
+  - the front wall is a box (24) plus 24 per opening;
+  - its top: `pediment` 14, `curved` 18 + 4 × segments (50 at 8), `stepped` 24 per step.
+
+**In the far city.** The massing level does not extrude a generic recipe's footprint to the building's `height_m`. `massing_proxy` (`harness/landmark_generic.py`) runs the recipe and takes what it declares:
+- the footprint at `body.height_m` plus the roof rise, with the body's roof (gabled, hipped or flat);
+- each tower and dome as a 4-, 8- or 12-sided prism at its anchor, up to its cap or lantern top. The finial is left out. The roof follows the cap: pyramidal, conical, dome or onion.
+
+A church costs a few dozen vertices this way. Another recipe can opt in by declaring `model.massing` the same way.
+
+Give the building two heights in `building_overrides`:
+- `height_m`: the body's roof top;
+- `top_height_m`: the finial (see the district queue's height rule).
+
+**Worked example.** A brick parish church with one west tower. Its footprint is a mapped building; the tower's position is an anchor read from the map; the heights come from one photograph and the storey count, so all values are Estimated.
+
+```json
+{
+  "target": "building-osm-way-123456",
+  "recipe": "tiered_tower",
+  "name": "Parish church",
+  "anchors": {"tower": [12.4931, 41.8902]},
+  "params": {
+    "body": {"height_m": 11, "color": "#a65e46",
+             "roof": {"kind": "gable", "height_m": 6, "color": "#6f3b2e"}},
+    "towers": [{"at": "tower",
+                "tiers": [{"plan": "square", "width_m": 6, "height_m": 18, "color": "#a65e46",
+                           "cornice": {"height_m": 0.4, "overhang_m": 0.25, "color": "#d8cbb8"}},
+                          {"plan": "octagon", "width_m": 4.5, "height_m": 5, "color": "#a65e46",
+                           "openings": {"width_m": 1.0, "height_m": 2.4, "color": "#2b2622"}}],
+                "cap": {"kind": "spire", "height_m": 14, "color": "#4f5a5c"},
+                "finial": {"height_m": 1.8, "color": "#c2a35a", "cross": true}}]
+  },
+  "evidence": "Footprint observed (OpenStreetMap). Heights estimated from storeys and one photograph; colours sampled from the same photograph (Estimated).",
+  "sources": ["https://www.openstreetmap.org/way/123456"]
+}
+```
+
+A second tower is a second item in `towers`, with its own anchor. A dome over a crossing uses `domed_drum` with `"domes": [{"at": "crossing", "base_m": 14, ...}]`. Check the result from the gameplay camera beside the photograph, as in the roof recognition review above.

@@ -1,0 +1,43 @@
+{
+  "id": "oslo-crossing",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Oslo Street Interchange",
+  "bbox": [
+    25.2219,
+    54.67065,
+    25.22565,
+    54.67285
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "street_lighting_file": "vilnius-lighting.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "oslo-crossing",
+      "name": "Oslo Street Overpass",
+      "lon": 25.223757,
+      "lat": 54.671722,
+      "camera": {
+        "eye": [
+          25.22344,
+          54.67113
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.223757,
+          54.671722
+        ],
+        "target_height_m": 2
+      },
+      "bridge_centerlines": [
+        "4946741",
+        "4946744"
+      ]
+    }
+  ]
+}

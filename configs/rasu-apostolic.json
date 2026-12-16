@@ -1,0 +1,39 @@
+{
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "id": "rasu-apostolic",
+  "title": "New Apostolic Church",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.298361,
+    54.669414,
+    25.302161,
+    54.671614
+  ],
+  "landmarks": [
+    {
+      "id": "rasu-apostolic",
+      "name": "New Apostolic Church",
+      "lon": 25.300261,
+      "lat": 54.670514,
+      "camera": {
+        "eye": [
+          25.30078,
+          54.67031
+        ],
+        "eye_height_m": 15,
+        "look_at": [
+          25.300261,
+          54.670514
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-rasu-apostolic-architecture.json"
+}

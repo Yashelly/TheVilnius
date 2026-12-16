@@ -1,0 +1,60 @@
+{
+  "id": "zirmunai-zirmunu-2",
+  "title": "Žirmūnų street, Žirmūnai",
+  "bbox": [
+    25.2922,
+    54.7238,
+    25.3072,
+    54.7313
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-north-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "zirmunai-zirmunu-2",
+      "name": "Žirmūnų street, Žirmūnai",
+      "lon": 25.2997,
+      "lat": 54.72755,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-zirmunai-zirmunu-2-roofs.json",
+  "building_overrides": {
+    "building-osm-way-40010479": {
+      "height_m": 9.8,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 9.8 m, body 7.4 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/40010479"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-40010479"
+    ]
+  }
+}

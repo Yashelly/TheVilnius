@@ -1,0 +1,124 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-14",
+  "method": "Estimated per-block contexts in EPSG:4326. Mapped use and roof attributes take precedence. Terrain from the existing Skadi cache.",
+  "areas": {
+    "pasilaiciai-gineitiskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-putiniskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-vaivadiskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-kelpiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "justiniskes-sidaroniu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-vakarinis-aplinkkelis": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-pavilnioniu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-f-gedkanto": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-ukmerges": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-budiniskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-pavilnioniu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-ukmerges-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-laisves": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-laisves-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-a-vienazindzio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-saulio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-laisves-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pasilaiciai-ukmerges-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-saulio-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-s-staneviciaus": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-ateities": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-m-slezeviciaus": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-gelvonu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "fabijoniskes-ateities-houses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "zirmunai-kryziaus-kelias": {
+      "default": "mixed",
+      "zones": []
+    },
+    "zirmunai-zirmunu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "zirmunai-zirmunu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "zirmunai-kareiviu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "zirmunai-kareiviu-2": {
+      "default": "mixed",
+      "zones": []
+    }
+  }
+}

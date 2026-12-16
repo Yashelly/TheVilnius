@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-265946351": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265946326": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265946306": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265946360": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265946318": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265946477": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small forest clearings with staggered rooflines. Reference krakiskes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

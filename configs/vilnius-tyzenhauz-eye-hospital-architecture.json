@@ -1,0 +1,22 @@
+[
+  {
+    "target": "building-osm-way-56150805",
+    "name": "Former Tyzenhauz Eye Hospital",
+    "recipe": "tyzenhauz_hospital",
+    "evidence": "The city register lists the former eye hospital complex at Tyzenhauzų Street 18 and distinguishes the two protected buildings. The documented street parcel holds the former hospital as a heritage site. Low dark roof above layered cornices. Rounded rear projection and blocked openings documented in the surviving exterior. Model dimensions, decorative details and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vilnius.lt/rest/assets/67410956-0b22-4743-bc83-f1aa9b6f4f9f?download=#page=159"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.punskas.pl/lietuva/katarzyna-weglicka-kai-zvelgiu-i-lietuva-3/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/56150805"
+      }
+    ]
+  }
+]

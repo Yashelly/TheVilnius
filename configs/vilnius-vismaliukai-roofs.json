@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-268320850": {
+      "color": "#ada6a2",
+      "finish": "felt",
+      "evidence": "Paler roof of two parallel halls with a short service run. Reference vismaliukai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.41162732,
+              54.75404713
+            ],
+            [
+              25.41204761,
+              54.75382217
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-1194908404": {
+      "color": "#676e77",
+      "finish": "felt",
+      "evidence": "Longer dark hall with a broken row of pale fittings. Reference vismaliukai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.41114224,
+              54.75382477
+            ],
+            [
+              25.41182716,
+              54.75350083
+            ]
+          ],
+          "width_m": 1.5,
+          "rise_m": 0.7
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-24663110",
+    "name": "Holy Trinity Church at Trinapolis",
+    "recipe": "trinapolis_church",
+    "evidence": "The Verkiai trail documentation and façade photo show the Baroque cream frontage, triangular oculus pediment and two dark bulb-topped belfries below the crosses. Surface colours and dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Site identity",
+        "url": "https://neakivaizdinisvilnius.lt/marsrutai/verkiai/"
+      },
+      {
+        "name": "Exterior photograph",
+        "url": "https://neakivaizdinis-vilnius-uploads.s3-accelerate.amazonaws.com/2019/03/11.-Trinapolio-ba%C5%BEny%C4%8Dia-2-800x1200.jpg"
+      },
+      {
+        "name": "Mapped building outline",
+        "url": "https://www.openstreetmap.org/way/24663110"
+      }
+    ],
+    "anchors": {
+      "north_front": [
+        25.2912657,
+        54.7312215
+      ],
+      "south_front": [
+        25.2913732,
+        54.7310472
+      ]
+    }
+  }
+]

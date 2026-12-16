@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "title": "Synthetic Test Block",
+  "bbox": [25.27,54.69,25.271,54.691],
+  "terrain": {"bbox":[25.27,54.69,25.271,54.691],"columns":2,"rows":2,"elevations":[100,100,100,100],"source":"Synthetic test grid","datum":"Local metres"},
+  "buildings": {"type":"FeatureCollection","features":[
+    {"type":"Feature","id":"fixture-house","geometry":{"type":"Polygon","coordinates":[[[25.2702,54.6902],[25.2704,54.6902],[25.2704,54.6904],[25.2702,54.6904],[25.2702,54.6902]]]},"properties":{"name":"Fixture House","height_m":8,"height_status":"Synthetic","height_method":"Fixture constant","height_source":"Test fixture","footprint_source":"Test fixture","roof_shape":null}}
+  ]},
+  "geography":{"type":"FeatureCollection","features":[]},
+  "sources":[],
+  "landmarks":[],
+  "metrics":{"buildings":{},"geography":{}}
+}

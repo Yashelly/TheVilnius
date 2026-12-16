@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Velga",
+    "recipe": "velga_tower",
+    "target": "building-osm-way-51736151",
+    "evidence": "OSM maps the name and fourteen levels on the curved building. Retain the derived 44.8 m roof and the mapped curve. Window rhythm, balcony stacks and four roof boxes are estimates from exterior and aerial references. The hotel address does not establish exclusive hotel use of the tower.",
+    "sources": [
+      {
+        "name": "Mapped building",
+        "url": "https://www.openstreetmap.org/way/51736151"
+      },
+      {
+        "name": "Hotel address",
+        "url": "https://www.hotelvelga.lt/index.php/lt/kontaktai"
+      },
+      {
+        "name": "Street and canopy reference, reviewed 13 December 2026",
+        "url": "https://www.inyourpocket.com/vilnius/velga_13872v"
+      },
+      {
+        "name": "Exterior and balcony photographs",
+        "url": "https://www.booking.com/hotel/lt/velga.html"
+      }
+    ]
+  },
+  {
+    "name": "Velga entrance wing",
+    "recipe": "velga_wing",
+    "target": "building-osm-way-1164683000",
+    "evidence": "Five mapped levels in the adjoining low wing. The street photograph shows a split stair, pale canopy, recessed glass and dark terrace rails. Association of this specific frontage with the hotel and position of the entrance are estimated. No sign or tenant name is rendered.",
+    "sources": [
+      {
+        "name": "Mapped building",
+        "url": "https://www.openstreetmap.org/way/1164683000"
+      },
+      {
+        "name": "Hotel address",
+        "url": "https://www.hotelvelga.lt/index.php/lt/kontaktai"
+      },
+      {
+        "name": "Street and canopy reference, reviewed 13 December 2026",
+        "url": "https://www.inyourpocket.com/vilnius/velga_13872v"
+      },
+      {
+        "name": "Exterior and balcony photographs",
+        "url": "https://www.booking.com/hotel/lt/velga.html"
+      }
+    ]
+  }
+]

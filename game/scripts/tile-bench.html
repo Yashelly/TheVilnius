@@ -1,0 +1,87 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Tile build benchmark</title>
+<script type="module">
+import {createTileBuilder, createSharedResources, tileInfo, buildTileSync} from '/src/tile-build.js';
+import {computeTile} from '/src/geometry.js';
+import {parcelRaster, terrainParcels} from '/src/land-cover.js';
+
+// FNV-1a over every typed array in a value, in key order: equal results hash equal.
+function digest(value, hash = 2166136261) {
+  if (ArrayBuffer.isView(value)) {
+    const bytes = new Uint8Array(value.buffer, value.byteOffset, value.byteLength);
+    for (let i = 0; i < bytes.length; i++) hash = Math.imul(hash ^ bytes[i], 16777619);
+    return hash >>> 0;
+  }
+  if (value && typeof value === 'object') {
+    for (const key of Object.keys(value).sort()) hash = digest(value[key], digest(key, hash));
+    return hash >>> 0;
+  }
+  for (const c of String(value)) hash = Math.imul(hash ^ c.charCodeAt(0), 16777619);
+  return hash >>> 0;
+}
+
+function rawWorker(tile, info) {
+  const worker = new Worker(new URL('/src/tile-worker.js', location.href), {type: 'module'});
+  return new Promise((resolve, reject) => {
+    worker.onmessage = ({data}) => { worker.terminate(); data.error ? reject(new Error(data.error)) : resolve(data); };
+    worker.onerror = reject;
+    worker.postMessage({id: 1, tile, info});
+  });
+}
+
+window.__bench = async (base, {repeat = 3} = {}) => {
+  const manifest = await (await fetch(base + 'scene.json')).json();
+  const tiles = await Promise.all(manifest.tiles.map(entry => fetch(base + entry.file).then(r => r.json())));
+  const info = tileInfo(manifest);
+  const report = {tiles: manifest.tiles.length, pool: null, sequential: [], concurrent: null, inline: [], equality: [], longTasks: []};
+  const observer = new PerformanceObserver(list => {
+    for (const entry of list.getEntries()) report.longTasks.push({start: entry.startTime, duration: entry.duration});
+  });
+  observer.observe({entryTypes: ['longtask']});
+  // Worker and main thread must agree, including the land-cover raster (OffscreenCanvas vs document canvas).
+  for (const [index, tile] of tiles.entries()) {
+    const {result} = await rawWorker(tile, info);
+    const inline = computeTile(tile, info);
+    let raster = null;
+    if (inline.landCover) {
+      inline.landCover.raster = parcelRaster(terrainParcels(tile), inline.landCover);
+      raster = digest(inline.landCover.raster.pixels) === digest(result.landCover.raster.pixels);
+    }
+    report.equality.push({tile: `${tile.column},${tile.row}`, arrays: digest(inline) === digest(result), raster});
+  }
+  const shared = createSharedResources(manifest);
+  // One tile at a time through the pool: per-tile worker compute without contention.
+  const one = createTileBuilder({manifest, shared});
+  report.pool = one.poolSize;
+  for (let r = 0; r < repeat; r++) {
+    for (const tile of tiles) {
+      const t0 = performance.now();
+      const result = await one.build(tile);
+      const total = performance.now() - t0;
+      if (r === repeat - 1) report.sequential.push({tile: `${tile.column},${tile.row}`, total, ...result.timings, counts: result.counts});
+      result.dispose();
+    }
+  }
+  one.dispose();
+  // All tiles at once: the pool's throughput and the main thread's longest task meanwhile.
+  report.longTasks.length = 0;
+  const all = createTileBuilder({manifest, shared});
+  const t0 = performance.now();
+  const results = await Promise.all(tiles.map(tile => all.build(tile)));
+  report.concurrent = {wall: performance.now() - t0, make: results.map(r => r.timings.make), longTasks: [...report.longTasks]};
+  for (const result of results) result.dispose();
+  all.dispose();
+  // The same tiles computed and made on the main thread.
+  for (const tile of tiles) {
+    const t1 = performance.now();
+    const result = buildTileSync(tile, shared, info);
+    report.inline.push({tile: `${tile.column},${tile.row}`, total: performance.now() - t1, ...result.timings});
+    result.dispose();
+  }
+  observer.disconnect();
+  report.hardwareConcurrency = navigator.hardwareConcurrency;
+  return report;
+};
+window.__ready = true;
+</script>

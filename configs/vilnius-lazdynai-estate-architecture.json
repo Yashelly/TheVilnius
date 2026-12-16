@@ -1,0 +1,77 @@
+[
+  {
+    "target": "building-osm-way-52032855",
+    "name": "Architektų g. 86",
+    "recipe": "panel_point_block",
+    "params": {
+      "wall": "#c7c1af",
+      "end_wall": "#797b7c",
+      "glass": "#657984",
+      "roof": "#6c7278",
+      "shade": "#38414b",
+      "balcony": "#5286aa",
+      "skirt_m": 3
+    },
+    "evidence": "Mapped 12 storeys. Dark panel ends and balcony bands observed on the named block. Bay spacing, opposite side, stairwell and railing depth estimated. Height derived from storeys.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/52032855"
+      },
+      {
+        "name": "Vilnius21 address catalogue, photograph, reference only",
+        "url": "https://nuotraukos.vilnius21.lt/namai/63/architektu86-5846311.jpg"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-52032867",
+    "name": "Architektų g. 70",
+    "recipe": "panel_point_block",
+    "params": {
+      "wall": "#c7c1af",
+      "end_wall": "#797b7c",
+      "glass": "#657984",
+      "roof": "#6c7278",
+      "shade": "#38414b",
+      "balcony": "#608da9",
+      "skirt_m": 3
+    },
+    "evidence": "Mapped 12 storeys. Dark panel ends and balcony bands observed on the named block. Bay spacing, opposite side, stairwell and railing depth estimated. Height derived from storeys.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/52032867"
+      },
+      {
+        "name": "Vilnius21 address catalogue, photograph, reference only",
+        "url": "https://nuotraukos.vilnius21.lt/namai/64/architektu70-7846411.jpg"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-104053051",
+    "name": "Architektų g. 32",
+    "recipe": "panel_point_block",
+    "params": {
+      "wall": "#c7c1af",
+      "end_wall": "#797b7c",
+      "glass": "#657984",
+      "roof": "#6c7278",
+      "shade": "#38414b",
+      "balcony": "#d4c896",
+      "skirt_m": 3
+    },
+    "evidence": "Mapped 12 storeys. Dark panel ends and balcony bands observed on the named block. Bay spacing, opposite side, stairwell and railing depth estimated. Height derived from storeys.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/104053051"
+      },
+      {
+        "name": "Vilnius21 address catalogue, photograph, reference only",
+        "url": "https://nuotraukos.vilnius21.lt/namai/0/architektu32-5850011.jpg"
+      }
+    ]
+  }
+]

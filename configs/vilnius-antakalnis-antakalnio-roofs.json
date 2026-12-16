@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1125839372": {
+      "color": "#43545e",
+      "finish": "tile",
+      "evidence": "Median of 167 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1125839373": {
+      "color": "#4e5a6b",
+      "finish": "tile",
+      "evidence": "Median of 114 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-233209746": {
+      "color": "#5a6673",
+      "finish": "tile",
+      "evidence": "Median of 304 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-antakalnio-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-233209748": {
+      "color": "#64707c",
+      "finish": "tile",
+      "evidence": "Median of 353 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-28137500": {
+      "color": "#747e87",
+      "finish": "felt",
+      "evidence": "Median of 3797 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-294250316": {
+      "color": "#586168",
+      "finish": "felt",
+      "evidence": "Median of 654 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-294250319": {
+      "color": "#636e78",
+      "finish": "tile",
+      "evidence": "Median of 50 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-362043417": {
+      "color": "#687580",
+      "finish": "tile",
+      "evidence": "Median of 481 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-378658911": {
+      "color": "#77848d",
+      "finish": "tile",
+      "evidence": "Median of 334 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-378658928": {
+      "color": "#52606c",
+      "finish": "tile",
+      "evidence": "Median of 93 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-400469305": {
+      "color": "#777f88",
+      "finish": "felt",
+      "evidence": "Median of 3194 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-749030574": {
+      "color": "#3c4458",
+      "finish": "tile",
+      "evidence": "Median of 61 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-nemencines-02. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

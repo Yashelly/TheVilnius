@@ -1,0 +1,122 @@
+{
+  "id": "justiniskes-estate",
+  "title": "Justiniškės · Taikos Courts and Rygos Street",
+  "bbox": [
+    25.199,
+    54.7145,
+    25.2219,
+    54.72495
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-justiniskes-estate-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "landmarks": [
+    {
+      "id": "justiniskes-estate-rygos",
+      "name": "Rygos Street tower and housing courts",
+      "lon": 25.218643,
+      "lat": 54.718363,
+      "camera": {
+        "eye": [
+          25.21695,
+          54.71707
+        ],
+        "eye_height_m": 118,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-estate-taikos",
+      "name": "Taikos school and neighbouring blocks",
+      "lon": 25.212132,
+      "lat": 54.71586,
+      "camera": {
+        "eye": [
+          25.21412,
+          54.71436
+        ],
+        "eye_height_m": 116,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-estate-north",
+      "name": "Pelėda and Justinukas courts",
+      "lon": 25.2126,
+      "lat": 54.72198,
+      "camera": {
+        "eye": [
+          25.21086,
+          54.72074
+        ],
+        "eye_height_m": 100,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-estate-west",
+      "name": "Helsinkio bridge approaches",
+      "lon": 25.20821,
+      "lat": 54.72039,
+      "camera": {
+        "eye": [
+          25.20649,
+          54.71891
+        ],
+        "eye_height_m": 103,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "roof_plans_file": "vilnius-justiniskes-estate-building-fabric.json",
+  "streetscapes_file": "vilnius-justiniskes-estate-building-fabric.json",
+  "building_overrides": {
+    "building-osm-way-28667018": {
+      "name": "Vilniaus Taikos Progimnazija"
+    },
+    "building-osm-way-126176918": {
+      "height_m": 6.2,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.2 m, body 6.2 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/126176918"
+    },
+    "building-osm-way-779857019": {
+      "height_m": 6.1,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.1 m, body 6.1 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/779857019"
+    }
+  },
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "retail_file": "vilnius-retail.json",
+    "verified_only": true,
+    "names": false,
+    "inventory": "vilnius-inventory.json",
+    "form": "city",
+    "note": "Signs pilot in a residential district, the whole window, the same code (Codex AFTER-TOWERS, 2026-12-15)."
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-126176918",
+      "building-osm-way-779857019"
+    ]
+  }
+}

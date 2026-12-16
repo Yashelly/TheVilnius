@@ -1,0 +1,72 @@
+[
+  {
+    "target": "building-osm-way-199382037",
+    "name": "SEB Arena",
+    "recipe": "seb_arena",
+    "evidence": "The operator documents a rebuilt 28,000-square-metre racket sports and event complex at Ąžuolyno Street 7. The principal block has several distinct roof heights. Low dark court halls with regular rooflights. Taller six-storey glazed band and projecting entry ledges. Model dimensions, decorative details and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/centrinio-korto-nuoma/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/naujiena/darnu-group-investuoja-i-saules-elektrine-ant-seb-arenos-stogo/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/199382037"
+      }
+    ],
+    "anchors": {
+      "glass_start": [
+        25.2350925,
+        54.7071874
+      ],
+      "glass_end": [
+        25.2347277,
+        54.7066587
+      ]
+    }
+  },
+  {
+    "target": "building-osm-way-1028707328",
+    "name": "SEB Arena Court Hall",
+    "recipe": "seb_arena",
+    "evidence": "Arena operator imagery shows connected low dark tennis halls behind the glazed hotel wing. Rooflight arrangement and height are estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/centrinio-korto-nuoma/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/naujiena/darnu-group-investuoja-i-saules-elektrine-ant-seb-arenos-stogo/"
+      },
+      {
+        "name": "Mapped sports hall",
+        "url": "https://www.openstreetmap.org/way/1028707328"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-488437197",
+    "name": "SEB Arena Court Hall",
+    "recipe": "seb_arena",
+    "evidence": "Arena operator imagery shows connected low dark tennis halls behind the glazed hotel wing. Rooflight arrangement and height are estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/centrinio-korto-nuoma/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.sebarena.lt/naujiena/darnu-group-investuoja-i-saules-elektrine-ant-seb-arenos-stogo/"
+      },
+      {
+        "name": "Mapped sports hall",
+        "url": "https://www.openstreetmap.org/way/488437197"
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-518505832": {
+      "color": "#5e6572",
+      "finish": "felt",
+      "evidence": "Light equipment bank near the north end of the broad slate grey store roof. Approximate colour and dimensions from the maxima view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.09885799,
+              54.67030766
+            ],
+            [
+              25.09892012,
+              54.67039764
+            ]
+          ],
+          "width_m": 4.3,
+          "rise_m": 1.15
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.09893566,
+              54.67030766
+            ],
+            [
+              25.09899779,
+              54.67039764
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.9
+        }
+      ]
+    }
+  }
+}

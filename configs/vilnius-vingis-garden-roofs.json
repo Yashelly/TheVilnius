@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "source": {
+    "name": "Esri World Imagery and Vilnius University Botanical Garden exterior",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "license": "Visual reference only. Original imagery belongs to Esri and its suppliers. Acquisition date unknown."
+  },
+  "buildings": {
+    "building-osm-way-396423195": {
+      "color": "#6d897c",
+      "finish": "metal",
+      "evidence": "The aerial footprint and university photograph show a lower adjoining range with a green roof. Pitch, height and colour are estimated.",
+      "runs": [
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.231053,
+              54.6832298
+            ],
+            [
+              25.231356,
+              54.6832444
+            ]
+          ],
+          "width_m": 8.1,
+          "rise_m": 1.2
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "savanoriu-voke-crossing",
+  "title": "Savanorių Avenue Western Crossing",
+  "bbox": [
+    25.1239,
+    54.6622,
+    25.1283,
+    54.6648
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "footbridge_decks": {
+    "269856788": {
+      "name": "Savanorių Avenue shared path",
+      "width_m": 3,
+      "width_method": "Estimated from the mapped alignment and pavement context.",
+      "deck_lift_m": 2.2
+    }
+  },
+  "road_views": [
+    {
+      "id": "savanoriu-voke-crossing",
+      "name": "Savanorių Avenue Western Crossing",
+      "lon": 25.12613,
+      "lat": 54.66343,
+      "camera": {
+        "eye": [
+          25.12672,
+          54.663016
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.12613,
+          54.66343
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "45339498",
+        "45339499"
+      ],
+      "straight_deck_rise_m": {
+        "45339498": [
+          0,
+          0.65,
+          1.05,
+          0.65,
+          0
+        ],
+        "45339499": [
+          0,
+          0.65,
+          1.05,
+          0.65,
+          0
+        ]
+      },
+      "join_approaches": true,
+      "profile_method": "Mapped two-lane carriageways and separate walking and cycling crossing across the same cut. Road deck rise above coarse terrain is estimated."
+    }
+  ]
+}

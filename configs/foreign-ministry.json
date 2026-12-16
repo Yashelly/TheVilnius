@@ -1,0 +1,45 @@
+{
+  "id": "foreign-ministry",
+  "title": "Ministry of Foreign Affairs",
+  "bbox": [
+    25.265751,
+    54.688441,
+    25.271551,
+    54.691641
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "foreign-ministry",
+      "name": "Ministry of Foreign Affairs",
+      "lon": 25.268651,
+      "lat": 54.690041,
+      "camera": {
+        "eye": [
+          25.27015,
+          54.69023
+        ],
+        "eye_height_m": 37,
+        "look_at": [
+          25.26866,
+          54.68999
+        ],
+        "target_height_m": 7.2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-foreign-ministry-architecture.json",
+  "building_overrides": {
+    "building-osm-way-55469274": {
+      "name": "Ministry of Foreign Affairs",
+      "height_m": 18.8,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-respublikos-uzsienio-reikalu-ministerija/"
+    }
+  },
+  "roof_plans_file": "vilnius-foreign-ministry-roofs.json"
+}

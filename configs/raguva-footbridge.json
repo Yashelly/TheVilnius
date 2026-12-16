@@ -1,0 +1,45 @@
+{
+  "id": "raguva-footbridge",
+  "title": "Raguvų dugnų Footbridge",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.230703,
+    54.693592,
+    25.235103,
+    54.695992
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "raguva-footbridge",
+      "name": "Raguvų dugnų Footbridge",
+      "lon": 25.232903,
+      "lat": 54.694792,
+      "camera": {
+        "eye": [
+          25.23302,
+          54.69467
+        ],
+        "eye_height_m": 9,
+        "look_at": [
+          25.2329,
+          54.69479
+        ],
+        "target_height_m": 0.6,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "1053533676"
+    }
+  ],
+  "footbridge_decks": {
+    "1053533676": {
+      "name": "Raguvų dugnų Footbridge",
+      "width_m": 1.8,
+      "deck_lift_m": 0.12,
+      "width_method": "Estimated width along the mapped OSM bridge centreline."
+    }
+  },
+  "architecture_file": "vilnius-raguva-footbridge-architecture.json"
+}

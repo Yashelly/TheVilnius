@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-393314791": {
+      "color": "#515f69",
+      "finish": "tile",
+      "evidence": "Median of 141 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pasto-houses-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314792": {
+      "color": "#533748",
+      "finish": "tile",
+      "evidence": "Median of 195 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

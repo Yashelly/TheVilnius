@@ -1,0 +1,22 @@
+[
+  {
+    "target": "osm-way-54892206-footbridge-deck-0",
+    "name": "Grigiškės Suspension Footbridge",
+    "recipe": "grigiskes_footbridge",
+    "evidence": "The mapped route defines the main span and alignment across the Vokė. The red timber walkway, dark bank portals, cable profile and horizontal board rails follow exterior photographs. Portal height, approach anchors, deck width and cable sag are visual estimates.",
+    "sources": [
+      {
+        "name": "Local heritage route",
+        "url": "https://gogrigiskes.lt/astunta-stotele/"
+      },
+      {
+        "name": "Exterior photos by trip.lt",
+        "url": "https://trip.lt/place/grigiskiu-kabantis-tiltas-per-voke"
+      },
+      {
+        "name": "Mapped centreline",
+        "url": "https://www.openstreetmap.org/way/54892206"
+      }
+    ]
+  }
+]

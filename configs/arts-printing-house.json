@@ -1,0 +1,74 @@
+{
+  "id": "arts-printing-house",
+  "title": "Arts Printing House",
+  "bbox": [
+    25.289939,
+    54.682922,
+    25.294539,
+    54.685522
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "arts-printing-house",
+      "name": "Arts Printing House",
+      "lon": 25.292239,
+      "lat": 54.684222,
+      "camera": {
+        "eye": [
+          25.291579,
+          54.683851499999996
+        ],
+        "eye_height_m": 51,
+        "look_at": [
+          25.292239,
+          54.684222
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 5
+      }
+    },
+    {
+      "id": "st-anne",
+      "name": "Church of St Anne",
+      "lon": 25.29311,
+      "lat": 54.683123,
+      "camera": {
+        "eye": [
+          25.29234,
+          54.68297
+        ],
+        "eye_height_m": 31,
+        "look_at": [
+          25.29318,
+          54.6831
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.29246507,
+          54.68309025
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.29318,
+          54.6831
+        ],
+        "target_height_m": 13.2
+      }
+    }
+  ],
+  "architecture_file": "vilnius-arts-printing-house-architecture.json",
+  "architecture_imports": {
+    "vilnius-st-anne-architecture.json": [
+      "building-osm-way-29491058",
+      "building-osm-way-387669997"
+    ]
+  },
+  "roof_plans_file": "vilnius-arts-printing-house-roofs.json"
+}

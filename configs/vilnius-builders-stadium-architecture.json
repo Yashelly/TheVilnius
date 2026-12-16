@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Construction Training Centre Stadium",
+    "target": "osm-way-387607953-court-0",
+    "recipe": "school_field",
+    "anchors": {
+      "a": [
+        25.2293656,
+        54.7128026
+      ],
+      "b": [
+        25.2298413,
+        54.7126629
+      ],
+      "c": [
+        25.2303778,
+        54.7132725
+      ],
+      "d": [
+        25.229902,
+        54.7134122
+      ]
+    },
+    "evidence": "The mapped grass football pitch is the visible part of the school sports site. Its playing rectangle, open goals and touchlines give the school grounds their local identity. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://aplinka.vilnius.lt/wp-content/uploads/2024/03/2023-m_am_metine-ataskaita_viesinimui_2024-03-19-1-85.pdf#page=34"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/113548761"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/387607953"
+      }
+    ]
+  }
+]

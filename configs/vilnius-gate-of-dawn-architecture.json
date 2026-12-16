@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Gate of Dawn",
+    "recipe": "gate_of_dawn",
+    "target": "building-osm-way-112746030",
+    "anchors": {
+      "chapel_w": [
+        25.2894144,
+        54.6743934
+      ],
+      "chapel_e": [
+        25.2895724,
+        54.674404
+      ],
+      "tower_e": [
+        25.28961,
+        54.6742607
+      ],
+      "tower_w": [
+        25.2894518,
+        54.67425
+      ],
+      "gallery_nw": [
+        25.2895674,
+        54.6744426
+      ],
+      "gallery_ne": [
+        25.289651,
+        54.6744467
+      ],
+      "gallery_se": [
+        25.2896947,
+        54.6742526
+      ],
+      "gallery_sw": [
+        25.28961,
+        54.6742607
+      ],
+      "wall_0": [
+        25.2896947,
+        54.6742526
+      ],
+      "wall_1": [
+        25.2898395,
+        54.6742443
+      ],
+      "wall_2": [
+        25.2899409,
+        54.6742462
+      ],
+      "wall_3": [
+        25.2900662,
+        54.6742609
+      ],
+      "wall_4": [
+        25.2902455,
+        54.6742838
+      ],
+      "wall_5": [
+        25.290394,
+        54.6743195
+      ],
+      "wall_6": [
+        25.2905055,
+        54.6743488
+      ]
+    },
+    "evidence": "Two distinct elevations share one open, vaulted street passage. The city side carries a blue chapel, three tall windows and a shallow triangular pediment. The exterior tower has a level Renaissance attic, embrasures and a heraldic panel. Secondary heights, facade divisions, colours and small reliefs are estimates. The adjoining stretch of the eastern city wall follows the first six exterior segments of mapped way 61978406. Wall width and tile-cap height are visual estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://ausrosvartai.lt/en/gate-of-dawn/the-chapel/the-exterior-of-the-chapel/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://ausrosvartai.lt/en/gate-of-dawn/the-chapel/the-gate-of-dawn-tower/"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/112746030"
+      },
+      {
+        "name": "Mapped city-wall alignment",
+        "url": "https://www.openstreetmap.org/way/61978406"
+      }
+    ],
+    "osm_building_parts": {
+      "tower": "1518732071"
+    }
+  },
+  {
+    "name": "St Teresa’s Church",
+    "recipe": "st_teresa",
+    "target": "building-osm-way-61978296",
+    "anchors": {
+      "front_w": [
+        25.289318,
+        54.675117
+      ],
+      "front_e": [
+        25.289605,
+        54.675166
+      ],
+      "dome": [
+        25.289627,
+        54.674847
+      ]
+    },
+    "evidence": "The sanctuary documents the towerless Roman Baroque model, tall central portal recess, Vasa arms, volutes and contrasting obelisks. The Vasa and Pac reliefs are simplified projections. Model dimensions and materials are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://ausrosvartai.lt/en/the-church-of-st-teresa/architecture/"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/61978296"
+      }
+    ],
+    "ground_anchor": {
+      "location": [
+        25.289401,
+        54.675113
+      ],
+      "offset_m": 0
+    }
+  }
+]

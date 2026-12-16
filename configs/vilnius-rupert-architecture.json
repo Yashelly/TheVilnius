@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-93374521",
+    "name": "Former Rupert Arts and Education Centre",
+    "recipe": "rupert_centre",
+    "sources": [
+      {
+        "name": "Open House architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/kurybiniu-industriju-centras-pakrante/"
+      },
+      {
+        "name": "Rupert institutional history and 2025 move",
+        "url": "https://rupert.lt/about-us/"
+      },
+      {
+        "name": "Archmap architectural description",
+        "url": "https://archmap.lt/en/objects/rupert-arts-and-education-centre/"
+      },
+      {
+        "name": "Timber supplier exterior photographs",
+        "url": "https://www.brolistimber.eu/en/projects/rupert-art-and-education-centre/"
+      },
+      {
+        "name": "OSM footprint and address",
+        "url": "https://www.openstreetmap.org/way/93374521"
+      },
+      {
+        "name": "Esri aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "north_west": [
+        25.2948887,
+        54.7430591
+      ],
+      "north_east": [
+        25.2952917,
+        54.7430072
+      ],
+      "south_east": [
+        25.2951906,
+        54.742746
+      ]
+    },
+    "evidence": "The OSM outline locates the timber base. Published exterior photographs and the aerial image establish four projecting studio bays on each flank, alternating roof strips, the tall entrance opening and exterior access. Heights, glazing divisions, siding, terrace depth and the ramp grade are estimates."
+  }
+]

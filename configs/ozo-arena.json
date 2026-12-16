@@ -1,0 +1,31 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-ozo-arena-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "id": "ozo-arena",
+  "title": "Ozo Arena Quarter",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [25.27765, 54.71510, 25.28215, 54.71758],
+  "landmarks": [
+    {
+      "id": "arena-vilnius",
+      "name": "Arena Vilnius",
+      "lon": 25.27993,
+      "lat": 54.716245,
+      "camera": {"offset": [35, 40, -146], "target_height_m": 9}
+    }
+  ],
+  "architecture_file": "vilnius-ozo-arena-architecture.json",
+  "building_overrides": {
+    "building-osm-way-87207750": {
+      "name": "Arena Vilnius",
+      "height_m": 22,
+      "height_method": "Estimated parapet height from the architect's exterior photographs and the published five-level description",
+      "url": "https://www.unitectus.lt/en/project/siemens-arena-vilnius.html"
+    }
+  }
+}

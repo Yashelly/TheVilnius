@@ -1,0 +1,8311 @@
+[
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-276548348",
+  "name": "Lidl, Rasų g. 9A",
+  "areas": [
+   "rasos-north"
+  ],
+  "anchors": {
+   "v0": [
+    25.296033,
+    54.6736483
+   ],
+   "v1": [
+    25.2958945,
+    54.6738042
+   ],
+   "v2": [
+    25.2958378,
+    54.6737873
+   ],
+   "v3": [
+    25.295741,
+    54.6738962
+   ],
+   "v4": [
+    25.2967724,
+    54.6742029
+   ],
+   "v5": [
+    25.2970078,
+    54.6739381
+   ],
+   "shelter": [
+    25.2971698,
+    54.6738188
+   ],
+   "pylon": [
+    25.2967932,
+    54.673531
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.5,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "v5",
+      "z0_m": 7.5,
+      "rise_per_m": -0.051,
+      "bearing_deg": 333
+     },
+     "min_m": 5.8
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 63,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v5",
+      "v0"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        3.2,
+        5.6
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.900000000000006
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        47.5,
+        53.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        54.900000000000006,
+        61.10000000000001
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        62.300000000000004,
+        68.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.15,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v4",
+      "v5"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        25.0,
+        32.8
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 63,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ],
+   "pylons": [
+    {
+     "at": "pylon",
+     "yaw_deg": 153,
+     "height_m": 7.0,
+     "width_m": 1.7,
+     "depth_m": 0.5,
+     "color": "#3b4148",
+     "items": [
+      {
+       "kind": "roundel",
+       "y": 6.05,
+       "size": 1.6,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "plate",
+       "y": 4.45,
+       "w": 1.5,
+       "h": 1.0,
+       "color": "#2a2f35"
+      },
+      {
+       "kind": "plate",
+       "y": 3.2,
+       "w": 1.5,
+       "h": 0.9,
+       "color": "#2a2f35"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/276548348"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Lidl_on_Ras%C5%B3_Street_in_Vilnius,_May_2026.jpg"
+   }
+  ],
+  "evidence": "Lidl Rasų g. 9A. Outline OSM (Observed). Height and roof slope from the 2019 municipal LAS (Observed: 7.5 m at the street side falling to 5.8 m at the back, ground median 150.1 m). Grey panel cladding, the louvre band at 4.5-5.6 m, the glazed north-east corner, the square logo on the glazing and the roadside pylon from the photograph of 31 May 2026 (CC0; arrangement Observed, logo colours Estimated by eye, louvre spacing and pylon position Estimated). Roof colour from ORT10LT (white membrane with solar arrays, averaged). No artwork: the logo is a square, a disc, a ring and letters."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-28652904",
+  "name": "Maxima XXX, Ukmergės g. 282",
+  "areas": [
+   "pasilaiciai-ukmerges-3"
+  ],
+  "anchors": {
+   "v0": [
+    25.2384479,
+    54.7280758
+   ],
+   "v1": [
+    25.2384908,
+    54.7280293
+   ],
+   "v2": [
+    25.2383616,
+    54.7279857
+   ],
+   "v3": [
+    25.2385217,
+    54.7278272
+   ],
+   "v4": [
+    25.2385608,
+    54.7278393
+   ],
+   "v5": [
+    25.2386367,
+    54.7277041
+   ],
+   "v6": [
+    25.238657,
+    54.7276678
+   ],
+   "v7": [
+    25.2387063,
+    54.7275801
+   ],
+   "v8": [
+    25.2388547,
+    54.7273157
+   ],
+   "v9": [
+    25.2389934,
+    54.7273343
+   ],
+   "v10": [
+    25.239634,
+    54.7275403
+   ],
+   "v11": [
+    25.2394975,
+    54.7276754
+   ],
+   "v12": [
+    25.2394751,
+    54.7277161
+   ],
+   "v13": [
+    25.2392835,
+    54.7280651
+   ],
+   "v14": [
+    25.2391207,
+    54.7280799
+   ],
+   "v15": [
+    25.2390488,
+    54.7281526
+   ],
+   "v16": [
+    25.2389446,
+    54.7281502
+   ],
+   "v17": [
+    25.2389009,
+    54.7281947
+   ],
+   "v18": [
+    25.2386829,
+    54.7281274
+   ],
+   "v19": [
+    25.2385656,
+    54.7281053
+   ],
+   "g10": [
+    25.2387071,
+    54.7275786
+   ],
+   "g11": [
+    25.2394504,
+    54.7277611
+   ],
+   "g12": [
+    25.2394978,
+    54.7276751
+   ],
+   "g13": [
+    25.2387553,
+    54.7274928
+   ],
+   "g1o": [
+    25.2391306,
+    54.727585
+   ],
+   "g20": [
+    25.2387063,
+    54.7275801
+   ],
+   "g21": [
+    25.2386397,
+    54.7276987
+   ],
+   "g22": [
+    25.2393843,
+    54.7278815
+   ],
+   "g23": [
+    25.2394504,
+    54.7277611
+   ],
+   "g2o": [
+    25.2390699,
+    54.7276677
+   ],
+   "m0": [
+    25.2383648,
+    54.7279825
+   ],
+   "m1": [
+    25.2390505,
+    54.7281509
+   ],
+   "m2": [
+    25.2391207,
+    54.7280799
+   ],
+   "m3": [
+    25.2392835,
+    54.7280651
+   ],
+   "m4": [
+    25.2392899,
+    54.7280535
+   ],
+   "m5": [
+    25.2384912,
+    54.7278574
+   ],
+   "mo": [
+    25.2388638,
+    54.7279489
+   ],
+   "n0": [
+    25.238716,
+    54.7281332
+   ],
+   "n1": [
+    25.2389025,
+    54.7281904
+   ],
+   "n2": [
+    25.2389374,
+    54.72815
+   ],
+   "n3": [
+    25.2387568,
+    54.7281029
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 10.8,
+    "color": "#484c52",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#62666b"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "g10",
+      "g11",
+      "g12",
+      "g13"
+     ],
+     "top": {
+      "plane": {
+       "origin": "g1o",
+       "z0_m": 11.0,
+       "rise_per_m": 0.43,
+       "bearing_deg": 336.0
+      },
+      "min_m": 10.8,
+      "max_m": 15.3
+     },
+     "color": "#484c52",
+     "roof_color": "#dfe3e3"
+    },
+    {
+     "ring": [
+      "g20",
+      "g21",
+      "g22",
+      "g23"
+     ],
+     "top": {
+      "plane": {
+       "origin": "g2o",
+       "z0_m": 15.3,
+       "rise_per_m": -0.307,
+       "bearing_deg": 336.0
+      },
+      "min_m": 10.8,
+      "max_m": 15.3
+     },
+     "color": "#484c52",
+     "roof_color": "#dfe3e3"
+    },
+    {
+     "ring": [
+      "m0",
+      "m1",
+      "m2",
+      "m3",
+      "m4",
+      "m5"
+     ],
+     "top": {
+      "plane": {
+       "origin": "mo",
+       "z0_m": 12.9,
+       "rise_per_m": -0.15,
+       "bearing_deg": 336.0
+      },
+      "min_m": 10.8,
+      "max_m": 12.9
+     },
+     "color": "#484c52",
+     "roof_color": "#dfe3e3"
+    },
+    {
+     "ring": [
+      "n0",
+      "n1",
+      "n2",
+      "n3"
+     ],
+     "base_m": 0,
+     "top": {
+      "apex_m": 5.5,
+      "wall_m": 1.2
+     },
+     "color": "#3a5f8f",
+     "roof_color": "#5b86b8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "v12",
+      "v13"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        1.0,
+        13.0
+       ],
+       "y": [
+        0.1,
+        3.3
+       ],
+       "bay_m": 2.0,
+       "frame": "#3a3f44"
+      },
+      {
+       "kind": "door",
+       "s": [
+        5.0,
+        8.0
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#2b3338"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        1.0,
+        39.5
+       ],
+       "y": 3.4,
+       "depth": 2.5,
+       "thickness": 0.4,
+       "color": "#8fa6bd"
+      },
+      {
+       "kind": "letters",
+       "s": 35.5,
+       "y": 7.3,
+       "height": 1.5,
+       "runs": [
+        [
+         "XXX",
+         "#d8333d"
+        ]
+       ],
+       "plate": {
+        "pad": 0.35,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v17",
+      "v18"
+     ],
+     "items": [
+      {
+       "kind": "letters",
+       "s": 8.5,
+       "y": 7.0,
+       "height": 1.7,
+       "runs": [
+        [
+         "MA",
+         "#2b4ea2"
+        ],
+        [
+         "X",
+         "#d8333d"
+        ],
+        [
+         "IMA",
+         "#2b4ea2"
+        ]
+       ],
+       "plate": {
+        "pad": 0.3,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/28652904"
+   },
+   {
+    "url": "https://vilnius21.lt/ukmerges282-n39424.html"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Maxima_XXX_hypermarket_in_Kaunas,_Savanori%C5%B3_pr.,_2025.jpg"
+   }
+  ],
+  "evidence": "Maxima XXX Ukmergės g. 282. Outline OSM (Observed). Body 10.8 m and the two raised roofs (a 15.3 m ridge across the south half, a 12.9 m monopitch in the north half) from the 2019 municipal LAS (Observed). The only dated street exterior found is a photograph by Aleksandr Šajev on Vilnius21 (camera date 2005-07-09, posted 2010-01-14, taken beside the store; viewed, not stored): dark wall panels, a glazed pyramid entrance, MAXIMA in blue with a red X beside it, a yellow awning. ORT10LT 2025 still shows blue slanted glass at the north tip and the LAS a 5 m element there, so the entrance is drawn there as a 5.5 m glazed pyramid (position Observed, size Estimated) with the lettering on the north-west wall beside it; the dark finish is the store's own, Observed in 2005 and unverified for 2025, and is not reused for other stores. The east canopy is Observed from above and the east glazing Derived from the crossings that meet it. The XXX board follows the format rule and the 2025 Kaunas XXX exterior (CC0), Derived."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-232491805",
+  "name": "IKEA Vilnius",
+  "areas": [
+   "nordika"
+  ],
+  "anchors": {
+   "v0": [
+    25.2794557,
+    54.6506612
+   ],
+   "v1": [
+    25.2788398,
+    54.6507059
+   ],
+   "v2": [
+    25.2790128,
+    54.6515036
+   ],
+   "v3": [
+    25.2790306,
+    54.6515023
+   ],
+   "v4": [
+    25.2795042,
+    54.6514679
+   ],
+   "v5": [
+    25.2795429,
+    54.6516466
+   ],
+   "v6": [
+    25.2799171,
+    54.6516195
+   ],
+   "v7": [
+    25.2800558,
+    54.6516094
+   ],
+   "v8": [
+    25.280047,
+    54.6515687
+   ],
+   "v9": [
+    25.2811553,
+    54.6514883
+   ],
+   "v10": [
+    25.2811359,
+    54.6513989
+   ],
+   "v11": [
+    25.2812653,
+    54.6513895
+   ],
+   "v12": [
+    25.281624,
+    54.6513635
+   ],
+   "v13": [
+    25.2814092,
+    54.6503727
+   ],
+   "v14": [
+    25.2805533,
+    54.6504348
+   ],
+   "v15": [
+    25.2801224,
+    54.650466
+   ],
+   "v16": [
+    25.2799359,
+    54.6504796
+   ],
+   "v17": [
+    25.2797368,
+    54.650494
+   ],
+   "v18": [
+    25.2795618,
+    54.6505067
+   ],
+   "v19": [
+    25.2794243,
+    54.6505167
+   ],
+   "y0": [
+    25.2799234,
+    54.6516529
+   ],
+   "y1": [
+    25.2814682,
+    54.6515496
+   ],
+   "y2": [
+    25.2814682,
+    54.6514741
+   ],
+   "y3": [
+    25.2812833,
+    54.6514842
+   ],
+   "y4": [
+    25.2812724,
+    54.6514175
+   ],
+   "y5": [
+    25.281131,
+    54.6514238
+   ],
+   "y6": [
+    25.2811418,
+    54.651493
+   ],
+   "y7": [
+    25.2800213,
+    54.6515723
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 14.0,
+    "color": "#1f4f9a",
+    "roof_color": "#bfc4c6",
+    "parapet": {
+     "height_m": 0.4,
+     "color": "#1b4a8c"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "y0",
+      "y1",
+      "y2",
+      "y3",
+      "y4",
+      "y5",
+      "y6",
+      "y7"
+     ],
+     "base_m": 5.0,
+     "top": {
+      "height_m": 5.8
+     },
+     "color": "#f5cf1d",
+     "roof_color": "#efd65a"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "v8",
+      "v9"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        28.0,
+        44.0
+       ],
+       "y": [
+        0.2,
+        4.6
+       ],
+       "bay_m": 2.0,
+       "frame": "#3a3f44"
+      },
+      {
+       "kind": "door",
+       "s": [
+        34.5,
+        37.5
+       ],
+       "y": [
+        0,
+        3.0
+       ],
+       "color": "#2b3338"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v3",
+      "v4"
+     ],
+     "items": [
+      {
+       "kind": "letters",
+       "s": 15.3,
+       "y": 10.2,
+       "height": 3.2,
+       "runs": [
+        [
+         "IKEA",
+         "#f5cf1d"
+        ]
+       ]
+      },
+      {
+       "kind": "letters",
+       "s": 15.3,
+       "y": 7.6,
+       "height": 1.3,
+       "runs": [
+        [
+         "JUSU NAMAMS",
+         "#f5cf1d"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/232491805"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Ikea_in_Vlnius_-_panoramio.jpg"
+   },
+   {
+    "url": "https://www.dreamstime.com/photos-images/vilnius-ikea-store.html"
+   }
+  ],
+  "evidence": "IKEA Vilnius. Outline OSM (Observed). The municipal LAS does not cover this site, so the 14 m wall height is Estimated from the photograph of 20 January 2015 (CC BY-SA 3.0, taken 250 m north of the store), scaled from the frontage and the parked cars. Stock photographs of February and April 2025 are captioned as a blue facade with large yellow IKEA lettering and revolving doors under a yellow canopy (Dreamstime listing, captions read, images not used); the yellow strip on ORT10LT 2025 along the north front, partly outside the OSM outline, is that canopy, drawn as a slab at 5.0-5.8 m (height Estimated). The entrance glazing under it is Estimated. IKEA and Jūsų namams in yellow on the blue north-west block follow the 2015 photograph; that block is still blue on ORT10LT 2025. No roof lettering; the painted roof greeting is not drawn."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-361919398",
+  "name": "Lidl, Kalvarijų g. 180",
+  "areas": [
+   "snipiskes-north"
+  ],
+  "anchors": {
+   "v0": [
+    25.2856678,
+    54.714055
+   ],
+   "v1": [
+    25.2858455,
+    54.7140502
+   ],
+   "v2": [
+    25.2858419,
+    54.7140064
+   ],
+   "v3": [
+    25.2864248,
+    54.7139906
+   ],
+   "v4": [
+    25.2864089,
+    54.7137952
+   ],
+   "v5": [
+    25.2864281,
+    54.7137947
+   ],
+   "v6": [
+    25.2864195,
+    54.7136894
+   ],
+   "v7": [
+    25.2856291,
+    54.7137108
+   ],
+   "v8": [
+    25.2856328,
+    54.713756
+   ],
+   "v9": [
+    25.2853885,
+    54.7137626
+   ],
+   "v10": [
+    25.2854066,
+    54.7139858
+   ],
+   "origin": [
+    25.2859183,
+    54.713863
+   ],
+   "shelter": [
+    25.2861793,
+    54.7136152
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.01,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 6.42,
+      "rise_per_m": 0.0234,
+      "bearing_deg": 167.6
+     },
+     "min_m": 5.85,
+     "max_m": 7.01
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 271.6,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v6",
+      "v7"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        4.61
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        4.61,
+        4.96
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        3.2,
+        5.6
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.9
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 5.66,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v5",
+      "v6"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        3.73,
+        11.53
+       ],
+       "y": [
+        0.15,
+        4.61
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 271.6,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/361919398"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3663245375"
+   }
+  ],
+  "evidence": "Lidl, Kalvarijų g. 180: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-76_32-0012.las): a plane fitted to 55677 returns, 6.15-6.5 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/3663245375, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-490650217",
+  "name": "Lidl, S. Stanevičiaus g. 2A",
+  "areas": [
+   "staneviciaus"
+  ],
+  "anchors": {
+   "v0": [
+    25.2549694,
+    54.7212076
+   ],
+   "v1": [
+    25.2545205,
+    54.7210554
+   ],
+   "v2": [
+    25.2539645,
+    54.7216024
+   ],
+   "v3": [
+    25.2544134,
+    54.7217546
+   ],
+   "v4": [
+    25.2549617,
+    54.7212152
+   ],
+   "origin": [
+    25.254467,
+    54.721405
+   ],
+   "shelter": [
+    25.2550637,
+    54.7210819
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 8.08,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 6.6,
+      "rise_per_m": 0.0864,
+      "bearing_deg": 58.0
+     },
+     "min_m": 5.13,
+     "max_m": 8.08
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 58.5,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v0",
+      "v3"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        3.2,
+        5.6
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.9
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        47.5,
+        53.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        54.9,
+        61.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.67,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v1",
+      "v0"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        25.52,
+        33.32
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 328.5,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/490650217"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/9120828012"
+   }
+  ],
+  "evidence": "Lidl, S. Stanevičiaus g. 2A: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-76_33-0324.las, municipal-lidar-76_33-0344.las): a plane fitted to 111144 returns, 5.77-7.56 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/9120828012, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-742097487",
+  "name": "Lidl, Rinktinės g. 60",
+  "areas": [
+   "neris-west-link"
+  ],
+  "anchors": {
+   "v0": [
+    25.2874372,
+    54.7033538
+   ],
+   "v1": [
+    25.2872866,
+    54.7030451
+   ],
+   "v2": [
+    25.2871682,
+    54.7030644
+   ],
+   "v3": [
+    25.2869097,
+    54.7031065
+   ],
+   "v4": [
+    25.2869156,
+    54.7031187
+   ],
+   "v5": [
+    25.2862258,
+    54.7032309
+   ],
+   "v6": [
+    25.2863065,
+    54.7033963
+   ],
+   "v7": [
+    25.2862303,
+    54.7034087
+   ],
+   "v8": [
+    25.2862412,
+    54.703431
+   ],
+   "v9": [
+    25.2862882,
+    54.7035274
+   ],
+   "v10": [
+    25.2870614,
+    54.7034016
+   ],
+   "v11": [
+    25.2870674,
+    54.703414
+   ],
+   "origin": [
+    25.2868234,
+    54.7032895
+   ],
+   "shelter": [
+    25.2867488,
+    54.7030093
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.48,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 7.01,
+      "rise_per_m": 0.0257,
+      "bearing_deg": 194.4
+     },
+     "min_m": 6.56,
+     "max_m": 7.48
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 284.7,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v1",
+      "v3"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        3.2,
+        5.6
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.13,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v0",
+      "v1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        27.7,
+        35.5
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 284.7,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/742097487"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/7176079497"
+   }
+  ],
+  "evidence": "Lidl, Rinktinės g. 60: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-76_32-0092.las, municipal-lidar-76_32-0093.las, municipal-lidar-76_32-0112.las, municipal-lidar-76_32-0113.las): a plane fitted to 73036 returns, 6.75-7.32 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/7176079497, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-220778048",
+  "name": "Lidl, Taikos g. 1A",
+  "areas": [
+   "ateities-gardens"
+  ],
+  "anchors": {
+   "v0": [
+    25.4143071,
+    54.713179
+   ],
+   "v1": [
+    25.4143101,
+    54.7130445
+   ],
+   "v2": [
+    25.4142236,
+    54.7130439
+   ],
+   "v3": [
+    25.4142272,
+    54.7128852
+   ],
+   "v4": [
+    25.4134112,
+    54.712879
+   ],
+   "v5": [
+    25.4134117,
+    54.7128574
+   ],
+   "v6": [
+    25.4131441,
+    54.7128553
+   ],
+   "v7": [
+    25.4131434,
+    54.7128864
+   ],
+   "v8": [
+    25.4131369,
+    54.7131701
+   ],
+   "origin": [
+    25.4136953,
+    54.7130278
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.2,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v6",
+      "v5"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        4.8
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        4.8,
+        5.15
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 5.85,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v8",
+      "v6"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        27.04,
+        34.84
+       ],
+       "y": [
+        0.15,
+        4.8
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        30.38,
+        32.78
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      }
+     ]
+    }
+   ],
+   "shelters": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/220778048"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/2298665975"
+   }
+  ],
+  "evidence": "Lidl, Taikos g. 1A: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof flat at 7.2 m, the mean of the measured Lidl roofs (Estimated): the municipal LAS does not cover this site. Glazed corner at the outline corner nearest the mapped entrance (node/2298665975, Observed); louvre band, glazing extent and the square mark from the family (Derived). No solar rows on ORT10LT 2025. The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-303102878",
+  "name": "Lidl, Sausio 13-osios g. 3",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2193198,
+    54.692786
+   ],
+   "v1": [
+    25.2189702,
+    54.6928459
+   ],
+   "v2": [
+    25.2188022,
+    54.6928854
+   ],
+   "v3": [
+    25.2186721,
+    54.692916
+   ],
+   "v4": [
+    25.2186542,
+    54.6928906
+   ],
+   "v5": [
+    25.2182016,
+    54.6929969
+   ],
+   "v6": [
+    25.2182635,
+    54.6930848
+   ],
+   "v7": [
+    25.218296,
+    54.693131
+   ],
+   "v8": [
+    25.2183637,
+    54.6931151
+   ],
+   "v9": [
+    25.2184844,
+    54.6932866
+   ],
+   "v10": [
+    25.2189947,
+    54.6931666
+   ],
+   "v11": [
+    25.2195721,
+    54.6930309
+   ],
+   "v12": [
+    25.2194917,
+    54.6929165
+   ],
+   "v13": [
+    25.2194229,
+    54.6929327
+   ],
+   "origin": [
+    25.218876,
+    54.6930263
+   ],
+   "shelter": [
+    25.2182606,
+    54.6928108
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 11.64,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 9.97,
+      "rise_per_m": 0.0866,
+      "bearing_deg": 200.9
+     },
+     "min_m": 8.46,
+     "max_m": 11.64
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 201.2,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v7",
+      "v5"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        4.35,
+        6.75
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 8.89,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v8",
+      "v7"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0,
+        4.51
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 201.2,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/303102878"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/14216038277"
+   }
+  ],
+  "evidence": "Lidl, Sausio 13-osios g. 3: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-75_32-0195.las, municipal-lidar-75_32-0215.las): a plane fitted to 68728 returns, 8.95-10.91 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/14216038277, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-309067019",
+  "name": "Lidl, Kapsų g. 1",
+  "areas": [
+   "saltkalviu-east"
+  ],
+  "anchors": {
+   "v0": [
+    25.2742802,
+    54.6603959
+   ],
+   "v1": [
+    25.273818,
+    54.6604493
+   ],
+   "v2": [
+    25.2737687,
+    54.660455
+   ],
+   "v3": [
+    25.2735531,
+    54.65983
+   ],
+   "v4": [
+    25.2741378,
+    54.6597625
+   ],
+   "v5": [
+    25.2741714,
+    54.6598599
+   ],
+   "v6": [
+    25.2740982,
+    54.6598684
+   ],
+   "origin": [
+    25.273921,
+    54.6601065
+   ],
+   "pv0": [
+    25.2736879,
+    54.6604436
+   ],
+   "pv1": [
+    25.274294,
+    54.6604436
+   ],
+   "pv2": [
+    25.274294,
+    54.6599177
+   ],
+   "pv3": [
+    25.2736879,
+    54.6599177
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 8.11,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 6.63,
+      "rise_per_m": 0.0841,
+      "bearing_deg": 279.7
+     },
+     "min_m": 4.86,
+     "max_m": 8.11
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 280.3,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5,
+     "within": [
+      "pv0",
+      "pv1",
+      "pv2",
+      "pv3"
+     ]
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v2",
+      "v3"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.9
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        47.5,
+        53.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        54.9,
+        61.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.7,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v0",
+      "v2"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        25.65,
+        33.45
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        29.21,
+        31.61
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      }
+     ]
+    }
+   ],
+   "shelters": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/309067019"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/11559723670"
+   }
+  ],
+  "evidence": "Lidl, Kapsų g. 1: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-76_31-0089.las): a plane fitted to 67694 returns, 5.77-7.62 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/11559723670, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-436086644",
+  "name": "Lidl, Žemaitės g. 16",
+  "areas": [
+   "naujamiestis-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2573249,
+    54.6731275
+   ],
+   "v1": [
+    25.2573656,
+    54.673011
+   ],
+   "v2": [
+    25.2572858,
+    54.6730017
+   ],
+   "v3": [
+    25.2573462,
+    54.6728288
+   ],
+   "v4": [
+    25.2562736,
+    54.6727035
+   ],
+   "v5": [
+    25.2561725,
+    54.672993
+   ],
+   "origin": [
+    25.2567752,
+    54.6729153
+   ],
+   "shelter": [
+    25.2565887,
+    54.6725918
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.56,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 6.41,
+      "rise_per_m": 0.0672,
+      "bearing_deg": 167.0
+     },
+     "min_m": 5.3,
+     "max_m": 7.56
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 167.6,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v4",
+      "v3"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "door",
+       "s": [
+        3.2,
+        5.6
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.9
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        47.5,
+        53.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        54.9,
+        61.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.16,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v5",
+      "v4"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        24.88,
+        32.68
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 77.6,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/436086644"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/4339653293"
+   }
+  ],
+  "evidence": "Lidl, Žemaitės g. 16: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-76_32-0364.las, municipal-lidar-76_32-0365.las): a plane fitted to 60883 returns, 5.75-7.17 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/4339653293, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-443056773",
+  "name": "Lidl, Virbeliškių g. 2",
+  "areas": [
+   "pasilaiciai-south"
+  ],
+  "anchors": {
+   "v0": [
+    25.2178645,
+    54.7286875
+   ],
+   "v1": [
+    25.2178641,
+    54.7286675
+   ],
+   "v2": [
+    25.2178584,
+    54.7283957
+   ],
+   "v3": [
+    25.2166827,
+    54.728404
+   ],
+   "v4": [
+    25.2166853,
+    54.728529
+   ],
+   "v5": [
+    25.2167555,
+    54.7285285
+   ],
+   "v6": [
+    25.216759,
+    54.7286953
+   ],
+   "origin": [
+    25.2172931,
+    54.7285434
+   ],
+   "pv0": [
+    25.2172232,
+    54.7286511
+   ],
+   "pv1": [
+    25.2178292,
+    54.7286511
+   ],
+   "pv2": [
+    25.2178292,
+    54.7284088
+   ],
+   "pv3": [
+    25.2172232,
+    54.7284088
+   ],
+   "shelter": [
+    25.2176847,
+    54.7288772
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.54,
+    "color": "#8e9295",
+    "roof_color": "#c9cdcf",
+    "parapet": {
+     "height_m": 0.25,
+     "color": "#5c6064"
+    },
+    "top": {
+     "plane": {
+      "origin": "origin",
+      "z0_m": 6.4,
+      "rise_per_m": 0.0691,
+      "bearing_deg": 359.7
+     },
+     "min_m": 5.29,
+     "max_m": 7.54
+    },
+    "panels": {
+     "color": "#5a646e",
+     "bearing_deg": 359.7,
+     "row_m": 2.0,
+     "gap_m": 0.6,
+     "group_rows": 4,
+     "group_gap_m": 2.4,
+     "segment_m": 16.0,
+     "segment_gap_m": 1.6,
+     "inset_m": 2.5,
+     "within": [
+      "pv0",
+      "pv1",
+      "pv2",
+      "pv3"
+     ]
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "v0",
+      "v6"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.5,
+        9.0
+       ],
+       "y": [
+        5.0,
+        5.35
+       ],
+       "color": "#b7bbbe"
+      },
+      {
+       "kind": "band",
+       "s": [
+        10.5,
+        16.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        17.9,
+        24.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        25.3,
+        31.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        32.7,
+        38.9
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        40.1,
+        46.3
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        47.5,
+        53.7
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        54.9,
+        61.1
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "band",
+       "s": [
+        62.3,
+        68.5
+       ],
+       "y": [
+        4.5,
+        5.6
+       ],
+       "color": "#a3a8ab"
+      },
+      {
+       "kind": "roundel",
+       "s": 5.0,
+       "y": 6.18,
+       "size": 2.2,
+       "square": "#0f4ea3",
+       "disc": "#ffe500",
+       "ring": "#e2101b",
+       "text": "LIDL",
+       "text_color": "#0f4ea3",
+       "illumination": "cool wash"
+      }
+     ]
+    },
+    {
+     "edge": [
+      "v2",
+      "v0"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        24.48,
+        32.28
+       ],
+       "y": [
+        0.15,
+        5.0
+       ],
+       "bay_m": 1.8,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        29.05,
+        31.45
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      }
+     ]
+    }
+   ],
+   "shelters": [
+    {
+     "at": "shelter",
+     "yaw_deg": 269.7,
+     "length_m": 8.0,
+     "depth_m": 4.0,
+     "glass": "#93aab6",
+     "roof": "#c9ced2"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/443056773"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/10235543716"
+   }
+  ],
+  "evidence": "Lidl, Virbeliškių g. 2: the reviewed Lidl family (docs/evidence/claude-retail-2026-12-15, Rasų g. 9A). Outline OSM (Observed). Roof from the 2019 municipal LAS (municipal-lidar-75_33-0274.las, municipal-lidar-75_33-0294.las): a plane fitted to 63146 returns, 5.73-7.15 m above the local ground (Observed). Glazed corner at the outline corner nearest the mapped entrance (node/10235543716, Observed); louvre band, glazing extent and the square mark from the family (Derived). Solar arrays Observed on ORT10LT 2025, grouped as there (group spacing Estimated). Glazed trolley shelter Observed on ORT10LT 2025 (position from the close-up, size Estimated). The square mark is backlit as in the brand standard (Derived), with the game's cool wash. No pylon: none evidenced for this store."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-28982070",
+  "name": "Maxima XX, Sausio 13-osios g. 2",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2216713,
+    54.6927541
+   ],
+   "v1": [
+    25.2213982,
+    54.6928
+   ],
+   "v2": [
+    25.2214085,
+    54.6928206
+   ],
+   "v3": [
+    25.2210472,
+    54.6928812
+   ],
+   "v4": [
+    25.2210513,
+    54.6928893
+   ],
+   "v5": [
+    25.2207189,
+    54.6929452
+   ],
+   "v6": [
+    25.2206525,
+    54.692813
+   ],
+   "v7": [
+    25.2206098,
+    54.6928202
+   ],
+   "v8": [
+    25.2205834,
+    54.6927677
+   ],
+   "v9": [
+    25.2204953,
+    54.6927825
+   ],
+   "v10": [
+    25.2204679,
+    54.6927279
+   ],
+   "v11": [
+    25.2203781,
+    54.692743
+   ],
+   "v12": [
+    25.2203468,
+    54.6926807
+   ],
+   "v13": [
+    25.220473,
+    54.6926595
+   ],
+   "v14": [
+    25.2203852,
+    54.6924849
+   ],
+   "v15": [
+    25.2203608,
+    54.692489
+   ],
+   "v16": [
+    25.2203796,
+    54.6925264
+   ],
+   "v17": [
+    25.2202749,
+    54.692544
+   ],
+   "v18": [
+    25.2201883,
+    54.6923718
+   ],
+   "v19": [
+    25.2203202,
+    54.6923496
+   ],
+   "v20": [
+    25.2202176,
+    54.6921455
+   ],
+   "v21": [
+    25.2201757,
+    54.6920623
+   ],
+   "v22": [
+    25.2208335,
+    54.6919518
+   ],
+   "v23": [
+    25.2208202,
+    54.6919253
+   ],
+   "v24": [
+    25.2209836,
+    54.6918979
+   ],
+   "v25": [
+    25.2209698,
+    54.6918704
+   ],
+   "v26": [
+    25.2211344,
+    54.6918428
+   ],
+   "v27": [
+    25.2211225,
+    54.6918191
+   ],
+   "v28": [
+    25.221298,
+    54.6917896
+   ],
+   "v29": [
+    25.2213507,
+    54.6918946
+   ],
+   "v30": [
+    25.2214879,
+    54.6918715
+   ],
+   "v31": [
+    25.2215303,
+    54.691956
+   ],
+   "v32": [
+    25.2214282,
+    54.6919732
+   ],
+   "v33": [
+    25.2214529,
+    54.6920225
+   ],
+   "v34": [
+    25.221315,
+    54.6920456
+   ],
+   "r0_0": [
+    25.2202007,
+    54.6920689
+   ],
+   "r0_1": [
+    25.2208322,
+    54.691964
+   ],
+   "r0_2": [
+    25.2208444,
+    54.6919297
+   ],
+   "r0_3": [
+    25.2209888,
+    54.6919074
+   ],
+   "r0_4": [
+    25.2209989,
+    54.6918739
+   ],
+   "r0_5": [
+    25.2212966,
+    54.6918168
+   ],
+   "r0_6": [
+    25.2213396,
+    54.6919099
+   ],
+   "r0_7": [
+    25.2212013,
+    54.6919351
+   ],
+   "r0_8": [
+    25.2211972,
+    54.691973
+   ],
+   "r0_9": [
+    25.221234,
+    54.6920218
+   ],
+   "r0_10": [
+    25.2213168,
+    54.6920336
+   ],
+   "r0_11": [
+    25.2213087,
+    54.6920708
+   ],
+   "r0_12": [
+    25.2216414,
+    54.6927449
+   ],
+   "r0_13": [
+    25.2214152,
+    54.6927859
+   ],
+   "r0_14": [
+    25.221384,
+    54.6928123
+   ],
+   "r0_15": [
+    25.2209324,
+    54.6928786
+   ],
+   "r0_16": [
+    25.2206148,
+    54.6922671
+   ],
+   "r0_17": [
+    25.2204627,
+    54.6922872
+   ],
+   "r0_18": [
+    25.220524,
+    54.6924067
+   ],
+   "r0_19": [
+    25.2203317,
+    54.6924474
+   ],
+   "r0_20": [
+    25.2203391,
+    54.6923437
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 10.8,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8",
+      "r0_9",
+      "r0_10",
+      "r0_11",
+      "r0_12",
+      "r0_13",
+      "r0_14",
+      "r0_15",
+      "r0_16",
+      "r0_17",
+      "r0_18",
+      "r0_19",
+      "r0_20"
+     ],
+     "top": {
+      "height_m": 15.9
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/273153591"
+   }
+  ],
+  "evidence": "Maxima XX Sausio 13-osios g. 2. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0195.las, municipal-lidar-75_32-0196.las, municipal-lidar-75_32-0215.las, municipal-lidar-75_32-0216.las): body 10.8 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-28621187",
+  "name": "Maxima X, Taikos g. 1",
+  "areas": [
+   "justiniskes-east"
+  ],
+  "anchors": {
+   "v0": [
+    25.2288479,
+    54.7166939
+   ],
+   "v1": [
+    25.2291963,
+    54.7166335
+   ],
+   "v2": [
+    25.229209,
+    54.7166588
+   ],
+   "v3": [
+    25.2293114,
+    54.7168644
+   ],
+   "v4": [
+    25.2292444,
+    54.7169439
+   ],
+   "v5": [
+    25.2292712,
+    54.7169983
+   ],
+   "v6": [
+    25.2291177,
+    54.7170235
+   ],
+   "v7": [
+    25.229096,
+    54.7169795
+   ],
+   "v8": [
+    25.228822,
+    54.7170245
+   ],
+   "v9": [
+    25.2287139,
+    54.7168051
+   ],
+   "v10": [
+    25.2287726,
+    54.7167565
+   ],
+   "e0": [
+    25.2287139,
+    54.7168051
+   ],
+   "e1": [
+    25.2287726,
+    54.7167565
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 5.3,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        2.6,
+        6.3
+       ],
+       "y": [
+        0.1,
+        2.7
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        5.1,
+        6.3
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/314627775"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3884455435"
+   }
+  ],
+  "evidence": "Maxima X Taikos g. 1. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0397.las): body 5.3 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing on the 6.6 m wall of the mapped customer entrance (node/3884455435, Observed position; arrangement Derived from the chain's dated exteriors; no sign drawn). The MAXIMA sign and the X board do not fit that wall and are left out (no lettering on this model). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-32591793",
+  "name": "Maxima X, S. Stanevičiaus g. 42",
+  "areas": [
+   "staneviciaus"
+  ],
+  "anchors": {
+   "v0": [
+    25.2501339,
+    54.7247641
+   ],
+   "v1": [
+    25.249911,
+    54.724641
+   ],
+   "v2": [
+    25.2499499,
+    54.7246175
+   ],
+   "v3": [
+    25.2499485,
+    54.7246065
+   ],
+   "v4": [
+    25.2498501,
+    54.7246074
+   ],
+   "v5": [
+    25.2497655,
+    54.7245607
+   ],
+   "v6": [
+    25.249735,
+    54.7245792
+   ],
+   "v7": [
+    25.2494951,
+    54.7244467
+   ],
+   "v8": [
+    25.2495878,
+    54.7243907
+   ],
+   "v9": [
+    25.2495781,
+    54.7243853
+   ],
+   "v10": [
+    25.2495746,
+    54.7243771
+   ],
+   "v11": [
+    25.2495736,
+    54.7243675
+   ],
+   "v12": [
+    25.2495751,
+    54.7243597
+   ],
+   "v13": [
+    25.2495801,
+    54.724353
+   ],
+   "v14": [
+    25.2495929,
+    54.7243453
+   ],
+   "v15": [
+    25.2496055,
+    54.7243388
+   ],
+   "v16": [
+    25.249627,
+    54.7243353
+   ],
+   "v17": [
+    25.2496442,
+    54.7243365
+   ],
+   "v18": [
+    25.2496562,
+    54.724339
+   ],
+   "v19": [
+    25.2496652,
+    54.7243439
+   ],
+   "v20": [
+    25.2497258,
+    54.7243074
+   ],
+   "v21": [
+    25.2497596,
+    54.724326
+   ],
+   "v22": [
+    25.2498414,
+    54.7242765
+   ],
+   "v23": [
+    25.2499777,
+    54.7242764
+   ],
+   "v24": [
+    25.2501227,
+    54.7242763
+   ],
+   "v25": [
+    25.2501257,
+    54.7243813
+   ],
+   "v26": [
+    25.2501437,
+    54.7243811
+   ],
+   "v27": [
+    25.2501469,
+    54.7244954
+   ],
+   "v28": [
+    25.2501289,
+    54.7244956
+   ],
+   "v29": [
+    25.2501317,
+    54.7245921
+   ],
+   "v30": [
+    25.2502146,
+    54.7245907
+   ],
+   "v31": [
+    25.2502376,
+    54.7244903
+   ],
+   "v32": [
+    25.2503128,
+    54.724494
+   ],
+   "v33": [
+    25.2503047,
+    54.7245387
+   ],
+   "v34": [
+    25.2502861,
+    54.7245858
+   ],
+   "v35": [
+    25.2502633,
+    54.7246253
+   ],
+   "v36": [
+    25.2502364,
+    54.7246607
+   ],
+   "v37": [
+    25.2502105,
+    54.7246942
+   ],
+   "v38": [
+    25.2501775,
+    54.7247278
+   ],
+   "r0_0": [
+    25.2496589,
+    54.7244267
+   ],
+   "r0_1": [
+    25.2497602,
+    54.7243557
+   ],
+   "r0_2": [
+    25.2498621,
+    54.724351
+   ],
+   "r0_3": [
+    25.2498847,
+    54.7242823
+   ],
+   "r0_4": [
+    25.2501057,
+    54.7242893
+   ],
+   "r0_5": [
+    25.2501243,
+    54.7246084
+   ],
+   "r0_6": [
+    25.2498933,
+    54.7245946
+   ],
+   "r0_7": [
+    25.2498659,
+    54.7245349
+   ],
+   "r0_8": [
+    25.2497688,
+    54.7245339
+   ],
+   "r0_9": [
+    25.2497014,
+    54.7245062
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.6,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8",
+      "r0_9"
+     ],
+     "top": {
+      "height_m": 8.7
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/322065260"
+   }
+  ],
+  "evidence": "Maxima X S. Stanevičiaus g. 42. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0302.las, municipal-lidar-76_33-0303.las): body 4.6 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-29183440",
+  "name": "Maxima XX, Šaltkalvių g. 2",
+  "areas": [
+   "saltkalviu-east"
+  ],
+  "anchors": {
+   "v0": [
+    25.2730788,
+    54.6613979
+   ],
+   "v1": [
+    25.2723167,
+    54.6614712
+   ],
+   "v2": [
+    25.2722678,
+    54.6613012
+   ],
+   "v3": [
+    25.2722798,
+    54.6613
+   ],
+   "v4": [
+    25.2722657,
+    54.6612509
+   ],
+   "v5": [
+    25.2724229,
+    54.6612358
+   ],
+   "v6": [
+    25.272395,
+    54.6611389
+   ],
+   "v7": [
+    25.2728244,
+    54.6610977
+   ],
+   "v8": [
+    25.2729992,
+    54.6610809
+   ],
+   "v9": [
+    25.2730376,
+    54.6610772
+   ],
+   "v10": [
+    25.2730734,
+    54.661202
+   ],
+   "v11": [
+    25.2730239,
+    54.6612068
+   ],
+   "r0_0": [
+    25.2723071,
+    54.6612917
+   ],
+   "r0_1": [
+    25.2725246,
+    54.6612699
+   ],
+   "r0_2": [
+    25.2725211,
+    54.6612234
+   ],
+   "r0_3": [
+    25.2727236,
+    54.6612233
+   ],
+   "r0_4": [
+    25.2727379,
+    54.6611761
+   ],
+   "r0_5": [
+    25.2728338,
+    54.6612049
+   ],
+   "r0_6": [
+    25.2730037,
+    54.6611944
+   ],
+   "r0_7": [
+    25.2730605,
+    54.6613855
+   ],
+   "r0_8": [
+    25.2723288,
+    54.6614528
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.0,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8"
+     ],
+     "top": {
+      "height_m": 7.5
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/29183440"
+   }
+  ],
+  "evidence": "Maxima XX Šaltkalvių g. 2. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_31-0069.las): body 4.0 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-51772977",
+  "name": "Maxima X, V. Grybo g. 21",
+  "areas": [
+   "neris-riverfront"
+  ],
+  "anchors": {
+   "v0": [
+    25.3160367,
+    54.7040379
+   ],
+   "v1": [
+    25.3160688,
+    54.7040293
+   ],
+   "v2": [
+    25.3163937,
+    54.7039458
+   ],
+   "v3": [
+    25.3163909,
+    54.7039392
+   ],
+   "v4": [
+    25.3166037,
+    54.7039067
+   ],
+   "v5": [
+    25.3165456,
+    54.7037835
+   ],
+   "v6": [
+    25.3164345,
+    54.7037242
+   ],
+   "v7": [
+    25.3164044,
+    54.7037295
+   ],
+   "v8": [
+    25.3163773,
+    54.7036728
+   ],
+   "v9": [
+    25.3162681,
+    54.7036895
+   ],
+   "v10": [
+    25.3162668,
+    54.703684
+   ],
+   "v11": [
+    25.3158971,
+    54.7037429
+   ],
+   "e0": [
+    25.3163937,
+    54.7039458
+   ],
+   "e1": [
+    25.3160688,
+    54.7040293
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 5.1,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        18.91,
+        22.61
+       ],
+       "y": [
+        0.1,
+        2.5
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        21.41,
+        22.61
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "letters",
+       "s": 16.78,
+       "y": 3.9,
+       "height": 1.2,
+       "runs": [
+        [
+         "MA",
+         "#2b4ea2"
+        ],
+        [
+         "X",
+         "#d8333d"
+        ],
+        [
+         "IMA",
+         "#2b4ea2"
+        ]
+       ],
+       "plate": {
+        "pad": 0.3,
+        "color": "#f4f4f2"
+       },
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "letters",
+       "s": 21.78,
+       "y": 3.9,
+       "height": 0.96,
+       "runs": [
+        [
+         "X",
+         "#d8333d"
+        ]
+       ],
+       "plate": {
+        "pad": 0.35,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/51772977"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3414866087"
+   }
+  ],
+  "evidence": "Maxima X V. Grybo g. 21. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0100.las): body 5.1 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing, the MAXIMA sign and the X board on the wall of the mapped customer entrance (node/3414866087, Observed position; arrangement Derived from the chain's dated exteriors; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-60495042",
+  "name": "Maxima XX, Taikos g. 162A",
+  "areas": [
+   "virsuliskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2161451,
+    54.7125442
+   ],
+   "v1": [
+    25.2161435,
+    54.7124815
+   ],
+   "v2": [
+    25.216134,
+    54.7121
+   ],
+   "v3": [
+    25.216043,
+    54.7121008
+   ],
+   "v4": [
+    25.2160418,
+    54.7120513
+   ],
+   "v5": [
+    25.2160417,
+    54.7120479
+   ],
+   "v6": [
+    25.2153643,
+    54.7120535
+   ],
+   "v7": [
+    25.2153662,
+    54.7121308
+   ],
+   "v8": [
+    25.2153767,
+    54.7125506
+   ],
+   "e0": [
+    25.2153767,
+    54.7125506
+   ],
+   "e1": [
+    25.2153662,
+    54.7121308
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.8,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        42.73,
+        46.43
+       ],
+       "y": [
+        0.1,
+        2.2
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        45.23,
+        46.43
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "letters",
+       "s": 39.83,
+       "y": 3.6,
+       "height": 1.2,
+       "runs": [
+        [
+         "MA",
+         "#2b4ea2"
+        ],
+        [
+         "X",
+         "#d8333d"
+        ],
+        [
+         "IMA",
+         "#2b4ea2"
+        ]
+       ],
+       "plate": {
+        "pad": 0.3,
+        "color": "#f4f4f2"
+       },
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "letters",
+       "s": 45.21,
+       "y": 3.6,
+       "height": 0.96,
+       "runs": [
+        [
+         "XX",
+         "#d8333d"
+        ]
+       ],
+       "plate": {
+        "pad": 0.35,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/60495042"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/4216889184"
+   }
+  ],
+  "evidence": "Maxima XX Taikos g. 162A. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0034.las): body 4.8 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing, the MAXIMA sign and the XX board on the wall of the mapped customer entrance (node/4216889184, Observed position; arrangement Derived from the chain's dated exteriors; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-62040483",
+  "name": "Maxima XX, Žalgirio g. 105",
+  "areas": [
+   "snipiskes"
+  ],
+  "anchors": {
+   "v0": [
+    25.2824837,
+    54.7046618
+   ],
+   "v1": [
+    25.2826825,
+    54.7046475
+   ],
+   "v2": [
+    25.2826869,
+    54.7046676
+   ],
+   "v3": [
+    25.2826122,
+    54.704673
+   ],
+   "v4": [
+    25.2826183,
+    54.7047014
+   ],
+   "v5": [
+    25.2826916,
+    54.7046961
+   ],
+   "v6": [
+    25.2826933,
+    54.7047037
+   ],
+   "v7": [
+    25.2831696,
+    54.7046693
+   ],
+   "v8": [
+    25.2830937,
+    54.7043959
+   ],
+   "v9": [
+    25.2832829,
+    54.7043784
+   ],
+   "v10": [
+    25.2832726,
+    54.7043202
+   ],
+   "v11": [
+    25.2832489,
+    54.7043219
+   ],
+   "v12": [
+    25.2832404,
+    54.7042826
+   ],
+   "v13": [
+    25.2832244,
+    54.7042838
+   ],
+   "v14": [
+    25.2832174,
+    54.7042514
+   ],
+   "v15": [
+    25.2830933,
+    54.704281
+   ],
+   "v16": [
+    25.2830827,
+    54.704232
+   ],
+   "v17": [
+    25.2829777,
+    54.7042616
+   ],
+   "v18": [
+    25.2825163,
+    54.704295
+   ],
+   "v19": [
+    25.282539,
+    54.7043995
+   ],
+   "v20": [
+    25.2824287,
+    54.7044075
+   ],
+   "r0_0": [
+    25.282527,
+    54.7045098
+   ],
+   "r0_1": [
+    25.2825554,
+    54.704492
+   ],
+   "r0_2": [
+    25.2825225,
+    54.7044298
+   ],
+   "r0_3": [
+    25.2825526,
+    54.7044022
+   ],
+   "r0_4": [
+    25.2825416,
+    54.7043015
+   ],
+   "r0_5": [
+    25.2830643,
+    54.7042505
+   ],
+   "r0_6": [
+    25.2830854,
+    54.7042859
+   ],
+   "r0_7": [
+    25.2831956,
+    54.7042687
+   ],
+   "r0_8": [
+    25.2832634,
+    54.7043337
+   ],
+   "r0_9": [
+    25.283259,
+    54.7043734
+   ],
+   "r0_10": [
+    25.2830834,
+    54.7043872
+   ],
+   "r0_11": [
+    25.283097,
+    54.7044889
+   ],
+   "r0_12": [
+    25.2829491,
+    54.7044955
+   ],
+   "r0_13": [
+    25.2829223,
+    54.704557
+   ],
+   "r0_14": [
+    25.2825657,
+    54.7045522
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 3.8,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8",
+      "r0_9",
+      "r0_10",
+      "r0_11",
+      "r0_12",
+      "r0_13",
+      "r0_14"
+     ],
+     "top": {
+      "height_m": 7.3
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/62040483"
+   }
+  ],
+  "evidence": "Maxima XX Žalgirio g. 105. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0091.las): body 3.8 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-107205805",
+  "name": "Maxima XX, Tuskulėnų g. 66",
+  "areas": [
+   "neris-west-link"
+  ],
+  "anchors": {
+   "v0": [
+    25.2884786,
+    54.7023581
+   ],
+   "v1": [
+    25.2885103,
+    54.7023578
+   ],
+   "v2": [
+    25.2890213,
+    54.7023527
+   ],
+   "v3": [
+    25.2891702,
+    54.7022426
+   ],
+   "v4": [
+    25.2895839,
+    54.7019361
+   ],
+   "v5": [
+    25.2891655,
+    54.7017208
+   ],
+   "v6": [
+    25.2891293,
+    54.7017212
+   ],
+   "v7": [
+    25.2891251,
+    54.7015805
+   ],
+   "v8": [
+    25.2886307,
+    54.7015854
+   ],
+   "v9": [
+    25.288632,
+    54.7016688
+   ],
+   "v10": [
+    25.2886366,
+    54.7017857
+   ],
+   "v11": [
+    25.2884617,
+    54.7017874
+   ],
+   "e0": [
+    25.2895839,
+    54.7019361
+   ],
+   "e1": [
+    25.2891702,
+    54.7022426
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.3,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        39.3,
+        43.0
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        41.8,
+        43.0
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "letters",
+       "s": 34.77,
+       "y": 5.9,
+       "height": 1.6,
+       "runs": [
+        [
+         "MA",
+         "#2b4ea2"
+        ],
+        [
+         "X",
+         "#d8333d"
+        ],
+        [
+         "IMA",
+         "#2b4ea2"
+        ]
+       ],
+       "plate": {
+        "pad": 0.3,
+        "color": "#f4f4f2"
+       },
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "letters",
+       "s": 41.53,
+       "y": 5.9,
+       "height": 1.28,
+       "runs": [
+        [
+         "XX",
+         "#d8333d"
+        ]
+       ],
+       "plate": {
+        "pad": 0.35,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/107205805"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/2552614587"
+   }
+  ],
+  "evidence": "Maxima XX Tuskulėnų g. 66. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0113.las): body 7.3 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing, the MAXIMA sign and the XX board on the wall of the mapped customer entrance (node/2552614587, Observed position; arrangement Derived from the chain's dated exteriors; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-517727277",
+  "name": "Maxima X, Laisvės pr. 26",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.212348,
+    54.6900193
+   ],
+   "v1": [
+    25.2117484,
+    54.689702
+   ],
+   "v2": [
+    25.2110535,
+    54.6898948
+   ],
+   "v3": [
+    25.211101,
+    54.6899198
+   ],
+   "v4": [
+    25.2116344,
+    54.6902005
+   ],
+   "v5": [
+    25.2123276,
+    54.6900792
+   ],
+   "e0": [
+    25.2116344,
+    54.6902005
+   ],
+   "e1": [
+    25.211101,
+    54.6899198
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 8.1,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        42.46,
+        46.16
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        44.96,
+        46.16
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "letters",
+       "s": 38.96,
+       "y": 6.7,
+       "height": 1.6,
+       "runs": [
+        [
+         "MA",
+         "#2b4ea2"
+        ],
+        [
+         "X",
+         "#d8333d"
+        ],
+        [
+         "IMA",
+         "#2b4ea2"
+        ]
+       ],
+       "plate": {
+        "pad": 0.3,
+        "color": "#f4f4f2"
+       },
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "letters",
+       "s": 45.2,
+       "y": 6.7,
+       "height": 1.28,
+       "runs": [
+        [
+         "X",
+         "#d8333d"
+        ]
+       ],
+       "plate": {
+        "pad": 0.35,
+        "color": "#f4f4f2"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/517727277"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/10996785653"
+   }
+  ],
+  "evidence": "Maxima X Laisvės pr. 26. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0233.las): body 8.1 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing, the MAXIMA sign and the X board on the wall of the mapped customer entrance (node/10996785653, Observed position; arrangement Derived from the chain's dated exteriors; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-24713965",
+  "name": "Iki, Fabijoniškių g. 2A",
+  "areas": [
+   "staneviciaus"
+  ],
+  "anchors": {
+   "v0": [
+    25.244371,
+    54.7219184
+   ],
+   "v1": [
+    25.2440177,
+    54.7225122
+   ],
+   "v2": [
+    25.2441837,
+    54.7225452
+   ],
+   "v3": [
+    25.2441602,
+    54.7225847
+   ],
+   "v4": [
+    25.2442749,
+    54.7226074
+   ],
+   "v5": [
+    25.2442981,
+    54.7225685
+   ],
+   "v6": [
+    25.2446263,
+    54.7226336
+   ],
+   "v7": [
+    25.2446501,
+    54.7225936
+   ],
+   "v8": [
+    25.2447686,
+    54.7226171
+   ],
+   "v9": [
+    25.2448533,
+    54.7224748
+   ],
+   "v10": [
+    25.2447454,
+    54.7224533
+   ],
+   "v11": [
+    25.2450504,
+    54.7219406
+   ],
+   "v12": [
+    25.2449984,
+    54.7219303
+   ],
+   "v13": [
+    25.2450699,
+    54.7218101
+   ],
+   "v14": [
+    25.2448291,
+    54.7217623
+   ],
+   "v15": [
+    25.244538,
+    54.7217045
+   ],
+   "v16": [
+    25.2444065,
+    54.7219255
+   ],
+   "e0": [
+    25.244538,
+    54.7217045
+   ],
+   "e1": [
+    25.2448291,
+    54.7217623
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 5.7,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        15.83,
+        19.53
+       ],
+       "y": [
+        0.1,
+        3.1
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        18.33,
+        19.53
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        3.53,
+        19.53
+       ],
+       "y": [
+        4.2,
+        5.2
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 17.81,
+       "y": 6.6,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/44583604"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3724716288"
+   }
+  ],
+  "evidence": "Iki Fabijoniškių g. 2A. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0321.las, municipal-lidar-76_33-0341.las): body 5.7 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/3724716288, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-251159467",
+  "name": "IKI Senukai, P. Lukšio g. 34",
+  "areas": [
+   "banginis"
+  ],
+  "anchors": {
+   "v0": [
+    25.3020991,
+    54.7101887
+   ],
+   "v1": [
+    25.3021158,
+    54.7105941
+   ],
+   "v2": [
+    25.3025022,
+    54.7105888
+   ],
+   "v3": [
+    25.3025379,
+    54.7105883
+   ],
+   "v4": [
+    25.3025206,
+    54.7101644
+   ],
+   "v5": [
+    25.3024583,
+    54.7100358
+   ],
+   "v6": [
+    25.3025242,
+    54.7100251
+   ],
+   "v7": [
+    25.3024616,
+    54.7098958
+   ],
+   "v8": [
+    25.302527,
+    54.7098852
+   ],
+   "v9": [
+    25.3024639,
+    54.7097549
+   ],
+   "v10": [
+    25.3025117,
+    54.7097471
+   ],
+   "v11": [
+    25.3024426,
+    54.7096044
+   ],
+   "v12": [
+    25.3018616,
+    54.7096983
+   ],
+   "v13": [
+    25.3018793,
+    54.7097349
+   ],
+   "v14": [
+    25.3020567,
+    54.7101012
+   ],
+   "r0_0": [
+    25.3021163,
+    54.7096682
+   ],
+   "r0_1": [
+    25.3021861,
+    54.7096639
+   ],
+   "r0_2": [
+    25.302364,
+    54.7100608
+   ],
+   "r0_3": [
+    25.3022947,
+    54.7100588
+   ],
+   "r0_4": [
+    25.3022566,
+    54.7099411
+   ],
+   "r0_5": [
+    25.3022113,
+    54.7099319
+   ],
+   "e0": [
+    25.3025379,
+    54.7105883
+   ],
+   "e1": [
+    25.3025022,
+    54.7105888
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.8,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5"
+     ],
+     "top": {
+      "height_m": 8.8
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.3,
+        2.0
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        0.8,
+        2.0
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/621117353"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3306248879"
+   }
+  ],
+  "evidence": "IKI Senukai P. Lukšio g. 34. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0036.las, municipal-lidar-76_32-0056.las): body 6.8 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing on the 2.3 m wall of the mapped customer entrance (node/3306248879, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; no sign drawn). The chain's sign does not fit that wall and is left out (no lettering on this model). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-51850642",
+  "name": "IKI Jeruzalė, Jeruzalės g. 17",
+  "areas": [
+   "jeruzales-market"
+  ],
+  "anchors": {
+   "v0": [
+    25.2781467,
+    54.7434033
+   ],
+   "v1": [
+    25.2780878,
+    54.7430812
+   ],
+   "v2": [
+    25.2781404,
+    54.743078
+   ],
+   "v3": [
+    25.278686,
+    54.7430447
+   ],
+   "v4": [
+    25.278674,
+    54.7429793
+   ],
+   "v5": [
+    25.27966,
+    54.7429192
+   ],
+   "v6": [
+    25.2796809,
+    54.7430339
+   ],
+   "v7": [
+    25.2795821,
+    54.7430399
+   ],
+   "v8": [
+    25.2796605,
+    54.7434689
+   ],
+   "v9": [
+    25.2793419,
+    54.7434883
+   ],
+   "v10": [
+    25.2793084,
+    54.7433053
+   ],
+   "v11": [
+    25.2791403,
+    54.7433155
+   ],
+   "v12": [
+    25.2791525,
+    54.743382
+   ],
+   "v13": [
+    25.2789443,
+    54.7433947
+   ],
+   "v14": [
+    25.2789371,
+    54.7433552
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.5,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/661430990"
+   }
+  ],
+  "evidence": "IKI Jeruzalė Jeruzalės g. 17. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0150.las): body 6.5 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-63106944",
+  "name": "Iki Žemyna, Žemynos g. 2",
+  "areas": [
+   "pasilaiciai-south"
+  ],
+  "anchors": {
+   "v0": [
+    25.2253828,
+    54.7257293
+   ],
+   "v1": [
+    25.2253811,
+    54.7256687
+   ],
+   "v2": [
+    25.2253794,
+    54.7256071
+   ],
+   "v3": [
+    25.2253891,
+    54.725607
+   ],
+   "v4": [
+    25.2253853,
+    54.7254692
+   ],
+   "v5": [
+    25.2254106,
+    54.725469
+   ],
+   "v6": [
+    25.2254045,
+    54.7252467
+   ],
+   "v7": [
+    25.225634,
+    54.7252446
+   ],
+   "v8": [
+    25.2256301,
+    54.7251049
+   ],
+   "v9": [
+    25.2257749,
+    54.7251036
+   ],
+   "v10": [
+    25.2257758,
+    54.7251357
+   ],
+   "v11": [
+    25.2257861,
+    54.7251356
+   ],
+   "v12": [
+    25.225789,
+    54.7252404
+   ],
+   "v13": [
+    25.2259576,
+    54.7252389
+   ],
+   "v14": [
+    25.2259618,
+    54.7253938
+   ],
+   "v15": [
+    25.2258918,
+    54.7253944
+   ],
+   "v16": [
+    25.2258976,
+    54.7256054
+   ],
+   "v17": [
+    25.2257186,
+    54.7256071
+   ],
+   "v18": [
+    25.2257195,
+    54.7256423
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 5.5,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/1836944729"
+   }
+  ],
+  "evidence": "Iki Žemyna Žemynos g. 2. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0316.las): body 5.5 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-78029382",
+  "name": "Iki Kapsai, Kapsų g. 22",
+  "areas": [
+   "naujininkai-centre"
+  ],
+  "anchors": {
+   "v0": [
+    25.2771421,
+    54.6611686
+   ],
+   "v1": [
+    25.2770375,
+    54.6611783
+   ],
+   "v2": [
+    25.2770412,
+    54.6611918
+   ],
+   "v3": [
+    25.2768786,
+    54.6612069
+   ],
+   "v4": [
+    25.2768806,
+    54.6612142
+   ],
+   "v5": [
+    25.2768404,
+    54.661218
+   ],
+   "v6": [
+    25.2768355,
+    54.6612003
+   ],
+   "v7": [
+    25.2767375,
+    54.6612095
+   ],
+   "v8": [
+    25.2767347,
+    54.6611996
+   ],
+   "v9": [
+    25.2766686,
+    54.6612058
+   ],
+   "v10": [
+    25.276665,
+    54.661193
+   ],
+   "v11": [
+    25.2765575,
+    54.661203
+   ],
+   "v12": [
+    25.2765631,
+    54.6612229
+   ],
+   "v13": [
+    25.2764918,
+    54.6612296
+   ],
+   "v14": [
+    25.2765044,
+    54.6612745
+   ],
+   "v15": [
+    25.2764504,
+    54.6612795
+   ],
+   "v16": [
+    25.276468,
+    54.6613427
+   ],
+   "v17": [
+    25.2765101,
+    54.6613387
+   ],
+   "v18": [
+    25.2765207,
+    54.6613768
+   ],
+   "v19": [
+    25.2766259,
+    54.661367
+   ],
+   "v20": [
+    25.2766124,
+    54.6613185
+   ],
+   "v21": [
+    25.276651,
+    54.6613149
+   ],
+   "v22": [
+    25.2766535,
+    54.6613238
+   ],
+   "v23": [
+    25.2767496,
+    54.6613148
+   ],
+   "v24": [
+    25.2767531,
+    54.6613276
+   ],
+   "v25": [
+    25.276902,
+    54.6613137
+   ],
+   "v26": [
+    25.2769049,
+    54.6613239
+   ],
+   "v27": [
+    25.2771123,
+    54.6613045
+   ],
+   "v28": [
+    25.2771095,
+    54.6612947
+   ],
+   "v29": [
+    25.2771465,
+    54.6612912
+   ],
+   "v30": [
+    25.2771488,
+    54.6612996
+   ],
+   "v31": [
+    25.2772579,
+    54.6612894
+   ],
+   "v32": [
+    25.2772426,
+    54.6612346
+   ],
+   "v33": [
+    25.2773272,
+    54.6612267
+   ],
+   "v34": [
+    25.2773256,
+    54.6612208
+   ],
+   "v35": [
+    25.2773607,
+    54.6612176
+   ],
+   "v36": [
+    25.2773643,
+    54.6612304
+   ],
+   "v37": [
+    25.2775721,
+    54.661211
+   ],
+   "v38": [
+    25.2775692,
+    54.6612006
+   ],
+   "v39": [
+    25.2776066,
+    54.6611971
+   ],
+   "v40": [
+    25.277609,
+    54.6612058
+   ],
+   "v41": [
+    25.2777187,
+    54.6611956
+   ],
+   "v42": [
+    25.2777339,
+    54.66125
+   ],
+   "v43": [
+    25.2778,
+    54.6612439
+   ],
+   "v44": [
+    25.2778048,
+    54.6612608
+   ],
+   "v45": [
+    25.2780336,
+    54.6612395
+   ],
+   "v46": [
+    25.2780292,
+    54.661224
+   ],
+   "v47": [
+    25.278257,
+    54.6612027
+   ],
+   "v48": [
+    25.2781921,
+    54.6609702
+   ],
+   "v49": [
+    25.2777726,
+    54.6610093
+   ],
+   "v50": [
+    25.2777751,
+    54.6610185
+   ],
+   "v51": [
+    25.2777268,
+    54.661023
+   ],
+   "v52": [
+    25.2777419,
+    54.6610771
+   ],
+   "v53": [
+    25.2776107,
+    54.6610893
+   ],
+   "v54": [
+    25.2776068,
+    54.661075
+   ],
+   "v55": [
+    25.2774982,
+    54.6610851
+   ],
+   "v56": [
+    25.2775026,
+    54.6611009
+   ],
+   "v57": [
+    25.277299,
+    54.6611199
+   ],
+   "v58": [
+    25.2772957,
+    54.6611079
+   ],
+   "v59": [
+    25.2771881,
+    54.6611179
+   ],
+   "v60": [
+    25.2772046,
+    54.661177
+   ],
+   "v61": [
+    25.277146,
+    54.6611825
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.3,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/4776577017"
+   }
+  ],
+  "evidence": "Iki Kapsai Kapsų g. 22. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_31-0070.las): body 6.3 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-28137474",
+  "name": "Iki, Antakalnio g. 71",
+  "areas": [
+   "antakalnis-centre"
+  ],
+  "anchors": {
+   "v0": [
+    25.3165704,
+    54.714168
+   ],
+   "v1": [
+    25.316538,
+    54.7140697
+   ],
+   "v2": [
+    25.3165131,
+    54.7139941
+   ],
+   "v3": [
+    25.3164643,
+    54.7139995
+   ],
+   "v4": [
+    25.3164596,
+    54.7139852
+   ],
+   "v5": [
+    25.3162029,
+    54.7140134
+   ],
+   "v6": [
+    25.3160495,
+    54.7140303
+   ],
+   "v7": [
+    25.316052,
+    54.7140378
+   ],
+   "v8": [
+    25.3160545,
+    54.7140454
+   ],
+   "v9": [
+    25.3160052,
+    54.7140508
+   ],
+   "v10": [
+    25.3160705,
+    54.7142492
+   ],
+   "v11": [
+    25.3161793,
+    54.7145793
+   ],
+   "v12": [
+    25.3161998,
+    54.7145771
+   ],
+   "v13": [
+    25.3166509,
+    54.7145275
+   ],
+   "v14": [
+    25.3167193,
+    54.714735
+   ],
+   "v15": [
+    25.3168832,
+    54.714717
+   ],
+   "v16": [
+    25.3167961,
+    54.7144528
+   ],
+   "v17": [
+    25.3168118,
+    54.714451
+   ],
+   "v18": [
+    25.3167134,
+    54.7141522
+   ],
+   "r1_0": [
+    25.3161527,
+    54.7140468
+   ],
+   "r1_1": [
+    25.3163519,
+    54.7140379
+   ],
+   "r1_2": [
+    25.3163818,
+    54.714003
+   ],
+   "r1_3": [
+    25.3164277,
+    54.7140062
+   ],
+   "r1_4": [
+    25.3164389,
+    54.7140506
+   ],
+   "r1_5": [
+    25.3163864,
+    54.7140731
+   ],
+   "r1_6": [
+    25.316185,
+    54.7140997
+   ],
+   "e0": [
+    25.3161793,
+    54.7145793
+   ],
+   "e1": [
+    25.3160705,
+    54.7142492
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 3.6,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r1_0",
+      "r1_1",
+      "r1_2",
+      "r1_3",
+      "r1_4",
+      "r1_5",
+      "r1_6"
+     ],
+     "top": {
+      "height_m": 7.3
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        33.41,
+        37.11
+       ],
+       "y": [
+        0.1,
+        1.0
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        35.91,
+        37.11
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        21.11,
+        37.11
+       ],
+       "y": [
+        2.1,
+        3.1
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 35.39,
+       "y": 4.5,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/13393272851"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/14232902659"
+   }
+  ],
+  "evidence": "Iki Antakalnio g. 71. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0020.las, municipal-lidar-76_33-0400.las): body 3.6 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/14232902659, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-19782617",
+  "name": "IKI Papartis, Architektų g. 43",
+  "areas": [
+   "lazdynai-estate"
+  ],
+  "anchors": {
+   "v0": [
+    25.200937,
+    54.674709
+   ],
+   "v1": [
+    25.2013008,
+    54.6744407
+   ],
+   "v2": [
+    25.2013755,
+    54.6744745
+   ],
+   "v3": [
+    25.2014125,
+    54.6744473
+   ],
+   "v4": [
+    25.2018045,
+    54.6746251
+   ],
+   "v5": [
+    25.2017448,
+    54.6746691
+   ],
+   "v6": [
+    25.2019146,
+    54.6747461
+   ],
+   "v7": [
+    25.2017804,
+    54.6748451
+   ],
+   "v8": [
+    25.2017424,
+    54.6748731
+   ],
+   "v9": [
+    25.2017272,
+    54.6748843
+   ],
+   "v10": [
+    25.2016063,
+    54.6748294
+   ],
+   "v11": [
+    25.2015636,
+    54.6748609
+   ],
+   "v12": [
+    25.2015708,
+    54.6748642
+   ],
+   "v13": [
+    25.2014293,
+    54.6749685
+   ],
+   "v14": [
+    25.2012181,
+    54.6748728
+   ],
+   "v15": [
+    25.2012059,
+    54.6748818
+   ],
+   "v16": [
+    25.2011487,
+    54.6748558
+   ],
+   "v17": [
+    25.2011608,
+    54.6748469
+   ],
+   "v18": [
+    25.2011466,
+    54.6748405
+   ],
+   "v19": [
+    25.2011773,
+    54.6748179
+   ],
+   "r0_0": [
+    25.2012205,
+    54.6748573
+   ],
+   "r0_1": [
+    25.201622,
+    54.6745625
+   ],
+   "r0_2": [
+    25.2017703,
+    54.6746171
+   ],
+   "r0_3": [
+    25.2017282,
+    54.6746742
+   ],
+   "r0_4": [
+    25.2018834,
+    54.6747435
+   ],
+   "r0_5": [
+    25.2017428,
+    54.6748544
+   ],
+   "r0_6": [
+    25.2015809,
+    54.6747975
+   ],
+   "r0_7": [
+    25.2015892,
+    54.6748304
+   ],
+   "r0_8": [
+    25.2015031,
+    54.6748531
+   ],
+   "r0_9": [
+    25.2014017,
+    54.6749325
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 5.5,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8",
+      "r0_9"
+     ],
+     "top": {
+      "height_m": 7.7
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/19782617"
+   }
+  ],
+  "evidence": "IKI Papartis Architektų g. 43. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0350.las, municipal-lidar-75_32-0351.las, municipal-lidar-75_32-0370.las, municipal-lidar-75_32-0371.las): body 5.5 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-26729408",
+  "name": "IKI Žvėryno Žiedas, Žalioji g. 2",
+  "areas": [
+   "zverynas-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2474293,
+    54.6981546
+   ],
+   "v1": [
+    25.2474381,
+    54.6981745
+   ],
+   "v2": [
+    25.2473507,
+    54.6981875
+   ],
+   "v3": [
+    25.2474322,
+    54.6983706
+   ],
+   "v4": [
+    25.2477415,
+    54.6983246
+   ],
+   "v5": [
+    25.2479973,
+    54.6982866
+   ],
+   "v6": [
+    25.2479226,
+    54.6981187
+   ],
+   "v7": [
+    25.2478863,
+    54.6981241
+   ],
+   "v8": [
+    25.2478707,
+    54.698089
+   ],
+   "e0": [
+    25.2479973,
+    54.6982866
+   ],
+   "e1": [
+    25.2477415,
+    54.6983246
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.6,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        13.02,
+        16.72
+       ],
+       "y": [
+        0.1,
+        2.0
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        15.52,
+        16.72
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.72,
+        16.72
+       ],
+       "y": [
+        3.1,
+        4.1
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 15.0,
+       "y": 5.5,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/26729408"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3262547921"
+   }
+  ],
+  "evidence": "IKI Žvėryno Žiedas Žalioji g. 2. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0142.las): body 4.6 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/3262547921, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-27266936",
+  "name": "Norfa XXL „Kometa“, L. Asanavičiūtės g. 29",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2163609,
+    54.6929336
+   ],
+   "v1": [
+    25.2165698,
+    54.6930051
+   ],
+   "v2": [
+    25.2166813,
+    54.6932334
+   ],
+   "v3": [
+    25.2167233,
+    54.6932266
+   ],
+   "v4": [
+    25.2167426,
+    54.6932661
+   ],
+   "v5": [
+    25.2167006,
+    54.693273
+   ],
+   "v6": [
+    25.2167934,
+    54.6934632
+   ],
+   "v7": [
+    25.216756,
+    54.6934693
+   ],
+   "v8": [
+    25.2168645,
+    54.6936916
+   ],
+   "v9": [
+    25.2168042,
+    54.6937014
+   ],
+   "v10": [
+    25.2167948,
+    54.6936822
+   ],
+   "v11": [
+    25.2166547,
+    54.6937051
+   ],
+   "v12": [
+    25.2166055,
+    54.6936043
+   ],
+   "v13": [
+    25.2164113,
+    54.693636
+   ],
+   "v14": [
+    25.2163746,
+    54.6935607
+   ],
+   "v15": [
+    25.2162743,
+    54.6935771
+   ],
+   "v16": [
+    25.2162629,
+    54.6935536
+   ],
+   "v17": [
+    25.2161159,
+    54.6935776
+   ],
+   "v18": [
+    25.2160236,
+    54.6933885
+   ],
+   "v19": [
+    25.2160065,
+    54.6933913
+   ],
+   "v20": [
+    25.2159874,
+    54.6933522
+   ],
+   "v21": [
+    25.2160046,
+    54.6933494
+   ],
+   "v22": [
+    25.2159496,
+    54.6932369
+   ],
+   "v23": [
+    25.2160234,
+    54.6932248
+   ],
+   "v24": [
+    25.215941,
+    54.6930561
+   ],
+   "v25": [
+    25.2159255,
+    54.6930586
+   ],
+   "v26": [
+    25.2159048,
+    54.6930162
+   ],
+   "v27": [
+    25.215998,
+    54.693001
+   ],
+   "v28": [
+    25.2159943,
+    54.6929934
+   ],
+   "r0_0": [
+    25.2159529,
+    54.6930596
+   ],
+   "r0_1": [
+    25.2160366,
+    54.6930286
+   ],
+   "r0_2": [
+    25.2164416,
+    54.6929711
+   ],
+   "r0_3": [
+    25.2164928,
+    54.6929912
+   ],
+   "r0_4": [
+    25.2166111,
+    54.6932344
+   ],
+   "r0_5": [
+    25.2167106,
+    54.6932377
+   ],
+   "r0_6": [
+    25.2167175,
+    54.6932603
+   ],
+   "r0_7": [
+    25.2166518,
+    54.6932912
+   ],
+   "r0_8": [
+    25.2163708,
+    54.6933402
+   ],
+   "r0_9": [
+    25.2163627,
+    54.6933728
+   ],
+   "r0_10": [
+    25.2163122,
+    54.6933847
+   ],
+   "r0_11": [
+    25.2162283,
+    54.6933676
+   ],
+   "r0_12": [
+    25.2160451,
+    54.6933868
+   ],
+   "r0_13": [
+    25.2160085,
+    54.6933568
+   ],
+   "r0_14": [
+    25.2160692,
+    54.693322
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.7,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8",
+      "r0_9",
+      "r0_10",
+      "r0_11",
+      "r0_12",
+      "r0_13",
+      "r0_14"
+     ],
+     "top": {
+      "height_m": 7.2
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/27266936"
+   }
+  ],
+  "evidence": "Norfa XXL „Kometa“ L. Asanavičiūtės g. 29. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0194.las, municipal-lidar-75_32-0214.las): body 4.7 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-29285078",
+  "name": "Iki, S. Stanevičiaus g. 23",
+  "areas": [
+   "staneviciaus"
+  ],
+  "anchors": {
+   "v0": [
+    25.2547178,
+    54.7237649
+   ],
+   "v1": [
+    25.2549153,
+    54.7237634
+   ],
+   "v2": [
+    25.2549158,
+    54.723787
+   ],
+   "v3": [
+    25.2554788,
+    54.7237828
+   ],
+   "v4": [
+    25.2554852,
+    54.7240703
+   ],
+   "v5": [
+    25.2553919,
+    54.724071
+   ],
+   "v6": [
+    25.255393,
+    54.7241169
+   ],
+   "v7": [
+    25.2551173,
+    54.724119
+   ],
+   "v8": [
+    25.2551203,
+    54.7242538
+   ],
+   "v9": [
+    25.2549368,
+    54.7242551
+   ],
+   "v10": [
+    25.2549373,
+    54.7242793
+   ],
+   "v11": [
+    25.2547295,
+    54.7242809
+   ],
+   "r0_0": [
+    25.2547407,
+    54.7237782
+   ],
+   "r0_1": [
+    25.2548902,
+    54.7237767
+   ],
+   "r0_2": [
+    25.254931,
+    54.7237986
+   ],
+   "r0_3": [
+    25.2549415,
+    54.7240771
+   ],
+   "r0_4": [
+    25.2551265,
+    54.7240733
+   ],
+   "r0_5": [
+    25.2550932,
+    54.7242412
+   ],
+   "r0_6": [
+    25.2549402,
+    54.7242435
+   ],
+   "r0_7": [
+    25.2549043,
+    54.7242706
+   ],
+   "r0_8": [
+    25.2547456,
+    54.7242679
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.1,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8"
+     ],
+     "top": {
+      "height_m": 8.9
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/29285078"
+   }
+  ],
+  "evidence": "Iki S. Stanevičiaus g. 23. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0304.las, municipal-lidar-76_33-0324.las): body 4.1 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-40010479",
+  "name": "IKI Šaltinėlis, Žirmūnų g. 106E",
+  "areas": [
+   "zirmunai-zirmunu-2"
+  ],
+  "anchors": {
+   "v0": [
+    25.2984295,
+    54.72584
+   ],
+   "v1": [
+    25.2989776,
+    54.7258336
+   ],
+   "v2": [
+    25.2989863,
+    54.7260809
+   ],
+   "v3": [
+    25.2990389,
+    54.7260803
+   ],
+   "v4": [
+    25.2990431,
+    54.7262009
+   ],
+   "v5": [
+    25.2990446,
+    54.7262423
+   ],
+   "v6": [
+    25.2984439,
+    54.7262494
+   ],
+   "v7": [
+    25.2984304,
+    54.7258645
+   ],
+   "r0_0": [
+    25.2986288,
+    54.725897
+   ],
+   "r0_1": [
+    25.2987598,
+    54.7258776
+   ],
+   "r0_2": [
+    25.298818,
+    54.7258987
+   ],
+   "r0_3": [
+    25.2988188,
+    54.7260828
+   ],
+   "r0_4": [
+    25.2986247,
+    54.7260729
+   ],
+   "e0": [
+    25.2984439,
+    54.7262494
+   ],
+   "e1": [
+    25.2984304,
+    54.7258645
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.4,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4"
+     ],
+     "top": {
+      "height_m": 9.8
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        38.85,
+        42.55
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        41.35,
+        42.55
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        26.55,
+        42.55
+       ],
+       "y": [
+        5.9,
+        6.9
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 40.83,
+       "y": 8.3,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/40010479"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/2598238746"
+   }
+  ],
+  "evidence": "IKI Šaltinėlis Žirmūnų g. 106E. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0295.las, municipal-lidar-76_33-0315.las): body 7.4 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/2598238746, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-77461801",
+  "name": "IKI Pavasaris, Jonažolių g. 1",
+  "areas": [
+   "lazdynai-estate"
+  ],
+  "anchors": {
+   "v0": [
+    25.214572,
+    54.6672374
+   ],
+   "v1": [
+    25.2153456,
+    54.6669841
+   ],
+   "v2": [
+    25.2153328,
+    54.6669707
+   ],
+   "v3": [
+    25.2153493,
+    54.6669654
+   ],
+   "v4": [
+    25.2152673,
+    54.6668796
+   ],
+   "v5": [
+    25.2151883,
+    54.6669049
+   ],
+   "v6": [
+    25.2150988,
+    54.6668112
+   ],
+   "v7": [
+    25.2149676,
+    54.6667898
+   ],
+   "v8": [
+    25.2144739,
+    54.6669559
+   ],
+   "v9": [
+    25.2145107,
+    54.667084
+   ],
+   "r0_0": [
+    25.2145495,
+    54.6669533
+   ],
+   "r0_1": [
+    25.2149867,
+    54.6668021
+   ],
+   "r0_2": [
+    25.2151887,
+    54.6670108
+   ],
+   "r0_3": [
+    25.2151363,
+    54.6670427
+   ],
+   "r0_4": [
+    25.2149795,
+    54.6670455
+   ],
+   "r0_5": [
+    25.2149861,
+    54.6670793
+   ],
+   "r0_6": [
+    25.2148453,
+    54.6671263
+   ],
+   "r0_7": [
+    25.2147916,
+    54.6671094
+   ],
+   "r0_8": [
+    25.2147487,
+    54.6671248
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.5,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5",
+      "r0_6",
+      "r0_7",
+      "r0_8"
+     ],
+     "top": {
+      "height_m": 7.2
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/77461801"
+   }
+  ],
+  "evidence": "IKI Pavasaris Jonažolių g. 1. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_31-0034.las): body 4.5 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-96855057",
+  "name": "IKI Buivydiškės, Buivydiškių g. 17",
+  "areas": [
+   "virsuliskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2382803,
+    54.7138
+   ],
+   "v1": [
+    25.2383765,
+    54.7138732
+   ],
+   "v2": [
+    25.2391066,
+    54.7138189
+   ],
+   "v3": [
+    25.2387266,
+    54.7135307
+   ],
+   "v4": [
+    25.2386152,
+    54.713592
+   ],
+   "v5": [
+    25.238408,
+    54.7137126
+   ],
+   "r0_0": [
+    25.2385363,
+    54.713654
+   ],
+   "r0_1": [
+    25.2387284,
+    54.7135462
+   ],
+   "r0_2": [
+    25.2389031,
+    54.7136818
+   ],
+   "r0_3": [
+    25.2386264,
+    54.7136728
+   ],
+   "e0": [
+    25.238408,
+    54.7137126
+   ],
+   "e1": [
+    25.2386152,
+    54.713592
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.8,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3"
+     ],
+     "top": {
+      "height_m": 7.6
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        14.93,
+        18.63
+       ],
+       "y": [
+        0.1,
+        2.2
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        17.43,
+        18.63
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        2.63,
+        18.63
+       ],
+       "y": [
+        3.3,
+        4.3
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 16.91,
+       "y": 5.7,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/96855057"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3922618255"
+   }
+  ],
+  "evidence": "IKI Buivydiškės Buivydiškių g. 17. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0020.las): body 4.8 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/3922618255, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-104028057",
+  "name": "IKI Cento Ąžuolas, Architektų g. 214",
+  "areas": [
+   "west"
+  ],
+  "anchors": {
+   "v0": [
+    25.2181542,
+    54.6794425
+   ],
+   "v1": [
+    25.2176509,
+    54.6795167
+   ],
+   "v2": [
+    25.2175947,
+    54.6793895
+   ],
+   "v3": [
+    25.2175203,
+    54.6792208
+   ],
+   "v4": [
+    25.2178969,
+    54.6791652
+   ],
+   "v5": [
+    25.2179422,
+    54.6792679
+   ],
+   "v6": [
+    25.2179152,
+    54.6792718
+   ],
+   "v7": [
+    25.2179333,
+    54.6793127
+   ],
+   "v8": [
+    25.2179221,
+    54.6793143
+   ],
+   "v9": [
+    25.2179555,
+    54.67939
+   ],
+   "v10": [
+    25.2179372,
+    54.6793927
+   ],
+   "v11": [
+    25.2179444,
+    54.6794091
+   ],
+   "v12": [
+    25.2181276,
+    54.6793821
+   ],
+   "r0_0": [
+    25.2175454,
+    54.6792293
+   ],
+   "r0_1": [
+    25.2177933,
+    54.6791929
+   ],
+   "r0_2": [
+    25.2178857,
+    54.6794128
+   ],
+   "r0_3": [
+    25.2181067,
+    54.6793953
+   ],
+   "r0_4": [
+    25.2181296,
+    54.6794367
+   ],
+   "r0_5": [
+    25.2176699,
+    54.6795034
+   ],
+   "e0": [
+    25.2176509,
+    54.6795167
+   ],
+   "e1": [
+    25.2175947,
+    54.6793895
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.7,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [
+    {
+     "ring": [
+      "r0_0",
+      "r0_1",
+      "r0_2",
+      "r0_3",
+      "r0_4",
+      "r0_5"
+     ],
+     "top": {
+      "height_m": 7.8
+     },
+     "color": "#a7abae",
+     "roof_color": "#9ea4a8"
+    }
+   ],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        10.61,
+        14.31
+       ],
+       "y": [
+        0.1,
+        2.1
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        13.11,
+        14.31
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.3,
+        14.31
+       ],
+       "y": [
+        3.2,
+        4.2
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 12.59,
+       "y": 5.6,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/104028057"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3312604460"
+   }
+  ],
+  "evidence": "IKI Cento Ąžuolas Architektų g. 214. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0314.las, municipal-lidar-75_32-0315.las, municipal-lidar-75_32-0334.las, municipal-lidar-75_32-0335.las): body 4.7 m (the lowest level over 15 % of the roof), 1 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/3312604460, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-126176918",
+  "name": "IKI Rygos, Rygos g. 41",
+  "areas": [
+   "justiniskes-estate"
+  ],
+  "anchors": {
+   "v0": [
+    25.2157825,
+    54.7189048
+   ],
+   "v1": [
+    25.2157806,
+    54.7188583
+   ],
+   "v2": [
+    25.2160543,
+    54.7188544
+   ],
+   "v3": [
+    25.2161109,
+    54.7188536
+   ],
+   "v4": [
+    25.216121,
+    54.7190915
+   ],
+   "v5": [
+    25.2157972,
+    54.7190961
+   ],
+   "v6": [
+    25.2157994,
+    54.7191491
+   ],
+   "v7": [
+    25.215467,
+    54.7191539
+   ],
+   "v8": [
+    25.2153949,
+    54.7190997
+   ],
+   "v9": [
+    25.2153537,
+    54.7191003
+   ],
+   "v10": [
+    25.2153456,
+    54.718911
+   ],
+   "v11": [
+    25.2153865,
+    54.7189104
+   ],
+   "e0": [
+    25.2157806,
+    54.7188583
+   ],
+   "e1": [
+    25.2160543,
+    54.7188544
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.2,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        13.64,
+        17.34
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        16.14,
+        17.34
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        1.34,
+        17.34
+       ],
+       "y": [
+        4.7,
+        5.7
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 15.62,
+       "y": 7.1,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/126176918"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/4965727769"
+   }
+  ],
+  "evidence": "IKI Rygos Rygos g. 41. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0374.las): body 6.2 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/4965727769, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-149141472",
+  "name": "Norfa XL, A. P. Kavoliuko g. 6",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.211068,
+    54.6979787
+   ],
+   "v1": [
+    25.2116919,
+    54.6978578
+   ],
+   "v2": [
+    25.2115788,
+    54.697663
+   ],
+   "v3": [
+    25.2114942,
+    54.6976794
+   ],
+   "v4": [
+    25.2114565,
+    54.6976143
+   ],
+   "v5": [
+    25.2106397,
+    54.6977726
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.3,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/149141472"
+   }
+  ],
+  "evidence": "Norfa XL A. P. Kavoliuko g. 6. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0153.las): body 6.3 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-196001969",
+  "name": "Norfa XXL, Ukmergės g. 298",
+  "areas": [
+   "pasilaiciai-south"
+  ],
+  "anchors": {
+   "v0": [
+    25.229144,
+    54.7375688
+   ],
+   "v1": [
+    25.2290776,
+    54.7375362
+   ],
+   "v2": [
+    25.2289852,
+    54.7375989
+   ],
+   "v3": [
+    25.2286338,
+    54.7374264
+   ],
+   "v4": [
+    25.2287272,
+    54.737363
+   ],
+   "v5": [
+    25.2286669,
+    54.7373334
+   ],
+   "v6": [
+    25.2289554,
+    54.7371376
+   ],
+   "v7": [
+    25.2288727,
+    54.737097
+   ],
+   "v8": [
+    25.2289382,
+    54.7370525
+   ],
+   "v9": [
+    25.2288773,
+    54.7370226
+   ],
+   "v10": [
+    25.2289672,
+    54.7369615
+   ],
+   "v11": [
+    25.2290281,
+    54.7369915
+   ],
+   "v12": [
+    25.2294909,
+    54.7366773
+   ],
+   "v13": [
+    25.2300516,
+    54.7369526
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.2,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/196001969"
+   }
+  ],
+  "evidence": "Norfa XXL Ukmergės g. 298. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0197.las, municipal-lidar-75_33-0217.las): body 7.2 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-319563882",
+  "name": "Rimi Hypermarket, Rygos g. 8",
+  "areas": [
+   "justiniskes-east"
+  ],
+  "anchors": {
+   "v0": [
+    25.2242818,
+    54.7153549
+   ],
+   "v1": [
+    25.2244595,
+    54.7153125
+   ],
+   "v2": [
+    25.2244734,
+    54.715332
+   ],
+   "v3": [
+    25.2250354,
+    54.7151981
+   ],
+   "v4": [
+    25.2255525,
+    54.7159222
+   ],
+   "v5": [
+    25.2248455,
+    54.7160051
+   ],
+   "v6": [
+    25.2244371,
+    54.7154334
+   ],
+   "v7": [
+    25.2243523,
+    54.7154536
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.7,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/319563882"
+   }
+  ],
+  "evidence": "Rimi Hypermarket Rygos g. 8. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_32-0016.las, municipal-lidar-75_33-0396.las): body 6.7 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-383033002",
+  "name": "Rimi Hyper, Linkmenų g. 22",
+  "areas": [
+   "snipiskes-north"
+  ],
+  "anchors": {
+   "v0": [
+    25.2676884,
+    54.7065239
+   ],
+   "v1": [
+    25.2686731,
+    54.7063268
+   ],
+   "v2": [
+    25.2682241,
+    54.7055779
+   ],
+   "v3": [
+    25.2679735,
+    54.7056522
+   ],
+   "v4": [
+    25.2679238,
+    54.7056584
+   ],
+   "v5": [
+    25.2672221,
+    54.7057463
+   ],
+   "e0": [
+    25.2672221,
+    54.7057463
+   ],
+   "e1": [
+    25.2679238,
+    54.7056584
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.7,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        42.27,
+        45.97
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        44.77,
+        45.97
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "letters",
+       "s": 43.23,
+       "y": 6.5,
+       "height": 1.3,
+       "runs": [
+        [
+         "RIMI",
+         "#ffffff"
+        ]
+       ],
+       "plate": {
+        "pad": 0.4,
+        "color": "#e2001a"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/383033002"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/13567851179"
+   }
+  ],
+  "evidence": "Rimi Hyper Linkmenų g. 22. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_32-0067.las, municipal-lidar-76_32-0068.las, municipal-lidar-76_32-0087.las, municipal-lidar-76_32-0088.las): body 7.7 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/13567851179, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-400469305",
+  "name": "IKI Antakalnis, Nemenčinės pl. 2",
+  "areas": [
+   "antakalnis-nemencines"
+  ],
+  "anchors": {
+   "v0": [
+    25.3189061,
+    54.7239341
+   ],
+   "v1": [
+    25.3196584,
+    54.7244752
+   ],
+   "v2": [
+    25.3201207,
+    54.7242608
+   ],
+   "v3": [
+    25.3201049,
+    54.7242495
+   ],
+   "v4": [
+    25.3199512,
+    54.7241389
+   ],
+   "v5": [
+    25.3198449,
+    54.7240624
+   ],
+   "v6": [
+    25.3190331,
+    54.723802
+   ],
+   "e0": [
+    25.3198449,
+    54.7240624
+   ],
+   "e1": [
+    25.3199512,
+    54.7241389
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 7.2,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": [
+    {
+     "edge": [
+      "e0",
+      "e1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        6.93,
+        10.63
+       ],
+       "y": [
+        0.1,
+        3.4
+       ],
+       "bay_m": 2.0,
+       "frame": "#c9cdd0",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "door",
+       "s": [
+        9.43,
+        10.63
+       ],
+       "y": [
+        0,
+        2.6
+       ],
+       "color": "#5f7681"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0.3,
+        10.63
+       ],
+       "y": [
+        5.7,
+        6.7
+       ],
+       "color": "#f0a51c"
+      },
+      {
+       "kind": "letters",
+       "s": 8.91,
+       "y": 8.1,
+       "height": 1.1,
+       "runs": [
+        [
+         "IKI",
+         "#4f9a3a"
+        ]
+       ],
+       "plate": {
+        "pad": 0.45,
+        "color": "#ffffff"
+       },
+       "illumination": "cool wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/400469305"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/13565049659"
+   }
+  ],
+  "evidence": "IKI Antakalnis Nemenčinės pl. 2. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-76_33-0320.las, municipal-lidar-77_33-0301.las): body 7.2 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). Entrance glazing and the chain's sign on the wall of the mapped customer entrance (node/13565049659, Observed position; arrangement Derived from the chain's dated exteriors in chains.json; the sign backlit with the cool wash). "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-559531116",
+  "name": "Iki, Gabijos g. 36",
+  "areas": [
+   "pasilaiciai-south"
+  ],
+  "anchors": {
+   "v0": [
+    25.2240302,
+    54.7362004
+   ],
+   "v1": [
+    25.2240739,
+    54.7361536
+   ],
+   "v2": [
+    25.223528,
+    54.7359837
+   ],
+   "v3": [
+    25.2237551,
+    54.7357404
+   ],
+   "v4": [
+    25.2244444,
+    54.7359549
+   ],
+   "v5": [
+    25.2244202,
+    54.7359809
+   ],
+   "v6": [
+    25.2244639,
+    54.7359945
+   ],
+   "v7": [
+    25.2243995,
+    54.7362921
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.4,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/559531116"
+   }
+  ],
+  "evidence": "Iki Gabijos g. 36. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0216.las): body 6.4 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-779857019",
+  "name": "Norfa XL, Rygos g. 49",
+  "areas": [
+   "justiniskes-estate"
+  ],
+  "anchors": {
+   "v0": [
+    25.2119088,
+    54.7192197
+   ],
+   "v1": [
+    25.2119034,
+    54.7190112
+   ],
+   "v2": [
+    25.2124753,
+    54.7190063
+   ],
+   "v3": [
+    25.2124756,
+    54.7190195
+   ],
+   "v4": [
+    25.2128571,
+    54.7190162
+   ],
+   "v5": [
+    25.2128621,
+    54.7192101
+   ],
+   "v6": [
+    25.2126145,
+    54.7192122
+   ],
+   "v7": [
+    25.2123846,
+    54.7193767
+   ],
+   "v8": [
+    25.2121956,
+    54.7193787
+   ],
+   "v9": [
+    25.2121959,
+    54.7193881
+   ],
+   "v10": [
+    25.2121003,
+    54.7193891
+   ],
+   "v11": [
+    25.2120968,
+    54.7192712
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 6.1,
+    "color": "#a7abae",
+    "roof_color": "#a3aaae",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#8a8f92"
+    }
+   },
+   "volumes": [],
+   "fronts": []
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/779857019"
+   }
+  ],
+  "evidence": "Norfa XL Rygos g. 49. Outline OSM (Observed). Silhouette from the 2019 municipal LAS (municipal-lidar-75_33-0373.las): body 6.1 m (the lowest level over 15 % of the roof), 0 raised volume(s) from their own returns (Observed). Wall finish unknown, neutral grey (Synthetic, this site only). No sign: no customer entrance is mapped. "
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-752055575",
+  "name": "McDonald's Neris",
+  "areas": [
+   "paneriai-gariunu-2"
+  ],
+  "anchors": {
+   "v0": [
+    25.1746855,
+    54.6675392
+   ],
+   "v1": [
+    25.1749294,
+    54.6677645
+   ],
+   "v2": [
+    25.1747682,
+    54.6678229
+   ],
+   "v3": [
+    25.1745243,
+    54.6675976
+   ],
+   "f0": [
+    25.1746855,
+    54.6675392
+   ],
+   "f1": [
+    25.1749294,
+    54.6677645
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.8,
+    "color": "#8a5a3a",
+    "roof_color": "#8d9295",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#3d4246"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "f0",
+      "f1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.6,
+        29.0
+       ],
+       "y": [
+        0.2,
+        2.9
+       ],
+       "bay_m": 1.6,
+       "frame": "#3d4246",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0,
+        29.6
+       ],
+       "y": [
+        3.1,
+        4.8
+       ],
+       "color": "#8a5a3a"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        0.3,
+        29.3
+       ],
+       "y": 3.05,
+       "depth": 1.1,
+       "thickness": 0.25,
+       "color": "#6e4429"
+      },
+      {
+       "kind": "door",
+       "s": [
+        13.8,
+        15.8
+       ],
+       "y": [
+        0,
+        2.4
+       ],
+       "color": "#4a5a62"
+      },
+      {
+       "kind": "letters",
+       "s": 16.2,
+       "y": 3.95,
+       "height": 0.75,
+       "runs": [
+        [
+         "MCDONALDS",
+         "#f4f4f2"
+        ]
+       ],
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "sign_box",
+       "s": 10.48,
+       "y": 6.15,
+       "size": 2.4,
+       "out": -1.4,
+       "color": "#264f36",
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "against_wall": false,
+       "illumination": "warm wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/7070694015"
+   },
+   {
+    "url": "https://mcd.lt/location/neris-vilnius/"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restoranas_Vilniuje.jpg"
+   }
+  ],
+  "evidence": "McDonald's Neris (Maksimiškių g. 4), freestanding (ORT10LT 2025, the chain's locator). Outline OSM (Observed). Roof 4.8 m from an estimated 4.8 m (the LAS does not reach the site or predates it). The pavilion family of the Vingis restaurant photographed on 2019-07-24 (timber slats, slatted eyebrow canopies, white letters, the M box; Derived for this site). Glazed front and signs on the longest wall (Estimated: no customer entrance is mapped). No pylon: none evidenced. Drive-through lane, terrace surface and public routing unchanged."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-29359744",
+  "name": "McDonald's Parkas",
+  "areas": [
+   "stotis"
+  ],
+  "anchors": {
+   "v0": [
+    25.2856071,
+    54.6713944
+   ],
+   "v1": [
+    25.285639,
+    54.671519
+   ],
+   "v2": [
+    25.2851317,
+    54.6715624
+   ],
+   "v3": [
+    25.2851208,
+    54.6715197
+   ],
+   "v4": [
+    25.2850929,
+    54.6714104
+   ],
+   "v5": [
+    25.2852257,
+    54.6713991
+   ],
+   "v6": [
+    25.285335,
+    54.6713897
+   ],
+   "v7": [
+    25.2853419,
+    54.6714171
+   ],
+   "f0": [
+    25.2851208,
+    54.6715197
+   ],
+   "f1": [
+    25.2850929,
+    54.6714104
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.8,
+    "color": "#8a5a3a",
+    "roof_color": "#8d9295",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#3d4246"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "f0",
+      "f1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.6,
+        11.7
+       ],
+       "y": [
+        0.2,
+        2.9
+       ],
+       "bay_m": 1.6,
+       "frame": "#3d4246",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0,
+        12.3
+       ],
+       "y": [
+        3.1,
+        4.8
+       ],
+       "color": "#8a5a3a"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        0.2,
+        12.0
+       ],
+       "y": 3.05,
+       "depth": 1.1,
+       "thickness": 0.25,
+       "color": "#6e4429"
+      },
+      {
+       "kind": "door",
+       "s": [
+        0.2,
+        2.2
+       ],
+       "y": [
+        0,
+        2.4
+       ],
+       "color": "#4a5a62"
+      },
+      {
+       "kind": "letters",
+       "s": 7.55,
+       "y": 3.95,
+       "height": 0.75,
+       "runs": [
+        [
+         "MCDONALDS",
+         "#f4f4f2"
+        ]
+       ],
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "sign_box",
+       "s": 1.82,
+       "y": 6.15,
+       "size": 2.4,
+       "out": -1.4,
+       "color": "#264f36",
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "against_wall": false,
+       "illumination": "warm wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/29359744"
+   },
+   {
+    "url": "https://mcd.lt/location/parkas-vilnius/"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restoranas_Vilniuje.jpg"
+   }
+  ],
+  "evidence": "McDonald's Parkas (Seinų g. 3), freestanding (ORT10LT 2025, the chain's locator). Outline OSM (Observed). Roof 4.8 m from the 2019 municipal LAS (municipal-lidar-76_32-0392.las; 60th percentile of 14912 roof returns, Observed). The pavilion family of the Vingis restaurant photographed on 2019-07-24 (timber slats, slatted eyebrow canopies, white letters, the M box; Derived for this site). Glazed front and signs on the wall of the mapped customer entrance (node/3581096007, Observed; on a corner, the longer of its two walls). No pylon: none evidenced. Drive-through lane, terrace surface and public routing unchanged."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-164397652",
+  "name": "McDonald's Ranga",
+  "areas": [
+   "staneviciaus"
+  ],
+  "anchors": {
+   "v0": [
+    25.2467389,
+    54.7201743
+   ],
+   "v1": [
+    25.2466062,
+    54.7200706
+   ],
+   "v2": [
+    25.2466819,
+    54.7200383
+   ],
+   "v3": [
+    25.246946,
+    54.7199255
+   ],
+   "v4": [
+    25.2470787,
+    54.7200291
+   ],
+   "f0": [
+    25.2466819,
+    54.7200383
+   ],
+   "f1": [
+    25.246946,
+    54.7199255
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.9,
+    "color": "#8a5a3a",
+    "roof_color": "#8d9295",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#3d4246"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "f0",
+      "f1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.6,
+        20.55
+       ],
+       "y": [
+        0.2,
+        3.0
+       ],
+       "bay_m": 1.6,
+       "frame": "#3d4246",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0,
+        21.15
+       ],
+       "y": [
+        3.2,
+        4.9
+       ],
+       "color": "#8a5a3a"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        0.2,
+        20.85
+       ],
+       "y": 3.15,
+       "depth": 1.1,
+       "thickness": 0.25,
+       "color": "#6e4429"
+      },
+      {
+       "kind": "door",
+       "s": [
+        0.2,
+        2.2
+       ],
+       "y": [
+        0,
+        2.4
+       ],
+       "color": "#4a5a62"
+      },
+      {
+       "kind": "letters",
+       "s": 11.97,
+       "y": 4.05,
+       "height": 0.75,
+       "runs": [
+        [
+         "MCDONALDS",
+         "#f4f4f2"
+        ]
+       ],
+       "illumination": "cool wash"
+      },
+      {
+       "kind": "sign_box",
+       "s": 6.25,
+       "y": 6.25,
+       "size": 2.4,
+       "out": -1.4,
+       "color": "#264f36",
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "against_wall": false,
+       "illumination": "warm wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/164397652"
+   },
+   {
+    "url": "https://mcd.lt/location/ranga-vilnius/"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restoranas_Vilniuje.jpg"
+   }
+  ],
+  "evidence": "McDonald's Ranga (Ukmergės g. 229), freestanding (ORT10LT 2025, the chain's locator). Outline OSM (Observed). Roof 4.9 m from the 2019 municipal LAS (municipal-lidar-76_33-0342.las; 60th percentile of 14245 roof returns, Observed). The pavilion family of the Vingis restaurant photographed on 2019-07-24 (timber slats, slatted eyebrow canopies, white letters, the M box; Derived for this site). Glazed front and signs on the wall of the mapped customer entrance (node/3227410239, Observed; on a corner, the longer of its two walls). No pylon: none evidenced. Drive-through lane, terrace surface and public routing unchanged."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-590959884",
+  "name": "McDonald's Vingis",
+  "areas": [
+   "naujamiestis-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.2564063,
+    54.6766519
+   ],
+   "v1": [
+    25.2562347,
+    54.6765881
+   ],
+   "v2": [
+    25.2562465,
+    54.6765775
+   ],
+   "v3": [
+    25.2562332,
+    54.6765726
+   ],
+   "v4": [
+    25.2564677,
+    54.6763618
+   ],
+   "v5": [
+    25.2564772,
+    54.6763653
+   ],
+   "v6": [
+    25.2564936,
+    54.6763505
+   ],
+   "v7": [
+    25.2565684,
+    54.6763783
+   ],
+   "v8": [
+    25.256669,
+    54.6764156
+   ],
+   "v9": [
+    25.2565837,
+    54.6764923
+   ],
+   "f0": [
+    25.2565684,
+    54.6763783
+   ],
+   "f1": [
+    25.256669,
+    54.6764156
+   ],
+   "pylon": [
+    25.2569213,
+    54.6763707
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.4,
+    "color": "#8a5a3a",
+    "roof_color": "#8d9295",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#3d4246"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "f0",
+      "f1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.6,
+        7.1
+       ],
+       "y": [
+        0.2,
+        2.5
+       ],
+       "bay_m": 1.6,
+       "frame": "#3d4246",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0,
+        7.7
+       ],
+       "y": [
+        2.7,
+        4.4
+       ],
+       "color": "#8a5a3a"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        0.2,
+        7.4
+       ],
+       "y": 2.65,
+       "depth": 1.1,
+       "thickness": 0.25,
+       "color": "#6e4429"
+      },
+      {
+       "kind": "door",
+       "s": [
+        0.2,
+        2.2
+       ],
+       "y": [
+        0,
+        2.4
+       ],
+       "color": "#4a5a62"
+      },
+      {
+       "kind": "sign_box",
+       "s": 3.85,
+       "y": 5.75,
+       "size": 2.4,
+       "out": -1.4,
+       "color": "#264f36",
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "against_wall": false,
+       "illumination": "warm wash"
+      }
+     ]
+    }
+   ],
+   "pylons": [
+    {
+     "at": "pylon",
+     "yaw_deg": 180,
+     "height_m": 8.0,
+     "width_m": 1.3,
+     "depth_m": 0.4,
+     "color": "#6b4428",
+     "items": [
+      {
+       "kind": "plate",
+       "y": 7.2,
+       "w": 1.25,
+       "h": 1.2,
+       "color": "#264f36"
+      },
+      {
+       "kind": "letters",
+       "y": 7.2,
+       "height": 0.85,
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "illumination": "warm wash"
+      },
+      {
+       "kind": "plate",
+       "y": 5.9,
+       "w": 1.25,
+       "h": 1.0,
+       "color": "#8a5a34"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/590959884"
+   },
+   {
+    "url": "https://mcd.lt/location/vingis-vilnius/"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restoranas_Vilniuje.jpg"
+   }
+  ],
+  "evidence": "McDonald's Vingis (Kedrų g. 2A), freestanding (ORT10LT 2025, the chain's locator). Outline OSM (Observed). Roof 4.4 m from the 2019 municipal LAS (municipal-lidar-76_32-0324.las, municipal-lidar-76_32-0325.las, municipal-lidar-76_32-0344.las, municipal-lidar-76_32-0345.las; 60th percentile of 12439 roof returns, Observed). The pavilion family of the Vingis restaurant photographed on 2019-07-24 (timber slats, slatted eyebrow canopies, white letters, the M box; Derived for this site). Glazed front and signs on the wall of the mapped customer entrance (node/13675588001, Observed; on a corner, the longer of its two walls). Pylon as photographed at Vingis (Observed). Drive-through lane, terrace surface and public routing unchanged."
+ },
+ {
+  "recipe": "retail_store",
+  "target": "building-osm-way-874676100",
+  "name": "McDonald's Pilaite",
+  "areas": [
+   "karoliniskes-blocks"
+  ],
+  "anchors": {
+   "v0": [
+    25.212307,
+    54.6992694
+   ],
+   "v1": [
+    25.2122994,
+    54.6992165
+   ],
+   "v2": [
+    25.2122895,
+    54.6991478
+   ],
+   "v3": [
+    25.2123794,
+    54.6991435
+   ],
+   "v4": [
+    25.2127764,
+    54.6991244
+   ],
+   "v5": [
+    25.2127938,
+    54.699246
+   ],
+   "f0": [
+    25.2122994,
+    54.6992165
+   ],
+   "f1": [
+    25.2122895,
+    54.6991478
+   ]
+  },
+  "params": {
+   "body": {
+    "height_m": 4.8,
+    "color": "#8a5a3a",
+    "roof_color": "#8d9295",
+    "parapet": {
+     "height_m": 0.3,
+     "color": "#3d4246"
+    }
+   },
+   "fronts": [
+    {
+     "edge": [
+      "f0",
+      "f1"
+     ],
+     "items": [
+      {
+       "kind": "glazing",
+       "s": [
+        0.6,
+        7.07
+       ],
+       "y": [
+        0.2,
+        2.9
+       ],
+       "bay_m": 1.6,
+       "frame": "#3d4246",
+       "color": "#7d96a4"
+      },
+      {
+       "kind": "band",
+       "s": [
+        0,
+        7.67
+       ],
+       "y": [
+        3.1,
+        4.8
+       ],
+       "color": "#8a5a3a"
+      },
+      {
+       "kind": "canopy",
+       "s": [
+        0.2,
+        7.37
+       ],
+       "y": 3.05,
+       "depth": 1.1,
+       "thickness": 0.25,
+       "color": "#6e4429"
+      },
+      {
+       "kind": "door",
+       "s": [
+        0.2,
+        2.2
+       ],
+       "y": [
+        0,
+        2.4
+       ],
+       "color": "#4a5a62"
+      },
+      {
+       "kind": "sign_box",
+       "s": 3.84,
+       "y": 6.15,
+       "size": 2.4,
+       "out": -1.4,
+       "color": "#264f36",
+       "runs": [
+        [
+         "M",
+         "#ffc72c"
+        ]
+       ],
+       "against_wall": false,
+       "illumination": "warm wash"
+      }
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/874676100"
+   },
+   {
+    "url": "https://mcd.lt/location/pilaite-vilnius/"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_restoranas_Vilniuje.jpg"
+   }
+  ],
+  "evidence": "McDonald's Pilaite (Pilaitės pr. 18), freestanding (ORT10LT 2025, the chain's locator). Outline OSM (Observed). Roof 4.8 m from an estimated 4.8 m (the LAS does not reach the site or predates it). The pavilion family of the Vingis restaurant photographed on 2019-07-24 (timber slats, slatted eyebrow canopies, white letters, the M box; Derived for this site). Glazed front and signs on the wall of the mapped customer entrance (node/10997686018, Observed; on a corner, the longer of its two walls). No pylon: none evidenced. Drive-through lane, terrace surface and public routing unchanged."
+ }
+]

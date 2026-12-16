@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Outlet Park",
+    "target": "building-osm-way-52077421",
+    "recipe": "outlet_park",
+    "anchors": {
+      "east": [
+        25.2988083,
+        54.7137883
+      ],
+      "west": [
+        25.2961392,
+        54.7142333
+      ]
+    },
+    "evidence": "The two-storey outlet hall has a charcoal shopfront along the parking court. The glazed entrance bays and rows of small rooflights distinguish its long roof. Heights, materials and secondary details are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior and significance",
+        "url": "https://www.ogmiosgrupe.lt/en/nt-projektai/prekybos_centrai/outlet_park"
+      },
+      {
+        "name": "Aerial roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/52077421"
+      }
+    ]
+  }
+]

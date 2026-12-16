@@ -1,0 +1,64 @@
+[
+  {
+    "recipe": "market_pavilion",
+    "target": "building-osm-way-124485610",
+    "name": "Karoliniškės Market",
+    "evidence": "The operator documents an open neighborhood market with covered trading places. Retain the mapped northeastern pavilion and place lightweight parallel stall rows on the overhead court alignment. Heights, spacing and stall widths are estimated.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://karoliniskiu-turgus.mozello.lt/apie-mus/"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://karoliniskiu-turgus.mozello.lt/paslaugos/"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/124485601"
+      }
+    ],
+    "anchors": {
+      "start0": [
+        25.21369152,
+        54.69177562
+      ],
+      "end0": [
+        25.21410726,
+        54.69171051
+      ],
+      "start1": [
+        25.21358691,
+        54.69170586
+      ],
+      "end1": [
+        25.21407775,
+        54.69162679
+      ],
+      "start2": [
+        25.2141314,
+        54.69169966
+      ],
+      "end2": [
+        25.21407239,
+        54.69158494
+      ],
+      "start3": [
+        25.21365128,
+        54.69189189
+      ],
+      "end3": [
+        25.21354131,
+        54.69180352
+      ],
+      "start4": [
+        25.21370761,
+        54.69187483
+      ],
+      "end4": [
+        25.21401875,
+        54.69182523
+      ]
+    }
+  }
+]

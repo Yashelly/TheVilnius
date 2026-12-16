@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-220864607": {
+      "color": "#63747e",
+      "finish": "tile",
+      "evidence": "Median of 59 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-220864646": {
+      "color": "#5a5f6b",
+      "finish": "tile",
+      "evidence": "Median of 102 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-369242282": {
+      "color": "#434f5c",
+      "finish": "tile",
+      "evidence": "Median of 66 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-456566202": {
+      "color": "#7d7475",
+      "finish": "tile",
+      "evidence": "Median of 116 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-456566203": {
+      "color": "#575866",
+      "finish": "tile",
+      "evidence": "Median of 209 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-482458093": {
+      "color": "#62696c",
+      "finish": "tile",
+      "evidence": "Median of 130 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-591548756": {
+      "color": "#686b73",
+      "finish": "tile",
+      "evidence": "Median of 83 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633688974": {
+      "color": "#b87175",
+      "finish": "tile",
+      "evidence": "Median of 104 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633688975": {
+      "color": "#6c636a",
+      "finish": "tile",
+      "evidence": "Median of 65 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633688979": {
+      "color": "#a09da5",
+      "finish": "tile",
+      "evidence": "Median of 54 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-633689094": {
+      "color": "#6b6a6c",
+      "finish": "tile",
+      "evidence": "Median of 115 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-eisiskiu-sodu-2-oji-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

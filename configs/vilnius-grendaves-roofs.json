@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-750600444": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1174313969": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-750600429": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1044586834": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1412678921": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1111071550": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference grendaves. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

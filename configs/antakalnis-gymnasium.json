@@ -1,0 +1,44 @@
+{
+  "id": "antakalnis-gymnasium",
+  "title": "Antakalnis Gymnasium",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.308136,
+    54.699635,
+    25.312536,
+    54.702035
+  ],
+  "landmarks": [
+    {
+      "id": "antakalnis-gymnasium",
+      "name": "Antakalnis Gymnasium",
+      "lon": 25.310336,
+      "lat": 54.700835,
+      "camera": {
+        "eye": [
+          25.31115,
+          54.70172
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.31086,
+          54.70103
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-antakalnis-gymnasium-architecture.json",
+  "roof_plans_file": "vilnius-antakalnis-gymnasium-roofs.json",
+  "building_overrides": {
+    "building-osm-way-225108916": {
+      "height_m": 7.2,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0138.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0138.las"
+    }
+  }
+}

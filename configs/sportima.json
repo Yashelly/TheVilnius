@@ -1,0 +1,31 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "id": "sportima",
+  "title": "Sportima Football Quarter",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [25.2344, 54.70690, 25.2380, 54.70920],
+  "landmarks": [
+    {"id":"sportima-arena","name":"Sportima Arena","lon":25.23625,"lat":54.70811,"camera":{"offset":[158,64,-76],"target_height_m":9}}
+  ],
+  "architecture_file": "vilnius-sportima-architecture.json",
+  "building_overrides": {
+    "building-osm-way-297892394": {
+      "name": "Sportima Arena North Wings",
+      "height_m": 6.7,
+      "height_method": "Estimated from the north wing facade and its height against the hall in exterior photography",
+      "url": "https://commons.wikimedia.org/wiki/File:Sportima_by_Augustas_Didzgalvis.jpg"
+    },
+    "building-osm-way-5974324": {
+      "name": "Sportima Arena",
+      "height_m": 25,
+      "height_method": "Estimated vault crown from the architectural exterior photograph and mapped hall width",
+      "url": "https://www.sportima.lt/"
+    }
+  }
+}

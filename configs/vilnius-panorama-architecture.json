@@ -1,0 +1,120 @@
+[
+  {
+    "target": "building-osm-way-55904666",
+    "name": "Panorama Shopping Centre",
+    "recipe": "panorama",
+    "anchors": {
+      "glazed_corner": [
+        25.258703,
+        54.699144
+      ],
+      "south_entrance": [
+        25.256932,
+        54.699405
+      ],
+      "lantern_west_a": [
+        25.2570435,
+        54.7000483
+      ],
+      "lantern_west_b": [
+        25.2572957,
+        54.700331
+      ],
+      "lantern_east_a": [
+        25.2579301,
+        54.7002868
+      ],
+      "lantern_east_b": [
+        25.258083,
+        54.7001057
+      ],
+      "lantern_south_a": [
+        25.2570282,
+        54.6996641
+      ],
+      "lantern_south_b": [
+        25.2577543,
+        54.6996243
+      ],
+      "lantern_centre_a": [
+        25.2568677,
+        54.6998805
+      ],
+      "lantern_centre_b": [
+        25.2569365,
+        54.6997745
+      ],
+      "lantern_corner_a": [
+        25.2584193,
+        54.6996022
+      ],
+      "lantern_corner_b": [
+        25.2586791,
+        54.6994918
+      ],
+      "plant_0": [
+        25.2573874,
+        54.7010907
+      ],
+      "plant_1": [
+        25.2568983,
+        54.7007727
+      ],
+      "plant_2": [
+        25.2579072,
+        54.7007859
+      ],
+      "plant_3": [
+        25.2584575,
+        54.7006269
+      ],
+      "plant_4": [
+        25.2581059,
+        54.7000218
+      ],
+      "plant_5": [
+        25.2576549,
+        54.6999202
+      ],
+      "plant_6": [
+        25.2575479,
+        54.6998584
+      ],
+      "plant_7": [
+        25.2566002,
+        54.7001278
+      ],
+      "plant_8": [
+        25.2586638,
+        54.6999953
+      ],
+      "plant_9": [
+        25.2588396,
+        54.6998363
+      ],
+      "plant_10": [
+        25.2589925,
+        54.6997436
+      ]
+    },
+    "evidence": "The Narbuto frontage has a tall glass atrium and contrasting horizontal cladding bands. The low roof carries glazed lanterns and groups of mechanical plant estimated from aerial imagery. Tenant graphics and individual equipment layouts are omitted.",
+    "sources": [
+      {
+        "name": "Contractor photography and original design credits",
+        "url": "https://group.merko.ee/en/project/shopping-and-entertainment-centre-panorama/"
+      },
+      {
+        "name": "Centre owner and development history",
+        "url": "https://kapitel.ee/retail/panorama/"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/55904666"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

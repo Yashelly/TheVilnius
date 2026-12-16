@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Nu Wave",
+    "target": "building-osm-way-37946212",
+    "recipe": "nu_wave",
+    "anchors": {
+      "door_w": [
+        25.264762,
+        54.677243
+      ],
+      "door_e": [
+        25.264808,
+        54.6772485
+      ]
+    },
+    "evidence": "The three-storey modernist corner building has tall windows and a projecting glass entrance bay. Its red hipped roof follows the L-shaped footprint. Plan dimensions follow mapped footprints and imagery. Elevations, colours and secondary details are estimates.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/nu-wave/"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.openstreetmap.org/node/11700382680"
+      },
+      {
+        "name": "Mapped building outline",
+        "url": "https://www.openstreetmap.org/way/37946212"
+      },
+      {
+        "name": "Street facade, photograph by Emilija Deksnytė",
+        "url": "https://www.openhousevilnius.lt/wp-content/uploads/atlas/10155-2-Emilija_Deksnyte.jpg"
+      }
+    ]
+  }
+]

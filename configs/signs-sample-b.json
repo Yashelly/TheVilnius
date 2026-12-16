@@ -1,0 +1,66 @@
+{
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-sample-b",
+  "title": "Business signs sample B (names as text)",
+  "bbox": [
+    25.28686,
+    54.69147,
+    25.29406,
+    54.69607
+  ],
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "names": true,
+    "inventory": "vilnius-inventory.json",
+    "note": "Sample for Viktoryia's three questions (reviewer, 2026-12-12): the Business Stadium quarter's bbox (its cached OSM extract), round the Ibis at 54.6940 N 25.2881 E. Not part of the city bundle.",
+    "form": "sample"
+  },
+  "street_views": [
+    {
+      "id": "signs-ibis",
+      "name": "Ibis and its street (gameplay camera)",
+      "lon": 25.28804,
+      "lat": 54.69399,
+      "camera": {
+        "offset": [
+          -48,
+          26,
+          10
+        ],
+        "target_height_m": 8
+      }
+    },
+    {
+      "id": "signs-frontage",
+      "name": "Busiest frontage, street level",
+      "lon": 25.29,
+      "lat": 54.69478,
+      "camera": {
+        "offset": [
+          -38,
+          2.2,
+          -9
+        ],
+        "target_height_m": 3.2
+      }
+    },
+    {
+      "id": "signs-ibis-stadium-side",
+      "name": "Ibis from the Business Stadium quarter",
+      "lon": 25.28804,
+      "lat": 54.69399,
+      "camera": {
+        "offset": [
+          -30,
+          30,
+          75
+        ],
+        "target_height_m": 12
+      }
+    }
+  ]
+}

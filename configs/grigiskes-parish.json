@@ -1,0 +1,69 @@
+{
+  "id": "grigiskes-parish",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Grigiškės Parish",
+  "bbox": [
+    25.094,
+    54.6689,
+    25.098,
+    54.6715
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "grigiskes-holy-spirit",
+      "name": "Holy Spirit Church in Grigiškės",
+      "lon": 25.096423,
+      "lat": 54.670046,
+      "camera": {
+        "eye": [
+          25.0958,
+          54.66972
+        ],
+        "eye_height_m": 18.8,
+        "look_at": [
+          25.09642,
+          54.670046
+        ],
+        "target_height_m": 11,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "holy-spirit-chapel",
+      "name": "Holy Spirit Parish Chapel",
+      "lon": 25.09601,
+      "lat": 54.67029,
+      "camera": {
+        "eye": [
+          25.09643,
+          54.670225
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.09601,
+          54.67029
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-grigiskes-parish-architecture.json",
+  "building_overrides": {
+    "building-osm-way-776205211": {
+      "name": "Holy Spirit Church in Grigiškės",
+      "height_m": 27.8,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://kaminta.lt/statyba/visuomenine-statyba/grigiskiu-sventosios-dvasios-parapijos-baznycia/"
+    }
+  }
+}

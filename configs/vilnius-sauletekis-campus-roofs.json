@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-26283068": {
+      "color": "#636978",
+      "finish": "felt",
+      "evidence": "One of three parallel faculty wings with a dark strip along the roof. Reference faculty. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.3310472,
+              54.7220228
+            ],
+            [
+              25.3310472,
+              54.72244572
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.34
+        }
+      ]
+    },
+    "building-osm-way-26283075": {
+      "color": "#636978",
+      "finish": "felt",
+      "evidence": "One of three parallel faculty wings with a dark strip along the roof. Reference faculty. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.33210728,
+              54.7220142
+            ],
+            [
+              25.33210728,
+              54.72243712
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.34
+        }
+      ]
+    },
+    "building-osm-way-26283079": {
+      "color": "#636978",
+      "finish": "felt",
+      "evidence": "One of three parallel faculty wings with a dark strip along the roof. Reference faculty. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.33313906,
+              54.72200356
+            ],
+            [
+              25.33313906,
+              54.72242648
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.34
+        }
+      ]
+    }
+  }
+}

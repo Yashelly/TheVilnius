@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-225924068",
+    "name": "Paneriai Memorial Museum",
+    "recipe": "memorial_museum",
+    "anchors": {
+      "entry": [
+        25.161134,
+        54.626322
+      ],
+      "left": [
+        25.161064,
+        54.626395
+      ],
+      "right": [
+        25.161001,
+        54.626279
+      ],
+      "sign": [
+        25.161175,
+        54.626359
+      ]
+    },
+    "evidence": "The steep diagonal roof rises to the entrance corner over the brick walls. High dark corner windows, the steps and T-shaped granite marker face the approach. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.paneriumemorialas.lt/en/paneriu-memorialo-lankytoju-informacijos-centras-m8/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://cja.huji.ac.il/browser.php?id=46047&mode=set"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.vle.lt/straipsnis/paneriu-memorialinis-muziejus/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/225924068"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

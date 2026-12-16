@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-684301870": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Village houses behind the roadside chapel. Reference uzusienis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-101429421": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Village houses behind the roadside chapel. Reference uzusienis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-101429425": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Village houses behind the roadside chapel. Reference uzusienis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1278568807": {
+      "color": "#66616a",
+      "finish": "felt",
+      "evidence": "Two dark strips on the roof northeast of the chapel. Reference uzusienis. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.22747299,
+              54.63284554
+            ],
+            [
+              25.22762508,
+              54.63281854
+            ]
+          ],
+          "width_m": 1.5,
+          "rise_m": 0.15
+        }
+      ]
+    }
+  }
+}

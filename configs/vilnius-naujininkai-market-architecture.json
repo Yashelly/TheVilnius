@@ -1,0 +1,22 @@
+[
+  {
+    "target": "building-osm-way-1125335827",
+    "recipe": "market_canopy",
+    "name": "Naujininkai Market Canopy",
+    "evidence": "The marketplace is an open row of small kiosks and stalls. Its separately mapped central canopy is represented as an open-sided shelter. Its outline is mapped; supports, counters and height are estimates.",
+    "sources": [
+      {
+        "name": "Mapped open marketplace",
+        "url": "https://www.openstreetmap.org/way/62782435"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped shelter footprint",
+        "url": "https://www.openstreetmap.org/way/1125335827"
+      }
+    ]
+  }
+]

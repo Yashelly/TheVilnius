@@ -1,0 +1,14 @@
+{
+  "education_file": "vilnius-education-profiles.json",
+  "activity_file": "vilnius-building-activity.json",
+  "date": "2026-12-05",
+  "method": "Estimated residential estate roof family, with a separate historic context at the Tuskulėnai manor court.",
+  "areas": {
+    "tuskulenai": {
+      "default": "estate",
+      "zones": [
+        {"bbox": [25.30185, 54.69823, 25.3042, 54.69955], "context": "historic"}
+      ]
+    }
+  }
+}

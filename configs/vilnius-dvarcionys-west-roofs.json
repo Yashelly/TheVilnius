@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-483007850": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-483007849": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-584562201": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669933018": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-596382460": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-596382456": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669933013": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-767119280": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-584562198": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669933020": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Diagonal access street with blue-grey roof groups. Reference dvarcionys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

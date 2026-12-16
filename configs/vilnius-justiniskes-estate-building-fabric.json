@@ -1,0 +1,272 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-12",
+  "method": "Estimated building context zones in WGS84. Mapped roof and facade tags take precedence.",
+  "areas": {
+    "justiniskes-estate": {
+      "default": "estate",
+      "zones": []
+    }
+  },
+  "source": {
+    "name": "Justiniškės obliques · Wikimedia Commons (see each roof for its file)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Justini%C5%A1k%C4%97s",
+    "license": "See individual credits in docs/references/justiniskes-detail.md. No photographs embedded."
+  },
+  "sources": {
+    "pair": {
+      "name": "Umnik, 14 August 2009, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Justinishkes_Vilnius2.JPG"
+    },
+    "approach": {
+      "name": "Augustas Didžgalvis (BigHead), 5 November 2023, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Justiniskes_2023_by_Augustas_Didzgalvis.jpg"
+    },
+    "28667018": {
+      "name": "Augustas Didžgalvis (BigHead), November 2023, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Taikos_pro_by_Augustas_Didzgalvis.jpg"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-60597763",
+      "name": "Rygos g. 17",
+      "family": "Justiniškės residential towers",
+      "variant": "concrete-panels",
+      "body_color": "#967563",
+      "display_floors": 16,
+      "facing_deg": 180,
+      "depth_m": 4.5,
+      "secondary_elevations": true,
+      "sources": [
+        "pair",
+        "approach"
+      ],
+      "map": "https://www.openstreetmap.org/way/60597763",
+      "evidence": "Observed warm wall fields and pale stacked balconies on the market approach. Derived tower identity from the pair flanking the road. Estimated tone. Synthetic panel joints and balcony spacing, not a structural material survey."
+    },
+    {
+      "target": "building-osm-way-28667018",
+      "name": "Vilniaus Taikos Progimnazija",
+      "family": "Justiniškės classroom ranges",
+      "variant": "interwar",
+      "body_color": "#d6d3c7",
+      "display_floors": 3,
+      "facing_deg": 180,
+      "depth_m": 7,
+      "secondary_elevations": true,
+      "sources": [
+        "28667018"
+      ],
+      "map": "https://www.openstreetmap.org/way/28667018",
+      "evidence": "Observed pale wall fields and regular classroom windows. Derived mapped ranges and storeys. Estimated tone. Synthetic rows of paired openings use the masonry window template. The template name does not date the building."
+    }
+  ],
+  "buildings": {
+    "building-osm-way-60597763": {
+      "color": "#695951",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Justinishkes_Vilnius2.JPG",
+      "evidence": "Umnik, 2009. Broad flat crown under a smaller central headhouse. Mapped outline retained. Estimated positions, finish and relief.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21850566,
+              54.71836265
+            ],
+            [
+              25.21877939,
+              54.71836265
+            ]
+          ],
+          "width_m": 11,
+          "rise_m": 0.65
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21858032,
+              54.71836265
+            ],
+            [
+              25.21870474,
+              54.71836265
+            ]
+          ],
+          "width_m": 6.6,
+          "rise_m": 3.3
+        }
+      ]
+    },
+    "building-osm-relation-967370": {
+      "color": "#606971",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Peledos_prad_by_Augustas_Didzgalvis.jpg",
+      "evidence": "Didžgalvis, 2023. Paired classroom bars stand above the low court links. Height contrast compressed to preserve both classroom rows. Mapped outline retained. Estimated positions, finish and relief.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.2120009,
+              54.72143086
+            ],
+            [
+              25.21238975,
+              54.72143086
+            ]
+          ],
+          "width_m": 9,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21241463,
+              54.72146505
+            ],
+            [
+              25.2128097,
+              54.72146505
+            ]
+          ],
+          "width_m": 8,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.2120009,
+              54.72170171
+            ],
+            [
+              25.21223343,
+              54.72170171
+            ]
+          ],
+          "width_m": 9,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21223421,
+              54.7217368
+            ],
+            [
+              25.2128097,
+              54.7217368
+            ]
+          ],
+          "width_m": 10,
+          "rise_m": 1.05
+        }
+      ]
+    },
+    "building-osm-way-28667018": {
+      "color": "#606971",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Taikos_pro_by_Augustas_Didzgalvis.jpg",
+      "evidence": "Didžgalvis, 2023. Higher classroom bands enclose a recessed centre beside the lower hall. The map has no inner ring, so the recess remains roofed. Mapped outline retained. Estimated positions, finish and relief.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21248923,
+              54.71479083
+            ],
+            [
+              25.2132668,
+              54.71479083
+            ]
+          ],
+          "width_m": 11,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21261365,
+              54.71484482
+            ],
+            [
+              25.21261365,
+              54.71520475
+            ]
+          ],
+          "width_m": 11.3,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21253589,
+              54.71524074
+            ],
+            [
+              25.21311129,
+              54.71524074
+            ]
+          ],
+          "width_m": 7.5,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21301798,
+              54.71484482
+            ],
+            [
+              25.21301798,
+              54.71520475
+            ]
+          ],
+          "width_m": 10,
+          "rise_m": 1.05
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21239593,
+              54.71530643
+            ],
+            [
+              25.21283603,
+              54.71530643
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.68
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.21318904,
+              54.71486281
+            ],
+            [
+              25.21318904,
+              54.71524074
+            ]
+          ],
+          "width_m": 9,
+          "rise_m": 0.45
+        }
+      ]
+    }
+  }
+}

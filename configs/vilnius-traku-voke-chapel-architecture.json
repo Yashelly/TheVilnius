@@ -1,0 +1,40 @@
+[
+  {
+    "target": "building-osm-way-419999162",
+    "name": "Trakų Vokė Chapel",
+    "recipe": "traku_voke_chapel",
+    "evidence": "The archdiocese identifies the parish chapel at E. Andrė Street 19. The estate records its role as the Tiškevičiai family mausoleum. Pale Neo-Gothic nave with a steep charcoal gable. Projecting pointed entrance and four pale figures on capped piers. Model dimensions, decorative details and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vilnensis.lt/baznycios/svc-mergeles-marijos-koplycia-traku-vokeje/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vokesdvaras.lt/en/manor-history/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/419999162"
+      }
+    ],
+    "anchors": {
+      "west": [
+        25.1072108,
+        54.628981
+      ],
+      "east": [
+        25.1073379,
+        54.6289811
+      ],
+      "rear_west": [
+        25.1072098,
+        54.6291151
+      ],
+      "rear_east": [
+        25.1073369,
+        54.629115
+      ]
+    }
+  }
+]

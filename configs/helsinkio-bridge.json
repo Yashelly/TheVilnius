@@ -1,0 +1,44 @@
+{
+  "id": "helsinkio-bridge",
+  "title": "Helsinkio Bridge",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.206009,
+    54.719188,
+    25.210409,
+    54.721588
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "helsinkio-bridge",
+      "name": "Helsinkio Bridge",
+      "lon": 25.208209,
+      "lat": 54.720388,
+      "camera": {
+        "eye": [
+          25.208909,
+          54.721088
+        ],
+        "eye_height_m": 30,
+        "look_at": [
+          25.208209,
+          54.720388
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      },
+      "osm_bridge_outline": "1412662836",
+      "osm_bridge_way": "437423470",
+      "road_deck": {
+        "walkways": [
+          "1499530869",
+          "1499530873"
+        ],
+        "carriageway_width_m": 6.7
+      }
+    }
+  ]
+}

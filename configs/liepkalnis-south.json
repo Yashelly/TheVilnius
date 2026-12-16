@@ -1,0 +1,53 @@
+{
+  "id": "liepkalnis-south",
+  "title": "Southern Liepkalnis and the Minsk road",
+  "bbox": [
+    25.286,
+    54.63,
+    25.326,
+    54.653
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "liepkalnis-south",
+      "name": "Southern Liepkalnis and the Minsk road",
+      "lon": 25.306734,
+      "lat": 54.637391,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "woodland_stride": 2,
+  "roof_plans_file": "vilnius-liepkalnis-south-roofs.json",
+  "airfield": {
+    "taxiway_width_m": 18,
+    "runway_width_m": 45,
+    "apron_cover": "concrete",
+    "markings": true,
+    "note": "Vilnius Airport (harness/airfield.py). Runway 01/19 is mapped 2,515 m by 50 m, asphalt (OSM way 4871126). Taxiway widths are not mapped: 18 m, Estimated (ICAO code C). The apron is OSM relation 3536241, surface not mapped: concrete, Estimated. Markings follow ICAO Annex 14 (Derived) on the mapped centre lines."
+  }
+}

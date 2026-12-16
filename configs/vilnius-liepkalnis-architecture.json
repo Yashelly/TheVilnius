@@ -1,0 +1,70 @@
+[
+  {
+    "target": "osm-way-8591790-stadium-0",
+    "name": "Žalgiris Stadium (former LFF Stadium)",
+    "recipe": "liepkalnis_stadium",
+    "anchors": {
+      "centre": [
+        25.294657,
+        54.668534
+      ],
+      "south_goal": [
+        25.295191,
+        54.668204
+      ],
+      "east_touch": [
+        25.295038,
+        54.668733
+      ]
+    },
+    "ground_anchor": {
+      "location": [
+        25.294657,
+        54.668534
+      ],
+      "offset_m": 0.65
+    },
+    "evidence": "Mapped stadium perimeter and neighbouring training pitch. Main field marks, uncovered east and south terraces and the covered west stand are interpreted from aerial imagery and the club's spectator information. Seat bands, row counts, canopy height, lamps and markings are estimates.",
+    "sources": [
+      {
+        "name": "FK Žalgiris spectator sections",
+        "url": "https://fkzalgiris.lt/abonementas/"
+      },
+      {
+        "name": "Federation ownership announcement",
+        "url": "https://www.lff.lt/sutarta-del-liepkalnyje-esancio-lff-stadiono-perleidimo/"
+      },
+      {
+        "name": "Mapped stadium",
+        "url": "https://www.openstreetmap.org/way/8591790"
+      },
+      {
+        "name": "Esri World Imagery exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=25.2930,54.6677,25.29625,54.6694&bboxSR=4326&imageSR=3857&size=824,740&format=jpg&f=image"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-231806525",
+    "name": "West Stand Service Building",
+    "recipe": "stadium_west_block",
+    "ground_anchor": {
+      "location": [
+        25.294657,
+        54.668534
+      ],
+      "offset_m": 0.65
+    },
+    "evidence": "Flat-roofed service wing immediately behind the west terrace. The OSM footprint encloses its full extent. Wall height, glazing and roof finish are estimated from aerial appearance.",
+    "sources": [
+      {
+        "name": "Esri World Imagery exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=25.2930,54.6677,25.29625,54.6694&bboxSR=4326&imageSR=3857&size=824,740&format=jpg&f=image"
+      },
+      {
+        "name": "Mapped club building",
+        "url": "https://www.openstreetmap.org/way/231806525"
+      }
+    ]
+  }
+]

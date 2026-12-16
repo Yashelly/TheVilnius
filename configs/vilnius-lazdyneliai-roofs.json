@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-918225699": {
+      "color": "#676976",
+      "finish": "felt",
+      "evidence": "Triangular store roof with roof units grouped near the north corner. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.19288179,
+              54.66312838
+            ],
+            [
+              25.19295945,
+              54.66311038
+            ]
+          ],
+          "width_m": 2.5,
+          "rise_m": 1.3
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.19294392,
+              54.6630294
+            ],
+            [
+              25.19297498,
+              54.66308339
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.7
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.19266435,
+              54.66289443
+            ],
+            [
+              25.19277307,
+              54.6630294
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.45
+        }
+      ]
+    },
+    "building-osm-way-702288540": {
+      "color": "#76777b",
+      "finish": "felt",
+      "evidence": "Low service blocks along the apartment wing. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.19204779,
+              54.66333308
+            ],
+            [
+              25.19217205,
+              54.66365702
+            ]
+          ],
+          "width_m": 1.3,
+          "rise_m": 0.52
+        }
+      ]
+    },
+    "building-osm-way-702288541": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Parallel block on the opposite side of the road. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-122755724": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-122755968": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-461359204": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-319773915": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-319773912": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-122755964": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-319773921": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Local houses between the shop and older lanes. Reference lazdyneliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

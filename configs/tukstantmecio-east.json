@@ -1,0 +1,46 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "tukstantmecio-east",
+  "title": "Tūkstantmečio Street Eastern Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.248808,
+    54.665252,
+    25.252608,
+    54.667452
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "tukstantmecio-east",
+      "name": "Tūkstantmečio Street Eastern Crossing",
+      "lon": 25.250708,
+      "lat": 54.666352,
+      "camera": {
+        "offset": [
+          -39,
+          24,
+          71
+        ],
+        "target_height_m": 4
+      },
+      "osm_bridge_way": "28617741",
+      "osm_bridge_outline": "374019648",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 21,
+        "axis_width_m": 10.5,
+        "parallel_carriageways": [
+          {
+            "way": "28617744",
+            "width_m": 10.5
+          }
+        ],
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ]
+}

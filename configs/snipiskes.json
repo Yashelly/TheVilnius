@@ -1,0 +1,210 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "snipiskes",
+  "title": "Wooden Šnipiškės",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.272,
+    54.698,
+    25.284,
+    54.706
+  ],
+  "building_source": "osm",
+  "streetscapes_file": "vilnius-snipiskes-streetscapes.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "daugeliskio-houses",
+      "name": "Daugėliškio Street houses",
+      "lon": 25.2769,
+      "lat": 54.7017,
+      "camera": {
+        "offset": [
+          23,
+          13,
+          35
+        ],
+        "target_height_m": 4
+      }
+    },
+    {
+      "id": "snipiskes-family",
+      "name": "Wooden houses on Krokuvos Street",
+      "lon": 25.2761,
+      "lat": 54.69886,
+      "camera": {
+        "offset": [
+          30,
+          13,
+          39
+        ],
+        "target_height_m": 3.4
+      },
+      "approach": {
+        "eye": [
+          25.2763873,
+          54.6990036
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.27624,
+          54.69881
+        ],
+        "target_height_m": 2.7
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-126553947": {
+      "name": "Krokuvos Street 47B",
+      "height_m": 5.3,
+      "height_status": "Estimated",
+      "height_method": "Estimated eaves and ridge rise fitted to the documented timber-house type",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "building-osm-way-126553955": {
+      "name": "Krokuvos Street 49",
+      "height_m": 7.95,
+      "height_status": "Estimated",
+      "height_method": "Estimated eaves and ridge rise fitted to the documented timber-house type",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "building-osm-way-126553925": {
+      "name": "Kintų Street 10",
+      "height_m": 5.45,
+      "height_status": "Estimated",
+      "height_method": "Estimated eaves and ridge rise fitted to the documented timber-house type",
+      "url": "https://vilniausmuziejus.lt/en/museum-branch/the-centre-for-wooden-architecture/"
+    },
+    "building-osm-way-1090419202": {
+      "name": "S. Fino Street 4A",
+      "height_m": 6.4,
+      "height_status": "Estimated",
+      "height_method": "Low timber-house type estimated from district fieldwork. No address-level survey.",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "building-osm-way-106493225": {
+      "name": "Kalvarijų Market · Main hall",
+      "height_m": 8.2,
+      "height_status": "Estimated",
+      "height_method": "Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-106493228": {
+      "name": "Kalvarijų Market · North hall",
+      "height_m": 7.2,
+      "height_status": "Estimated",
+      "height_method": "Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103531177": {
+      "name": "Kalvarijų Market · Pyramid canopy",
+      "height_m": 7.6,
+      "height_status": "Estimated",
+      "height_method": "Four square pyramid roofs over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-323871859": {
+      "name": "Kalvarijų Market · Pyramid pavilion 1",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364898": {
+      "name": "Kalvarijų Market · Pyramid pavilion 2",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364929": {
+      "name": "Kalvarijų Market · Kiosk row 1",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1065458500": {
+      "name": "Kalvarijų Market · Kiosk row 2",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364915": {
+      "name": "Kalvarijų Market · Kiosk row 3",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364932": {
+      "name": "Kalvarijų Market · Kiosk row 4",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364933": {
+      "name": "Kalvarijų Market · Kiosk row 5",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364934": {
+      "name": "Kalvarijų Market · Kiosk row 6",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1065458501": {
+      "height_m": 4.5,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-323871914": {
+      "height_m": 5.0,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364931": {
+      "height_m": 3.6,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-relation-7054284": {
+      "height_m": 22.4,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0090.las, 76_32-0110.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0090.las"
+    },
+    "building-osm-way-62040483": {
+      "height_m": 7.3,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.3 m, body 3.8 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/62040483"
+    }
+  },
+  "architecture_file": "vilnius-kalvariju-market-architecture.json",
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-52074011"
+    ],
+    "vilnius-cbd-towers-architecture.json": [
+      "building-osm-relation-7054284"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-62040483"
+    ]
+  }
+}

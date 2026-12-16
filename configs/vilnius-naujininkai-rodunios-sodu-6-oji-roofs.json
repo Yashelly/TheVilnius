@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1305755482": {
+      "color": "#bac6c3",
+      "finish": "tile",
+      "evidence": "Median of 36 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-302038384": {
+      "color": "#4f6362",
+      "finish": "tile",
+      "evidence": "Median of 48 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-302038392": {
+      "color": "#42596a",
+      "finish": "tile",
+      "evidence": "Median of 90 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-662819713": {
+      "color": "#b8cbcb",
+      "finish": "tile",
+      "evidence": "Median of 150 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-662819716": {
+      "color": "#96adbf",
+      "finish": "tile",
+      "evidence": "Median of 36 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-662819717": {
+      "color": "#505d74",
+      "finish": "tile",
+      "evidence": "Median of 55 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-662819719": {
+      "color": "#6d879f",
+      "finish": "tile",
+      "evidence": "Median of 54 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-662819724": {
+      "color": "#829096",
+      "finish": "tile",
+      "evidence": "Median of 34 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-975920042": {
+      "color": "#9598a1",
+      "finish": "tile",
+      "evidence": "Median of 110 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-rodunios-sodu-6-oji-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

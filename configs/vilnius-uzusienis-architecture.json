@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Užusienis chapel",
+    "target": "building-osm-way-684301872",
+    "recipe": "uzusienis_chapel",
+    "evidence": "The two Commons exterior views show an open shelter with a red gable, exposed framing, low rail, altar and cross inside. The roof follows the mapped rectangle. Orientation towards the road, detailed fixtures and dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Mapped building footprint and identity",
+        "url": "https://www.openstreetmap.org/way/684301872"
+      },
+      {
+        "name": "Wikimedia Commons exterior-photo category",
+        "url": "https://commons.wikimedia.org/wiki/Category:U%C5%BEusienis_Chapel_in_Vilnius"
+      },
+      {
+        "name": "Vilnius (Užusienio) chapel location",
+        "url": "https://www.vietoves.lt/maldos_namai/Vilniaus_U%C5%BEusienio_koply%C4%8Dia/Vilniaus_miesto_savivaldyb%C4%97"
+      },
+      {
+        "name": "ORT10LT 2024–2026. Visual reference accessed 2026-12-14.",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

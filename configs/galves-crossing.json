@@ -1,0 +1,41 @@
+{
+  "id": "galves-crossing",
+  "title": "Galvės Highway Crossing",
+  "bbox": [
+    25.095,
+    54.6194,
+    25.1003,
+    54.6225
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "galves-crossing",
+      "name": "Galvės Highway Crossing",
+      "lon": 25.097553,
+      "lat": 54.620878,
+      "camera": {
+        "offset": [
+          -30,
+          15,
+          40
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "25349585",
+      "osm_bridge_outline": "586922058",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 7.8,
+        "surface": "asphalt",
+        "deck_lift_m": 4.2
+      },
+      "profile_method": "Mapped deck and approaches. Vertical clearance is estimated for this coarse terrain sample."
+    }
+  ],
+  "terrain_source": "skadi"
+}

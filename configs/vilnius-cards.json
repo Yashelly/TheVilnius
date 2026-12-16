@@ -1,0 +1,3188 @@
+{
+  "version": 1,
+  "glosses": {
+    "Aguona": "Poppy",
+    "Aido g.": "Echo Street",
+    "Airių g.": "Irish Street",
+    "Airių st.": "Irish Stop",
+    "Aitvarų g.": "Kite Street",
+    "Akacijų g.": "Acacia Street",
+    "Alyvų g.": "Lilac Street",
+    "Alksnyno g.": "Alder Grove Street",
+    "Apuokų g.": "Owl Street",
+    "Arimų g.": "Ploughed Field Street",
+    "Asfalto st.": "Asphalt Stop",
+    "Ateities g.": "Future Street",
+    "Atgimimo g.": "Rebirth Street",
+    "Aukštoji g.": "High Street",
+    "Aušros g.": "Dawn Street",
+    "Aviečių aklg.": "Raspberry Lane",
+    "Avilių g.": "Beehive Street",
+    "Avinėlių g.": "Lamb Street",
+    "Avinėlių st.": "Lamb Stop",
+    "Avižų g.": "Oat Street",
+    "Ąžuolyno g.": "Oak Grove Street",
+    "Ąžuolų g.": "Oak Street",
+    "Balandžių g.": "Pigeon Street",
+    "Baltarusių g.": "Belarusian Street",
+    "Bedugnės g.": "Abyss Street",
+    "Beržų g.": "Birch Street",
+    "Bičių g.": "Bee Street",
+    "Bičių st.": "Bee Stop",
+    "Bičiulių g.": "Friends’ Street",
+    "Bliuzo g.": "Blues Street",
+    "Braškyno g.": "Strawberry Patch Street",
+    "Bruknių g.": "Lingonberry Street",
+    "Černobylio g.": "Chornobyl Street",
+    "Dagilių g.": "Goldfinch Street",
+    "Dobilo g.": "Clover Street",
+    "Draugystės g.": "Friendship Street",
+    "Draustinio g.": "Nature Reserve Street",
+    "Drevininkų g.": "Tree Beekeepers’ Street",
+    "Drugelių g.": "Butterfly Street",
+    "Durpių g.": "Peat Street",
+    "Durpių st.": "Peat Stop",
+    "Dvaro g.": "Manor Street",
+    "Dvynių g.": "Twins Street",
+    "Džiaugsmo g.": "Joy Street",
+    "Džiazo g.": "Jazz Street",
+    "Eglių g.": "Spruce Street",
+    "Elektrinės g.": "Power Station Street",
+    "Elektrinės st.": "Power Station Stop",
+    "Elnių g.": "Deer Street",
+    "Erelių g.": "Eagle Street",
+    "ež. Bevardis": "Nameless Lake",
+    "ež. Sausas ežerėlis": "Little Dry Lake",
+    "Ežerų g.": "Lakes Street",
+    "Ežių g.": "Hedgehog Street",
+    "Fabriko g.": "Factory Street",
+    "Fabriko st.": "Factory Stop",
+    "Fazanų g.": "Pheasant Street",
+    "Gaigalų g.": "Drake Street",
+    "Gamtos g.": "Nature Street",
+    "Gandrų g.": "Stork Street",
+    "Garsioji g.": "Famous Street",
+    "Gegužės Pirmosios g.": "May Day Street",
+    "Geležinkelio g.": "Railway Street",
+    "Gėlių g.": "Flower Street",
+    "Gerovės g.": "Well-being Street",
+    "Giesmių g.": "Hymn Street",
+    "Girininkijos g.": "Forestry Office Street",
+    "Girios g.": "Forest Street",
+    "Grybų g.": "Mushroom Street",
+    "Griežlių g.": "Corncrake Street",
+    "Grikių g.": "Buckwheat Street",
+    "Grūdų g.": "Grain Street",
+    "Grūdų st.": "Grain Stop",
+    "Guobų g.": "Elm Street",
+    "Gvazdikų g.": "Carnation Street",
+    "Hetitų g.": "Hittite Street",
+    "Ilgoji g.": "Long Street",
+    "Jaunaties g.": "New Moon Street",
+    "Jaunystės g.": "Youth Street",
+    "Jaunuolyno g.": "Young Forest Street",
+    "Jonažolių g.": "St John’s Wort Street",
+    "Jurbarko g.": "Jurbarkas Street",
+    "Kaimynų g.": "Neighbours’ Street",
+    "Kalnų g.": "Hills Street",
+    "Kamanių g.": "Bumblebee Street",
+    "Kardelių g.": "Gladiolus Street",
+    "Karklų g.": "Willow Street",
+    "Kaštonų g.": "Chestnut Street",
+    "Katalonų g.": "Catalan Street",
+    "Kedrų aklg.": "Cedar Lane",
+    "Keltų g.": "Celtic Street",
+    "Keramikų g.": "Ceramicists’ Street",
+    "Kerpių g.": "Lichen Street",
+    "Kiaunių g.": "Marten Street",
+    "Kyjivo g.": "Kyiv Street",
+    "Kikilių g.": "Chaffinch Street",
+    "Kiminų g.": "Peat Moss Street",
+    "Kiparisų g.": "Cypress Street",
+    "Kiparisų st.": "Cypress Stop",
+    "Kiškių g.": "Hare Street",
+    "Kiškių st.": "Hare Stop",
+    "Klevų g.": "Maple Street",
+    "Klinikų g.": "Clinic Street",
+    "Kmynų g.": "Caraway Street",
+    "Knygnešių g.": "Book Smugglers’ Street",
+    "Kopenhagos g.": "Copenhagen Street",
+    "Kopūstų g.": "Cabbage Street",
+    "Kriaušių g.": "Pear Street",
+    "Kurapkų g.": "Partridge Street",
+    "Kuro g.": "Fuel Street",
+    "Laimės g.": "Happiness Street",
+    "Lakštingalų g.": "Nightingale Street",
+    "Laukymės g.": "Clearing Street",
+    "Lauko g.": "Field Street",
+    "Laukų g.": "Fields Street",
+    "Laurų g.": "Laurel Street",
+    "Lelijų g.": "Lily Street",
+    "Lelijų st.": "Lily Stop",
+    "Liepų g.": "Linden Street",
+    "Linksmoji g.": "Merry Street",
+    "Logistikos g.": "Logistics Street",
+    "Lubinų g.": "Lupin Street",
+    "Lubinų st.": "Lupin Stop",
+    "Magnolijų g.": "Magnolia Street",
+    "Maltiečių g.": "Maltese Street",
+    "Medaus g.": "Honey Street",
+    "Medkirčių g.": "Woodcutters’ Street",
+    "Medkirčių st.": "Woodcutters’ Stop",
+    "Mėnulio g.": "Moon Street",
+    "Mergelės g.": "Virgo Street",
+    "Metropolio g.": "Metropolis Street",
+    "Miežių g.": "Barley Street",
+    "Miškininkų g.": "Foresters’ Street",
+    "Miško g.": "Forest Street",
+    "Mokslininkų g.": "Scientists’ Street",
+    "Muzikos g.": "Music Street",
+    "Nasturtų g.": "Nasturtium Street",
+    "Naujakurių g.": "Newcomers’ Street",
+    "Nendrių g.": "Reed Street",
+    "Norvegų g.": "Norwegian Street",
+    "Nuotakų g.": "Brides’ Street",
+    "Nuotekų valykla": "Wastewater Treatment Plant",
+    "Obelų g.": "Apple Tree Street",
+    "Pakalnės g.": "Hillside Street",
+    "Pakalnučių g.": "Lily of the Valley Street",
+    "Palydovo g.": "Satellite Street",
+    "Paplūdimio g.": "Beach Street",
+    "Paplūdimio st.": "Beach Stop",
+    "Parko g.": "Park Street",
+    "Pasienių g.": "Borderland Street",
+    "Paukščių Tako g.": "Milky Way Street",
+    "Pavasario g.": "Spring Street",
+    "Pavėsio g.": "Shade Street",
+    "Pelėdų g.": "Owl Street",
+    "Pempių g.": "Lapwing Street",
+    "Pergalės g.": "Victory Street",
+    "Pergalės st.": "Victory Stop",
+    "Pilnaties g.": "Full Moon Street",
+    "Pinavijų g.": "Peony Street",
+    "Pirklių g.": "Merchants’ Street",
+    "Poezijos g.": "Poetry Street",
+    "Popieriaus g.": "Paper Street",
+    "Popieriaus st.": "Paper Stop",
+    "Povų g.": "Peacock Street",
+    "Pramonės g.": "Industry Street",
+    "Pūdymų g.": "Fallow Field Street",
+    "Pumpurų g.": "Bud Street",
+    "Puodžių g.": "Potters’ Street",
+    "Purienų g.": "Marsh Marigold Street",
+    "Purienų st.": "Marsh Marigold Stop",
+    "Pušų g.": "Pine Street",
+    "Putpelių g.": "Quail Street",
+    "Račių g.": "Wheelwrights’ Street",
+    "Raktažolių g.": "Primrose Street",
+    "Ramioji g.": "Quiet Street",
+    "Ramunių g.": "Daisy Street",
+    "Ražienų g.": "Stubble Street",
+    "Rygos g.": "Riga Street",
+    "Rytmečio g.": "Morning Street",
+    "Ryto g.": "Morning Street",
+    "Rytų g.": "East Street",
+    "Rytų st.": "East Stop",
+    "Rožių g.": "Rose Street",
+    "Rudens g.": "Autumn Street",
+    "Rugiagėlių g.": "Cornflower Street",
+    "Rumunų g.": "Romanian Street",
+    "Sakalų g.": "Falcon Street",
+    "Sakmių g.": "Legends Street",
+    "Samanų g.": "Moss Street",
+    "Sandėlių g.": "Warehouse Street",
+    "Santakos g.": "Confluence Street",
+    "Saulašarių g.": "Sundew Street",
+    "Saulėgrąža": "Sunflower",
+    "Saulėgrąžų g.": "Sunflower Street",
+    "Saulės g.": "Sun Street",
+    "Saulėtekio g.": "Sunrise Street",
+    "Saulėtoji g.": "Sunny Street",
+    "Sėkmės g.": "Luck Street",
+    "Siauroji g.": "Narrow Street",
+    "Sidabražolių g.": "Cinquefoil Street",
+    "Sidabro Kalno g.": "Silver Hill Street",
+    "Sklandytojų g.": "Glider Pilots’ Street",
+    "Skroblų g.": "Hornbeam Street",
+    "Skroblų st.": "Hornbeam Stop",
+    "Slėnio g.": "Valley Street",
+    "Slyvų g.": "Plum Street",
+    "Slovėnų g.": "Slovenian Street",
+    "Smėlio g.": "Sand Street",
+    "Sniegenų g.": "Bullfinch Street",
+    "Snieguolių g.": "Snowdrop Street",
+    "Sodybų g.": "Homestead Street",
+    "Sodų g.": "Garden Street",
+    "Sodžiaus g.": "Village Street",
+    "Speigo g.": "Frost Street",
+    "Spyglių g.": "Pine Needle Street",
+    "Spindulio g.": "Ray Street",
+    "Stebuklų g.": "Miracles Street",
+    "Stebuklų st.": "Miracles Stop",
+    "Stirnų g.": "Roe Deer Street",
+    "Strazdų g.": "Thrush Street",
+    "Sūkurio g.": "Whirlpool Street",
+    "Svajonių g.": "Dreams Street",
+    "Svajos g.": "Dream Street",
+    "Svajos st.": "Dream Stop",
+    "Svarstyklių g.": "Libra Street",
+    "Svirno g.": "Granary Street",
+    "Šalavijų g.": "Sage Street",
+    "Šaltinėlio g.": "Little Spring Street",
+    "Šaltinio g.": "Spring Street",
+    "Šaulio g.": "Sagittarius Street",
+    "Šaulio tak.": "Archer’s Path",
+    "Šernų g.": "Wild Boar Street",
+    "Šiaurės g.": "North Street",
+    "Šiaurės st.": "North Stop",
+    "Šilauogių g.": "Blueberry Street",
+    "Šveicarų g.": "Swiss Street",
+    "Taikos g.": "Peace Street",
+    "Tauragės g.": "Tauragė Street",
+    "Terminalo g.": "Terminal Street",
+    "Tėviškės g.": "Homeland Street",
+    "Tylos g.": "Silence Street",
+    "Tilvikų g.": "Sandpiper Street",
+    "Trimitų g.": "Trumpet Street",
+    "Trimitų st.": "Trumpet Stop",
+    "Trumpoji g.": "Short Street",
+    "Tujų g.": "Arborvitae Street",
+    "Tujų st.": "Arborvitae Stop",
+    "Tunelio g.": "Tunnel Street",
+    "Tvenkinio g.": "Pond Street",
+    "Ukrainiečių g.": "Ukrainian Street",
+    "Upelio g.": "Stream Street",
+    "Upės g.": "River Street",
+    "Užuovėjos g.": "Shelter Street",
+    "Vaikystės g.": "Childhood Street",
+    "Vaisių g.": "Fruit Street",
+    "Vakarinė g.": "Evening Street",
+    "Vakarų g.": "West Street",
+    "Vanagų g.": "Hawk Street",
+    "Vandenio g.": "Aquarius Street",
+    "Vandenvietės g.": "Waterworks Street",
+    "Vasaros g.": "Summer Street",
+    "Vėjo g.": "Wind Street",
+    "Vėjo st.": "Wind Stop",
+    "Veneros g.": "Venus Street",
+    "Vengrų g.": "Hungarian Street",
+    "Verslininkų g.": "Entrepreneurs’ Street",
+    "Vėsos g.": "Coolness Street",
+    "Vienkiemių g.": "Farmstead Street",
+    "Vieversių g.": "Skylark Street",
+    "Vilties g.": "Hope Street",
+    "Vingių g.": "Bends Street",
+    "Viržių g.": "Heather Street",
+    "Vyturių g.": "Lark Street",
+    "Volungės g.": "Oriole Street",
+    "Voverių g.": "Squirrel Street",
+    "Zuikių g.": "Hare Street",
+    "Žalioji g.": "Green Street",
+    "Žarijų g.": "Ember Street",
+    "Žemoji g.": "Low Street",
+    "Žemuogių g.": "Wild Strawberry Street",
+    "Žiemos g.": "Winter Street",
+    "Žirgo g.": "Horse Street",
+    "Žirgo Sodų 5-oji g.": "5th Horse Gardens Street",
+    "Žirgų g.": "Horses Street",
+    "Žuvėdrų g.": "Gull Street",
+    "Žvaigždėtoji g.": "Starry Street",
+    "Žvaigždžių g.": "Star Street"
+  },
+  "sources": {
+    "cinema": {
+      "name": "Vilnius · Reformatų sodo projektas",
+      "url": "https://vilnius.lt/naujienos/reformatu-sodo-projektas",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "garden": {
+      "name": "Vilnius · Reformatų sodas",
+      "url": "https://vilnius.lt/savivaldybe/miesto-pletra/naujai-irengiami-ir-tvarkomi-zeldynai/reformatu-sodas",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "laz": {
+      "name": "Vilnius · Lazdynai heritage guidance, 5 Feb 2025",
+      "url": "https://vilnius.lt/naujienos/vilnius-rengia-lazdynu-paveldosaugines-teritorijos-tvarkymo-gaires-itrauks-ir-gyventojus",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "tower": {
+      "name": "Go Vilnius · Television Tower",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/television-tower",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "bell": {
+      "name": "Go Vilnius · Cathedral Bell Tower",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/vilnius-cathedral-bell-tower",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "gate": {
+      "name": "Go Vilnius · Gates of Dawn",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/gates-of-dawn",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "peter": {
+      "name": "Go Vilnius · St Peter and St Paul",
+      "url": "https://www.govilnius.lt/posetite-vilnyus/mecta/kostel-svyatih-apostolov-petra-i-pavla",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "cathedral": {
+      "name": "Vilnius Cathedral · Julijonas Steponavičius",
+      "url": "https://www.katedra.lt/epitafijos/37/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "castle": {
+      "name": "National Museum of Lithuania · Gediminas Castle Tower",
+      "url": "https://lnm.lt/en/museums/gediminas-castle-tower/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "anne": {
+      "name": "Go Vilnius · St Anne and the Bernardines",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-anne-and-bernardine-complex",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "hale": {
+      "name": "Go Vilnius · Appetising Vilnius, p. 12",
+      "url": "https://www.govilnius.lt/api/files/5e8f56965623f32744cc95dc/Appetising%20Vilnius%20Culinary%20Guide.pdf#page=12",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "sports-palace": {
+      "name": "Open House Vilnius · Vilnius Palace of Concert and Sports",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-palace-of-concert-and-sports/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "medical-library": {
+      "name": "Open House Vilnius · Lithuanian Medical Library",
+      "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-medicinos-biblioteka/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "small-theatre": {
+      "name": "Open House Vilnius · The State Small Theatre of Vilnius",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/the-state-small-theatre-of-vilnius/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "kasiulis-museum": {
+      "name": "Lithuania Travel · Vytautas Kasiulis Art Museum",
+      "url": "https://lithuania.travel/en/why-lithuania/culture-and-heritage/culture-and-art/museums/art-museums/vytautas-kasiulis-art-museum",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "old-arsenal": {
+      "name": "National Museum of Lithuania · Old Arsenal",
+      "url": "https://lnm.lt/en/museums/old-arsenal/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "new-arsenal": {
+      "name": "National Museum of Lithuania · New Arsenal",
+      "url": "https://lnm.lt/en/museums/new-arsenal/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "grand-dukes": {
+      "name": "Palace of the Grand Dukes · Grand Courtyard",
+      "url": "https://www.valdovurumai.lt/en/open-expositions/i/8447/grand-courtyard-of-the-palace-of-the-grand-dukes-of-lithuania/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "litvak-museum": {
+      "name": "Vilna Gaon Museum · Museum of Culture and Identity of Lithuanian Jews",
+      "url": "https://www.jmuseum.lt/museum-of-lithuanian-jewish-culture-and-identity/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "occupations-museum": {
+      "name": "Museum of Occupations and Freedom Fights · History of the Museum",
+      "url": "https://olkm.lt/en/museum/history-of-the-museum/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "drama-theatre": {
+      "name": "Lithuanian National Drama Theatre · History",
+      "url": "https://www.teatras.lt/en/theatre-teatras/history/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "energy-museum": {
+      "name": "Go Vilnius · The Energy and Technology Museum",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/the-energy-and-technology-museum",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "national-gallery": {
+      "name": "Lituanus · The Lithuanian National Gallery of Art",
+      "url": "https://www.lituanus.org/wp-content/uploads/2025/01/4-The-Lithuanian-National-Gallery-of-Art-Ernestas-Parulskis.pdf",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "castellan": {
+      "name": "National Museum of Lithuania · Castellan’s House",
+      "url": "https://lnm.lt/en/museums/castellans-house/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "opera": {
+      "name": "Open House Vilnius · Lithuanian National Opera and Ballet Theatre",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/lithuanian-national-opera-and-ballet-theatre/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "town-hall": {
+      "name": "Vilnius Old Town Renewal Agency · Municipal Government and the Town Hall",
+      "url": "https://www.vsaa.lt/en/municipal-government-and-the-town-hall/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "mo": {
+      "name": "MO Museum · About MO Museum",
+      "url": "https://mo.lt/en/about/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "varnelis-museum": {
+      "name": "National Museum of Lithuania · Kazys Varnelis House-Museum",
+      "url": "https://lnm.lt/en/museums/kazys-varnelis-house-museum/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "automuseum": {
+      "name": "Automuziejus · About us",
+      "url": "https://automuziejus.lt/en/about-us/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "philharmonic": {
+      "name": "Go Vilnius · The Great Seimas of Vilnius",
+      "url": "https://www.govilnius.lt/api/files/5e7ab33c6b4da743b1b197f9/EN%20100%20Years%20of%20Lithuanian%20Statehood.pdf",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "old-theatre": {
+      "name": "Theater Information Center · The Old Theatre of Vilnius",
+      "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/3-rusu-dramos-teatras/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "arts-printing-house": {
+      "name": "Go Vilnius · Arts Printing House",
+      "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/arts-printing-house",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "uzupis-art-incubator": {
+      "name": "Užupis Art Incubator · About Us",
+      "url": "https://umi.lt/en/about-us",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "kablys": {
+      "name": "Open House Vilnius · Kablys, Former Railway Workers’ Palace of Culture",
+      "url": "https://www.openhousevilnius.lt/en/programme/kablys-former-railway-workers-palace-of-culture/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "rupert-arts-centre": {
+      "name": "Open House Vilnius · Rupert – A Center for Creative Industries",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/pakrante-a-center-for-creative-industries/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "song-stage": {
+      "name": "Dainų šventė · History",
+      "url": "https://www.dainusvente.lt/history/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "composers-house": {
+      "name": "Lithuanian Composers’ Union · The Composers’ House",
+      "url": "https://www.lks.lt/en/services/the-composers-house/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "state-data-agency": {
+      "name": "Open House Vilnius, State Data Agency",
+      "url": "https://www.openhousevilnius.lt/atlasas/valstybes-duomenu-agentura/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "appeal-palace": {
+      "name": "Open House Vilnius, Court of Appeal of Lithuania",
+      "url": "https://www.openhousevilnius.lt/2024/en/programme/court-of-appeal-of-lithuania/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "constitutional-court": {
+      "name": "Open House Vilnius, Constitutional Court",
+      "url": "https://www.openhousevilnius.lt/2019/pastatai/lr-konstitucinis-teismas/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "land-bank": {
+      "name": "Open House Vilnius, Bank of Lithuania",
+      "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-bankas/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "artery": {
+      "name": "Libeskind, Artery",
+      "url": "https://libeskind.com/work/downtown-tower/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "choiseul-palace": {
+      "name": "Vilnius Old Town Renewal Agency, Classicism",
+      "url": "https://vsaa.lt/sena/klasicizmas.html",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "cooperative-union": {
+      "name": "Open House Vilnius, Lithuanian Cooperative Union",
+      "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-kooperatyvu-sajungos-administracinis-pastatas/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "lopacinski-palace": {
+      "name": "Vilnius Old Town Renewal Agency, Classicism",
+      "url": "https://vsaa.lt/sena/klasicizmas.html",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "tyszkiewicz-library": {
+      "name": "Wroblewski Library, History of the Library",
+      "url": "https://www.mab.lt/en/about-the-library/history-of-the-library/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "raduszkiewicz-palace": {
+      "name": "Architektura Lietuvoje, Hilarijus Raduškevičius Palace",
+      "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/hilarijaus-raduskeviciaus-rumai/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "vaidila-theatre": {
+      "name": "Kleta, A. Jaksto Street 9",
+      "url": "https://en.kleta.lt/portfolio-item/a-jaksto-str-9-vilnius/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "pamenkalnis-villa": {
+      "name": "Open House Vilnius, Venclova House Museum",
+      "url": "https://www.openhousevilnius.lt/2017/pastatai/43-venclovu-namai-muziejus/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "professors-house": {
+      "name": "Vilnius City of Literature, Professors' House",
+      "url": "https://www.vilniusliterature.lt/en/professors-house/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "foreign-ministry": {
+      "name": "Open House Vilnius, Ministry of Foreign Affairs",
+      "url": "https://www.openhousevilnius.lt/2024/en/programme/ministry-of-foreign-affairs/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "wedding-palace": {
+      "name": "Open House Vilnius, Palace of Marriage",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-registrars-office-palace-of-marriage/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "press-palace": {
+      "name": "Open House Vilnius, Press House",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/press-house/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "umiastowski-palace": {
+      "name": "Open House Vilnius, Umiastowski Palace",
+      "url": "https://www.openhousevilnius.lt/atlasas/umiastovskiu-rumai/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "czech-embassy": {
+      "name": "Open House Vilnius, Embassy of the Czech Republic",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/embassy-of-the-czech-republic/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "estonian-embassy": {
+      "name": "Open House Vilnius, Embassy of Estonia",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/embassy-of-the-republic-of-estonia/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "lelija": {
+      "name": "Lithuanian Cultural Heritage Department, Lelija factory",
+      "url": "https://kpd.lrv.lt/lt/naujienos/paveldosaugininkai-susipazino-su-lelijos-fabriko-pastato-atgaivinimo-idejomis/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "europa": {
+      "name": "Council on Tall Buildings and Urban Habitat, Europa Tower",
+      "url": "https://www.skyscrapercenter.com/building/europa-tower/4604",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "lietuva": {
+      "name": "Open House Vilnius · The right bank of the Neris",
+      "url": "https://www.openhousevilnius.lt/2019-en/buildings/desiniojo-neries-kranto-architekturine-kalva/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "cup-store": {
+      "name": "CUP, PC CUP 50th anniversary",
+      "url": "https://cup.lt/en/press-releases/pc-cup-50-th-anniversary-the-first-escalators-in-lithuania",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "radziwill-palace-site": {
+      "name": "Visit Vilnius, Radvila Palace Art Museum",
+      "url": "https://visitvilnius.lt/en/see/radvila-palace-art-museum",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-george": {
+      "name": "City of Mercy · The Way of Mercy",
+      "url": "https://cityofmercy.lt/en_GB/marsrutai/gailestingumo-kelias/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-raphael": {
+      "name": "City of Mercy · St Raphael the Archangel Church",
+      "url": "https://cityofmercy.lt/en_GB/objektai/sv-arkangelo-rapolo-baznycia/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "philip-james": {
+      "name": "Go Vilnius · Church of St Philip and St Jacob",
+      "url": "https://www.govilnius.lt/visit-vilnius/routes/experience-pilgrimage-in-vilnius/church-of-the-holy-apostles-jacob-and-philip",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-teresa": {
+      "name": "City of Mercy · The Way of Mercy",
+      "url": "https://cityofmercy.lt/en_GB/marsrutai/gailestingumo-kelias/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "holy-cross": {
+      "name": "Panoramas · Church of the Holy Cross",
+      "url": "https://panoramas.lt/en/panoramata/39679865bbbfab515756",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "rasos-chapel": {
+      "name": "City of Vilnius · Old Rasos Cemetery",
+      "url": "https://vilnius.lt/naujienos/vilniaus-senosios-rasu-kapines",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "don-bosco": {
+      "name": "Vilnius St John Bosco Parish · Parish History",
+      "url": "https://bosko.lt/en/parapija/istorija",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "pavilnys-church": {
+      "name": "Vilnijos vartai · Pavilnys",
+      "url": "https://www.vilnijosvartai.lt/vietoves/pavilnys/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "matulaitis-church": {
+      "name": "Open House Vilnius · Church of the Blessed Jurgis Matulaitis",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/church-of-the-blessed-jurgis-matulaitis/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "choral-synagogue": {
+      "name": "Go Vilnius · Discover Jewish Heritage",
+      "url": "https://www.govilnius.lt/api/files/5f71a2fbb0522b6d1b6d5b9f/EN%20Discover%20Jewish%20Heritage.pdf",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "faustina-house": {
+      "name": "Go Vilnius · The House of St Faustina",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/the-house-of-st-faustina",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-bartholomew-uzupis": {
+      "name": "Lithuanian Church Map · St Bartholomew the Apostle Church",
+      "url": "https://parapijos.lt/en/church/vilniaus/Vilniaus-%C5%A0v.-apa%C5%A1talo-Baltramiejaus-ba%C5%BEny%C4%8Dia",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "calvary-church": {
+      "name": "Go Vilnius · Vilnius Calvary Way of the Cross",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/vilnius-calvary-way-of-the-cross",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "trinapolis-church": {
+      "name": "Lithuanian Church Map · Holy Trinity Church in Trinapolis",
+      "url": "https://parapijos.lt/en/church/vilniaus/Vilniaus-%C5%A0v%C4%8D.-Trejyb%C4%97s-(Trinapolio)-ba%C5%BEny%C4%8Dia",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "calvary-sorrows": {
+      "name": "Pilgrim Route of John Paul II · Traditions of Piety",
+      "url": "https://piligrimukelias.lt/index.php?id=132&lng=1",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "euphrosyne-church": {
+      "name": "Lithuanian National Museum of Art · Vilnius Album",
+      "url": "https://www.lndm.lt/wp-content/uploads/2025/11/Bukletas-EN-2025-11-05.pdf",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "grigiskes-holy-spirit": {
+      "name": "Archdiocese of Vilnius · Holy Spirit Church in Grigiškės",
+      "url": "https://vilnensis.lt/sestadieni-grigiskese-bus-pasventinta-baznycia/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-joseph-seminary": {
+      "name": "Open House Vilnius · Vilnius St Joseph Seminary",
+      "url": "https://www.openhousevilnius.lt/en/programme/vilnius-st-joseph-seminary/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-stephen": {
+      "name": "Church of St Stephen, Vilnius · Sgraffito restoration",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._Stephen,_Vilnius",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "naujoji-orthodox": {
+      "name": "Naujoji Vilnia · Church of St Peter and St Paul",
+      "url": "https://naujojivilnia.lt/objektas/sv-apastalu-petro-ir-povilo-cerkve/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "casimir-naujoji": {
+      "name": "Naujoji Vilnia · St Casimir Church",
+      "url": "https://naujojivilnia.lt/objektas/naujosios-vilnios-sv-kazimiero-baznycia/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "agricultural-data-centre": {
+      "name": "Open House Vilnius · Agricultural Data Centre",
+      "url": "https://www.openhousevilnius.lt/atlasas/zemes-ukio-duomenu-centras/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "departures": {
+      "name": "Transport Ministry · Departures",
+      "url": "https://sumin.lrv.lt/en/news/new-departure-terminal-at-vilnius-airport-officially-opened/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "train-connections": {
+      "name": "Vilnius Airport · Train connections",
+      "url": "https://vilnius-airport.lt/en/transportation/public-transport/trains/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "historic-arrivals-hall": {
+      "name": "Transport Ministry · Historic arrivals hall",
+      "url": "https://sumin.lrv.lt/en/news/as-the-long-term-development-of-vilnius-airport-is-planned-solutions-are-being-sought-for-the-future-of-the-arrival-terminal/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "antakalnis-gymnasium": {
+      "name": "Open House Vilnius · Antakalnis Gymnasium",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-antakalnis-gymnasium/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "wooden-heritage": {
+      "name": "Antakalnis community · Wooden heritage",
+      "url": "https://www.antakalnieciai.lt/medinis-antakalnio-paveldas/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "dance-of-freedom": {
+      "name": "Artscape · Dance of Freedom",
+      "url": "https://artscape.lt/en/naujienos/lithuanian-dancer-performed-a-gravity-defying-dance-routine-in-support-of-ukraine/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "market-hall": {
+      "name": "Gariūnai · Market hall",
+      "url": "https://gariunai.lt/prekybos-vietos/pastatas/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "song-festival-stands": {
+      "name": "Vilnius Castles Reserve · Song festival stands",
+      "url": "https://vilniauspilys.lrv.lt/lt/naujienos/artejant-dainu-sventems-apskaiciuota-kalnu-parko-estrados-tribunos-laikomoji-galia-LDW/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "bfa-arena": {
+      "name": "Baltic Football Academy · BFA Arena",
+      "url": "https://bfavilnius.lt/bfa-arena/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "lazdynai-pool": {
+      "name": "Architektūros linija · Lazdynai pool",
+      "url": "https://www.architekturoslinija.lt/index.php?pid=610",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "lojoteka": {
+      "name": "Open House Vilnius · Lojoteka",
+      "url": "https://www.openhousevilnius.lt/en/programme/lojoteka-educational-media-centre/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "naujoji-vilnia": {
+      "name": "Vilnijos vartai · Naujoji Vilnia",
+      "url": "https://www.vilnijosvartai.lt/vietoves/naujosios-vilnios-seniunija/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "nu-wave": {
+      "name": "Open House Vilnius · Nu Wave",
+      "url": "https://www.openhousevilnius.lt/atlasas/nu-wave/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "church-of-st-catherine": {
+      "name": "Go Vilnius · Church of St Catherine",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-catherine",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "church-of-st-casimir": {
+      "name": "Go Vilnius · Church of St Casimir",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-casimir",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "st-johns-bell-tower": {
+      "name": "Go Vilnius · St Johns Bell Tower",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/the-campanile-of-st-johns-church",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "church-of-st-johns": {
+      "name": "Go Vilnius · Church of St Johns",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-johns",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "secrets-of-the-manor": {
+      "name": "Tuskulėnai Memorial · Secrets of the manor",
+      "url": "https://www.tuskulenumemorialas.lt/nuolatines-ekspozicijos/tuskulenu-dvaro-paslaptys/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "vilnius-station": {
+      "name": "Architecture and Urbanism Research Centre · Vilnius station",
+      "url": "https://autc.lt/architekturos-objektas/?id=740",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "manor-history": {
+      "name": "Trakų Vokė estate · Manor history",
+      "url": "https://vokesdvaras.lt/en/manor-history/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "estate-history": {
+      "name": "Tuskulėnai Memorial · Estate history",
+      "url": "https://tuskulenumemorialas.lt/apie-mus/pastatai/tuskulenu-dvaro-teritorija-ir-rimties-parkas",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "verkiai-manor": {
+      "name": "Architecture in Lithuania · Verkiai Manor",
+      "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/verkiu-dvaro-sodyba/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "vingis-botanical-garden": {
+      "name": "Vilnius University · Vingis Botanical Garden",
+      "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "palace-history": {
+      "name": "Trakų Vokė estate · Palace history",
+      "url": "https://vokesdvaras.lt/istorija/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "stables": {
+      "name": "Trakų Vokė estate · Stables",
+      "url": "https://vokesdvaras.lt/en/manor-history/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "skypark": {
+      "name": "Vilnius Outlet · Skypark",
+      "url": "https://www.vilniusoutlet.lt/pramogos/-skypark-",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "museum-history": {
+      "name": "Paneriai Memorial · Museum history",
+      "url": "https://www.paneriumemorialas.lt/en/paneriu-memorialo-lankytoju-informacijos-centras-m8/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "paupys-market": {
+      "name": "Go Vilnius · Paupys Market",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/paupys-market",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "markuciai": {
+      "name": "Vilnius Museum · Markučiai Manor",
+      "url": "https://vilniausmuziejus.lt/apie-muzieju/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "tuputiskes": {
+      "name": "Vilnijos vartai · Tuputiškės",
+      "url": "https://www.vilnijosvartai.lt/vietoves/tuputiskes/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "pilaite-dome": {
+      "name": "Vilnius municipality · Pilaitė football hall",
+      "url": "https://vilnius.lt/naujienos/atidaromas-isskirtinis-futbolo-maniezas-pilaiteje",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "pilaite-manor": {
+      "name": "Vilnijos vartai · Pilaitė",
+      "url": "https://www.vilnijosvartai.lt/vietoves/pilaites-seniunija/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "puckoriai": {
+      "name": "Go Vilnius · Pūčkoriai Exposure",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/puckoriai-exposure",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "sapieha": {
+      "name": "Sapieha Palace · History",
+      "url": "https://sapiegurumai.lt/en/history/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "zali": {
+      "name": "EIKA · Žali in Balsiai",
+      "url": "https://eikagroup.lt/en/uab-eika-construction-built-the-greenest-shopping-center-in-balsiai-and-is-moving-forward/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "verkiai-west": {
+      "name": "Architecture in Lithuania · Verkiai Manor",
+      "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/verkiu-dvaro-sodyba/",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "kalvariju-market": {
+      "name": "Vilnius municipality · Kalvarijų Market",
+      "url": "https://vilnius.lt/naujienos/kalvariju-turgaviete-skelbia-rekonstrukcijos-darbu-pabaiga",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    },
+    "akropolis": {
+      "name": "Akropolis · Vilnius",
+      "url": "https://www.akropolis.eu/en/projects/akropolis-vilnius",
+      "checked": "2026-12-15",
+      "terms": "Public reference. Original summary, no media or page text reproduced."
+    }
+  },
+  "stories": [
+    {
+      "host": "building-osm-way-58887819",
+      "lines": [
+        [
+          "Here",
+          "This 1835 church once housed the Kronika cinema.",
+          "cinema"
+        ],
+        [
+          "Nearby",
+          "The garden opposite held the old wooden church.",
+          "cinema"
+        ],
+        [
+          "Vilnius",
+          "That Old Town garden once lay outside the city walls.",
+          "garden"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-104032563",
+      "lines": [
+        [
+          "Nearby",
+          "Trace the bends in Architektų Street.",
+          "laz"
+        ],
+        [
+          "Vilnius",
+          "Even the street layout is part of the heritage of Lazdynai.",
+          "laz"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-b95feca9-eb69-43a4-8414-5a7df1c3276b",
+      "lines": [
+        [
+          "Clock",
+          "The small bell marks the quarters. The big one strikes the hour.",
+          "bell"
+        ],
+        [
+          "Square",
+          "The tower stood guard here before it held bells.",
+          "bell"
+        ],
+        [
+          "Vilnius",
+          "The city put a clock here in the 1600s.",
+          "bell"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-25097768",
+      "lines": [
+        [
+          "Above",
+          "You can step outside 170 metres above the ground.",
+          "tower"
+        ],
+        [
+          "Here",
+          "An exhibition recalls the night of 13 January 1991.",
+          "tower"
+        ],
+        [
+          "Skyline",
+          "At 326.5 m, this is Lithuania’s tallest structure.",
+          "tower"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-112746030",
+      "lines": [
+        [
+          "Here",
+          "The chapel holds a painting known as the Madonna of Vilnius.",
+          "gate"
+        ],
+        [
+          "Old Town",
+          "This gate once formed part of the city wall.",
+          "gate"
+        ],
+        [
+          "Vilnius",
+          "Of the ten gates, this is the only survivor.",
+          "gate"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-88534413",
+      "lines": [
+        [
+          "Entrance",
+          "The church’s founder lies buried beneath the entrance.",
+          "peter"
+        ],
+        [
+          "Inside",
+          "Italian craftsmen helped create some 2,000 stucco details.",
+          "peter"
+        ],
+        [
+          "Vilnius",
+          "St Casimir’s relics came here when the cathedral became a gallery.",
+          "cathedral",
+          "cathedral"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-dfa25394-3e0c-4a7c-a7ff-895c887cfc0a",
+      "lines": [
+        [
+          "Here",
+          "The Soviet authorities turned the cathedral into an art gallery.",
+          "cathedral"
+        ],
+        [
+          "Across",
+          "St Casimir’s relics moved to St Peter and St Paul in Antakalnis.",
+          "cathedral",
+          "peter-paul-church"
+        ],
+        [
+          "Return",
+          "The cathedral was reconsecrated in 1989. The relics returned.",
+          "cathedral"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-5f630807-1418-432b-a2dd-06f2c399b242",
+      "lines": [
+        [
+          "Here",
+          "A wooden optical telegraph once stood on this tower.",
+          "castle"
+        ],
+        [
+          "Hilltop",
+          "It made the tower the tallest building in Vilnius.",
+          "castle"
+        ],
+        [
+          "Baltics",
+          "In 1989 a human chain stretched from here to Estonia.",
+          "castle"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-387669997",
+      "lines": [
+        [
+          "Legend",
+          "Napoleon supposedly wanted to carry this church to Paris in his palm.",
+          "anne"
+        ],
+        [
+          "Nearby",
+          "The Gothic-looking bell tower dates from the 1800s.",
+          "anne"
+        ],
+        [
+          "Vilnius",
+          "The church itself has barely changed in five centuries.",
+          "anne"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-26282639",
+      "lines": [
+        [
+          "Hall",
+          "The market hall dates from 1906.",
+          "hale"
+        ],
+        [
+          "Nearby",
+          "People were trading in this area back in the 1400s.",
+          "hale"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-763b3f98-e223-45b0-9d8b-c273b2589e48",
+      "lines": [
+        [
+          "Here",
+          "Its roof curves like a wave toward Castle Hill.",
+          "sports-palace"
+        ],
+        [
+          "History",
+          "The cable-supported roof earned its engineer a national title.",
+          "sports-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-cfcab444-5bd4-454d-bb8c-354cbff0eda3",
+      "lines": [
+        [
+          "Cinema",
+          "A curved cinema screen and an old projector survive inside.",
+          "medical-library"
+        ],
+        [
+          "Street",
+          "Look for the facade turning into little Kaštonų Street.",
+          "medical-library"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-d87fe376-6594-4089-ad3b-d75c78dd1c74",
+      "lines": [
+        [
+          "Here",
+          "A merchant commissioned this large building in 1900.",
+          "small-theatre"
+        ],
+        [
+          "History",
+          "The theatre hall has a vaulted ceiling of glass blocks.",
+          "small-theatre"
+        ],
+        [
+          "Compare",
+          "Look for a very different way of lighting the Opera.",
+          "small-theatre",
+          "opera"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-426c8738-2b97-44a4-8f2b-d12ac7c21d43",
+      "lines": [
+        [
+          "Here",
+          "The museum occupies the former Friends of Science building.",
+          "kasiulis-museum"
+        ],
+        [
+          "History",
+          "Kasiulis's widow helped bring his work to a Lithuanian audience.",
+          "kasiulis-museum"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-96e90cd4-3ea6-494c-9db6-5b43c29fdc79",
+      "lines": [
+        [
+          "Here",
+          "Excavations by the Neris revealed a settlement of craftspeople.",
+          "old-arsenal"
+        ],
+        [
+          "History",
+          "The east wing was restored using old drawings by Smuglevičius.",
+          "old-arsenal"
+        ],
+        [
+          "Nearby",
+          "Now look for the New Arsenal along the hill.",
+          "old-arsenal",
+          "new-arsenal"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-bed5d665-d4a6-4050-a5db-72632874fabb",
+      "lines": [
+        [
+          "Here",
+          "This was once Sigismund Augustus's private residence.",
+          "new-arsenal"
+        ],
+        [
+          "History",
+          "Its gardens reached as far as today's Tilto Street.",
+          "new-arsenal"
+        ],
+        [
+          "Nearby",
+          "Find the Old Arsenal at the foot of the hill.",
+          "new-arsenal",
+          "old-arsenal"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e",
+      "lines": [
+        [
+          "Here",
+          "Red granite in the courtyard outlines an earlier brick castle.",
+          "grand-dukes"
+        ],
+        [
+          "History",
+          "The old courtyard had a well near its southeast stair tower.",
+          "grand-dukes"
+        ],
+        [
+          "Hill",
+          "Look up from the palace to the tower above it.",
+          "grand-dukes",
+          "gediminas"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d",
+      "lines": [
+        [
+          "Here",
+          "The museum occupies the former Tarbut Jewish Gymnasium.",
+          "litvak-museum"
+        ],
+        [
+          "History",
+          "Its top floor is devoted to Vilnius artist Rafael Chwoles.",
+          "litvak-museum"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-882b379a-60ee-4750-9df5-147bae3c5fa3",
+      "lines": [
+        [
+          "Here",
+          "The building held the Gestapo headquarters during Nazi rule.",
+          "occupations-museum"
+        ],
+        [
+          "History",
+          "The former Soviet prison office has been restored inside.",
+          "occupations-museum"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-e27cfdf0-e468-4b7a-9a1f-078f3ed6a50a",
+      "lines": [
+        [
+          "Here",
+          "Three muses crown the theatre's main entrance.",
+          "drama-theatre"
+        ],
+        [
+          "History",
+          "Sculptor Stanislovas Kuzma's group became its symbol.",
+          "drama-theatre"
+        ],
+        [
+          "Across",
+          "Find the opera house on the way to the river.",
+          "drama-theatre",
+          "opera"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-befc71ed-cafc-407e-a801-24b9e37517b9",
+      "lines": [
+        [
+          "Here",
+          "Vilnius’s first central power station now houses the museum.",
+          "energy-museum"
+        ],
+        [
+          "History",
+          "The roof terrace looks across the river toward the Old Town.",
+          "energy-museum"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-4fc66f69-0ffa-4e31-886f-35436cc8528b",
+      "lines": [
+        [
+          "Here",
+          "The building was designed for a Museum of the Revolution.",
+          "national-gallery"
+        ],
+        [
+          "History",
+          "In 2002 the government approved its conversion to an art gallery.",
+          "national-gallery"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-c4460e2c-2111-499c-93bc-104be190d7f4",
+      "lines": [
+        [
+          "Here",
+          "Four separate entrances once led down to the house's cellars.",
+          "castellan"
+        ],
+        [
+          "History",
+          "The present house was built after the fire of 1610.",
+          "castellan"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-8148b54f-de64-4aa9-89f9-8b054b0d3d7e",
+      "lines": [
+        [
+          "Here",
+          "Yellow glass chandeliers light the theatre's interior.",
+          "opera"
+        ],
+        [
+          "History",
+          "Its red clay bricks were specially made for the building.",
+          "opera"
+        ],
+        [
+          "Compare",
+          "The Small Theatre takes glass up to the ceiling.",
+          "opera",
+          "small-theatre"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-111866535",
+      "lines": [
+        [
+          "Here",
+          "The Town Hall once housed a city theatre.",
+          "town-hall"
+        ],
+        [
+          "History",
+          "In the 1800s the square was fenced and planted with trees.",
+          "town-hall"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-25963535",
+      "lines": [
+        [
+          "Here",
+          "A staircase crosses the museum courtyard to an open terrace.",
+          "mo"
+        ],
+        [
+          "History",
+          "The collection existed for years before the building opened.",
+          "mo"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-relation-3630209",
+      "lines": [
+        [
+          "Here",
+          "The modest facade hides a network of over 40 exhibition rooms.",
+          "varnelis-museum"
+        ],
+        [
+          "Hidden",
+          "A Gothic toilet survives among the old architectural details.",
+          "varnelis-museum"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-29497613",
+      "lines": [
+        [
+          "Here",
+          "The museum occupies Vilnius’s former 1970s taxi depot.",
+          "automuseum"
+        ],
+        [
+          "History",
+          "The rebuilt depot retains features of its industrial past.",
+          "automuseum"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-112746040",
+      "lines": [
+        [
+          "Here",
+          "The Great Seimas met here on 4 and 5 December 1905.",
+          "philharmonic"
+        ],
+        [
+          "History",
+          "Delegates called for autonomy with an elected assembly.",
+          "philharmonic"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-24571052",
+      "lines": [
+        [
+          "Here",
+          "The small hall was once a painting workshop.",
+          "old-theatre"
+        ],
+        [
+          "History",
+          "Its glass roof was covered when the room was converted.",
+          "old-theatre"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-107619714",
+      "lines": [
+        [
+          "Here",
+          "A former printing house now hosts performing arts.",
+          "arts-printing-house"
+        ],
+        [
+          "History",
+          "The venue stands close to the artists' district of Užupis.",
+          "arts-printing-house"
+        ],
+        [
+          "River",
+          "Across the river, artists found another building to reuse.",
+          "arts-printing-house",
+          "uzupis-art-incubator"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-77809503",
+      "lines": [
+        [
+          "Here",
+          "Artists began meeting in this abandoned building in 1991.",
+          "uzupis-art-incubator"
+        ],
+        [
+          "History",
+          "The Galera Gallery opened here in 1995.",
+          "uzupis-art-incubator"
+        ],
+        [
+          "Art",
+          "Visit the former print works across the Vilnia.",
+          "uzupis-art-incubator",
+          "arts-printing-house"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-69976649",
+      "lines": [
+        [
+          "Here",
+          "The hook on the pediment gave the former railway palace its name.",
+          "kablys"
+        ],
+        [
+          "History",
+          "In 1994 it replaced the Soviet emblem on the facade.",
+          "kablys"
+        ],
+        [
+          "Railway",
+          "Follow the railway connection back to the station.",
+          "kablys",
+          "railway-station"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-93374521",
+      "lines": [
+        [
+          "Here",
+          "The timber facade was designed to blend into the pine forest.",
+          "rupert-arts-centre"
+        ],
+        [
+          "Before",
+          "The arts centre replaced a shop and trolleybus turning loop.",
+          "rupert-arts-centre"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-26466871",
+      "lines": [
+        [
+          "Here",
+          "The 1960 open-air stage was built for the Song Celebration.",
+          "song-stage"
+        ],
+        [
+          "Music",
+          "Amateur orchestras from Vilnius and Kaunas joined the choirs that year.",
+          "song-stage"
+        ],
+        [
+          "Compare",
+          "Find the choir stands on the other side of the centre.",
+          "song-stage",
+          "dainu-slenis"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-105628125",
+      "lines": [
+        [
+          "Here",
+          "The house opened in Žvėrynas in 1966.",
+          "composers-house"
+        ],
+        [
+          "Design",
+          "Its bubble lamps were made from vacuum cleaner casings.",
+          "composers-house"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-c51d98ed-57bf-4647-b0f9-1c0c8e375a81",
+      "lines": [
+        [
+          "Here",
+          "The older frontage once housed a hotel and a cooperative bank.",
+          "state-data-agency"
+        ],
+        [
+          "Story",
+          "A white marble spiral stair surrounds a historic lift.",
+          "state-data-agency"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-3eee24a6-1ee8-46ee-ac3f-cc906fb94459",
+      "lines": [
+        [
+          "Here",
+          "The courthouse was built for the Vilnius Governorate.",
+          "appeal-palace"
+        ],
+        [
+          "Story",
+          "Its two courtyards occupy nearly half a city block.",
+          "appeal-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-23074dc5-f832-481f-b340-c62b394ec77c",
+      "lines": [
+        [
+          "Here",
+          "The interwar building pulls one wing back from the street.",
+          "constitutional-court"
+        ],
+        [
+          "Story",
+          "An open loggia frames the entrance on Gediminas Avenue.",
+          "constitutional-court"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-35ab31bc-b262-480a-bb78-42995c878422",
+      "lines": [
+        [
+          "Here",
+          "Vilnius chose this bank design from 17 competition entries.",
+          "land-bank"
+        ],
+        [
+          "Story",
+          "A bronze sculpture called Chloe stands in the courtyard.",
+          "land-bank"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-dca5d090-0f08-457c-82fc-bc29a995327c",
+      "lines": [
+        [
+          "Here",
+          "A glass gallery links the tower to its lower hotel wing.",
+          "artery"
+        ],
+        [
+          "Story",
+          "The building uses geothermal heating and cooling.",
+          "artery"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-a25d1b6b-cc70-4293-9358-d42e8f7ac53d",
+      "lines": [
+        [
+          "Here",
+          "Four Ionic columns face the square without an entrance below.",
+          "choiseul-palace"
+        ],
+        [
+          "Story",
+          "The portico faces the Presidential Palace across the square.",
+          "choiseul-palace"
+        ],
+        [
+          "Compare",
+          "Can you spot the carriage arch on this other portico?",
+          "choiseul-palace",
+          "lopacinski-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-1df450bd-69fc-4cf8-bffc-9a34e455de61",
+      "lines": [
+        [
+          "Here",
+          "Its rippling terraces recall the curves of the Baroque city.",
+          "cooperative-union"
+        ],
+        [
+          "Story",
+          "Inside, a stained glass work depicts a city by a river.",
+          "cooperative-union"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-0909f4a4-f8bc-4ed8-b973-7e8770119010",
+      "lines": [
+        [
+          "Here",
+          "The street front imitates a portico with four Ionic half-columns.",
+          "lopacinski-palace"
+        ],
+        [
+          "Story",
+          "The carriage entrance passes between the columns.",
+          "lopacinski-palace"
+        ],
+        [
+          "Compare",
+          "Find a portico with no entrance underneath.",
+          "lopacinski-palace",
+          "choiseul-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-fdd2ed87-b2cb-4297-a446-6519e73e0b5a",
+      "lines": [
+        [
+          "Here",
+          "A lawyer spent almost all his income collecting books and art.",
+          "tyszkiewicz-library"
+        ],
+        [
+          "Story",
+          "The palace was adapted for the library between 1926 and 1931.",
+          "tyszkiewicz-library"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-8754f31c-6fb0-4cc3-9985-846b581e6f13",
+      "lines": [
+        [
+          "Here",
+          "A Vilnius doctor moved into the yellow brick palace in 1894.",
+          "raduszkiewicz-palace"
+        ],
+        [
+          "Story",
+          "The house was expanded just a few years later.",
+          "raduszkiewicz-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-1ccc4457-20c0-4c1c-a4a5-46652285561f",
+      "lines": [
+        [
+          "Here",
+          "The building wears a churchlike Neo-Gothic exterior.",
+          "vaidila-theatre"
+        ],
+        [
+          "Story",
+          "Its theatre reopened after renovation at the end of 2015.",
+          "vaidila-theatre"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-a95176c5-77a2-428d-bab3-d7cc5c71736b",
+      "lines": [
+        [
+          "Here",
+          "Polish writer Leopold Tyrmand rented a room here in 1939.",
+          "pamenkalnis-villa"
+        ],
+        [
+          "Story",
+          "Poet Tomas Venclova grew up here after his family moved in.",
+          "pamenkalnis-villa"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-3ff18206-3c0a-47a9-bb5a-83a9a67f5f1e",
+      "lines": [
+        [
+          "Here",
+          "The 1938 apartments later housed a circle of Lithuanian writers.",
+          "professors-house"
+        ],
+        [
+          "Story",
+          "Balys Sruoga and Vincas Mykolaitis-Putinas both lived here.",
+          "professors-house"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-55469274",
+      "lines": [
+        [
+          "Here",
+          "The restored republic’s first government was based here in 1990.",
+          "foreign-ministry"
+        ],
+        [
+          "Story",
+          "New courtyard buildings were added in 2013.",
+          "foreign-ministry"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-24570120",
+      "lines": [
+        [
+          "Here",
+          "Lithuania's first purpose-built marriage palace opened in 1974.",
+          "wedding-palace"
+        ],
+        [
+          "Story",
+          "The ceremonial chandelier uses 2,000 crystal tubes.",
+          "wedding-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-relation-7127692",
+      "lines": [
+        [
+          "Here",
+          "Newspapers rolled off the presses in 1984 before work was finished.",
+          "press-palace"
+        ],
+        [
+          "Story",
+          "Bullet marks above the entrance recall the Soviet seizure in 1991.",
+          "press-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-58887818",
+      "lines": [
+        [
+          "Here",
+          "A sculpture called The Guard stands where the two façades meet.",
+          "umiastowski-palace"
+        ],
+        [
+          "Story",
+          "The palace wraps around a long, narrow courtyard.",
+          "umiastowski-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-105552829",
+      "lines": [
+        [
+          "Here",
+          "The embassy divides its offices and residences between two buildings.",
+          "czech-embassy"
+        ],
+        [
+          "Story",
+          "The residential wing includes two apartments on two levels.",
+          "czech-embassy"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-69010463",
+      "lines": [
+        [
+          "Here",
+          "Blue-grey limestone links the street façade to Estonia.",
+          "estonian-embassy"
+        ],
+        [
+          "Story",
+          "The 1998 embassy was nominated for the Mies van der Rohe Award.",
+          "estonian-embassy"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-38907737",
+      "lines": [
+        [
+          "Here",
+          "The clothing factory began work in July 1947.",
+          "lelija"
+        ],
+        [
+          "Story",
+          "Home seamstresses made its first products.",
+          "lelija"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-d1866950-e94c-43c7-8d05-b9f6d9d5fe51",
+      "lines": [
+        [
+          "Skyline",
+          "This 33-storey office tower was completed in 2004.",
+          "europa"
+        ],
+        [
+          "Compare",
+          "Look for the hotel that marked this skyline a generation earlier.",
+          "europa",
+          "lietuva"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-43e7ce5c-7795-47e1-bf1e-0e0eee26a491",
+      "lines": [
+        [
+          "Skyline",
+          "This hotel was once Lithuania’s tallest building.",
+          "lietuva"
+        ],
+        [
+          "Plan",
+          "A 1964 plan linked it to CUP and St Raphael’s by a pedestrian route.",
+          "lietuva",
+          "cup-store"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-be7ab76d-981a-4f5a-b84d-0761ac7dc6be",
+      "lines": [
+        [
+          "Here",
+          "The store opened in May 1974 with Lithuania's first escalators.",
+          "cup-store"
+        ],
+        [
+          "Story",
+          "Shoppers could put goods in their own baskets.",
+          "cup-store"
+        ],
+        [
+          "On foot",
+          "Follow the riverside skyline to Hotel Lietuva.",
+          "cup-store",
+          "lietuva"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-b3a9e089-ccea-49a6-8d09-5d6f88571e06",
+      "lines": [
+        [
+          "Here",
+          "The palace dates to the 17th century.",
+          "radziwill-palace-site"
+        ],
+        [
+          "Story",
+          "Its graphic art collection includes prints by Dürer and Rembrandt.",
+          "radziwill-palace-site"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-27542b7b-10f3-441d-93ef-f7d4c6949304",
+      "lines": [
+        [
+          "Next door",
+          "The former Carmelite monastery later housed the Vilnius seminary.",
+          "st-george"
+        ],
+        [
+          "Style",
+          "The Gothic church was rebuilt in late Baroque style after a fire.",
+          "st-george"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-9d3e77bc-b9ac-4f36-840f-66e134cfe304",
+      "lines": [
+        [
+          "Jesuits",
+          "Jesuits prepared for their final vows here in Šnipiškės.",
+          "st-raphael"
+        ],
+        [
+          "Wedding",
+          "Antanas Smetona married Sofija Chodakauskaitė here in 1904.",
+          "st-raphael"
+        ],
+        [
+          "Skyline",
+          "Compare the old church towers with the newer high-rises.",
+          "st-raphael",
+          "europa"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-6bcb4424-3280-413b-b9e7-cf0e7eafefd2",
+      "lines": [
+        [
+          "Bells",
+          "The tower holds a carillon of 61 bells.",
+          "philip-james"
+        ],
+        [
+          "Range",
+          "Its smallest bell weighs 8 kg and its largest weighs 3,360 kg.",
+          "philip-james"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-61978296",
+      "lines": [
+        [
+          "Form",
+          "The Carmelite church was built without towers.",
+          "st-teresa"
+        ],
+        [
+          "Blocks",
+          "Its former monastery stretched across three city blocks.",
+          "st-teresa"
+        ],
+        [
+          "Next door",
+          "Look for the chapel above the street at the Gate of Dawn.",
+          "st-teresa",
+          "gate-of-dawn"
+        ]
+      ]
+    },
+    {
+      "host": "building-grpk-b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8",
+      "lines": [
+        [
+          "Spring",
+          "A legend places a healing spring beneath a statue in the church.",
+          "holy-cross"
+        ],
+        [
+          "Care",
+          "The Bonifratres founded a hospital beside their church.",
+          "holy-cross"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-231600652",
+      "lines": [
+        [
+          "Chapel",
+          "Three brothers designed this cemetery chapel.",
+          "rasos-chapel"
+        ],
+        [
+          "Grounds",
+          "The cemetery began on the south side of today’s chapel.",
+          "rasos-chapel"
+        ],
+        [
+          "City",
+          "Vilnius buried its mayor here in 1801. His grave has been lost.",
+          "rasos-chapel"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-52032186",
+      "lines": [
+        [
+          "Meadow",
+          "Before the church, parishioners met by a cross in the meadow.",
+          "don-bosco"
+        ],
+        [
+          "Artists",
+          "Twin Salesian priests designed the altar and made the reliefs.",
+          "don-bosco"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-81294955",
+      "lines": [
+        [
+          "Wood",
+          "This is the only wooden Catholic church in Vilnius.",
+          "pavilnys-church"
+        ],
+        [
+          "Villas",
+          "On Žiedų Street, look for a prewar wooden villa at number 18.",
+          "pavilnys-church"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-27266973",
+      "lines": [
+        [
+          "Light",
+          "Ten south-facing windows echo the Ten Commandments.",
+          "matulaitis-church"
+        ],
+        [
+          "Plan",
+          "The proposed tower and chapel were never built.",
+          "matulaitis-church"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-29503299",
+      "lines": [
+        [
+          "Choir",
+          "The upper floor was reserved for women and the choir.",
+          "choral-synagogue"
+        ],
+        [
+          "Survivor",
+          "This synagogue survived the war without major damage.",
+          "choral-synagogue"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-338481681",
+      "lines": [
+        [
+          "Wood",
+          "The wooden house where Faustina lived is a protected heritage site.",
+          "faustina-house"
+        ],
+        [
+          "Rooms",
+          "Restoration in 2008 included her room and the chapel.",
+          "faustina-house"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-81426541",
+      "lines": [
+        [
+          "Potters",
+          "The potters' guild once kept its archive in the church.",
+          "st-bartholomew-uzupis"
+        ],
+        [
+          "Tower",
+          "Guild funds helped pay for a tower in the late 1800s.",
+          "st-bartholomew-uzupis"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-53550055",
+      "lines": [
+        [
+          "Route",
+          "Verkiai's hills were named after hills in the Holy Land.",
+          "calvary-church"
+        ],
+        [
+          "Stations",
+          "The ensemble has 35 stations spread across the landscape.",
+          "calvary-church"
+        ],
+        [
+          "Route",
+          "Go back to the chapel where many walkers start.",
+          "calvary-church",
+          "calvary-sorrows"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-24663110",
+      "lines": [
+        [
+          "Fire",
+          "A fire destroyed the wooden church while monks sheltered elsewhere.",
+          "trinapolis-church"
+        ],
+        [
+          "School",
+          "The monastery later housed a children's home and a school.",
+          "trinapolis-church"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-1088155600",
+      "lines": [
+        [
+          "Start",
+          "Pilgrims often start the seven-kilometre walk at this chapel.",
+          "calvary-sorrows"
+        ],
+        [
+          "Traces",
+          "After chapels fell, walkers marked their sites with flowers.",
+          "calvary-sorrows"
+        ],
+        [
+          "Route",
+          "Find the church at the other end of the route.",
+          "calvary-sorrows",
+          "calvary-church"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-343506564",
+      "lines": [
+        [
+          "Hills",
+          "The Orthodox cemetery was established beyond the gate in 1815.",
+          "euphrosyne-church"
+        ],
+        [
+          "Gate",
+          "Two brick houses for guards and gravediggers stood at its entrance.",
+          "euphrosyne-church"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-776205211",
+      "lines": [
+        [
+          "Outside",
+          "At the dedication in 2020, people were praying out in the open too.",
+          "grigiskes-holy-spirit"
+        ],
+        [
+          "Parish",
+          "The parish was already 24 years old when the cornerstone was laid.",
+          "grigiskes-holy-spirit"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-relation-934768",
+      "lines": [
+        [
+          "Chapel",
+          "A raised cross crowns the chapel that dominates the complex.",
+          "st-joseph-seminary"
+        ],
+        [
+          "Setting",
+          "The seminary was designed to fit the nearby Calvary ensemble.",
+          "st-joseph-seminary"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-66508079",
+      "lines": [
+        [
+          "Walls",
+          "The pattern is scratched into layers of plaster, a technique called sgraffito.",
+          "st-stephen"
+        ],
+        [
+          "City",
+          "No other Renaissance church in Vilnius has this plasterwork.",
+          "st-stephen"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-211328891",
+      "lines": [
+        [
+          "By rail",
+          "The church used to arrive at the station in a railway carriage.",
+          "naujoji-orthodox",
+          "naujoji-vilnia-station"
+        ],
+        [
+          "Here",
+          "A temporary wooden church replaced it in 1908. It still stands.",
+          "naujoji-orthodox"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-59075082",
+      "lines": [
+        [
+          "Hill",
+          "Look how far the church stands from the main streets.",
+          "casimir-naujoji"
+        ],
+        [
+          "Gift",
+          "The Pietrusevič family donated this hilltop site.",
+          "casimir-naujoji"
+        ],
+        [
+          "Tower",
+          "The single Gothic Revival tower dates to 1911.",
+          "casimir-naujoji"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-105345050",
+      "lines": [
+        [
+          "Slope",
+          "Walk a straight corridor and you can go from floor one to floor three.",
+          "agricultural-data-centre"
+        ],
+        [
+          "Hill",
+          "The site climbs nine metres on the flank of Tauro Hill.",
+          "agricultural-data-centre"
+        ],
+        [
+          "Vilnius",
+          "Its architect also helped shape Lazdynai.",
+          "agricultural-data-centre"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-28667719",
+      "lines": [
+        [
+          "Here",
+          "The first flights left this terminal in February 2025.",
+          "departures"
+        ],
+        [
+          "Levels",
+          "Bags go in downstairs. Security and Schengen gates are upstairs.",
+          "departures"
+        ],
+        [
+          "Airport",
+          "Compare its entrance with the old arrivals hall.",
+          "departures",
+          "airport-arrivals"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-325963870",
+      "lines": [
+        [
+          "On foot",
+          "The airport puts the walk from arrivals at just two minutes.",
+          "train-connections",
+          "airport-arrivals"
+        ],
+        [
+          "By train",
+          "The train to Vilnius Railway Station takes up to eight minutes.",
+          "train-connections",
+          "railway-station"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-relation-3536263",
+      "lines": [
+        [
+          "Here",
+          "The arrivals hall was finished in 1954.",
+          "historic-arrivals-hall"
+        ],
+        [
+          "Heritage",
+          "Thirty years later it entered the heritage register.",
+          "historic-arrivals-hall"
+        ],
+        [
+          "Airport",
+          "Compare the old hall with the new departures terminal.",
+          "historic-arrivals-hall",
+          "airport-departures"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-5097813",
+      "lines": [
+        [
+          "Inside",
+          "The mall fits an ice rink and eight cinema screens under one roof.",
+          "akropolis"
+        ],
+        [
+          "Next door",
+          "The six-storey block beside the shops is an office centre.",
+          "akropolis"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-226085421",
+      "lines": [
+        [
+          "School",
+          "This school was built in 1929–30, when Vilnius was in Poland.",
+          "antakalnis-gymnasium"
+        ],
+        [
+          "Look up",
+          "The architect borrowed details from Vilnius Baroque for the portals.",
+          "antakalnis-gymnasium"
+        ],
+        [
+          "Campus",
+          "Look for the change in style where the new wing meets the school.",
+          "antakalnis-gymnasium"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-61189002",
+      "lines": [
+        [
+          "Porch",
+          "Find the carved porch beneath a small triangular gable.",
+          "wooden-heritage"
+        ],
+        [
+          "Roof",
+          "The windows tucked into the mansard come in pairs.",
+          "wooden-heritage"
+        ],
+        [
+          "Nearby",
+          "Compare the wooden manor with Sapieha Palace.",
+          "wooden-heritage",
+          "sapieha-palace"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-113525047",
+      "lines": [
+        [
+          "Mural",
+          "The portrait shows Tatyana, a volunteer in Zaporizhzhia.",
+          "dance-of-freedom"
+        ],
+        [
+          "Wall",
+          "A dancer performed on the wall for Ukrainian Independence Day.",
+          "dance-of-freedom"
+        ],
+        [
+          "Here",
+          "The abandoned building was intended as a cultural centre.",
+          "dance-of-freedom"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-251592947",
+      "lines": [
+        [
+          "Roof",
+          "Cars park on top of the market.",
+          "market-hall"
+        ],
+        [
+          "Below",
+          "At the bottom of the building you can find the food market.",
+          "market-hall"
+        ],
+        [
+          "Scale",
+          "The indoor complex opened in 2010 with about 100,000 m² of space.",
+          "market-hall"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-226358907",
+      "lines": [
+        [
+          "Stage",
+          "Steel supports hold up the wooden choir stands.",
+          "song-festival-stands"
+        ],
+        [
+          "Voices",
+          "In 2021 engineers counted space for 3,300 participants.",
+          "song-festival-stands"
+        ],
+        [
+          "Vilnius",
+          "Compare the choir stands across town in Vingis Park.",
+          "song-festival-stands",
+          "song-stage"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-824096947",
+      "lines": [
+        [
+          "Dome",
+          "Air holds the roof up over a full-size football pitch.",
+          "bfa-arena"
+        ],
+        [
+          "Players",
+          "Academy children and Italy’s national team have trained here.",
+          "bfa-arena"
+        ],
+        [
+          "Vilnius",
+          "Look for another inflatable football roof in Pilaitė.",
+          "bfa-arena",
+          "pilaite-football-dome"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-876523541",
+      "lines": [
+        [
+          "Roof",
+          "What shape do you see in the rising roof?",
+          "lazdynai-pool"
+        ],
+        [
+          "Water",
+          "The architects saw a wave, a diver and even the outline of a ray.",
+          "lazdynai-pool"
+        ],
+        [
+          "Lazdynai",
+          "The nearby slopes were an inspiration too.",
+          "lazdynai-pool"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-1092785625",
+      "lines": [
+        [
+          "Cinema",
+          "A 16th-century furnace survives inside the cinema hall.",
+          "lojoteka"
+        ],
+        [
+          "Craft",
+          "It once melted precious metals.",
+          "lojoteka"
+        ],
+        [
+          "Courtyard",
+          "The media centre echoes a coach house on the old monastery site.",
+          "lojoteka"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-53811988",
+      "lines": [
+        [
+          "Here",
+          "The timber house still has the room layout it had in 1867.",
+          "markuciai"
+        ],
+        [
+          "Inside",
+          "Even the books and tableware help tell the family’s story.",
+          "markuciai"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-214087011",
+      "lines": [
+        [
+          "Station",
+          "The station by the Vilnia was known as Novaja Vileika.",
+          "naujoji-vilnia"
+        ],
+        [
+          "Tracks",
+          "The railway linked St Petersburg and Warsaw.",
+          "naujoji-vilnia"
+        ],
+        [
+          "District",
+          "An industrial town grew around the station.",
+          "naujoji-vilnia"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-37946212",
+      "lines": [
+        [
+          "Inside",
+          "People once came here for a meal downstairs and dancing upstairs.",
+          "nu-wave"
+        ],
+        [
+          "Later",
+          "In 1998 the building became a hotel.",
+          "nu-wave"
+        ],
+        [
+          "Corner",
+          "Tall windows and a projecting glass bay mark the entrance.",
+          "nu-wave"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-112386499",
+      "lines": [
+        [
+          "Sound",
+          "Classical music festivals have taken over the Baroque interior.",
+          "church-of-st-catherine"
+        ],
+        [
+          "Vilnius",
+          "After independence, it was the first city church fully restored.",
+          "church-of-st-catherine"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-29503660",
+      "lines": [
+        [
+          "Look up",
+          "Find the royal crown on the skyline of the Old Town.",
+          "church-of-st-casimir"
+        ],
+        [
+          "Rome",
+          "The Jesuits drew on the design of Il Gesù in Rome.",
+          "church-of-st-casimir"
+        ],
+        [
+          "Inside",
+          "Three late Baroque altars imitate marble.",
+          "church-of-st-casimir"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-531861485",
+      "lines": [
+        [
+          "Inside",
+          "A Foucault pendulum shows the Earth turning beneath your feet.",
+          "st-johns-bell-tower"
+        ],
+        [
+          "Campus",
+          "The tower rose in the university grounds between 1600 and 1610.",
+          "st-johns-bell-tower"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-24570013",
+      "lines": [
+        [
+          "Name",
+          "Why two Johns? The church honours the Baptist and the Evangelist.",
+          "church-of-st-johns"
+        ],
+        [
+          "Layers",
+          "The Gothic church was complete in 1426.",
+          "church-of-st-johns"
+        ],
+        [
+          "Look up",
+          "The Baroque facade came later, designed by Johann Christoph Glaubitz.",
+          "church-of-st-johns"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-585113659",
+      "lines": [
+        [
+          "Rails",
+          "Pavilnys grew as a settlement for railway workers.",
+          "tuputiskes"
+        ],
+        [
+          "Hill",
+          "A cobbled switchback links Lower and Upper Pavilnys.",
+          "tuputiskes"
+        ],
+        [
+          "By rail",
+          "Find the next neighbourhood built around the railway.",
+          "tuputiskes",
+          "naujoji-vilnia-station"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-1086180825",
+      "lines": [
+        [
+          "Winter",
+          "The school’s football pitch gets an inflatable roof for winter.",
+          "pilaite-dome"
+        ],
+        [
+          "Spring",
+          "The dome comes down again in spring.",
+          "pilaite-dome"
+        ],
+        [
+          "Scale",
+          "When inflated, it stands 19 metres high.",
+          "pilaite-dome"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-105030448",
+      "lines": [
+        [
+          "Estate",
+          "A watermill, sawmill and forge once worked in Pilaitė.",
+          "pilaite-manor"
+        ],
+        [
+          "Finds",
+          "Archaeologists found stove tiles bearing coats of arms.",
+          "pilaite-manor"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-114548266",
+      "lines": [
+        [
+          "Valley",
+          "From the 65 m escarpment you can see the manor and the winding Vilnia.",
+          "puckoriai"
+        ],
+        [
+          "Water",
+          "Further along the river are traces of the old Belmontas mill dam.",
+          "puckoriai"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-107079414",
+      "lines": [
+        [
+          "Cellar",
+          "The White Manor’s basement houses an exhibition.",
+          "secrets-of-the-manor"
+        ],
+        [
+          "Craft",
+          "Among the finds is a kiln for building ceramics from the late 1600s.",
+          "secrets-of-the-manor"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-51998637",
+      "lines": [
+        [
+          "Palace",
+          "In the 1800s this noble residence became a hospital.",
+          "sapieha"
+        ],
+        [
+          "Later",
+          "Patients also came here for eye care.",
+          "sapieha"
+        ],
+        [
+          "Grounds",
+          "Look beyond the palace to its Baroque park.",
+          "sapieha"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-4871081",
+      "lines": [
+        [
+          "Station",
+          "In the old railway hierarchy, Vilnius was a second-class station.",
+          "vilnius-station"
+        ],
+        [
+          "Railway",
+          "St Petersburg and Moscow ranked first class.",
+          "vilnius-station"
+        ],
+        [
+          "Cities",
+          "The architect of its 1950 rebuild also designed Kaunas station.",
+          "vilnius-station"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-419999162",
+      "lines": [
+        [
+          "Chapel",
+          "The family chapel closed in 1948 and was reconsecrated in 1992.",
+          "manor-history"
+        ],
+        [
+          "Estate",
+          "The grounds also include a grand set of stables.",
+          "manor-history",
+          "traku-voke-stables"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-109190230",
+      "lines": [
+        [
+          "Estate",
+          "This house was built around 1825 as a country retreat.",
+          "estate-history"
+        ],
+        [
+          "Wartime",
+          "During the Nazi occupation the owners hid Jewish people here.",
+          "estate-history"
+        ],
+        [
+          "Grounds",
+          "The White Manor holds another part of the estate’s history.",
+          "estate-history",
+          "white-mansion"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-60113496",
+      "lines": [
+        [
+          "Courtyard",
+          "There was once a much larger palace here.",
+          "verkiai-manor"
+        ],
+        [
+          "Below",
+          "Its cellars survive on the north side of the courtyard.",
+          "verkiai-manor"
+        ],
+        [
+          "Verkiai",
+          "The damaged main palace was demolished in the mid-1800s.",
+          "verkiai-manor"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-396423193",
+      "lines": [
+        [
+          "Glass",
+          "The university greenhouse complex went up between 1926 and 1929.",
+          "vingis-botanical-garden"
+        ],
+        [
+          "Garden",
+          "Growing plants under glass here goes back to the Jesuit period.",
+          "vingis-botanical-garden"
+        ],
+        [
+          "Today",
+          "Part of the complex reopened for exhibitions and events in 2025.",
+          "vingis-botanical-garden"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-419999164",
+      "lines": [
+        [
+          "Palace",
+          "The family built these rooms between 1875 and 1880.",
+          "palace-history"
+        ],
+        [
+          "Warsaw",
+          "Their model was Łazienki Palace, once a king’s summer home.",
+          "palace-history"
+        ],
+        [
+          "Grounds",
+          "Find the family chapel on the estate.",
+          "palace-history",
+          "traku-voke-chapel"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-632439399",
+      "lines": [
+        [
+          "Roof",
+          "That patch of green belongs to the shopping centre’s roof.",
+          "zali"
+        ],
+        [
+          "Below",
+          "The building draws heat from the ground.",
+          "zali"
+        ],
+        [
+          "By bike",
+          "There are even bicycle repair stations on site.",
+          "zali"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-29040679",
+      "lines": [
+        [
+          "Then",
+          "These ornate stables date from the late 1800s.",
+          "stables"
+        ],
+        [
+          "Now",
+          "The estate’s horses have given way to offices and community rooms.",
+          "stables"
+        ],
+        [
+          "Nearby",
+          "Look for the estate chapel on the same grounds.",
+          "stables",
+          "traku-voke-chapel"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-60113497",
+      "lines": [
+        [
+          "Wings",
+          "Of the two offices, this western one has changed the least.",
+          "verkiai-west"
+        ],
+        [
+          "Compare",
+          "The eastern wing is older but was remodelled in the 1800s.",
+          "verkiai-west"
+        ],
+        [
+          "Columns",
+          "Both frame their entrances with Ionic columns.",
+          "verkiai-west"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-943478631",
+      "lines": [
+        [
+          "Upstairs",
+          "Above the shops, a family park occupies part of the third floor.",
+          "skypark"
+        ],
+        [
+          "Play",
+          "Its dodgeball court is built on trampolines.",
+          "skypark"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-106493225",
+      "lines": [
+        [
+          "Market",
+          "The market dates its official beginnings to 1903.",
+          "kalvariju-market"
+        ],
+        [
+          "Hunt",
+          "Alongside the usual stalls, there is a flea market here too.",
+          "kalvariju-market"
+        ],
+        [
+          "Compare",
+          "Another market hall rose near the station in the same decade.",
+          "kalvariju-market",
+          "hales-market"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-way-225924068",
+      "lines": [
+        [
+          "Here",
+          "The first museum at this mass killing site was set up in 1959–60.",
+          "museum-history"
+        ],
+        [
+          "Memory",
+          "Soviet displays obscured the Jewish identity of Holocaust victims.",
+          "museum-history"
+        ]
+      ]
+    },
+    {
+      "host": "building-osm-relation-10546998",
+      "lines": [
+        [
+          "Inside",
+          "Plants turn the dining hall into an indoor garden.",
+          "paupys-market"
+        ],
+        [
+          "Outside",
+          "In Paupys you can eat out in the open air in the Old Town.",
+          "paupys-market"
+        ],
+        [
+          "Across",
+          "Trace the river to the studios of Užupis.",
+          "paupys-market",
+          "uzupis-art-incubator"
+        ]
+      ]
+    }
+  ],
+  "destinations": {
+    "parks": [
+      "Kalnų parkas",
+      "Vingio parkas",
+      "Pasakų parkas",
+      "Pavilnio regioninis parkas",
+      "Vokės parkas",
+      "Bernardinų sodas",
+      "Botanikos sodas"
+    ],
+    "culture": [
+      "MO muziejus",
+      "Operos ir baleto teatras",
+      "Šv. Petro ir Povilo bažnyčia",
+      "Katedros aikštė",
+      "Televizijos bokštas",
+      "Aušros vartai",
+      "Filharmonija"
+    ],
+    "study": [
+      "Vilniaus universitetas",
+      "Gedimino technikos universitetas",
+      "Mykolo Romerio universitetas",
+      "Saulėtekis"
+    ],
+    "market": [
+      "Kalvarijų turgus",
+      "Halės turgus",
+      "Gariūnai"
+    ],
+    "mobility": [
+      "Stotis",
+      "Oro uostas",
+      "Žaliasis tiltas"
+    ]
+  },
+  "levels": [
+    "tv-tower",
+    "gediminas",
+    "gate-of-dawn",
+    "cathedral",
+    "wedding-palace",
+    "railway-station",
+    "opera",
+    "peter-paul-church",
+    "airport-rail",
+    "vingis-stadium",
+    "arena-vilnius",
+    "energy-museum",
+    "press-palace",
+    "naujoji-vilnia-station",
+    "paneriai-station",
+    "hales-market"
+  ],
+  "local_clues": "vilnius-card-clues.json"
+}

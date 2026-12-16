@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Communications Bridge",
+    "recipe": "communications_bridge",
+    "target": "osm-way-350368212-utility-deck-0",
+    "evidence": "The configuration uses the mapped pipeline across the Neris. The rendered pipes and supports use estimated dimensions.",
+    "ground_anchor": {
+      "location": [
+        25.226441,
+        54.666475
+      ],
+      "offset_m": 0
+    },
+    "sources": [
+      {
+        "name": "Mapped detail or infrastructure study",
+        "url": "https://nerisatgimsta.lt/wp-content/uploads/2026/03/260303-Neries-bukletas_compressed.pdf#page=39"
+      },
+      {
+        "name": "Mapped detail or infrastructure study",
+        "url": "https://www.openstreetmap.org/way/151571033"
+      },
+      {
+        "name": "Mapped detail or infrastructure study",
+        "url": "https://www.openstreetmap.org/way/350368212"
+      }
+    ]
+  }
+]

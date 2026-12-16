@@ -1,0 +1,43 @@
+{
+  "id": "pavilnys-stop",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Pavilnys Rail Halt",
+  "bbox": [
+    25.3529,
+    54.6774,
+    25.3566,
+    54.6797
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "pavilnys-halt",
+      "name": "Pavilnys Rail Halt",
+      "lon": 25.35474,
+      "lat": 54.67856,
+      "camera": {
+        "eye": [
+          25.35503,
+          54.67802
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.35474,
+          54.67856
+        ],
+        "target_height_m": 1.6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pavilnys-stop-architecture.json",
+  "station_rail": true
+}

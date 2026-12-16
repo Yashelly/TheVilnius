@@ -1,0 +1,60 @@
+{
+  "id": "pasilaiciai-ukmerges-3",
+  "title": "Ukmergės street, Pašilaičiai",
+  "bbox": [
+    25.2322,
+    54.7238,
+    25.2472,
+    54.732
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-north-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "pasilaiciai-ukmerges-3",
+      "name": "Ukmergės street, Pašilaičiai",
+      "lon": 25.2397,
+      "lat": 54.7279,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-pasilaiciai-ukmerges-3-roofs.json",
+  "building_overrides": {
+    "building-osm-way-28652904": {
+      "height_m": 15.3,
+      "height_status": "Observed",
+      "height_method": "Body 10.8 m with raised roofs to 15.3 m and 12.9 m, 2019 municipal LAS (municipal-lidar-*.las; headers dated 2019-06-10; vertical datum and redistribution terms unverified)",
+      "url": "https://www.openstreetmap.org/way/28652904"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-28652904"
+    ]
+  }
+}

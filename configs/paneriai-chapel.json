@@ -1,0 +1,36 @@
+{
+  "id": "paneriai-chapel",
+  "title": "Paneriai Cemetery Chapel",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.185133,
+    54.639324,
+    25.189533,
+    54.641924
+  ],
+  "landmarks": [
+    {
+      "id": "paneriai-chapel",
+      "name": "Paneriai Cemetery Chapel",
+      "lon": 25.187333,
+      "lat": 54.640624,
+      "camera": {
+        "eye": [
+          25.18693,
+          54.6406
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.187333,
+          54.640624
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-paneriai-chapel-architecture.json"
+}

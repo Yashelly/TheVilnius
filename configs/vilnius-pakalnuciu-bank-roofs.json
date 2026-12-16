@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-77461803": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Separate grey decks on the paired retail buildings. Reference pakalnuciu-bank. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-93121090": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Separate grey decks on the paired retail buildings. Reference pakalnuciu-bank. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-426111386": {
+      "color": "#858993",
+      "finish": "felt",
+      "evidence": "Pale punctuated deck facing the access road. Reference pakalnuciu-bank. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.22386889,
+              54.67396239
+            ],
+            [
+              25.22419514,
+              54.67399839
+            ]
+          ],
+          "width_m": 1.3,
+          "rise_m": 0.52
+        }
+      ]
+    }
+  }
+}

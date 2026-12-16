@@ -1,0 +1,56 @@
+[
+  {
+    "target": "building-osm-way-53550055",
+    "name": "Church of the Discovery of the Holy Cross",
+    "recipe": "calvary_church",
+    "anchors": {
+      "left": [
+        25.28005,
+        54.740554
+      ],
+      "right": [
+        25.280046,
+        54.740391
+      ],
+      "end": [
+        25.279583,
+        54.740473
+      ],
+      "transept_south": [
+        25.2797757,
+        54.740359
+      ],
+      "transept_north": [
+        25.279767,
+        54.7405869
+      ]
+    },
+    "evidence": "The parish documents a Latin-cross basilica on the hill and twin 37.5 m Baroque towers facing the pilgrimage stair. The terracotta roof, pale facade and tapered dark helmets follow the published photographs. Eaves, bay widths and secondary details are estimated.",
+    "sources": [
+      {
+        "name": "Parish architecture account",
+        "url": "https://vilniauskalvarijos.lt/baznycia/architektura/"
+      },
+      {
+        "name": "Parish exterior photograph",
+        "url": "https://vilniauskalvarijos.lt/wp-content/uploads/2020/03/kalvariju-baznycia-32.jpg"
+      },
+      {
+        "name": "Parish exterior photograph",
+        "url": "https://vilniauskalvarijos.lt/wp-content/uploads/2020/03/kalvariju-baznycia-42.jpg"
+      },
+      {
+        "name": "Parish exterior photograph",
+        "url": "https://vilniauskalvarijos.lt/wp-content/uploads/2020/03/kalvariju-baznycia-46.jpg"
+      },
+      {
+        "name": "Parish exterior photograph",
+        "url": "https://vilniauskalvarijos.lt/wp-content/uploads/2020/03/kalvariju-baznycia-50.jpg"
+      },
+      {
+        "name": "Mapped church footprint",
+        "url": "https://www.openstreetmap.org/way/53550055"
+      }
+    ]
+  }
+]

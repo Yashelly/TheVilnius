@@ -1,0 +1,39 @@
+[
+  {
+    "target": "osm-way-6857603-stadium-0",
+    "name": "Vilnius University Stadium",
+    "recipe": "university_stadium",
+    "evidence": "The official campus site plan records an open athletics oval beside Saulėtekio Avenue. Vilnius Tech identifies the venue as the university stadium used by the student cross-country championship. Running oval enclosing a marked football field. Open campus-edge site with a mapped fenced perimeter. Model dimensions, decorative details and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vilnius.lt/rest/assets/8ba3785c-f860-4fc7-bd49-7c833f9ae9d0#page=2"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vilniustech.lt/universitetas/renginiai/lietuvos-studentu-kroso-cempionatas/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/6857603"
+      }
+    ],
+    "anchors": {
+      "south_arc": [
+        25.339717,
+        54.725178
+      ],
+      "north_arc": [
+        25.339712,
+        54.726139
+      ]
+    },
+    "ground_anchor": {
+      "location": [
+        25.339717,
+        54.725707
+      ],
+      "offset_m": 1.15
+    }
+  }
+]

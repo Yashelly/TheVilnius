@@ -1,0 +1,22 @@
+[
+  {
+    "recipe": "pupa",
+    "target": "building-osm-way-63564344",
+    "name": "Pupa Shopping Centre",
+    "evidence": "The developer identifies the Pilaitė mall and its municipal frontage photograph shows the splayed glazed bay, long pale fascia and red band. The footprint, pale flat roof and grouped mechanical units distinguish it at gameplay distance. Fascia and service equipment dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://vilnius.lt/rest/assets/750fd5b7-f852-4cf6-a296-6c22d154d394#page=11"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://eikagroup.lt/pilaiteje-isdygo-pupa/"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/63564344"
+      }
+    ]
+  }
+]

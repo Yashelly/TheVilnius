@@ -1,0 +1,49 @@
+{
+  "id": "gulbinu-crossing",
+  "title": "Gulbinų Street Crossing",
+  "bbox": [
+    25.324257,
+    54.781498,
+    25.328857,
+    54.784098
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gulbinu-crossing",
+      "name": "Gulbinų Street Crossing",
+      "lon": 25.326557,
+      "lat": 54.782798,
+      "camera": {
+        "eye": [
+          25.326977,
+          54.782849999999996
+        ],
+        "eye_height_m": 18,
+        "look_at": [
+          25.326557,
+          54.782798
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 1.9
+      },
+      "bridge_centerlines": [
+        "157354069"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "157354069": [
+          0,
+          0.45,
+          0.65,
+          0.45,
+          0
+        ]
+      }
+    }
+  ]
+}

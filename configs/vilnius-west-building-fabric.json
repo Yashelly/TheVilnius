@@ -1,0 +1,152 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-14",
+  "method": "Estimated per-block contexts in EPSG:4326. Mapped use and roof attributes take precedence. Terrain from the existing Skadi cache.",
+  "areas": {
+    "grigiskes-vilniaus": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vilniaus-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vokes-sodu-3-ioji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-zalvarniu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vilniaus-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vilniaus-4": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-salu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vilniaus-woods": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-vilniaus-5": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-naujosios": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-sniegenu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-kovo-11-osios": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-kriauciunu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-naujosios-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-savanoriu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "grigiskes-savanoriu-basin": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-lautes": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-juciu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-cintu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-cintu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-unguros": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-jurgaiciu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-dvaryksciu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-eitkunu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-i-kanto": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-klevu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-eitkunu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-vakarinis-aplinkkelis": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-vakarinis-aplinkkelis-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites-sodu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-vakarinis-aplinkkelis-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites-4": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pilaite-pilaites-5": {
+      "default": "mixed",
+      "zones": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "pilaite-gymnasium",
+  "title": "Pilaitė Gymnasium",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.178945,
+    54.706985,
+    25.182745,
+    54.709285
+  ],
+  "landmarks": [
+    {
+      "id": "pilaite-gymnasium",
+      "name": "Pilaitė Gymnasium",
+      "lon": 25.18088,
+      "lat": 54.70768,
+      "camera": {
+        "eye": [
+          25.18199,
+          54.70693
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.18088,
+          54.70768
+        ],
+        "target_height_m": 6.6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pilaite-gymnasium-architecture.json"
+}

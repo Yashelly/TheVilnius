@@ -1,0 +1,39 @@
+{
+  "id": "batoro-baptist",
+  "title": "Vilnius Bible Baptist Church",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.325234,
+    54.686964,
+    25.328034,
+    54.688564
+  ],
+  "landmarks": [
+    {
+      "id": "batoro-baptist",
+      "name": "Vilnius Bible Baptist Church",
+      "lon": 25.326634,
+      "lat": 54.687764,
+      "camera": {
+        "offset": [
+          22,
+          17,
+          35
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-batoro-baptist-architecture.json",
+  "building_overrides": {
+    "building-osm-way-338650425": {
+      "name": "Vilnius Bible Baptist Church",
+      "height_m": 9.6,
+      "height_method": "Estimated from storeys, roof form and exterior imagery.",
+      "url": "https://www.vbbb.lt/"
+    }
+  }
+}

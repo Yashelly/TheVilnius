@@ -1,0 +1,35 @@
+{
+  "id": "outlet-park",
+  "title": "Outlet Park",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.295518,
+    54.713179,
+    25.299918,
+    54.715779
+  ],
+  "landmarks": [
+    {
+      "id": "outlet-park",
+      "name": "Outlet Park",
+      "lon": 25.297718,
+      "lat": 54.714479,
+      "camera": {
+        "eye": [
+          25.29778,
+          54.71335
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.29772,
+          54.7141
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-outlet-park-architecture.json"
+}

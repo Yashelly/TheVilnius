@@ -1,0 +1,41 @@
+{
+  "id": "linksmoji-bridge",
+  "title": "Linksmoji Street Bridge",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.432589,
+    54.690654,
+    25.437389,
+    54.693554
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "linksmoji-bridge",
+      "name": "Linksmoji Street Bridge",
+      "lon": 25.434989,
+      "lat": 54.692104,
+      "camera": {
+        "offset": [
+          -95,
+          37,
+          48
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "35817897",
+      "osm_bridge_outline": "1122315843",
+      "road_deck": {
+        "walkways": [
+          "665584940"
+        ],
+        "carriageway_width_m": 7.0,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ]
+}

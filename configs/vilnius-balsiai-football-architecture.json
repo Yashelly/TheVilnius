@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Balsiai Community Football Ground",
+    "recipe": "community_football_pitch",
+    "target": "osm-way-1120163732-stadium-0",
+    "anchors": {
+      "northwest": [
+        25.3516525,
+        54.777891
+      ],
+      "southwest": [
+        25.3516475,
+        54.7777126
+      ],
+      "southeast": [
+        25.3522828,
+        54.7777067
+      ],
+      "northeast": [
+        25.3522878,
+        54.7778851
+      ]
+    },
+    "ground_anchor": {
+      "location": [
+        25.351968,
+        54.777799
+      ],
+      "offset_m": 0.28
+    },
+    "evidence": "The community opened this mini-football ground in 2022. The OSM rectangle determines its size and axis. The photographs show compact red-and-white goals, green turf, white lines and ball-stop nets. Marking offsets, pole heights and net mesh are approximate.",
+    "sources": [
+      {
+        "name": "Balsiai community opening and exterior photographs, September 2022",
+        "url": "https://www.balsiai.org/2022/09/balsiu-stadiono-atidarymo-svente-ivyko/"
+      },
+      {
+        "name": "Community football project",
+        "url": "https://www.balsiai.org/category/projektai/aikstele/"
+      },
+      {
+        "name": "Mapped playing area",
+        "url": "https://www.openstreetmap.org/way/1120163732"
+      }
+    ]
+  }
+]

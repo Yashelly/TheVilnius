@@ -1,0 +1,36 @@
+{
+  "id": "pasilaiciai-centre",
+  "title": "Pašilaičiai Shopping Centre",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.208863,
+    54.735308,
+    25.212663,
+    54.737608
+  ],
+  "landmarks": [
+    {
+      "id": "pasilaiciai-centre",
+      "name": "Pašilaičiai Shopping Centre",
+      "lon": 25.21072,
+      "lat": 54.73645,
+      "camera": {
+        "eye": [
+          25.2104,
+          54.7353
+        ],
+        "eye_height_m": 36,
+        "look_at": [
+          25.21072,
+          54.73645
+        ],
+        "target_height_m": 4.0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pasilaiciai-centre-architecture.json"
+}

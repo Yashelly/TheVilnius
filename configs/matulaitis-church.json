@@ -1,0 +1,48 @@
+{
+  "id": "matulaitis-church",
+  "title": "Blessed Jurgis Matulaitis Church",
+  "bbox": [
+    25.226405,
+    54.709669,
+    25.230805,
+    54.712469
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "matulaitis-church",
+      "name": "Blessed Jurgis Matulaitis Church",
+      "lon": 25.228605,
+      "lat": 54.711069,
+      "camera": {
+        "eye": [
+          25.228045,
+          54.71148
+        ],
+        "eye_height_m": 22,
+        "look_at": [
+          25.22849,
+          54.711082
+        ],
+        "target_height_m": 8.4,
+        "min_distance_m": 4
+      },
+      "host_building": {
+        "id": "building-osm-way-27266973",
+        "name": "Blessed Jurgis Matulaitis Church"
+      }
+    }
+  ],
+  "architecture_file": "vilnius-matulaitis-church-architecture.json",
+  "building_overrides": {
+    "building-osm-way-27266973": {
+      "name": "Blessed Jurgis Matulaitis Church",
+      "height_m": 22.7,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/church-of-the-blessed-jurgis-matulaitis/"
+    }
+  }
+}

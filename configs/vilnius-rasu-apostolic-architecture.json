@@ -1,0 +1,36 @@
+[
+  {
+    "target": "building-osm-way-58078424",
+    "name": "New Apostolic Church",
+    "recipe": "rasu_apostolic",
+    "anchors": {
+      "nw": [
+        25.3000862,
+        54.6705757
+      ],
+      "ne": [
+        25.3003328,
+        54.6706198
+      ],
+      "se": [
+        25.3004459,
+        54.6704777
+      ],
+      "sw": [
+        25.3002016,
+        54.6704127
+      ]
+    },
+    "evidence": "The Vilnius regional library identifies this hillside church by its architects and its unusual relation to the street and slope. The model uses dark faceted roof rising to a small lantern, pink walls and tall, narrow glazed recesses. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://austruskaitykla.amb.lt/data/public/uploads/2017/01/pasizvalgymai_po_vil_2015_1.pdf#page=150"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/58078424"
+      }
+    ]
+  }
+]

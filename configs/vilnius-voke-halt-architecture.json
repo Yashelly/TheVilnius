@@ -1,0 +1,44 @@
+[
+  {
+    "target": "osm-way-106898724-platform-deck-0",
+    "name": "Vokė North Platform",
+    "recipe": "voke_platform",
+    "anchors": {},
+    "evidence": "Two opposite open platforms serve the local rail halt. Both OSM records explicitly describe benches and no shelter. The model uses open platform edges on both sides of the rails, benches without shelters. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/106898724"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/109281628"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/node/31436595"
+      }
+    ]
+  },
+  {
+    "target": "osm-way-109281628-platform-deck-0",
+    "name": "Vokė South Platform",
+    "recipe": "voke_platform",
+    "anchors": {},
+    "evidence": "Two opposite open platforms serve the local rail halt. Both OSM records explicitly describe benches and no shelter. The model uses open platform edges on both sides of the rails, benches without shelters. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/106898724"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/109281628"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/node/31436595"
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "ozas",
+  "title": "Ozas Shopping Centre",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.269259,
+    54.711544,
+    25.278259,
+    54.717344
+  ],
+  "landmarks": [
+    {
+      "id": "ozas",
+      "name": "Ozas Shopping Centre",
+      "lon": 25.273759,
+      "lat": 54.714444,
+      "camera": {
+        "eye": [
+          25.2792,
+          54.71352
+        ],
+        "eye_height_m": 128,
+        "look_at": [
+          25.2745,
+          54.71455
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "architecture_file": "vilnius-ozas-architecture.json",
+  "building_overrides": {
+    "building-osm-way-32674905": {
+      "name": "Ozas Shopping Centre",
+      "height_m": 20,
+      "height_method": "Estimated from storeys, roof form and exterior imagery.",
+      "url": "https://unitectus.lt/en/project/prekybos-centras-ozas-vilnius.html"
+    }
+  }
+}

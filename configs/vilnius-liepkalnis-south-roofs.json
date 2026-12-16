@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-275509489": {
+      "color": "#dfdfdc",
+      "finish": "felt",
+      "evidence": "Bright rectangular roof beside a much darker deck. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.3068975,
+              54.63727307
+            ],
+            [
+              25.3068975,
+              54.63744404
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.41
+        }
+      ]
+    },
+    "building-osm-way-275509523": {
+      "color": "#474855",
+      "finish": "felt",
+      "evidence": "A dark service deck and pale ancillary roofs. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-275509515": {
+      "color": "#934849",
+      "finish": "felt",
+      "evidence": "A dark service deck and pale ancillary roofs. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-275509513": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "A dark service deck and pale ancillary roofs. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-275509500": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "A dark service deck and pale ancillary roofs. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-275509494": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "A dark service deck and pale ancillary roofs. Reference liepkalnis-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

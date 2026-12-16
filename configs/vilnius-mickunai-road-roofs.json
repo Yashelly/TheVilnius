@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1368104775": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Dark workshop and an older outbuilding beside the service road. Reference mickunai-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669067134": {
+      "color": "#a75b4b",
+      "finish": "felt",
+      "evidence": "Dark workshop and an older outbuilding beside the service road. Reference mickunai-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

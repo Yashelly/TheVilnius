@@ -1,0 +1,43 @@
+[
+  {
+    "target": "osm-way-1577918405-bridge-0",
+    "name": "Marija Gimbutienė Bridge Construction",
+    "recipe": "gimbutiene_bridge",
+    "anchors": {
+      "west": [
+        25.2601228,
+        54.6946809
+      ],
+      "east": [
+        25.2615018,
+        54.6942557
+      ],
+      "edge": [
+        25.2614647,
+        54.6942154
+      ]
+    },
+    "evidence": "Shallow timber arch below the deck over the Neris Parallel timber ribs on a single bank-to-bank span. The municipality documents a timber arch joining the Goštauto and Upės banks. The December snapshot contains the bridge outline. Public opening was still prospective in the municipal account. Heights, materials and secondary dimensions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://vilnius.lt/naujienos/siulyk-varda-naujam-tiltui-vilnius-laukia-gyventoju-ideju"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://vilnius.lt/naujienos/aiskeja-naujojo-tilto-per-neri-pavadinimas-beveik-6-tukst-vilnieciu-pasiulymu-ir-aiskus-favoritas"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/1577918405"
+      }
+    ],
+    "ground_anchor": {
+      "location": [
+        25.2601228,
+        54.6946809
+      ],
+      "offset_m": 1.1
+    }
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-104718776": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-104718762": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-104718765": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1352910238": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-104718755": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-104718766": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Garden houses between forest and river. Reference lazdynai-woods. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "vilnius",
+  "inventory": "vilnius-inventory.json",
+  "clock": {
+    "timeZone": "Europe/Vilnius",
+    "date": "2026-12-04"
+  },
+  "sources": {
+    "positions": {
+      "service": "https://maps.vilniausapsvietimas.lt/arcgis/rest/services/VA_taskai_gedimams_II_new/MapServer/0",
+      "oid": "OBJECTID",
+      "fields": "OBJECTID,GlobalID,atrnr"
+    },
+    "construction": {
+      "service": "https://maps.vilniausapsvietimas.lt/arcgis/rest/services/DBO_Cinkuotos_atramosv2/FeatureServer/0",
+      "oid": "OBJECTID_1",
+      "fields": "OBJECTID_1,atramos_id,atramos_pa,konstrukci"
+    },
+    "temperature": {
+      "service": "https://maps.vilniausapsvietimas.lt/arcgis/rest/services/Gatvi%C5%B3_temperat%C5%ABros_spalv%C5%B3_kategorijos/MapServer/0",
+      "oid": "OBJECTID",
+      "fields": "OBJECTID,PAV,Gatv_temp"
+    }
+  },
+  "kelvin": {
+    "1": 4000,
+    "2": 3000,
+    "3": 2700
+  },
+  "materials": {
+    "1": "steel",
+    "2": "concrete",
+    "6": "galvanized"
+  },
+  "avenues": [
+    "Gedimino prospektas",
+    "Gedimino pr."
+  ],
+  "bridge_mounts": {
+    "391282314": {
+      "designation": "INDIVTILT",
+      "style": "railing",
+      "height_m": 1.0,
+      "margin_m": 0.6,
+      "source": "https://vilnius.lt/naujienos/baltasis-tiltas-nusvito-purpurine-spalva"
+    },
+    "391284473": {
+      "designation": "VTV",
+      "style": "globe-cluster",
+      "height_m": 7.8,
+      "margin_m": 2.5,
+      "source": "https://vilnius.lt/naujienos/ant-zaliojo-tilto-iskilo-menine-instaliacija"
+    },
+    "407497120": {
+      "designation": "H-8G flan­.<7░",
+      "style": "pendant",
+      "height_m": 8,
+      "source": "https://tilsta.lt/projektai/karaliaus-mindaugo-tiltas/",
+      "margin_m": 2.5
+    }
+  },
+  "crossings": {
+    "12355180717": {
+      "street": "Maironio g.",
+      "source": "https://vilnius.lt/naujienos/dovana-vilniui-moderniai-apsviesta-maironio-gatves-pesciuju-pereja-2",
+      "date": "2017-06-05",
+      "kelvin": 5000,
+      "radius": 16,
+      "mount_m": 6.25
+    }
+  },
+  "positions_prefix": "va-",
+  "source_label": "Vilniaus apšvietimas",
+  "source_crs": "LKS-94 / EPSG:3346",
+  "support_only": [
+    "Laikantieji stulpai"
+  ],
+  "fields": {
+    "position_id": "GlobalID",
+    "designation": "atramos_pa",
+    "construction_id": "atramos_id",
+    "material": "konstrukci",
+    "category": "Gatv_temp",
+    "street_name": "PAV"
+  },
+  "references": [
+    {
+      "name": "Gediminas Avenue · paired lanterns",
+      "url": "https://commons.wikimedia.org/wiki/File:Gedimino_avenue_(8178157737).jpg"
+    },
+    {
+      "name": "Lazdynai · path lantern",
+      "url": "https://commons.wikimedia.org/wiki/File:Lazdynai,_Vilnius,_Lithuania_-_panoramio_(17).jpg"
+    },
+    {
+      "name": "Vilnius street lighting standard",
+      "url": "https://gatviustandartas.vilnius.lt/wp-content/uploads/2023/03/Vilniaus-Miesto-Apsvietimo-Standartas.pdf"
+    }
+  ]
+}

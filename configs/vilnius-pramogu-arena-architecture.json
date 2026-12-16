@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-24610012",
+    "name": "Pramogų Arena",
+    "recipe": "pramogu_arena",
+    "anchors": {
+      "east": [
+        25.2370489,
+        54.7051619
+      ],
+      "west": [
+        25.2360921,
+        54.7053737
+      ]
+    },
+    "evidence": "The operator identifies the building on Ąžuolyno Street as the public skating, ice sports and events venue. The model uses wide flat-roofed grey-panel hall, dark glazed ground-floor strip beneath pale entrance canopies. Opening dimensions, heights and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://pramoguarena.lt/pramogu-arena/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Pramog%C5%B3_arena_Vilnius.jpg"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/24610012"
+      }
+    ]
+  }
+]

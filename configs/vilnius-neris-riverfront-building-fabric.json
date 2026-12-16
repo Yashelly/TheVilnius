@@ -1,0 +1,16 @@
+{
+  "education_file": "vilnius-education-profiles.json",
+  "activity_file": "vilnius-building-activity.json",
+  "date": "2026-12-05",
+  "method": "Estimated roof families for mapped blocks on both sides of the Neris. WGS84 zones describe local urban form, with the first matching zone taking precedence.",
+  "areas": {
+    "neris-riverfront": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.2959, 54.6956, 25.3055, 54.708], "context": "estate"},
+        {"bbox": [25.3038, 54.6920, 25.3155, 54.69955], "context": "historic"}
+      ]
+    },
+    "neris-west-link": {"default": "mixed"}
+  }
+}

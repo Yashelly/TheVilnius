@@ -1,0 +1,46 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "justiniskes",
+  "title": "Justiniškės Market Quarter",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.2219,
+    54.71642,
+    25.2251,
+    54.7182
+  ],
+  "landmarks": [
+    {
+      "id": "justiniskes-market",
+      "name": "Justiniškės Market",
+      "lon": 25.22371,
+      "lat": 54.717361,
+      "camera": {
+        "look_at": [
+          25.22361,
+          54.71727
+        ],
+        "offset": [
+          -27,
+          5.7,
+          21
+        ],
+        "target_height_m": 1.65
+      }
+    }
+  ],
+  "architecture_file": "vilnius-justiniskes-architecture.json",
+  "building_overrides": {
+    "building-osm-way-28666571": {
+      "name": "Justiniškės Market",
+      "height_m": 4.8,
+      "height_method": "Estimated single-storey canopy ridge above the trading floor",
+      "url": "https://www.justiniskiuturgaviete.lt/apie-mus/"
+    }
+  }
+}

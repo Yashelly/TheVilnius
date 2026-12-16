@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Palace of Marriage",
+    "target": "building-osm-way-24570120",
+    "recipe": "wedding_palace",
+    "anchors": {
+      "entry": [
+        25.2691172,
+        54.6829285
+      ]
+    },
+    "evidence": "The first purpose-built Lithuanian palace for civil marriage has a ceremonial southern stair, a recessed entrance and staggered rounded white volumes rising from the park. Heights, materials and secondary details are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior and significance",
+        "url": "https://www.openhousevilnius.lt/2022/en/programme/vilnius-registrars-office-palace-of-marriage/"
+      },
+      {
+        "name": "Aerial roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/24570120"
+      }
+    ]
+  }
+]

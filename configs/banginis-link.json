@@ -1,0 +1,36 @@
+{
+  "id": "banginis-link",
+  "title": "Banginis Street Connection",
+  "bbox": [25.29665, 54.70793, 25.30425, 54.70877],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "terrain_edge_margin_m": 90
+  },
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "banginis-connection",
+      "name": "Banginis approach from southern Žirmūnai",
+      "lon": 25.3004,
+      "lat": 54.70835,
+      "camera": {
+        "eye": [25.3016, 54.70765],
+        "eye_height_m": 75,
+        "look_at": [25.3004, 54.7084],
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    }
+  ]
+}

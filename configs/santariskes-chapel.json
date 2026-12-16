@@ -1,0 +1,40 @@
+{
+  "id": "santariskes-chapel",
+  "title": "Santaros Clinics Divine Mercy Chapel",
+  "bbox": [
+    25.275238,
+    54.750812,
+    25.279438,
+    54.753412
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "santariskes-chapel",
+      "name": "Santaros Clinics Divine Mercy Chapel",
+      "lon": 25.277338,
+      "lat": 54.752112,
+      "camera": {
+        "offset": [
+          30,
+          25,
+          31
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-santariskes-chapel-architecture.json",
+  "building_overrides": {
+    "building-osm-way-1138104829": {
+      "name": "Santaros Clinics Divine Mercy Chapel",
+      "height_m": 8.5,
+      "height_method": "Estimated roof or cross height from public exterior photographs.",
+      "url": "https://vilnensis.lt/baznycios/dievo-gailestingumo-koplycia-vilniaus-universiteto-ligonines-santariskiu-klinikose-2/"
+    }
+  }
+}

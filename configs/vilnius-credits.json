@@ -1,0 +1,48 @@
+{
+  "scene": "/generated/vilnius-tiles/scene.json",
+  "city": "Vilnius",
+  "usesOSM": true,
+  "year": 2026,
+  "author": "Viktoryia Shalenchanka",
+  "role": "Product Lead & Producer",
+  "linkedin": "https://lt.linkedin.com/in/viktoryia-shalenchanka",
+  "harness": "Tyaicoon",
+  "repository": "https://github.com/shalenchanka/Tyaicoon",
+  "cityLicense": "CC BY-SA 4.0",
+  "cards": [
+    [
+      "Architecture & concepts",
+      "Fable 5.3"
+    ],
+    [
+      "Execution & orchestration",
+      "GPT-6.3 Astra\nGPT-6.2 Astra\nOpus 5.5"
+    ],
+    [
+      "Code",
+      "Sol & Luna"
+    ],
+    [
+      "City construction harness",
+      "Tyaicoon"
+    ],
+    [
+      "Streets & buildings",
+      "© OpenStreetMap contributors\nGRPK · Registrų centras"
+    ],
+    [
+      "Aerial survey · ORT10LT",
+      "© NŽT · © VšĮ SSVA\nCC BY 4.0"
+    ],
+    [
+      "The city's rhythm",
+      "JUDU · ID Vilnius\nVilniaus apšvietimas"
+    ],
+    [
+      "With thanks to",
+      "The people of Vilnius"
+    ]
+  ],
+  "adaptation": "Streets and footprints were clipped, matched and simplified. Heights, roofs and façades combine measurements and estimates. ORT10LT colours were adapted for the ground. Timetables and traffic counts drive simulated journeys. This is a reconstruction, not a live feed.",
+  "cityLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+}

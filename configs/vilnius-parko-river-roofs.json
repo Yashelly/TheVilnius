@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-79138087": {
+      "color": "#71747c",
+      "finish": "felt",
+      "evidence": "Paired rows of dark fittings on the western factory hall. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.42689822,
+              54.69353346
+            ],
+            [
+              25.42703811,
+              54.69338049
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.4
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.42699148,
+              54.69356045
+            ],
+            [
+              25.42713137,
+              54.69340748
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.4
+        }
+      ]
+    },
+    "building-osm-way-79138073": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-79138088": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633651031": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-333533475": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-333533472": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-333533473": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale strips of sheet roofing alongside the broad darker workshop. Reference parko-river. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {"id": "kudirka-rooftops", "name": "Gediminas Avenue · rooftops", "lon": 25.2805343, "lat": 54.6869755, "source_way": 379377253, "camera": {"eye": [25.28255, 54.68523], "eye_height_m": 222, "look_at": [25.28084, 54.68740], "target_height_m": 2}, "approach": {"eye": [25.28196, 54.6867], "eye_height_m": 2.3, "look_at": [25.28156, 54.68691], "target_height_m": 7}},
+  {"id": "kudirka-square", "name": "Vincas Kudirka Square", "lon": 25.2804959, "lat": 54.6873127, "source_way": 163826431, "camera": {"eye": [25.2802, 54.68696], "eye_height_m": 28, "look_at": [25.28056, 54.68752], "target_height_m": 2.5}, "approach": {"eye": [25.28049, 54.6873], "eye_height_m": 1.8, "look_at": [25.2805873, 54.6874819], "target_height_m": 5.3}},
+  {
+    "id": "cathedral-square", "name": "Cathedral Square", "lon": 25.2875391, "lat": 54.6851061,
+    "source_way": 536651221,
+    "camera": {"eye": [25.28872, 54.68487], "eye_height_m": 46, "look_at": [25.28730, 54.68555], "target_height_m": 5.5},
+    "approach": {"eye": [25.28836, 54.68505], "eye_height_m": 2.4, "look_at": [25.28697, 54.68564], "target_height_m": 3.2}
+  },
+  {
+    "id": "gedimino-road", "name": "Gediminas Avenue", "lon": 25.2814, "lat": 54.686822,
+    "source_way": 1212686593,
+    "camera": {"eye": [25.28084, 54.687034], "eye_height_m": 16, "target_height_m": 0.9},
+    "approach": {"eye": [25.2811839, 54.6868615], "eye_height_m": 2.45, "look_at": [25.282176, 54.6866802], "target_height_m": 1.15}
+  },
+  {
+    "id": "konstitucijos-road", "name": "Konstitucijos Avenue", "lon": 25.27826, "lat": 54.695351,
+    "source_way": 444120008,
+    "camera": {"eye": [25.27896, 54.695466], "eye_height_m": 17, "target_height_m": 0.9},
+    "approach": {"eye": [25.278832, 54.6953452], "eye_height_m": 2.45, "look_at": [25.27779, 54.695427], "target_height_m": 1.15}
+  },
+  {
+    "id": "neris-quay", "name": "Neris embankment", "lon": 25.2826829, "lat": 54.6909045,
+    "source_way": 4870048,
+    "camera": {"eye": [25.28343, 54.690559], "eye_height_m": 13, "target_height_m": 0.9},
+    "approach": {"eye": [25.283195, 54.6908035], "eye_height_m": 2.45, "look_at": [25.28230, 54.690973], "target_height_m": 1.15}
+  },
+  {
+    "id": "konstitucijos-west-road", "name": "Konstitucijos Avenue · west block", "comparison": true,
+    "lon": 25.2741417, "lat": 54.6964435, "source_way": 1099716090,
+    "camera": {"eye": [25.27498, 54.69638], "eye_height_m": 16, "target_height_m": 0.9}
+  },
+  {
+    "id": "seimyniskiu-road", "name": "Šeimyniškių Street", "comparison": true,
+    "lon": 25.2825022, "lat": 54.6946702, "source_way": 1099716114,
+    "camera": {"eye": [25.2833, 54.694725], "eye_height_m": 16, "target_height_m": 0.9}
+  }
+]

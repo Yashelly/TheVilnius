@@ -1,0 +1,2015 @@
+[
+ {
+  "recipe": "heritage_block",
+  "target": "building-grpk-3da2eed3-c2a1-4844-be7a-26b47189ab81",
+  "name": "Former detention house · Utopija courtyard",
+  "areas": [
+   "neighbor"
+  ],
+  "anchors": {
+   "cell_a": [
+    25.2940984,
+    54.688681
+   ],
+   "cell_b": [
+    25.2944831,
+    54.6888195
+   ],
+   "cell_c": [
+    25.2945775,
+    54.688723
+   ],
+   "cell_d": [
+    25.2941855,
+    54.6885929
+   ],
+   "cross0a": [
+    25.2941638,
+    54.6887046
+   ],
+   "cross0b": [
+    25.2942521,
+    54.688615
+   ],
+   "cross1a": [
+    25.2942369,
+    54.6887309
+   ],
+   "cross1b": [
+    25.2943266,
+    54.6886398
+   ],
+   "cross2a": [
+    25.2943369,
+    54.6887669
+   ],
+   "cross2b": [
+    25.2944285,
+    54.6886736
+   ],
+   "cross3a": [
+    25.2944062,
+    54.6887918
+   ],
+   "cross3b": [
+    25.2944991,
+    54.688697
+   ],
+   "courtyard": [
+    25.2943361,
+    54.6887041
+   ]
+  },
+  "params": {
+   "height_m": 4.0,
+   "storeys": 1,
+   "color": "#d6d1c6",
+   "trim": "#e6e1d6",
+   "base": {
+    "height_m": 0.8,
+    "color": "#a9a49a"
+   },
+   "windows": {
+    "bay_m": 4.2,
+    "width_m": 1.4,
+    "height_m": 1.5,
+    "color": "#3e474d"
+   },
+   "roof": {
+    "pitch_deg": 10,
+    "max_rise_m": 0.6,
+    "color": "#6e7173",
+    "top_color": "#dcddd8"
+   },
+   "walls": [
+    {
+     "line": [
+      "cell_a",
+      "cell_b",
+      "cell_c",
+      "cell_d",
+      "cell_a"
+     ],
+     "height_m": 3.0,
+     "thickness_m": 0.5,
+     "colors": [
+      "#b9b4aa",
+      "#c4553f",
+      "#b9b4aa",
+      "#3f6a8f"
+     ]
+    },
+    {
+     "line": [
+      "cross0a",
+      "cross0b"
+     ],
+     "height_m": 3.0,
+     "thickness_m": 0.4,
+     "colors": [
+      "#d4a640"
+     ]
+    },
+    {
+     "line": [
+      "cross1a",
+      "cross1b"
+     ],
+     "height_m": 3.0,
+     "thickness_m": 0.4,
+     "colors": [
+      "#b9b4aa"
+     ]
+    },
+    {
+     "line": [
+      "cross2a",
+      "cross2b"
+     ],
+     "height_m": 3.0,
+     "thickness_m": 0.4,
+     "colors": [
+      "#3f7a5c"
+     ]
+    },
+    {
+     "line": [
+      "cross3a",
+      "cross3b"
+     ],
+     "height_m": 3.0,
+     "thickness_m": 0.4,
+     "colors": [
+      "#b9b4aa"
+     ]
+    }
+   ],
+   "murals": {
+    "toward": "courtyard",
+    "panel_m": 3.2,
+    "colors": [
+     "#c4553f",
+     "#e0b03c",
+     "#3f7a5c",
+     "#3f6a8f",
+     "#8a4e6c",
+     "#d8d2c4",
+     "#2f3438",
+     "#e57f3a"
+    ]
+   }
+  },
+  "evidence": "The registry gives the former detention house one storey (garages); the 4 m eave is estimated. The orthophoto shows a pale flat roof with a dark strip along the street side. Since 2023 the courtyard hosts the Utopija culture bar; the roofless walls of the former cells in the courtyard are traced from the orthophoto and are not mapped in OSM. The courtyard-facing walls carry painted panels for the venue's street art; their colours and widths are illustrative, as are wall finishes, window rhythm and the coloured wall faces are illustrative.",
+  "sources": [
+   {
+    "name": "Registry footprint and storeys (address T. Kosciuškos g. 1)",
+    "url": "https://www.registrucentras.lt/"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Utopija culture venue in the former detention courtyard",
+    "url": "https://www.kaveikti.lt/vieta/utopia-alternative-arts-center-vilniuje"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-1069092503",
+  "name": "Šv. Vincento Pauliečio koplyčia",
+  "areas": [
+   "neris-riverfront"
+  ],
+  "params": {
+   "height_m": 5,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 2.25,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 32,
+    "max_rise_m": 2.5,
+    "color": "#e16e62"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-226085425), brightness held within 60-180 because the two references differ in exposure. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1069092503"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q61387736"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-1069096010",
+  "name": "Meištavičių koplyčia",
+  "areas": [
+   "neris-riverfront"
+  ],
+  "params": {
+   "height_m": 4,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 1.8,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 2,
+    "color": "#46392f"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-226085425), brightness held within 60-180 because the two references differ in exposure. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1069096010"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q61387739"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-112746080",
+  "name": "Švč. Trejybės Graikų apeigų katalikų bažnyčia",
+  "areas": [
+   "gate-of-dawn"
+  ],
+  "params": {
+   "height_m": 13,
+   "storeys": 2,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 3.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 6,
+    "color": "#89849b"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/112746080"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2576518"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-112892333",
+  "name": "Vilniaus evangelikų liuteronų bažnyčia",
+  "areas": [
+   "old-town"
+  ],
+  "params": {
+   "height_m": 12,
+   "storeys": 2,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 3.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 32,
+    "max_rise_m": 6,
+    "color": "#a57667"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-60783713). Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/112892333"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3586026"
+   }
+  ]
+ },
+ {
+  "recipe": "tiered_tower",
+  "target": "building-osm-way-1519526052",
+  "name": "Bazilijonų vienuolyno varpinė",
+  "areas": [
+   "philharmonic"
+  ],
+  "params": {
+   "towers": [
+    {
+     "tiers": [
+      {
+       "plan": "square",
+       "width_m": 9,
+       "height_m": 16,
+       "color": "#efe6d6",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "pyramid",
+      "height_m": 5,
+      "color": "#b65a3a"
+     }
+    }
+   ]
+  },
+  "evidence": "A square bell tower with an orange pyramid roof, as the orthophoto shows it. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1519526052"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-198415621",
+  "name": "Suzinų koplyčia-mauzoliejus",
+  "areas": [
+   "old-town"
+  ],
+  "params": {
+   "height_m": 6,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 2.7,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 32,
+    "max_rise_m": 3,
+    "color": "#c1919c"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-55447081). Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/198415621"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q117599262"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-231719232",
+  "name": "Vileišių šeimos koplyčia-mauzoliejus",
+  "areas": [
+   "rasos-chapel"
+  ],
+  "params": {
+   "height_m": 9,
+   "storeys": 2,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 3.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 4,
+    "color": "#2f3b62"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-81437593), brightness held within 60-180 because the two references differ in exposure. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/231719232"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q97460285"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-26282675",
+  "name": "Vilniaus Viešpaties Dangun Žengimo bažnyčia",
+  "areas": [
+   "paupys"
+  ],
+  "anchors": {
+   "c": [
+    25.2960875,
+    54.6769395
+   ]
+  },
+  "params": {
+   "height_m": 14,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 5.9,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#68666a"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 18.2,
+     "drum": {
+      "plan": "round",
+      "width_m": 7,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "hemisphere",
+      "height_m": 4,
+      "color": "#5f666b"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A round grey dome at the north end, as the orthophoto shows it. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/26282675"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2026134"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-312142890",
+  "name": "Bernardinų kapinių koplyčia",
+  "areas": [
+   "paupys-markuciai"
+  ],
+  "params": {
+   "height_m": 6,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 2.7,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 3,
+    "color": "#8e6653"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-235201882). Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/312142890"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q136718774"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-342104825",
+  "name": "Švč. M. Marijos Ramintojos bažnyčia",
+  "areas": [
+   "central-blocks"
+  ],
+  "anchors": {
+   "t": [
+    25.2902144,
+    54.6791781
+   ]
+  },
+  "params": {
+   "height_m": 13,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 5.5,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#5b3536"
+   },
+   "towers": [
+    {
+     "at": "t",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "square",
+       "width_m": 5,
+       "height_m": 22,
+       "color": "#efe6d6",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "baroque",
+      "height_m": 6,
+      "color": "#5c6366"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A small tower on the north front, as the orthophoto shows it. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/342104825"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1986980"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-343751993",
+  "name": "Vilniaus Dievo Motinos Ėmimo į Dangų katedra",
+  "areas": [
+   "central-blocks"
+  ],
+  "anchors": {
+   "a": [
+    25.2919582,
+    54.6811931
+   ],
+   "b": [
+    25.2921136,
+    54.6809661
+   ],
+   "d": [
+    25.2926471,
+    54.6810132
+   ]
+  },
+  "params": {
+   "height_m": 14,
+   "storeys": 1,
+   "color": "#fff0dd",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 5.9,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#aa614b"
+   },
+   "towers": [
+    {
+     "at": "a",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "round",
+       "width_m": 3.6,
+       "height_m": 17,
+       "color": "#fff0dd",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "cone",
+      "height_m": 4,
+      "color": "#8e3b28"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "b",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "round",
+       "width_m": 3.6,
+       "height_m": 17,
+       "color": "#fff0dd",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "cone",
+      "height_m": 4,
+      "color": "#8e3b28"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "d",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "round",
+       "width_m": 3.6,
+       "height_m": 17,
+       "color": "#fff0dd",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "cone",
+      "height_m": 4,
+      "color": "#8e3b28"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "Round turrets at the corners with conical caps; the footprint rounds these corners. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from the OSM building:colour tag. Heights, drum and tower sizes and dome colours not visible from above are estimates. The rendered supports are inset to overlap the mapped wall footprint. Their positions are estimates adjusted from the image to avoid detached geometry.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/343751993"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1736161"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-345476736",
+  "name": "Šv. Mikalojaus Stebukladario cerkvė",
+  "areas": [
+   "zverynas-blocks"
+  ],
+  "anchors": {
+   "c": [
+    25.2667849,
+    54.6921483
+   ],
+   "a": [
+    25.2666651,
+    54.6921367
+   ],
+   "b": [
+    25.2668022,
+    54.6921018
+   ],
+   "d": [
+    25.2668925,
+    54.6921502
+   ]
+  },
+  "params": {
+   "height_m": 9,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 3.8,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 5.6,
+    "color": "#5b5654"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 9,
+     "drum": {
+      "plan": "round",
+      "width_m": 5.5,
+      "height_m": 7.4,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 5,
+      "color": "#c7cbcf"
+     },
+     "finial": {
+      "height_m": 1.75,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "a",
+     "base_m": 9,
+     "drum": {
+      "plan": "round",
+      "width_m": 3,
+      "height_m": 5.9,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3,
+      "color": "#c7cbcf"
+     },
+     "finial": {
+      "height_m": 1.2,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "b",
+     "base_m": 9,
+     "drum": {
+      "plan": "round",
+      "width_m": 3,
+      "height_m": 5.9,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3,
+      "color": "#c7cbcf"
+     },
+     "finial": {
+      "height_m": 1.2,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "d",
+     "base_m": 9,
+     "drum": {
+      "plan": "round",
+      "width_m": 3,
+      "height_m": 5.9,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3,
+      "color": "#c7cbcf"
+     },
+     "finial": {
+      "height_m": 1.2,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "Silver onion domes over the western part, as the orthophoto shows them. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates. The rendered supports are inset to overlap the mapped wall footprint. Their positions are estimates adjusted from the image to avoid detached geometry.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/345476736"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q11689808"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-36242889",
+  "name": "Vilniaus Dievo Motinos ikonos „Ženklas iš dangaus“ cerkvė",
+  "areas": [
+   "zverynas-blocks"
+  ],
+  "anchors": {
+   "c": [
+    25.2573569,
+    54.6908415
+   ],
+   "a": [
+    25.2572325,
+    54.6908685
+   ],
+   "b": [
+    25.2574812,
+    54.6908685
+   ],
+   "d": [
+    25.2572792,
+    54.690784
+   ],
+   "e": [
+    25.2574408,
+    54.6907876
+   ]
+  },
+  "params": {
+   "height_m": 10,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 4.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 6.0,
+    "color": "#3e3e45"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 13.6,
+     "drum": {
+      "plan": "round",
+      "width_m": 8,
+      "height_m": 4.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 6,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 2.0999999999999996,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "a",
+     "base_m": 13.6,
+     "drum": {
+      "plan": "round",
+      "width_m": 4,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.5,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.2249999999999999,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "b",
+     "base_m": 13.6,
+     "drum": {
+      "plan": "round",
+      "width_m": 4,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.5,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.2249999999999999,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "d",
+     "base_m": 13.6,
+     "drum": {
+      "plan": "round",
+      "width_m": 4,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.5,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.2249999999999999,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "e",
+     "base_m": 13.6,
+     "drum": {
+      "plan": "round",
+      "width_m": 4,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.5,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.2249999999999999,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A dark central dome with four smaller dark domes, as the orthophoto shows them. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/36242889"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2089787"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-499372107",
+  "name": "Jano Frydricho Niškovskio koplyčia-mauzoliejus",
+  "areas": [
+   "wedding-palace"
+  ],
+  "params": {
+   "height_m": 5,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 2.25,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 2.5,
+    "color": "#5b416a"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/499372107"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-52074011",
+  "name": "Vilniaus Arkangelo Mykolo cerkvė",
+  "areas": [
+   "snipiskes"
+  ],
+  "anchors": {
+   "a": [
+    25.2836674,
+    54.7015566
+   ],
+   "b": [
+    25.2837811,
+    54.7015566
+   ]
+  },
+  "params": {
+   "height_m": 8,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 3.4,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 5.2,
+    "color": "#4c4245"
+   },
+   "domes": [
+    {
+     "at": "a",
+     "base_m": 11.1,
+     "drum": {
+      "plan": "round",
+      "width_m": 4.2,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 4,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "b",
+     "base_m": 11.1,
+     "drum": {
+      "plan": "round",
+      "width_m": 4.2,
+      "height_m": 2.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 4,
+      "color": "#3d4350"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "Two dark domes over the western half, as the orthophoto shows them. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/52074011"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4504787"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-52461050",
+  "name": "Vilniaus Šv. Konstantino ir Michailo cerkvė",
+  "areas": [
+   "wedding-palace"
+  ],
+  "anchors": {
+   "c": [
+    25.268436,
+    54.6822133
+   ],
+   "n1": [
+    25.2683383,
+    54.6822053
+   ],
+   "n2": [
+    25.2685337,
+    54.6822053
+   ],
+   "n3": [
+    25.2683523,
+    54.6821456
+   ],
+   "n4": [
+    25.2685197,
+    54.6821456
+   ]
+  },
+  "params": {
+   "height_m": 11,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 4.6,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 6.4,
+    "color": "#726e62"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 14.8,
+     "drum": {
+      "plan": "round",
+      "width_m": 7.5,
+      "height_m": 6,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 7.5,
+      "color": "#c9ae6a"
+     },
+     "finial": {
+      "height_m": 2.625,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "n1",
+     "base_m": 14.8,
+     "drum": {
+      "plan": "round",
+      "width_m": 3.6,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.6,
+      "color": "#c9ae6a"
+     },
+     "finial": {
+      "height_m": 1.26,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "n2",
+     "base_m": 14.8,
+     "drum": {
+      "plan": "round",
+      "width_m": 3.6,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.6,
+      "color": "#c9ae6a"
+     },
+     "finial": {
+      "height_m": 1.26,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "n3",
+     "base_m": 14.8,
+     "drum": {
+      "plan": "round",
+      "width_m": 3.6,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.6,
+      "color": "#c9ae6a"
+     },
+     "finial": {
+      "height_m": 1.26,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    },
+    {
+     "at": "n4",
+     "base_m": 14.8,
+     "drum": {
+      "plan": "round",
+      "width_m": 3.6,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 3.6,
+      "color": "#c9ae6a"
+     },
+     "finial": {
+      "height_m": 1.26,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "Five gilded onion domes, a large central one and four smaller around it, as the orthophoto shows them. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/52461050"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1627627"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-55447894",
+  "name": "Vilniaus Švč. Mergelės Marijos Ėmimo į dangų bažnyčia",
+  "areas": [
+   "old-town"
+  ],
+  "anchors": {
+   "c": [
+    25.2809006,
+    54.6796499
+   ]
+  },
+  "params": {
+   "height_m": 16,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 6.7,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#b97759"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 20.2,
+     "drum": {
+      "plan": "round",
+      "width_m": 7,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "hemisphere",
+      "height_m": 4.5,
+      "color": "#4d5155"
+     },
+     "finial": {
+      "height_m": 1.575,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A dark dome over the north-east chapel, as the orthophoto shows it. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-relation-945305). Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/55447894"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2660850"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-55450403",
+  "name": "Vilniaus kenesa",
+  "areas": [
+   "naujamiestis-blocks"
+  ],
+  "params": {
+   "height_m": 8,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 3.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 32,
+    "max_rise_m": 3,
+    "color": "#cdcfd1"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/55450403"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q585335"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-58887819",
+  "name": "Vilniaus evangelikų reformatų bažnyčia",
+  "areas": [
+   "old-town"
+  ],
+  "params": {
+   "height_m": 14,
+   "storeys": 2,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 3.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 38,
+    "max_rise_m": 5,
+    "color": "#cdcfd1"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/58887819"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3586134"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-60774388",
+  "name": "Vilniaus Šv. kankinės Paraskevos cerkvė",
+  "areas": [
+   "old-town"
+  ],
+  "anchors": {
+   "c": [
+    25.2893369,
+    54.6809467
+   ]
+  },
+  "params": {
+   "height_m": 8,
+   "storeys": 1,
+   "color": "#f5deb3",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 3.4,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 5.2,
+    "color": "#cdcfd1"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 11.1,
+     "drum": {
+      "plan": "round",
+      "width_m": 4.5,
+      "height_m": 3,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "onion",
+      "height_m": 4,
+      "color": "#5d6a62"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A small dome on a drum over the nave. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Wall colour from the OSM building:colour tag. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/60774388"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1960270"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-61979743",
+  "name": "Vilniaus Šv. Mikolajaus Stebukladario palaikų Pernešimo cerkvė",
+  "areas": [
+   "old-town"
+  ],
+  "anchors": {
+   "t": [
+    25.2885537,
+    54.6799954
+   ]
+  },
+  "params": {
+   "height_m": 10,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 4.2,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 6.0,
+    "color": "#e1a37c"
+   },
+   "towers": [
+    {
+     "at": "t",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "square",
+       "width_m": 5,
+       "height_m": 18,
+       "color": "#efe6d6",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "onion",
+      "height_m": 3.5,
+      "color": "#4f6b5c"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A bell tower at the west end, where the footprint narrows. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-61980371), brightness held within 60-180 because the two references differ in exposure. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/61979743"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1982066"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-738932087",
+  "name": "Šv. Jackaus koplytėlė",
+  "areas": [
+   "naujamiestis-blocks"
+  ],
+  "params": {
+   "height_m": 4,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "windows": {
+    "bay_m": 4.5,
+    "width_m": 1.3,
+    "height_m": 1.8,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 32,
+    "max_rise_m": 1.5,
+    "color": "#56443f"
+   }
+  },
+  "evidence": "Walls and a roof following the footprint. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/738932087"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q4507623"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-81296879",
+  "name": "Dievo Gailestingumo šventovė",
+  "areas": [
+   "old-town"
+  ],
+  "anchors": {
+   "t": [
+    25.2854575,
+    54.6815505
+   ]
+  },
+  "params": {
+   "height_m": 12,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 5.0,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 6.8,
+    "color": "#353c4d"
+   },
+   "towers": [
+    {
+     "at": "t",
+     "base_m": 0,
+     "tiers": [
+      {
+       "plan": "square",
+       "width_m": 5.5,
+       "height_m": 22,
+       "color": "#b5674b",
+       "cornice": {
+        "height_m": 0.4,
+        "overhang_m": 0.25,
+        "color": "#f1ebdf"
+       }
+      }
+     ],
+     "cap": {
+      "kind": "spire",
+      "height_m": 9,
+      "color": "#4a4f52"
+     },
+     "finial": {
+      "height_m": 1.4,
+      "color": "#c9a54a",
+      "cross": true
+     }
+    }
+   ]
+  },
+  "evidence": "A tower at the wider north end of the narrow nave. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-81434371), brightness held within 60-180 because the two references differ in exposure. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/81296879"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2391143"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-81434371",
+  "name": "Šventosios Dvasios bažnyčia",
+  "areas": [
+   "old-town"
+  ],
+  "anchors": {
+   "c": [
+    25.2846148,
+    54.6812542
+   ]
+  },
+  "params": {
+   "height_m": 15,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 6.3,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#596670"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 19.2,
+     "drum": {
+      "plan": "round",
+      "width_m": 10,
+      "height_m": 4,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "hemisphere",
+      "height_m": 6,
+      "color": "#7b838a"
+     },
+     "finial": {
+      "height_m": 2.0999999999999996,
+      "color": "#c9a54a",
+      "cross": true
+     },
+     "lantern": {
+      "width_m": 2.4,
+      "height_m": 2.2,
+      "color": "#ece4d3",
+      "cap": {
+       "kind": "dome",
+       "height_m": 1.4,
+       "color": "#7b838a"
+      }
+     }
+    }
+   ]
+  },
+  "evidence": "A grey dome with a lantern over the crossing, as the orthophoto shows it. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/81434371"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1522363"
+   }
+  ]
+ },
+ {
+  "recipe": "heritage_block",
+  "target": "building-osm-way-81437593",
+  "name": "Vilniaus Švč. Jėzaus Širdies bažnyčia",
+  "areas": [
+   "paupys"
+  ],
+  "anchors": {
+   "c": [
+    25.2973399,
+    54.6757759
+   ]
+  },
+  "params": {
+   "height_m": 13,
+   "storeys": 1,
+   "color": "#ece2cf",
+   "trim": "#f3ede1",
+   "base": {
+    "height_m": 1.0,
+    "color": "#cfc6b6"
+   },
+   "windows": {
+    "bay_m": 4.6,
+    "width_m": 1.6,
+    "height_m": 5.5,
+    "color": "#3f474d",
+    "arched": true
+   },
+   "roof": {
+    "pitch_deg": 40,
+    "max_rise_m": 7.0,
+    "color": "#4d3239"
+   },
+   "domes": [
+    {
+     "at": "c",
+     "base_m": 17.2,
+     "drum": {
+      "plan": "round",
+      "width_m": 9,
+      "height_m": 3.5,
+      "color": "#ece4d3"
+     },
+     "dome": {
+      "profile": "hemisphere",
+      "height_m": 5.5,
+      "color": "#6e4b3f"
+     },
+     "finial": {
+      "height_m": 1.9249999999999998,
+      "color": "#c9a54a",
+      "cross": true
+     },
+     "lantern": {
+      "width_m": 2,
+      "height_m": 2,
+      "color": "#ece4d3",
+      "cap": {
+       "kind": "dome",
+       "height_m": 1.2,
+       "color": "#6e4b3f"
+      }
+     }
+    }
+   ]
+  },
+  "evidence": "A dome with a lantern over the crossing of the cross plan. The OSM outline fixes the footprint; dome and tower positions are read from the ORT10LT reference. Roof colour sampled from the same reference, haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Wall colour from illustrative. Heights, drum and tower sizes and dome colours not visible from above are estimates.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/81437593"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q2091739"
+   }
+  ]
+ }
+]

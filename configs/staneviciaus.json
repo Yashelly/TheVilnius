@@ -1,0 +1,88 @@
+{
+  "id": "staneviciaus",
+  "title": "Stanevičiaus residential streets",
+  "bbox": [
+    25.243,
+    54.72,
+    25.256,
+    54.728
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "staneviciaus",
+      "name": "Stanevičiaus residential streets",
+      "lon": 25.252876,
+      "lat": 54.723463,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-staneviciaus-roofs.json",
+  "building_overrides": {
+    "building-osm-way-490650217": {
+      "height_m": 8.08,
+      "height_status": "Observed",
+      "height_method": "Roof highest corner 8.08 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/490650217"
+    },
+    "building-osm-way-32591793": {
+      "height_m": 8.7,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 8.7 m, body 4.6 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/322065260"
+    },
+    "building-osm-way-24713965": {
+      "height_m": 5.7,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 5.7 m, body 5.7 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/44583604"
+    },
+    "building-osm-way-29285078": {
+      "height_m": 8.9,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 8.9 m, body 4.1 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/29285078"
+    },
+    "building-osm-way-164397652": {
+      "height_m": 4.9,
+      "height_status": "Observed",
+      "height_method": "Roof 4.9 m, 2019 municipal LAS; docs/evidence/claude-mcdonalds-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/164397652"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-490650217",
+      "building-osm-way-32591793",
+      "building-osm-way-24713965",
+      "building-osm-way-29285078",
+      "building-osm-way-164397652"
+    ]
+  }
+}

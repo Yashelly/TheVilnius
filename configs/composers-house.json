@@ -1,0 +1,46 @@
+{
+  "id": "composers-house",
+  "title": "Žvėrynas Composers’ Quarter",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.24819,
+    54.68955,
+    25.24991,
+    54.69068
+  ],
+  "landmarks": [
+    {
+      "id": "composers-house",
+      "name": "Composers’ House",
+      "lon": 25.249047,
+      "lat": 54.690036,
+      "camera": {
+        "eye": [
+          25.24945859,
+          54.68984303
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.24907,
+          54.689978
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "building_overrides": {
+    "building-osm-way-105628125": {
+      "name": "Composers’ House",
+      "height_m": 8.4,
+      "height_method": "Estimated high butterfly eave from the two-storey clubhouse exterior photograph",
+      "url": "https://www.lks.lt/en/services/the-composers-house/"
+    }
+  },
+  "architecture_file": "vilnius-composers-house-architecture.json"
+}

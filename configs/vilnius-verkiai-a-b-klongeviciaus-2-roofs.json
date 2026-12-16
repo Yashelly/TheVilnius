@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-233217238": {
+      "color": "#646775",
+      "finish": "tile",
+      "evidence": "Median of 73 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-a-b-klongeviciaus-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-423190318": {
+      "color": "#444e63",
+      "finish": "tile",
+      "evidence": "Median of 143 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-a-b-klongeviciaus-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-423190320": {
+      "color": "#445063",
+      "finish": "tile",
+      "evidence": "Median of 69 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-a-b-klongeviciaus-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-423190321": {
+      "color": "#565e73",
+      "finish": "tile",
+      "evidence": "Median of 126 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-a-b-klongeviciaus-2-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-423190322": {
+      "color": "#30425b",
+      "finish": "tile",
+      "evidence": "Median of 182 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-a-b-klongeviciaus-2-11. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

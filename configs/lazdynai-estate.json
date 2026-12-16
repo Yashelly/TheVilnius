@@ -1,0 +1,175 @@
+{
+  "id": "lazdynai-estate",
+  "title": "Lazdynai · Erfurto Street and the Hillside Estate",
+  "bbox": [
+    25.19461,
+    54.66449,
+    25.21793,
+    54.675
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-lazdynai-estate-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "architektu-pair",
+      "name": "Architektų Street towers",
+      "lon": 25.20321,
+      "lat": 54.67288,
+      "camera": {
+        "eye": [
+          25.20271,
+          54.67148
+        ],
+        "eye_height_m": 69,
+        "look_at": [
+          25.20321,
+          54.67288
+        ],
+        "target_height_m": 18,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "road_views": [
+    {
+      "id": "erfurto-viaduct",
+      "name": "Erfurto Street Viaduct",
+      "lon": 25.197555,
+      "lat": 54.671748,
+      "camera": {
+        "offset": [
+          66,
+          37,
+          77
+        ],
+        "target_height_m": 3
+      },
+      "bridge_centerlines": [
+        "29392461",
+        "835879442"
+      ]
+    },
+    {
+      "id": "western-bypass-flyover",
+      "name": "Western Bypass Flyover",
+      "lon": 25.196313,
+      "lat": 54.672024,
+      "camera": {
+        "eye": [
+          25.1971,
+          54.67197
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.19613,
+          54.67203
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "100088073",
+        "464284445"
+      ],
+      "deck_rise_m": {
+        "100088073": [
+          0,
+          2.0,
+          4.2,
+          6.6,
+          9.1,
+          10.5,
+          10.7,
+          10.4,
+          9.1,
+          7.15,
+          4.25
+        ],
+        "464284445": [
+          4.25,
+          2.35,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above terrain at successive mapped centreline vertices. OSM layers establish the grade order. Lifts taper to the approach surface and meet at the split roadway; clearances are unsurveyed."
+    },
+    {
+      "id": "western-junction-lower",
+      "name": "Western Bypass Lower Ramp",
+      "lon": 25.195857,
+      "lat": 54.671931,
+      "camera": {
+        "eye": [
+          25.19722,
+          54.67252
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.19604,
+          54.6721
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "100088072"
+      ],
+      "deck_rise_m": {
+        "100088072": [
+          0,
+          3.8,
+          5.75,
+          3.7,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above terrain at successive mapped centreline vertices. OSM layers establish the grade order. Lifts taper to the approach surface and meet at the split roadway; clearances are unsurveyed."
+    }
+  ],
+  "architecture_file": "vilnius-lazdynai-estate-architecture.json",
+  "building_overrides": {
+    "building-osm-way-19782617": {
+      "height_m": 7.7,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.7 m, body 5.5 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/19782617"
+    },
+    "building-osm-way-77461801": {
+      "height_m": 7.2,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.2 m, body 4.5 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/77461801"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-19782617",
+      "building-osm-way-77461801"
+    ]
+  }
+}

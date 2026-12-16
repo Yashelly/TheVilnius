@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Domus Pro Shopping Centre",
+    "recipe": "domus_retail",
+    "target": "building-osm-way-96581345",
+    "anchors": {
+      "road_north": [
+        25.2244365,
+        54.7407689
+      ],
+      "entry": [
+        25.225506,
+        54.7400543
+      ],
+      "court": [
+        25.2248985,
+        54.7397508
+      ],
+      "office": [
+        25.2256199,
+        54.7392599
+      ]
+    },
+    "evidence": "Mapped L-shaped retail hall and attached two-storey fitness wing. The architects and operator show red screen bays, a raised entrance sign frame, two roof steps and photovoltaic arrays. Heights, glazing and panel counts are interpreted from photographs.",
+    "sources": [
+      {
+        "name": "UNITECTUS architects and construction phases",
+        "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+      },
+      {
+        "name": "Operator’s aerial photograph, 2022 publication path",
+        "url": "https://domus-pro.lt/file/2022/12/05/B_DJI_0021_2.jpg"
+      },
+      {
+        "name": "Mapped shopping and fitness centre",
+        "url": "https://www.openstreetmap.org/way/96581345"
+      },
+      {
+        "name": "Mapped adjoining six-floor office",
+        "url": "https://www.openstreetmap.org/way/348013604"
+      }
+    ]
+  },
+  {
+    "name": "Domus Pro Business Centre",
+    "recipe": "domus_office",
+    "target": "building-osm-way-348013604",
+    "evidence": "The architects and OSM identify the adjoining six-floor office. The operator’s aerial photograph shows narrow vertical fins, an open approach below the facade and a flat roof with mechanical enclosures. Heights, finish and spacing are estimates.",
+    "sources": [
+      {
+        "name": "UNITECTUS architects and construction phases",
+        "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+      },
+      {
+        "name": "Operator’s aerial photograph, 2022 publication path",
+        "url": "https://domus-pro.lt/file/2022/12/05/B_DJI_0021_2.jpg"
+      },
+      {
+        "name": "Mapped shopping and fitness centre",
+        "url": "https://www.openstreetmap.org/way/96581345"
+      },
+      {
+        "name": "Mapped adjoining six-floor office",
+        "url": "https://www.openstreetmap.org/way/348013604"
+      }
+    ]
+  }
+]

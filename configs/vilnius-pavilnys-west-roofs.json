@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-865278293": {
+      "color": "#dededb",
+      "finish": "felt",
+      "evidence": "Light shop roof with two groups of small units at the back. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.3434914,
+              54.66275761
+            ],
+            [
+              25.34370884,
+              54.66272162
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.46
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.34397287,
+              54.66259564
+            ],
+            [
+              25.34415924,
+              54.66256595
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.58
+        }
+      ]
+    },
+    "building-osm-way-103741944": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103741961": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669329699": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-558727379": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103741959": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-668322769": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103741975": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Street-facing cottages beyond the shop. Reference pavilnys-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

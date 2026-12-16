@@ -1,0 +1,229 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-old-town-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "old-town",
+  "title": "Vilnius Old Town",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.275,
+    54.677,
+    25.29,
+    54.683
+  ],
+  "building_source": "osm",
+  "streetscapes_file": "vilnius-old-town-streetscapes.json",
+  "landmarks": [
+    {
+      "id": "town-hall",
+      "name": "Vilnius Town Hall",
+      "lon": 25.286896,
+      "lat": 54.678095,
+      "camera": {
+        "eye": [
+          25.28749,
+          54.67877
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.286965,
+          54.67817
+        ],
+        "target_height_m": 5.4,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.28738,
+          54.67868
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.287055,
+          54.67829
+        ],
+        "target_height_m": 6.9,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "mo",
+      "name": "MO Museum",
+      "lon": 25.277497,
+      "lat": 54.67935,
+      "camera": {
+        "offset": [
+          -58,
+          27,
+          51
+        ],
+        "target_height_m": 8
+      }
+    },
+    {
+      "id": "varnelis-museum",
+      "name": "Kazys Varnelis House-Museum",
+      "lon": 25.287832,
+      "lat": 54.67835,
+      "camera": {
+        "eye": [
+          25.28717,
+          54.678255
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.287825,
+          54.67837
+        ],
+        "target_height_m": 6.3,
+        "min_distance_m": 4
+      },
+      "host_building": {
+        "id": "building-osm-relation-3630209",
+        "name": "Kazys Varnelis House-Museum"
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "vokieciu-roofs",
+      "name": "Vokiečių Street rooftops",
+      "lon": 25.28288,
+      "lat": 54.67991,
+      "camera": {
+        "offset": [
+          35,
+          49,
+          61
+        ],
+        "target_height_m": 7
+      }
+    },
+    {
+      "id": "old-town-family",
+      "name": "Gaono Street courtyards",
+      "lon": 25.28652,
+      "lat": 54.68054,
+      "camera": {
+        "offset": [
+          -71,
+          78,
+          -35
+        ],
+        "target_height_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.2861531,
+          54.6804376
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.28641,
+          54.68069
+        ],
+        "target_height_m": 3.6
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-old-town-roofs.json",
+  "architecture_file": "vilnius-old-town-architecture.json",
+  "paved_square_ways": [
+    "54055201"
+  ],
+  "building_overrides": {
+    "building-osm-relation-3630209": {
+      "name": "Kazys Varnelis House-Museum",
+      "height_m": 15.4,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://lnm.lt/muziejai/kazio-varnelio-namai-muziejus/"
+    },
+    "building-osm-way-111866535": {
+      "name": "Vilnius Town Hall",
+      "height_m": 18.1,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/town-hall-of-vilnius"
+    },
+    "building-osm-way-25963535": {
+      "name": "MO Museum",
+      "height_m": 17,
+      "height_status": "Observed",
+      "height_method": "Studio Libeskind published building height on project completion",
+      "url": "https://libeskind.com/work/modern-art-center-vilnius/"
+    },
+    "building-osm-way-112386499": {
+      "height_m": 31.3,
+      "height_method": "Nave ridge: the recipe's body height 20.6 m plus a 10.7 m gable (architecture entry params.body), estimated from the photographic silhouette. The cross, 52.25 m, is top_height_m: estimated to the finial from the municipal point cloud relative to interpolated ground, cross-checked against the photographic silhouette.",
+      "top_height_m": 52.25,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-29503660": {
+      "height_m": 33.0,
+      "height_method": "Nave ridge: the recipe's body height 21 m plus a 12 m gable (architecture entry params.body), estimated from the photographs. The cross over the crown, 57.79 m, is top_height_m: estimated to the finial from the municipal point cloud relative to interpolated ground, cross-checked against the photographic silhouette.",
+      "top_height_m": 57.79,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-24570013": {
+      "height_m": 33.0,
+      "height_status": "Estimated",
+      "height_method": "Nave ridge 33 m (the recipe's body height 21.7 m plus an 11.3 m gable) from municipal LiDAR clusters, excluding the separate belfry. The stepped west front, approximately 42.35 m above local ground, is top_height_m.",
+      "top_height_m": 42.35,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-532202141": {
+      "height_m": 21.8,
+      "top_height_m": 35.0,
+      "height_status": "Estimated",
+      "height_method": "Eave of the main range under the raised observation roof (27.3 m). The mapped 15 m tag is below the broad upper returns. The estimated top includes the clock turret and finial. Estimated from spatial clusters in municipal LiDAR without classified roof points, checked against the courtyard or street photograph.",
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-55447268": {
+      "height_m": 9.5,
+      "height_status": "Estimated",
+      "height_method": "Nave eave height with a further 7.5 m to the ridge. Excludes the higher Gothic front and the separate bell stage. Estimated from spatial clusters in municipal LiDAR without classified roof points, checked against the courtyard or street photograph.",
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-531861485": {
+      "height_m": 59.7,
+      "height_status": "Estimated",
+      "height_method": "Top of the belfry's masonry stages, 59.7 m: the sum of the recipe's tiers. The cap and cross, 68.6 m, are top_height_m: approximate height relative to nearby ground samples from municipal LiDAR. No surveyed architectural dimensions.",
+      "top_height_m": 68.6,
+      "url": "https://maps.vilnius.lt/lt"
+    },
+    "building-osm-way-61980371": {
+      "height_m": 16.3,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0293.las, 76_32-0313.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0293.las"
+    },
+    "building-osm-way-60783713": {
+      "height_m": 19.4,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0312.las, 76_32-0332.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0312.las"
+    },
+    "building-osm-way-112377891": {
+      "height_m": 15.3,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0292.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0292.las"
+    },
+    "building-osm-way-112982696": {
+      "height_m": 11.2,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0313.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0313.las"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-112892333",
+      "building-osm-way-198415621",
+      "building-osm-way-55447894",
+      "building-osm-way-58887819",
+      "building-osm-way-60774388",
+      "building-osm-way-61979743",
+      "building-osm-way-81296879",
+      "building-osm-way-81434371"
+    ]
+  }
+}

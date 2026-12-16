@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1101535916": {
+      "color": "#88909a",
+      "finish": "felt",
+      "evidence": "Compact roof with plant and a dark panel strip. Reference rimi. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.10108024,
+              54.64751392
+            ],
+            [
+              25.10125102,
+              54.64737894
+            ]
+          ],
+          "width_m": 2,
+          "rise_m": 0.95
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.10126655,
+              54.64730696
+            ],
+            [
+              25.10137523,
+              54.64734295
+            ]
+          ],
+          "width_m": 3,
+          "rise_m": 0.25
+        }
+      ]
+    },
+    "building-osm-way-169511311": {
+      "color": "#727885",
+      "finish": "tile",
+      "evidence": "Local roof tone in a low-rise cluster. Reference housing. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-169511355": {
+      "color": "#564f5a",
+      "finish": "tile",
+      "evidence": "Local roof tone in a low-rise cluster. Reference housing. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-169511298": {
+      "color": "#655564",
+      "finish": "tile",
+      "evidence": "Local roof tone in a low-rise cluster. Reference housing. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-169511357": {
+      "color": "#765c60",
+      "finish": "tile",
+      "evidence": "Local roof tone in a low-rise cluster. Reference housing. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-169511339": {
+      "color": "#96665d",
+      "finish": "tile",
+      "evidence": "Local roof tone in a low-rise cluster. Reference housing. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

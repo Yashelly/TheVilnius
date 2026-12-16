@@ -1,0 +1,43 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "karoliniskes-arena",
+  "title": "Karoliniškės Football Centre",
+  "building_source": "osm",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.206203,
+    54.693196,
+    25.211403,
+    54.696496
+  ],
+  "landmarks": [
+    {
+      "id": "bfa-arena",
+      "name": "BFA Arena",
+      "lon": 25.208803,
+      "lat": 54.694846,
+      "camera": {
+        "offset": [
+          -83,
+          45,
+          91
+        ],
+        "target_height_m": 9
+      }
+    }
+  ],
+  "architecture_file": "vilnius-karoliniskes-arena-architecture.json",
+  "building_overrides": {
+    "building-osm-way-824096947": {
+      "name": "BFA Arena",
+      "height_m": 24,
+      "height_method": "Estimated crown of the air dome from operator exterior photography",
+      "url": "https://bfavilnius.lt/bfa-arena/"
+    }
+  }
+}

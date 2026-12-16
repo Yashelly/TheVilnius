@@ -1,0 +1,218 @@
+[
+  {
+    "target": "building-osm-way-1305684839",
+    "name": "Business Stadium Central",
+    "recipe": "business_central",
+    "anchors": {
+      "sw": [
+        25.2894157,
+        54.6939127
+      ],
+      "se": [
+        25.2910155,
+        54.6941121
+      ]
+    },
+    "evidence": "Eight- and nine-storey curtain-wall wings with sweeping pale terrace bands, planted balconies, a glazed atrium and a fifth-level link. The building envelope follows the mapped site. The gap, setbacks, fins and heights are estimated from published exterior photographs and an overhead image.",
+    "sources": [
+      {
+        "name": "Project and exterior reference",
+        "url": "https://www.zha.com/projects/architecture/business-stadium-central"
+      },
+      {
+        "name": "Project and exterior reference",
+        "url": "https://hanner.lt/hanner-uzbaige-isskirtinio-verslo-centro-business-stadium-central-statybas/"
+      },
+      {
+        "name": "Mapped geometry",
+        "url": "https://www.openstreetmap.org/way/1305684839"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "osm-way-1495119551-fountain-0",
+    "name": "Business Stadium Square",
+    "recipe": "stadium_square",
+    "anchors": {
+      "sw": [
+        25.28948,
+        54.69345
+      ],
+      "se": [
+        25.29108,
+        54.69365
+      ]
+    },
+    "evidence": "The basin is mapped. The pedestrian square, amphitheatre, fountains and planted areas are documented by the project team. Paving limits, water jets, seats, planting and steps are visual reconstructions.",
+    "sources": [
+      {
+        "name": "Project and exterior reference",
+        "url": "https://www.zha.com/projects/architecture/business-stadium-central"
+      },
+      {
+        "name": "Project and exterior reference",
+        "url": "https://hanner.lt/hanner-uzbaige-isskirtinio-verslo-centro-business-stadium-central-statybas/"
+      },
+      {
+        "name": "Project and exterior reference",
+        "url": "https://www.peikko.com/reference/the-business-stadium-central/"
+      },
+      {
+        "name": "Mapped geometry",
+        "url": "https://www.openstreetmap.org/way/1495119551"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-488934055",
+    "name": "Business Stadium West",
+    "recipe": "business_office",
+    "anchors": {},
+    "evidence": "Long dark glazed slab along Rinktinės Street, with a transparent vertical break in its gridded facade.",
+    "sources": [
+      {
+        "name": "Project and exterior reference",
+        "url": "https://hanner.lt/properties/business-stadium/"
+      },
+      {
+        "name": "Mapped geometry",
+        "url": "https://www.openstreetmap.org/way/488934055"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-739265539",
+    "name": "Business Stadium North",
+    "recipe": "business_office",
+    "anchors": {},
+    "evidence": "Long narrow office block on the north edge, distinguished by warm staggered vertical panels.",
+    "sources": [
+      {
+        "name": "Project and exterior reference",
+        "url": "https://hanner.lt/properties/verslo-centras-business-stadium-west/"
+      },
+      {
+        "name": "Mapped geometry",
+        "url": "https://www.openstreetmap.org/way/739265539"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-relation-15075415",
+    "name": "Business Stadium North East",
+    "recipe": "business_office",
+    "anchors": {},
+    "evidence": "Broad glass office wing with horizontal silver bands encloses the eastern edge of the ensemble.",
+    "sources": [
+      {
+        "name": "Project and exterior reference",
+        "url": "https://hanner.lt/properties/business-stadium-north-east/"
+      },
+      {
+        "name": "Mapped geometry",
+        "url": "https://www.openstreetmap.org/relation/15075415"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-624813769",
+    "name": "Ibis Vilnius Centre",
+    "recipe": "panel_hotel",
+    "params": {
+      "lobby_m": 3.85,
+      "bay_m": 3.15,
+      "cladding": "#e1e4e0",
+      "accent": "#cb3e41"
+    },
+    "evidence": "OSM 624813769, Rinktinės 18, mapped L plan, seven levels, light grey cladding and flat roof. The Accor street view shows room bays, red inserts, a dark glazed base and grey rooftop plant. Bay widths, offsets, screened plant and tone are estimated. Red uses the reviewed Ibis colour. No signage installed.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/624813769"
+      },
+      {
+        "name": "Accor, Ibis Vilnius Centre, reference only, rights reserved",
+        "url": "https://www.ahstatic.com/photos/a1j1_ho_00_p_1024x768.jpg"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-62270164",
+    "name": "Prosecutor General’s Office",
+    "recipe": "diagonal_office",
+    "params": {
+      "lobby_m": 2.4,
+      "bays": 12,
+      "angle_deg": 38,
+      "stone": "#41424b",
+      "glass": [
+        "#9eb1b9",
+        "#899faa",
+        "#a7b5b9"
+      ]
+    },
+    "evidence": "OSM 62270164, Rinktinės 5A, square plan, ten levels, black walls and flat roof. Nine rows of twelve tilted three-pane lights above the ground floor counted on the reference elevation. Angle, lobby, finishes, roof and repetition on other sides are estimates.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/62270164"
+      },
+      {
+        "name": "Vilnietis, Generaline prokuratura, 2009, CC BY-SA 3.0, reference only",
+        "url": "https://commons.wikimedia.org/wiki/File:Generaline_prokuratura.JPG"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-113525047",
+    "name": "Moscow House (abandoned)",
+    "recipe": "unfinished_centre",
+    "params": {
+      "height_m": 21.6,
+      "portrait_m": 6.4
+    },
+    "evidence": "A. Juozapavičiaus 30. Mapped six-level abandoned shell and flat roof. Photos show a glass corner with exposed steel rails, dark openings, pale unfinished cladding and an open rooftop frame. The north return carries an original simplified game illustration of a woman in a floral wreath and embroidered dress, recalling the local Do Peremogi project initiated by Lina Šlipavičiūtė. Dimensions, wear and the unobserved walls are estimated. No photographic texture.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/113525047"
+      },
+      {
+        "name": "Vilnius municipality, site and address",
+        "url": "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/visuomenes-informavimas-apie-numatoma-kulturos-ir-verslo-centro-juozapaviciaus-ir-rinktines-g-sankryzoje-vilniuje-projektavima"
+      },
+      {
+        "name": "LRT, D. Umbrasas, north elevation, 2022. Reference only",
+        "url": "https://www.lrt.lt/img/2022/07/28/1311640-117862-756x425.jpg"
+      },
+      {
+        "name": "Artscape, Dance of Freedom and Do Peremogi project",
+        "url": "https://artscape.lt/en/naujienos/lithuanian-dancer-performed-a-gravity-defying-dance-routine-in-support-of-ukraine/"
+      },
+      {
+        "name": "Made in Vilnius, demolition plans and glass corner, 2 December 2026",
+        "url": "https://madeinvilnius.lt/naujienos/miestas/nugriovus-maskvos-namus-ju-vietoje-gali-iskilti-staciatikiu-baznycia/"
+      }
+    ]
+  }
+]

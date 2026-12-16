@@ -1,0 +1,38 @@
+{
+  "id": "pupa",
+  "title": "Pupa Shopping Centre",
+  "bbox": [
+    25.185979,
+    54.708995,
+    25.188879,
+    54.710895
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "pupa",
+      "name": "Pupa Shopping Centre",
+      "lon": 25.187429,
+      "lat": 54.709945,
+      "camera": {
+        "offset": [
+          -58,
+          34,
+          72
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pupa-architecture.json",
+  "building_overrides": {
+    "building-osm-way-63564344": {
+      "name": "Pupa Shopping Centre",
+      "height_m": 9.25,
+      "height_method": "Estimated main parapet of the two-storey retail building from the 2020 municipal elevations.",
+      "url": "https://vilnius.lt/rest/assets/750fd5b7-f852-4cf6-a296-6c22d154d394#page=11"
+    }
+  }
+}

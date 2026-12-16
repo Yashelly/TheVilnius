@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Pūčkoriai Manor",
+    "recipe": "puckoriai_manor",
+    "target": "building-osm-way-114548266",
+    "evidence": "The Cultural Heritage Centre identifies the former manor house and photographs its wooden exterior, columned pediment, semicircular window and steps. The footprint fixes the ridge axis and World Imagery shows dormers and opposed central projections. Colours, heights and window spacing are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpc.kpd.lt/dvaras-227/Puckoriu/"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpc.kpd.lt/uploads/Dvarai/dvaras_2/Puckoriu_a_viln_pucko_016.jpg"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/114548266"
+      }
+    ],
+    "anchors": {
+      "front_w": [
+        25.3593251,
+        54.6886561
+      ],
+      "front_e": [
+        25.3596759,
+        54.6887338
+      ],
+      "back_e": [
+        25.3597559,
+        54.6886133
+      ],
+      "back_w": [
+        25.3594064,
+        54.6885335
+      ]
+    }
+  }
+]

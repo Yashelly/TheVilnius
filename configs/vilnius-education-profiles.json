@@ -1,0 +1,18 @@
+{
+  "inventory": "vilnius-education.json",
+  "reviewed": "2026-12-05",
+  "families": {
+    "kindergarten": {"height_m": 6.8, "roof": "flat", "reference": "https://vilnius.lt/naujienos/jaunu-seimu-pamegtose-bajoru-kalvose-sostineje-duris-atveria-naujas-darzelis-bajorelis", "cues": "Low group wings, large low windows and coloured window reveals. Bajorėlis is a two-storey example."},
+    "school": {"height_m": 10.5, "roof": "flat", "reference": "https://www.doarchitects.lt/pilaites-gimnazija", "cues": "Regular classroom bays, horizontal spandrels and a broad teaching block. Preserve the mapped plan around shared halls."},
+    "university": {"height_m": 14, "roof": "flat", "reference": "https://www.openstreetmap.org/relation/6982793", "exterior_reference": "https://www.rieder.cc/project/vilnius-university", "cues": "Faculty-scale wings and tall grouped glazing. Preserve the mapped courts and gaps between faculties."},
+    "academic-court": {"height_m": 12, "roof": "hipped", "reference": "https://www.vu.lt/en/university/structure/Branches", "cues": "Historic courtyard ranges with pitched roofs, tall masonry bays and continuous cornices."}
+  },
+  "base_examples": [
+    {"osm": "way/1136389579", "offset": [-82, 62, 90]},
+    {"osm": "way/970720241", "offset": [84, 66, 104]},
+    {"osm": "relation/6982793", "offset": [94, 82, 124]}
+  ],
+  "zones": [
+    {"kind": "university", "family": "academic-court", "bbox": [25.2859, 54.6814, 25.2889, 54.6842]}
+  ]
+}

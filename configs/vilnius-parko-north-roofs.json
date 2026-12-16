@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-226050069": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226050068": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671129982": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226050070": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671129985": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671129981": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey ridges with a red gable above the tracks. Reference parko-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tunelio-crossing",
+  "title": "Tunelio Street Viaduct",
+  "bbox": [
+    25.25515,
+    54.6608,
+    25.2596,
+    54.6634
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "tunelio-crossing",
+      "name": "Tunelio Street Viaduct",
+      "lon": 25.25743,
+      "lat": 54.66212,
+      "camera": {
+        "offset": [
+          51,
+          26,
+          -32
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "23392748",
+      "osm_bridge_outline": "1125362795",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 7.0,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      },
+      "profile_method": "Mapped deck and approaches. Width and local deck clearance are estimated."
+    }
+  ],
+  "station_rail": true
+}

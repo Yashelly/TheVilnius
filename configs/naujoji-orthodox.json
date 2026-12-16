@@ -1,0 +1,56 @@
+{
+  "id": "naujoji-orthodox",
+  "title": "Orthodox Church of Saints Peter and Paul",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.395476,
+    54.694051,
+    25.399876,
+    54.696451
+  ],
+  "landmarks": [
+    {
+      "id": "naujoji-orthodox",
+      "name": "Orthodox Church of Saints Peter and Paul",
+      "lon": 25.397676,
+      "lat": 54.695251,
+      "camera": {
+        "eye": [
+          25.39692,
+          54.69486
+        ],
+        "eye_height_m": 31,
+        "look_at": [
+          25.397676,
+          54.695251
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.39738,
+          54.69499
+        ],
+        "eye_height_m": 9,
+        "look_at": [
+          25.39767,
+          54.695233
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-naujoji-orthodox-architecture.json",
+  "building_overrides": {
+    "building-osm-way-211328891": {
+      "name": "Orthodox Church of Saints Peter and Paul",
+      "height_m": 13,
+      "height_method": "Visual estimate of the cupola cross from exterior photography.",
+      "url": "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "builders-stadium",
+  "title": "Construction Training Centre Stadium",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.227978,
+    54.711882,
+    25.231778,
+    54.714182
+  ],
+  "landmarks": [
+    {
+      "id": "builders-stadium",
+      "name": "Construction Training Centre Stadium",
+      "lon": 25.229871683984612,
+      "lat": 54.713037558039616,
+      "camera": {
+        "eye": [
+          25.22911,
+          54.7123
+        ],
+        "eye_height_m": 54,
+        "look_at": [
+          25.229872,
+          54.713038
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "387607953"
+  ],
+  "architecture_file": "vilnius-builders-stadium-architecture.json"
+}

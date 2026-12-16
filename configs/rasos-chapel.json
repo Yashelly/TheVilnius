@@ -1,0 +1,41 @@
+{
+  "id": "rasos-chapel",
+  "title": "Old Rasos Cemetery Chapel",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.301047,
+    54.667924,
+    25.305447,
+    54.670524
+  ],
+  "landmarks": [
+    {
+      "id": "rasos-chapel",
+      "name": "Old Rasos Cemetery Chapel",
+      "lon": 25.303247,
+      "lat": 54.669224,
+      "camera": {
+        "eye": [
+          25.30281399,
+          54.669369
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.303247,
+          54.669224
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-rasos-chapel-architecture.json",
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-231719232"
+    ]
+  }
+}

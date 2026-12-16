@@ -1,0 +1,73 @@
+{
+  "id": "gariunu-viaduct",
+  "title": "Gariūnų Street Viaduct",
+  "bbox": [
+    25.171813,
+    54.664664,
+    25.176013,
+    54.667064
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gariunu-viaduct",
+      "name": "Gariūnų Street Viaduct",
+      "lon": 25.173913,
+      "lat": 54.665864,
+      "camera": {
+        "eye": [
+          25.17465,
+          54.66519
+        ],
+        "eye_height_m": 44,
+        "look_at": [
+          25.173913,
+          54.665864
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "200130838",
+        "26244618",
+        "26244622",
+        "415989818"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "200130838": [
+          0,
+          2.4,
+          3.8,
+          2.4,
+          0
+        ],
+        "26244618": [
+          0,
+          2.4,
+          3.8,
+          2.4,
+          0
+        ],
+        "26244622": [
+          0,
+          2.4,
+          3.8,
+          2.4,
+          0
+        ],
+        "415989818": [
+          0,
+          2.4,
+          3.8,
+          2.4,
+          0
+        ]
+      }
+    }
+  ]
+}

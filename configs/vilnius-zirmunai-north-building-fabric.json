@@ -1,0 +1,18 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-13",
+  "method": "Mapped shells, estimated estate materials and roofs pending exterior review.",
+  "areas": {
+    "zirmunai-north": {
+      "default": "estate",
+      "zones": []
+    }
+  },
+  "frontages": [],
+  "source": {
+    "name": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/",
+    "license": "ODbL 1.0"
+  }
+}

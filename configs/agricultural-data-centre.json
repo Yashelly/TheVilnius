@@ -1,0 +1,37 @@
+{
+  "id": "agricultural-data-centre",
+  "title": "Agricultural Data Centre",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.263911,
+    54.684678,
+    25.268311,
+    54.687078
+  ],
+  "landmarks": [
+    {
+      "id": "agricultural-data-centre",
+      "name": "Agricultural Data Centre",
+      "lon": 25.266111,
+      "lat": 54.685878,
+      "camera": {
+        "eye": [
+          25.26754,
+          54.68648
+        ],
+        "eye_height_m": 36,
+        "look_at": [
+          25.26617,
+          54.68592
+        ],
+        "target_height_m": 8.6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-agricultural-data-centre-architecture.json",
+  "roof_plans_file": "vilnius-agricultural-data-centre-roofs.json"
+}

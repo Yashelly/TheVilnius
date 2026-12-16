@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-338481681",
+    "name": "House of Saint Faustina",
+    "recipe": "faustina_house",
+    "anchors": {
+      "left": [
+        25.3182267,
+        54.7050908
+      ],
+      "right": [
+        25.3180407,
+        54.7051246
+      ]
+    },
+    "evidence": "Low stained-timber wings with white-trimmed windows Gable-end attic window and decorative bargeboards. The pilgrimage centre and city tourism office identify this small wooden house as a destination of international religious significance. Heights, materials and secondary dimensions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/faustinos-namelis"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://cityofmercy.lt/en_GB/objektai/sv-faustinos-namelis/"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/338481681"
+      }
+    ]
+  }
+]

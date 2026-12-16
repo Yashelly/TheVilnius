@@ -1,0 +1,118 @@
+{
+  "id": "gate-of-dawn",
+  "title": "Gate of Dawn",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.28736,
+    54.673108,
+    25.29176,
+    54.675508
+  ],
+  "landmarks": [
+    {
+      "id": "gate-of-dawn",
+      "name": "Gate of Dawn",
+      "lon": 25.28956,
+      "lat": 54.674308,
+      "camera": {
+        "eye": [
+          25.289385,
+          54.674709
+        ],
+        "eye_height_m": 10.4,
+        "look_at": [
+          25.289495,
+          54.674375
+        ],
+        "target_height_m": 6.9,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.289562,
+          54.67394
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.289535,
+          54.674257
+        ],
+        "target_height_m": 6.8
+      }
+    },
+    {
+      "id": "st-teresa",
+      "name": "St Teresa’s Church",
+      "lon": 25.289465,
+      "lat": 54.675105,
+      "camera": {
+        "eye": [
+          25.289137,
+          54.675366
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.289459,
+          54.675122
+        ],
+        "target_height_m": 12.1,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.28906,
+          54.67534
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.289459,
+          54.675127
+        ],
+        "target_height_m": 13.0,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "st-teresa-from-gate",
+      "name": "St Teresa’s Church from the Gate of Dawn",
+      "lon": 25.289469,
+      "lat": 54.67508,
+      "camera": {
+        "eye": [
+          25.28948,
+          54.674414
+        ],
+        "eye_height_m": 18,
+        "look_at": [
+          25.28943,
+          54.67496
+        ],
+        "target_height_m": 10.5,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.28948,
+          54.674414
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.28943,
+          54.67496
+        ],
+        "target_height_m": 10.5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-gate-of-dawn-architecture.json",
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-112746080"
+    ]
+  },
+  "roof_plans_file": "vilnius-gate-of-dawn-roofs.json"
+}

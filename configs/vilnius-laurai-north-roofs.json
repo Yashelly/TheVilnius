@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-489305325": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-489305317": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-489305324": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-434881356": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-489305314": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-680060080": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Pitched roofs on wooded residential plots. Reference laurai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

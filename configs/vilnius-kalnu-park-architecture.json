@@ -1,0 +1,38 @@
+[
+  {
+    "target": "building-osm-way-226358907",
+    "name": "Dainų slėnis choir stand",
+    "recipe": "dainu_choir_stand",
+    "evidence": "OSM maps the curved choir-stand outline and a 6 m height. The reserve documents the steel stands with timber decking. The tier count, elevations within the mapped outline and material colors are approximate.",
+    "sources": [
+      {
+        "name": "Vilnius Castles Reserve · 2021 choir stall survey",
+        "url": "https://vilniauspilys.lrv.lt/lt/naujienos/artejant-dainu-sventems-apskaiciuota-kalnu-parko-estrados-tribunos-laikomoji-galia-LDW/"
+      },
+      {
+        "name": "OSM choir stand",
+        "url": "https://www.openstreetmap.org/way/226358907"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-111764029",
+    "name": "Lithuanian National Culture Centre",
+    "recipe": "national_culture_centre",
+    "evidence": "The mapped building footprint anchors this garden-side cultural institution. Encyclopaedia and route photographs show a pale yellow two-storey plastered house with a red tiled hipped roof, triangular entrance pediment and mature garden setting. The mapped local footprint and synthetic 12.8 m district massing height bound the model; exact roof pitch, window spacing and trim are estimated.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped cultural-centre host",
+        "url": "https://www.openstreetmap.org/way/111764029"
+      },
+      {
+        "name": "Universal Lithuanian Encyclopaedia photo and entry",
+        "url": "https://www.vle.lt/straipsnis/lietuvos-nacionalinis-kulturos-centras/"
+      },
+      {
+        "name": "Neakivaizdinis Vilnius route photo",
+        "url": "https://neakivaizdinisvilnius.lt/marsrutai/devyni-vilnios-tiltai/"
+      }
+    ]
+  }
+]

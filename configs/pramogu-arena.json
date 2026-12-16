@@ -1,0 +1,36 @@
+{
+  "id": "pramogu-arena",
+  "title": "Pramogų Arena",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.233873,
+    54.704096,
+    25.238873,
+    54.706996
+  ],
+  "landmarks": [
+    {
+      "id": "pramogu-arena",
+      "name": "Pramogų Arena",
+      "lon": 25.23642,
+      "lat": 54.70553,
+      "camera": {
+        "eye": [
+          25.23677,
+          54.70454
+        ],
+        "eye_height_m": 22,
+        "look_at": [
+          25.23642,
+          54.70553
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pramogu-arena-architecture.json"
+}

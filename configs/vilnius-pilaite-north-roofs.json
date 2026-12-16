@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1106881168": {
+      "color": "#676b74",
+      "finish": "felt",
+      "evidence": "Dark panel rows on the long shop roof. Southern plant group. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15962416,
+              54.71250913
+            ],
+            [
+              25.15954718,
+              54.71276108
+            ]
+          ],
+          "width_m": 2.9,
+          "rise_m": 0.2
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15968636,
+              54.71250913
+            ],
+            [
+              25.15960938,
+              54.71276108
+            ]
+          ],
+          "width_m": 2.9,
+          "rise_m": 0.2
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15974856,
+              54.71250913
+            ],
+            [
+              25.15967158,
+              54.71276108
+            ]
+          ],
+          "width_m": 2.9,
+          "rise_m": 0.2
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.15963426,
+              54.71247314
+            ],
+            [
+              25.15972757,
+              54.71248213
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.78
+        }
+      ]
+    },
+    "building-osm-way-1106881171": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1106881170": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-712687455": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-712536073": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-712687456": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-712536072": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-485091502": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-712536075": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-560821262": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Small pitched homes on the west side of the store. Reference pilaite-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

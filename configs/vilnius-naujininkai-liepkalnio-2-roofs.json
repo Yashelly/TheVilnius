@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1365676143": {
+      "color": "#60666f",
+      "finish": "tile",
+      "evidence": "Median of 32 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095936": {
+      "color": "#737c7f",
+      "finish": "tile",
+      "evidence": "Median of 93 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095937": {
+      "color": "#a1a0a1",
+      "finish": "tile",
+      "evidence": "Median of 156 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095939": {
+      "color": "#9da3a3",
+      "finish": "tile",
+      "evidence": "Median of 34 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095940": {
+      "color": "#565c67",
+      "finish": "tile",
+      "evidence": "Median of 153 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095941": {
+      "color": "#6b6773",
+      "finish": "tile",
+      "evidence": "Median of 107 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-486095942": {
+      "color": "#566677",
+      "finish": "tile",
+      "evidence": "Median of 362 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-liepkalnio-2-02. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

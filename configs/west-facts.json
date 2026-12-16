@@ -1,0 +1,21 @@
+{
+  "area": "west",
+  "scene": "west",
+  "frame": "vilnius",
+  "inventory": "vilnius-inventory.json",
+  "adapters": {
+    "osm": {},
+    "gtfs": {},
+    "districts": {
+      "kind": "osm-places",
+      "place_kinds": [
+        "suburb"
+      ]
+    }
+  },
+  "note": "Second configured area: the ladder from OpenStreetMap and the timetable alone, no register or municipal adapter (docs/CITY-FACTS.md 8).",
+  "night": {
+    "route_id_contains": "_nightbus_"
+  },
+  "default_locality": "Vilnius"
+}

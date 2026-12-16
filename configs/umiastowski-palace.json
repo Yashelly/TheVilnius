@@ -1,0 +1,48 @@
+{
+  "id": "umiastowski-palace",
+  "title": "Umiastowski Palace",
+  "bbox": [
+    25.2763,
+    54.6787,
+    25.2805,
+    54.6813
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "umiastowski-palace",
+      "name": "Umiastowski Palace",
+      "lon": 25.27838,
+      "lat": 54.68006,
+      "camera": {
+        "eye": [
+          25.27764,
+          54.67965
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.27838,
+          54.68006
+        ],
+        "target_height_m": 5.8,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.278,
+          54.67984
+        ],
+        "eye_height_m": 3.3,
+        "look_at": [
+          25.27834,
+          54.68003
+        ],
+        "target_height_m": 4.7
+      }
+    }
+  ],
+  "architecture_file": "vilnius-umiastowski-palace-architecture.json"
+}

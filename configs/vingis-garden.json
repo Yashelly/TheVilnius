@@ -1,0 +1,61 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "id": "vingis-garden",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Vingis Botanical Garden",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2298,
+    54.68235,
+    25.23325,
+    54.68395
+  ],
+  "landmarks": [
+    {
+      "id": "vingis-first-hothouse",
+      "name": "Vingis First Hothouse",
+      "lon": 25.23124,
+      "lat": 54.683087,
+      "camera": {
+        "eye": [
+          25.23103282,
+          54.68320298
+        ],
+        "eye_height_m": 16,
+        "look_at": [
+          25.231235,
+          54.683095
+        ],
+        "target_height_m": 2.6,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-vingis-garden-architecture.json",
+  "building_overrides": {
+    "building-osm-way-396423196": {
+      "name": "Vingis Hothouse Boiler House",
+      "height_m": 7.94,
+      "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius",
+      "height_method": "Exterior photograph estimate of height to roof or chimney crown."
+    },
+    "building-osm-way-396423193": {
+      "name": "Vingis First Hothouse",
+      "height_m": 3.2,
+      "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius",
+      "height_method": "Exterior photograph estimate of height to roof or chimney crown."
+    },
+    "building-osm-way-396423195": {
+      "name": "Garden Service Range",
+      "height_m": 4.4,
+      "url": "https://www.botanikos-sodas.vu.lt/en/about-us/copy-of-vingio-skyrius",
+      "height_method": "Exterior photograph estimate of height to roof or chimney crown."
+    }
+  },
+  "roof_plans_file": "vilnius-vingis-garden-roofs.json"
+}

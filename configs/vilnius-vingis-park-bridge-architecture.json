@@ -1,0 +1,36 @@
+[
+  {
+    "target": "osm-way-407539267-bridge-0",
+    "recipe": "vingis_cable_bridge",
+    "name": "Vingis Park Footbridge",
+    "anchors": {
+      "west": [
+        25.2412938,
+        54.6909133
+      ],
+      "east": [
+        25.2444371,
+        54.6918542
+      ]
+    },
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.e-periodica.ch/cntmng?pid=bse-re-003%3A1995%3A73%2F1%3A73%2F2%3A%3A1290#page=3"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://vb.vgtu.lt/object/elaba%3A2058659/2058659.pdf#page=61"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/407539267"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/4964274"
+      }
+    ],
+    "evidence": "The single-mast cable-stayed bridge is a distinctive approach to Vingis Park across the Neris. Engineering studies document its asymmetric spans and single central plane of stays. Single pale mast rising above the Neris · Four central cable stays and a slim two-sided pedestrian deck. Secondary measurements and colours are estimated."
+  }
+]

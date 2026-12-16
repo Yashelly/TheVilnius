@@ -1,0 +1,45 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "zali-centre",
+  "title": "Žali Shopping Centre",
+  "bbox": [
+    25.338976,
+    54.776387,
+    25.344776,
+    54.779587
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "zali-centre",
+      "name": "Žali Shopping Centre",
+      "lon": 25.341876,
+      "lat": 54.777987,
+      "camera": {
+        "eye": [
+          25.34105,
+          54.77873
+        ],
+        "eye_height_m": 47,
+        "look_at": [
+          25.34187,
+          54.77798
+        ],
+        "target_height_m": 2.6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-zali-centre-architecture.json",
+  "building_overrides": {
+    "building-osm-way-632439399": {
+      "name": "Žali Shopping Centre",
+      "height_m": 7.2,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://neakivaizdinisvilnius.lt/studijos/balsiai/"
+    }
+  }
+}

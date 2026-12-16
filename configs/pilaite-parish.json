@@ -1,0 +1,65 @@
+{
+  "id": "pilaite-parish",
+  "title": "Pilaitė Parish Square",
+  "bbox": [
+    25.1795,
+    54.70818,
+    25.1833,
+    54.71055
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "pilaite-chapel",
+      "name": "St Joseph’s Chapel",
+      "lon": 25.180373,
+      "lat": 54.709486,
+      "camera": {
+        "eye": [
+          25.18002,
+          54.70914
+        ],
+        "eye_height_m": 16,
+        "look_at": [
+          25.180373,
+          54.709486
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "st-joseph-church",
+      "name": "St Joseph Church",
+      "lon": 25.18138,
+      "lat": 54.709406,
+      "camera": {
+        "eye": [
+          25.18257,
+          54.71042
+        ],
+        "eye_height_m": 34,
+        "look_at": [
+          25.18138,
+          54.709406
+        ],
+        "target_height_m": 17,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pilaite-parish-architecture.json",
+  "building_overrides": {
+    "building-osm-way-713892906": {
+      "name": "St Joseph Church",
+      "height_m": 47,
+      "height_method": "Exterior estimate from mapped footprint and referenced roof or facade.",
+      "url": "https://www.pilaitesparapija.lt/nuotraukos"
+    }
+  }
+}

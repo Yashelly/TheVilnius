@@ -1,0 +1,74 @@
+{
+  "id": "western-bypass-north",
+  "title": "Western Bypass Overpass",
+  "bbox": [
+    25.205476,
+    54.734047,
+    25.211276,
+    54.737247
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "architecture_file": "vilnius-pasilaiciai-centre-architecture.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "western-bypass-north",
+      "name": "Western Bypass Overpass",
+      "lon": 25.208376,
+      "lat": 54.735647,
+      "camera": {
+        "eye": [
+          25.209056,
+          54.736267
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.208376,
+          54.735647
+        ],
+        "target_height_m": 5
+      },
+      "bridge_centerlines": [
+        "1011921318",
+        "458974365",
+        "458974368"
+      ],
+      "deck_rise_m": {
+        "458974365": [
+          0,
+          2.4,
+          4.45,
+          5.7,
+          6,
+          6.1,
+          6.0,
+          5.3,
+          4,
+          2.2,
+          0
+        ],
+        "458974368": [
+          0,
+          2.2,
+          4,
+          5.2,
+          5.9,
+          6.1,
+          6.05,
+          5.65,
+          3.8,
+          0
+        ],
+        "1011921318": [
+          3.8,
+          1.8,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above coarse terrain at successive mapped nodes. Layer 1 establishes the crossing order; the link meets the east carriageway at their shared node. Clearances are unsurveyed."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "target": "building-osm-way-105552829",
+    "name": "Czech Embassy",
+    "recipe": "czech_embassy",
+    "evidence": "Open House and the embassy’s architectural account document the low 2004 diplomatic complex. The two-storey glazed street block turns into a long pine-clad residential wing lifted over the garden. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/embassy-of-the-czech-republic/"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://mzv.gov.cz/vilnius/cz/o_velvyslanectvi/budova_velvyslanectvi/index.html"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/105552829"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2476353,
+        54.6881506
+      ],
+      "p1": [
+        25.2469324,
+        54.6880526
+      ],
+      "p2": [
+        25.2469602,
+        54.6879859
+      ],
+      "p3": [
+        25.2470291,
+        54.6879955
+      ],
+      "p4": [
+        25.2470489,
+        54.6879482
+      ],
+      "p5": [
+        25.2471975,
+        54.6879689
+      ],
+      "p6": [
+        25.2471777,
+        54.6880163
+      ],
+      "p7": [
+        25.2475692,
+        54.6880708
+      ],
+      "p8": [
+        25.2476723,
+        54.6878236
+      ],
+      "p9": [
+        25.2479483,
+        54.687862
+      ],
+      "p10": [
+        25.2478457,
+        54.688108
+      ],
+      "p11": [
+        25.2476636,
+        54.6880826
+      ]
+    }
+  }
+]

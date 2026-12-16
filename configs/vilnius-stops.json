@@ -1,0 +1,20 @@
+{
+  "inventory": "vilnius-inventory.json",
+  "register": {
+    "name": "Vilnius public transport stop inventory",
+    "key": "transport-stops/vilnius-register.geojson",
+    "url": "https://opencity.idvilnius.lt/gis/rest/services/Transportas/Transportas_public/MapServer/7/query?where=1%3D1&outFields=*&orderByFields=OBJECTID&outSR=4326&f=geojson",
+    "license": "SĮSP / ID Vilnius. Public query, redistribution terms unspecified. Source EPSG:3346, requested EPSG:4326."
+  },
+  "advertising": {
+    "name": "JCDecaux GEO active furniture",
+    "key": "transport-stops/jcdecaux-active.json",
+    "url": "https://jcdgeo-api.azurewebsites.net/api/furniture?activeOnly=true",
+    "license": "Public JCDecaux GEO catalogue. WGS84 positions. Redistribution terms unspecified. Photos are references only.",
+    "headers": {"Referer": "https://geo.jcdecaux.lt/", "Origin": "https://geo.jcdecaux.lt"}
+  },
+  "photo_reviews": {
+    "VIL10758BS": {"roof": "flat", "family": "glass", "photo": "https://jcdgeostorage.blob.core.windows.net/frame/VIL10758BS-D1-A.jfif"},
+    "VIL00764BS": {"roof": "arched", "family": "glass", "photo": "https://jcdgeostorage.blob.core.windows.net/frame/VIL00764BS-F1-A.jfif"}
+  }
+}

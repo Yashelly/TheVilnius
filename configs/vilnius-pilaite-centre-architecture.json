@@ -1,0 +1,172 @@
+[
+  {
+    "target": "building-osm-way-69056160",
+    "name": "St Joseph’s Chapel",
+    "recipe": "pilaite_chapel",
+    "anchors": {
+      "join": [
+        25.18037,
+        54.709511
+      ],
+      "cross": [
+        25.180337,
+        54.709617
+      ]
+    },
+    "evidence": "The former parish chapel is a low plaster and glass group beside the new parish church. The dark pitched roofs, north chapel volume and longer narrow parish wing are visible together. Secondary dimensions, glazing divisions, materials and roof heights are estimated.",
+    "sources": [
+      {
+        "name": "Architectural reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/pilaites-seniunija/"
+      },
+      {
+        "name": "Site and exterior",
+        "url": "https://vb.vgtu.lt/object/elaba%3A2037177/2037177.pdf#page=97"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/69056160"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-713892906",
+    "recipe": "st_joseph",
+    "name": "St Joseph Church",
+    "evidence": "The steep pale nave roof and tall off-centre cross tower mark the Pilaitė skyline. The parish gallery documents the concrete shell and the roof. Glazing, cladding, tower height and entrance details are estimates.",
+    "sources": [
+      {
+        "name": "Architectural or institutional source",
+        "url": "https://www.pilaitesparapija.lt/nuotraukos"
+      },
+      {
+        "name": "Exterior or historical reference",
+        "url": "https://www.architekturoslinija.lt/index.php?pid=674"
+      },
+      {
+        "name": "Mapped location",
+        "url": "https://www.openstreetmap.org/way/713892906"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "north_west": [
+        25.1812,
+        54.70966
+      ],
+      "south_east": [
+        25.18156,
+        54.70919
+      ],
+      "tower": [
+        25.18155,
+        54.70964
+      ]
+    }
+  },
+  {
+    "name": "Pilaitė Gymnasium",
+    "target": "building-osm-way-970720241",
+    "recipe": "pilaite_school",
+    "anchors": {
+      "nw": [
+        25.18106,
+        54.70775
+      ],
+      "ne": [
+        25.181365,
+        54.70775
+      ],
+      "se": [
+        25.18136,
+        54.7076
+      ],
+      "sw": [
+        25.181052,
+        54.7076
+      ]
+    },
+    "evidence": "The architects designed a compact concrete classroom ring around a communal core. Deep-set rectangular windows and the inset terrace above the sports hall distinguish the school from the nearby parish complex. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.doarchitects.lt/pilaites-gimnazija"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-pilaites-gimnazija/"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/1113713319"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/970720241"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-69079365",
+    "name": "Vilnius Evangelical Church and Christian Gymnasium",
+    "recipe": "pilaites_prayer_house",
+    "evidence": "The congregation and Christian gymnasium share the broad, stepped administrative building at Bitėnų 2C. Its intersecting flat-roofed wings establish the silhouette; a separate modular building belongs to a published proposal. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Congregation and meeting address",
+        "url": "https://vilnius.evangelija.lt/"
+      },
+      {
+        "name": "Municipal project file for the school site",
+        "url": "https://vilnius.lt/rest/assets/13bce1f2-f88a-4aa3-b594-5f5535eb0506"
+      },
+      {
+        "name": "OSM building outline",
+        "url": "https://www.openstreetmap.org/way/69079365"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-1086180825",
+    "name": "Pilaitė football dome",
+    "recipe": "air_dome",
+    "params": {
+      "fabric": [
+        "#e6e5de",
+        "#f2f1e9"
+      ],
+      "base": "#87948b",
+      "skirt_m": 2.8
+    },
+    "evidence": "Mapped rectangle and published winter height. Pale membrane and rib rhythm follow photographs. Seams, curvature and base are illustrative. Fixed winter state without seasonal switching.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/1086180825"
+      },
+      {
+        "name": "City of Vilnius, 110 by 70 by 19 metres",
+        "url": "https://vilnius.lt/naujienos/atidaromas-isskirtinis-futbolo-maniezas-pilaiteje"
+      },
+      {
+        "name": "15min, interior reference only",
+        "url": "https://www.15min.lt/verslas/naujiena/nt-ir-interjeras/nekilnojamasis-turtas/draudimas-sutiko-finansuoti-pilaites-manieza-dengusio-kupolo-tvarkymo-darbus-973-1479046"
+      }
+    ]
+  }
+]

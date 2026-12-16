@@ -1,0 +1,48 @@
+{
+  "id": "pergales-viaduct",
+  "title": "Pergalės Street Viaduct",
+  "bbox": [
+    25.407974,
+    54.689506,
+    25.414174,
+    54.692906
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "pergales-viaduct",
+      "name": "Pergalės Street Viaduct",
+      "lon": 25.411074,
+      "lat": 54.691206,
+      "camera": {
+        "eye": [
+          25.41173,
+          54.69155
+        ],
+        "eye_height_m": 31,
+        "look_at": [
+          25.411074,
+          54.691206
+        ],
+        "target_height_m": 3.6,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "25893140",
+      "osm_bridge_outline": "1122317415",
+      "road_deck": {
+        "walkways": [
+          "657825617",
+          "657825621"
+        ],
+        "carriageway_width_m": 14,
+        "surface": "asphalt",
+        "deck_lift_m": 3.8
+      },
+      "profile_method": "Mapped deck, road and side-path alignments. Width and clearance are estimated for this terrain sample."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "biblijos-kelias",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Biblijos Kelias Prayer House",
+  "bbox": [
+    25.23985,
+    54.72755,
+    25.2429,
+    54.7291
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "landmarks": [
+    {
+      "id": "biblijos-kelias",
+      "name": "Biblijos Kelias Prayer House",
+      "lon": 25.241467,
+      "lat": 54.728385,
+      "camera": {
+        "eye": [
+          25.24128,
+          54.72803
+        ],
+        "eye_height_m": 28,
+        "look_at": [
+          25.24148,
+          54.72837
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-prayer-house-architecture.json",
+  "building_overrides": {
+    "building-osm-way-245200695": {
+      "name": "Biblijos Kelias Prayer House",
+      "height_m": 11.2,
+      "height_method": "Approximate retained south ridge above ground from the scaled Regroup elevations, sheets 16\u201318.",
+      "url": "https://vilnius.lt/rest/assets/eba45481-8210-4010-87b6-ab3c3fb4bcf3"
+    }
+  }
+}

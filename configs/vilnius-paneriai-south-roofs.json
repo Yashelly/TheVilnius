@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1115204611": {
+      "color": "#737884",
+      "finish": "felt",
+      "evidence": "L-shaped panel group on a pale edged house roof. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.16591901,
+              54.59346028
+            ],
+            [
+              25.16597328,
+              54.59355297
+            ]
+          ],
+          "width_m": 3.7,
+          "rise_m": 0.18
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.16595777,
+              54.59345399
+            ],
+            [
+              25.16606631,
+              54.59343149
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.18
+        }
+      ]
+    },
+    "building-osm-way-1115204584": {
+      "color": "#545967",
+      "finish": "felt",
+      "evidence": "Short dark panel bank above the inner garden. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.16583094,
+              54.59331973
+            ],
+            [
+              25.16598598,
+              54.59328734
+            ]
+          ],
+          "width_m": 3,
+          "rise_m": 0.2
+        }
+      ]
+    },
+    "building-osm-way-1115204594": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1115204597": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1336518942": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1115204583": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1115204595": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-910903604": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1115204587": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1115204598": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Grey hipped and ridged houses along a staggered estate lane. Reference paneriai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-461562255": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-461562256": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-461562251": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-228188603": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-461562254": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-228188604": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden houses along the diagonal lane and the wooded perimeter. Reference vindauba. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

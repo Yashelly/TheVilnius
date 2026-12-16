@@ -1,0 +1,913 @@
+[
+  {"recipe": "artery", "target": "building-grpk-dca5d090-0f08-457c-82fc-bc29a995327c", "name": "Artery", "evidence": "The 84 m angular glass tower and folded southern wings form a skyline landmark. The architect’s photographs and Open House listing guide the blue glazing, taper and irregular roofline. Tower partition, face inclinations, floor bands and individual roof elevations are estimated.", "sources": [{"name": "Exterior reference", "url": "https://libeskind.com/work/downtown-tower/"}, {"name": "Additional reference", "url": "https://www.openhousevilnius.lt/atlasas/artery-verslo-centras-visma-biuras/"}, {"name": "Mapped source", "url": "https://www.schomburg.com/de/en/references/artery-business-stadium-central"}, {"name": "Mapped source", "url": "https://www.openstreetmap.org/way/1194746830"}], "anchors": {"p0": [25.2762156, 54.6954699], "p1": [25.2760364, 54.6951742], "p2": [25.276185, 54.6951233], "p3": [25.2760518, 54.6949912], "p4": [25.2761537, 54.6949511], "p5": [25.2762554, 54.694995], "p6": [25.2762935, 54.6949597], "p7": [25.2763521, 54.6949308], "p8": [25.2762073, 54.6948164], "p9": [25.2762798, 54.6948052], "p10": [25.2764089, 54.6947898], "p11": [25.2765202, 54.6947399], "p12": [25.276607, 54.6947689], "p13": [25.276786, 54.6947447], "p14": [25.2768208, 54.6948402], "p15": [25.2769347, 54.6948782], "p16": [25.2768167, 54.6949531], "p17": [25.2768799, 54.694992], "p18": [25.2767793, 54.6950715], "p19": [25.2766579, 54.6951676], "p20": [25.2765678, 54.6950998], "p21": [25.2765276, 54.6951209], "p22": [25.2765803, 54.6951409], "p23": [25.2764204, 54.6952853], "p24": [25.2765133, 54.6954604]}},
+  {"recipe": "choiseul", "target": "building-grpk-a25d1b6b-cc70-4293-9358-d42e8f7ac53d", "name": "de Choiseul (de Reuss) Palace", "evidence": "The heritage survey identifies the square-facing east wing, four Ionic columns, pediment and two-storey mansard volume. The reconstruction retains the mapped main wing, ochre plaster and tiled hip. Column profiles, eaves, window spacing and colors are estimated.", "sources": [{"name": "Exterior reference", "url": "https://www.vsaa.lt/naujas/wp-content/uploads/2015/12/S.-Daukanto-g.-2.pdf"}, {"name": "Additional reference", "url": "https://vsaa.lt/sena/klasicizmas.html"}, {"name": "Mapped source", "url": "https://www.openstreetmap.org/node/2788680265"}], "anchors": {"portico": [25.286515, 54.684056]}},
+  {"target": "building-grpk-1df450bd-69fc-4cf8-bffc-9a34e455de61", "recipe": "cooperative", "name": "Lithuanian Cooperative Union Headquarters", "evidence": "Šeibokas’s office steps down to the Gedimino and Jakšto corner in rounded brown parapet bands, narrow glazing strips and roof terraces. Open House and aerial imagery establish its silhouette. Terrace setbacks and bay spacing are estimated.", "sources": [{"name": "Architectural or institutional source", "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-kooperatyvu-sajungos-administracinis-pastatas/"}, {"name": "Exterior or historical reference", "url": "https://www.openhousevilnius.lt/wp-content/uploads/atlas/10040-1-Vytautas_Luchtanas.jpg"}, {"name": "Mapped location", "url": "https://www.openstreetmap.org/way/89582356"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}], "anchors": {"tower_corner": [25.275487496073737, 54.68735547694807]}},
+  {"target": "building-grpk-0909f4a4-f8bc-4ed8-b973-7e8770119010", "recipe": "lopacinski_palace", "name": "Łopaciński–Sulistrowski Palace", "evidence": "Three tiled ranges frame a court on Skapo Street. Four engaged columns and a triangular pediment frame the entrance arch. The roof ranges and open court follow the aerial view; individual windows and column dimensions are estimates.", "sources": [{"name": "Architectural or institutional source", "url": "https://vsaa.lt/sena/klasicizmas.html"}, {"name": "Exterior or historical reference", "url": "https://www.ldkistorija.lt/map/"}, {"name": "Mapped location", "url": "https://www.openstreetmap.org/node/2788680231"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}], "anchors": {"west0": [25.287024297047008, 54.6843385213173], "west1": [25.28690814314681, 54.68435818584467], "west2": [25.28664758032497, 54.6841769335555], "west3": [25.286917651511967, 54.68412699140854], "centre0": [25.286820926559756, 54.68407880407116], "centre1": [25.287359641595945, 54.68394555832562], "centre2": [25.287287174695958, 54.68404567301713], "centre3": [25.286917651511967, 54.68412699140854], "east0": [25.287359641595945, 54.68394555832562], "east1": [25.28751672559507, 54.684271856505035], "east2": [25.287408255851602, 54.68428251782088], "east3": [25.287287174695958, 54.68404567301713], "front": [25.2871, 54.683998]}},
+  {"target": "building-grpk-fdd2ed87-b2cb-4297-a446-6519e73e0b5a", "recipe": "tyszkiewicz_library", "name": "Tyszkiewicz Palace · Wroblewski Library", "evidence": "The library occupies the late nineteenth-century palace at the corner of Žygimantų and Vrublevskio. A columned bay, balustrade and hipped roof ranges identify its two-storey exterior. Profile and window spacing are estimated.", "sources": [{"name": "Architectural or institutional source", "url": "https://www.mab.lt/Biblioteka100/istorija.html"}, {"name": "Exterior or historical reference", "url": "https://commons.wikimedia.org/wiki/File:The_Wroblewski_Library_of_the_Lithuanian_Academy_of_Sciences_in_Vilnius,_Lithuania.jpg"}, {"name": "Mapped location", "url": "https://www.openstreetmap.org/node/5013540324"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}], "anchors": {"west0": [25.287044157873048, 54.68838514429797], "west1": [25.28736558151364, 54.68826624491241], "west2": [25.28716881320599, 54.68811938769067], "west3": [25.286872185586404, 54.68822911467734], "centre0": [25.28736558151364, 54.68826624491241], "centre1": [25.287572823655363, 54.68822583256972], "centre2": [25.287660657527642, 54.688018627517195], "centre3": [25.287201945731134, 54.68800377708416], "east0": [25.287201945731134, 54.68800377708416], "east1": [25.287507417793847, 54.68793083498557], "east2": [25.287304945563918, 54.68773653494442], "east3": [25.287034707218947, 54.68783104754411], "front": [25.28761, 54.68812]}},
+
+  {"recipe": "new_arsenal", "target": "building-grpk-bed5d665-d4a6-4050-a5db-72632874fabb", "name": "National Museum of Lithuania · New Arsenal", "anchors": {"front_north": [25.28911919116122, 54.68743631744505], "front_south": [25.288971443697775, 54.687295944277416], "back_south": [25.289033652776507, 54.68727381356266], "west_south": [25.288522588114404, 54.68691492161326], "east_south": [25.288673189734627, 54.686833936476475], "east_bend_south": [25.289076146645574, 54.687164337191426], "east_bend_north": [25.289161965845995, 54.68723808039765], "east_bend_end": [25.289331812043482, 54.68740743297867], "east_north": [25.28979373207738, 54.68779390462051], "west_north": [25.28961298812845, 54.687892626481265], "back_north": [25.289181012674305, 54.687415509900546]}, "evidence": "Exterior at Arsenalo 1 based on a May 2011 photograph. Six columns, a central arch, stepped attic, two window tiers and red hipped roof follow the museum history and earlier exterior photograph. The 13 m height is a mapped estimate. Eaves, bays and ornaments are estimated. The museum reports reconstruction works.", "sources": [{"name": "Museum history and portico", "url": "https://lnm.lt/en/museums/new-arsenal/"}, {"name": "Historical exterior photograph", "url": "https://commons.wikimedia.org/wiki/File:Vilnius_-_Lietuvos_nacionalinis_muziejus.jpg"}, {"name": "Museum reconstruction update", "url": "https://lnm.lt/aktualijos/spalio-7-osios-nakti-i-naujaji-arsenala-bus-gabenama-dideliu-gabaritu-stogo-konstrukcija/"}]},
+  {
+    "recipe":"green_bridge","target":"osm-way-391284473-bridge-0",
+    "evidence":"Mapped deck and two joined roadway segments. The low underside arch, green parapets, bare stone plinths, globe lamps and trolley wires are reconstructed. Lane and walkway widths, details and elevations are estimated.",
+    "sources":[{"name":"Mapped deck and span","url":"https://www.openstreetmap.org/way/391284473"},{"name":"City photographs of the plinths and lamps","url":"https://vilnius.lt/naujienos/ant-zaliojo-tilto-iskilo-menine-instaliacija"},{"name":"City renovation and removal of the temporary installation","url":"https://vilnius.lt/naujienos/prasidejo-zaliojo-tilto-vilniuje-atnaujinimo-darbai"}]
+  },
+  {
+    "recipe":"mindaugas_bridge","target":"osm-way-407497120-bridge-0",
+    "evidence":"The contractor gives a 101 m span and 19.7 m total width. Mapped roadway and deck anchor two silver steel arches that extend below the roadway to the banks. Rib profiles, hanging rods, cross sections and elevations are estimated.",
+    "sources":[{"name":"Contractor's photograph and dimensions","url":"https://tilsta.lt/projektai/karaliaus-mindaugo-tiltas/"},{"name":"Project supplier's structural photographs","url":"https://www.deltanova.lt/karaliaus-mindaugo-tiltas-per-neri-vilniuje"},{"name":"Mapped deck","url":"https://www.openstreetmap.org/way/407497120"}]
+  },
+  {
+    "recipe": "europa",
+    "target": "building-grpk-d1866950-e94c-43c7-8d05-b9f6d9d5fe51",
+    "evidence": "The 129 m architectural crown and 153 m equipment tip use published heights. The stepped wings, glazed facade, bronze bands and projecting balconies follow photographs. Profiles, spacing and colors are approximate.",
+    "sources": [
+      {"name":"Architect's project photographs","url":"https://www.ambrasas.lt/works/europa"},
+      {"name":"Published tower heights","url":"https://www.skyscrapercenter.com/building/europa-tower/4604"},
+      {"name":"Aerial facade photograph","url":"https://www.capitalcommercial.lt/en/business-centre-europa"}
+    ]
+  },
+  {
+    "recipe": "bridge",
+    "target": "osm-way-391282314-bridge-0",
+    "centerline": "osm-way-4870120-bridge-0",
+    "evidence": "The walkway follows its mapped alignment. Photographs supply the white edge, cycle markings and low lamp posts. Deck elevation and railing spacing are approximate.",
+    "sources": [
+      {"name":"City tourism photograph","url":"https://www.govilnius.lt/aplankykite/marsrutai/pasivaiksiojimas-po-snipiskes/baltasis-tiltas"},
+      {"name":"Mapped deck outline","url":"https://www.openstreetmap.org/way/391282314"},
+      {"name":"Photograph from the walkway","url":"https://commons.wikimedia.org/wiki/File:Baltasis_tiltas_(9651380293).jpg"},
+      {"name":"Ray-Spear artwork","url":"https://www.vilnijosvartai.lt/vietoves/skulptura-spindulys-ietis/"},
+      {"name":"Mapped artwork position","url":"https://www.openstreetmap.org/node/5859260786"}
+    ]
+  },
+  {
+    "recipe": "pavilion",
+    "target": "building-grpk-27d50581-fc8a-44ea-aa60-b508b2e6dbbb",
+    "centerline": "osm-way-4870120-bridge-0",
+    "name": "White Bridge pavilions",
+    "evidence": "A registry storey count gives the 3.2 m baseline. Photographs show two glazed wings and a canopy mast on each roof. Their modeled elevations use photo proportions and extend above that baseline.",
+    "sources": [
+      {"name":"2026 aerial photograph","url":"https://cup.lt/lt/naujienos/motociklininku-sezono-atidarymas-2026"},
+      {"name":"Front-on photograph of the two pavilions","url":"https://commons.wikimedia.org/wiki/File:Baltas_by_Augustas_Didzgalvis.jpg"},
+      {"name":"Mapped pavilion","url":"https://www.openstreetmap.org/way/24571305"}
+    ]
+  },
+  {
+    "recipe": "cathedral",
+    "target": "building-grpk-dfa25394-3e0c-4a7c-a7ff-895c887cfc0a",
+    "evidence": "The 20 m OSM estimate sets the main ridge. The western portico, three rooftop figures and two chapel domes follow photographs. The southeastern chapel follows its cadastral corner with a square sandstone bay, octagonal windowed drum, dark dome and lantern. Heights, profile and facade details are photographic estimates.",
+    "sources": [
+      {"name":"Saint Casimir’s Chapel, southeast photograph and plan","url":"https://etalpykla.lituanistika.lt/object/LT-LDB-0001%3AJ.04~2022~1679244846295/J.04~2022~1679244846295.pdf#page=2"},
+      {"name":"Cathedral architecture","url":"https://www.katedra.lt/architektura"},
+      {"name":"West facade photograph","url":"https://cityofmercy.lt/en_GB/objektai/vilniaus-arkikatedra-bazilika/"}
+    ]
+  },
+  {
+    "recipe": "belfry",
+    "target": "building-grpk-b95feca9-eb69-43a4-8414-5a7df1c3276b",
+    "evidence": "The tower is a separate mapped object. Its stages, clock faces and roof finish follow visible architectural features. Stage heights and dial details are approximations.",
+    "sources": [
+      {"name":"Cathedral and bell tower","url":"https://www.govilnius.lt/visit-vilnius/places/the-cathedral-basilica-of-st-stanislaus-and-st-ladislaus"},
+      {"name":"Copper roof and clock detail","url":"https://www.aktyvistatyba.lt/stogo-dengimas-skarda/vilniaus-katedros-varpines-bokstas/"}
+    ]
+  },
+  {
+    "recipe": "hotel",
+    "target": "building-grpk-43e7ce5c-7795-47e1-bf1e-0e0eee26a491",
+    "osm_building_parts": {"tower": "47060494"},
+    "evidence": "The original 85.3 m tower occupies its own mapped footprint above the 10 m podium. Window bands, crown glazing and cladding use proportions from exterior photographs.",
+    "sources": [
+      {"name":"Published tower height and floor count","url":"https://www.skyscrapercenter.com/building/reval-hotel-lietuva/5339"},
+      {"name":"Tower plan outline and base height","url":"https://www.openstreetmap.org/way/47060494"},
+      {"name":"Hotel owner and photographs","url":"https://www.linstow.no/en/properties/radisson-blu-hotel-lietuva"}
+    ]
+  },
+  {
+    "recipe":"hotel_annex",
+    "target":"building-grpk-cdd9c873-35e9-4c8f-9739-9b03f42cb1fa",
+    "evidence":"The extension has a separate registered outline and eight storeys. The facade and roof use photographic proportions, with height estimated from the registered floor count.",
+    "sources":[{"name":"Contractor's photo gallery and extension description","url":"https://group.merko.ee/en/project/radisson-blu-hotel-lietuva-extension-in-vilnius/"}]
+  },
+  {
+    "recipe":"gediminas",
+    "target":"building-grpk-5f630807-1418-432b-a2dd-06f2c399b242",
+    "anchors":{"wall_north_join":[25.2906721,54.6868221],"wall_north_turn":[25.2906346,54.6868963],"wall_north_end":[25.2907601,54.6869717],"wall_north_outer_turn":[25.2910418,54.6870903],"wall_north_outer_bend":[25.2911014,54.6870627],"wall_north_outer_end":[25.2912163,54.6870775],"wall_south_join":[25.2907026,54.6866964],"wall_south_turn":[25.2907654,54.6866824],"wall_south_end":[25.2909441,54.6866484],"south_ruin_0":[25.2914569,54.6866225],"south_ruin_1":[25.2914362,54.6867334],"south_ruin_2":[25.2916125,54.6867445],"south_ruin_3":[25.2916333,54.6866336],"lift_top":[25.2912682,54.6871634],"lift_bottom":[25.2909991,54.687597]},
+    "evidence":"The three-storey brick tower follows its mapped footprint on the sampled hill. The source gives an estimated 20 m height. Wall details, apertures, parapet and flag use photographs. The low south-tower ruin uses its mapped footprint; wall height and thickness are estimated.",
+    "sources":[{"name":"National Museum exterior photographs","url":"https://lnm.lt/en/museums/gediminas-castle-tower/"},{"name":"Upper Castle architectural description","url":"https://www.vle.lt/straipsnis/aukstutine-pilis/"},{"name":"Mapped tower","url":"https://www.openstreetmap.org/way/24569542"},{"name":"Mapped northern retaining wall","url":"https://www.openstreetmap.org/way/29495326"},{"name":"Mapped south tower ruin","url":"https://www.openstreetmap.org/way/29495546"}]
+  },
+  {
+    "recipe":"opera",
+    "target":"building-grpk-8148b54f-de64-4aa9-89f9-8b054b0d3d7e",
+    "evidence":"The registered footprint and storey count anchor the theatre. Glazed foyer, pale frame, stairs and raised stage reproduce exterior photo proportions. The roof levels have estimated heights.",
+    "sources":[{"name":"Open House Vilnius architectural study and photographs","url":"https://www.openhousevilnius.lt/2024/en/atlas/lithuanian-national-opera-and-ballet-theatre/"},{"name":"Heritage authority record of exterior features","url":"https://kpd.lrv.lt/lt/naujienos/modernizuojant-lnobt-pastata-islaikytas-demesys-autentiskoms-detalems/"},{"name":"Mapped theatre footprint","url":"https://www.openstreetmap.org/way/24569635"}]
+  },
+  {
+    "recipe": "castellan",
+    "ground_anchor": {"location": [25.28988858,54.68733391], "offset_m": 1.8},
+    "target": "building-grpk-c4460e2c-2111-499c-93bc-104be190d7f4",
+    "name": "Castellan's House",
+    "evidence": "A two-storey registry record and mapped hipped roof constrain the long house at the foot of the hill. The western terrace, dormers and four cellar entrances follow the museum exterior and description. The model samples lidar in the forecourt and places its main floor an estimated 1.8 m above this datum. Terracotta tiles, white plaster, openings and roof pitch use photographic estimates.",
+    "sources": [
+      {
+        "name": "Museum history and entrances",
+        "url": "https://lnm.lt/en/museums/castellans-house/"
+      },
+      {
+        "name": "Roof and mapped footprint",
+        "url": "https://www.openstreetmap.org/way/318804917"
+      },
+      {
+        "name": "Go Vilnius exterior photograph",
+        "url": "https://www.govilnius.lt/images/661e63b579491f9ed3b7c382"
+      }
+    ]
+  },
+  {
+    "name": "National Gallery of Art",
+    "recipe": "national_gallery",
+    "target": "building-grpk-4fc66f69-0ffa-4e31-886f-35436cc8528b",
+    "anchors": {"west_a":[25.2707423,54.6972296],"west_b":[25.27035,54.6973509],"east_a":[25.2716828,54.6969384],"east_b":[25.2712912,54.6970594]},
+    "evidence": "The GRPK outline sets the outer podium. Mapped office-part axes position the two inclined black screens along the north edge. The original staggered white halls and dark glazing face the river. The ground-floor entrance on the sculpture side has a shallow threshold, two glass door bays and a ramp to the left. Door widths and their position within the east facade are estimated. The registry baseline is 9.6 m. Individual roof levels, screen inclination and terrace steps are estimated. The northwestern OSM screen extends partly beyond the cadastral polygon.",
+    "sources": [
+      {"name":"Lithuanian National Museum of Art, building history","url":"https://www.lndm.lt/en/ndg/building/"},
+      {"name":"Lithuanian Culture Institute, reconstruction and photographs","url":"https://english.lithuanianculture.lt/lithuanian-culture-guide/architecture/2018/06/20/national-art-gallery/"},
+      {"name":"National Gallery visitor photo guide, entrance and doors, pages 5–7","url":"https://www.ndg.lt/ndgsi.pdf#page=5"},
+      {"name":"Museum accessibility, entrance threshold and ramp","url":"https://www.lndm.lt/nacionaline-dailes-galerija/prieinamumas/"},
+      {"name":"Mapped western screen","url":"https://www.openstreetmap.org/way/917589007"},
+      {"name":"Mapped eastern screen","url":"https://www.openstreetmap.org/way/917589008"}
+    ]
+  },
+  {"name": "Energy and Technology Museum", "target": "building-grpk-befc71ed-cafc-407e-a801-24b9e37517b9", "recipe": "energy_hall", "anchors": {"entrance":[25.2879781,54.6901566]}, "evidence": "OSM maps four storeys and a flat roof. The registered levels set the 12.8 m baseline. The low glazed entrance follows the mapped door on Rinktinės Street. Tall glazing, pale piers, the terrace and a small turbine follow exterior photographs. Individual bays, turbine size and railing heights are estimated.", "sources": [{"name": "Exterior identification and history", "url": "https://etm.lt/audio-guide-transcript/"}, {"name": "Visitor and exterior reference", "url": "https://neakivaizdinisvilnius.lt/po-paskaitu/energetikos-ir-technikos-muziejus/"}, {"name": "Mapped or photographed detail", "url": "https://etm.lt/energetikos-ir-technikos-muziejuje-duris-atveria-elektrines-terasa-si-sezona-pristatys-net-50-muzikiniu-pasirodymu/"}]},
+  {"name": "Former Power Station Administrative Wing", "target": "building-grpk-bcc1e92e-f0da-4efa-a8c3-37607cf405bd", "recipe": "power_station_offices", "evidence": "The connected southern GRPK polygons fall within the three-storey hipped administration building on OSM way 77169954. The 9.6 m cornice estimate applies across the adjoining volumes. Pilasters, window proportions and roof pitch follow the museum exterior photograph.", "sources": [{"name": "Exterior identification and history", "url": "https://etm.lt/audio-guide-transcript/"}, {"name": "Visitor and exterior reference", "url": "https://neakivaizdinisvilnius.lt/po-paskaitu/energetikos-ir-technikos-muziejus/"}, {"name": "Mapped or photographed detail", "url": "https://www.openstreetmap.org/way/77169954"}]},
+  {"name": "Former Power Station Electra Tower", "target": "building-grpk-ff791c04-0e2d-4109-9817-5996655272b0", "recipe": "power_station_offices", "evidence": "The former administration building bears the Electra sculpture on its tower. The contemporary mapped artwork node fixes the tower location. The corner pedestal, lamp and figure are simplified from the archive and exterior photograph. The 19.3 m crown and proportions are estimated.", "sources": [{"name": "Exterior identification and history", "url": "https://etm.lt/audio-guide-transcript/"}, {"name": "Visitor and exterior reference", "url": "https://neakivaizdinisvilnius.lt/po-paskaitu/energetikos-ir-technikos-muziejus/"}, {"name": "Mapped or photographed detail", "url": "https://www.openstreetmap.org/node/2837707107"}], "anchors": {"electra": [25.2878835, 54.68989]}},
+  {"name": "Green House Holocaust Exhibition", "target": "building-grpk-6b52a32f-f774-4327-816b-a4c0a25cace7", "recipe": "green_house", "evidence": "The museum address and the mapped wooden house agree. The exterior survey shows green horizontal boards, pale casings, the raised porch and pitched metal roof. The roof pitch, porch position, entrance steps and window spacing are approximate. Terrain is sampled from municipal lidar.", "sources": [{"name": "Exterior identification and history", "url": "https://cja.huji.ac.il/browser.php?id=46041&mode=set"}, {"name": "Visitor and exterior reference", "url": "https://www.govilnius.lt/visit-vilnius/places/holocaust-exposition"}]},
+  {"target": "building-grpk-e27cfdf0-e468-4b7a-9a1f-078f3ed6a50a", "name": "Lithuanian National Drama Theatre", "recipe": "drama_entrance", "anchors": {"west_jamb": [25.2837497, 54.6862162], "east_jamb": [25.2838924, 54.6861907]}, "evidence": "The OSM perimeter fixes the jambs of the recessed entrance on Gediminas Avenue. Three folded copper figures and gold masks rise above the glazed doors. The attached ochre wing, window rhythm, cornices and copper canopy follow the city photograph. Wall height, opening dimensions, figure proportions and canopy folds are visual estimates.", "sources": [{"name": "Theatre history", "url": "https://www.teatras.lt/en/theatre-teatras/history/"}, {"name": "Municipal facade photograph", "url": "https://neakivaizdinisvilnius.lt/marsrutai/abipus-gedimino-prospekto/"}, {"name": "Mapped entrance line", "url": "https://www.openstreetmap.org/way/112045115"}, {"name": "Mapped sculpture", "url": "https://www.openstreetmap.org/node/9230585115"}]},
+  {"target": "building-grpk-b3a44f27-7912-4354-bbc6-237090a5e131", "name": "National Drama Theatre Auditorium", "recipe": "drama_auditorium", "evidence": "Cadastral perimeter and registered storeys locate the auditorium behind the low entrance. The upper roof inset and service walls are estimated massing from the reconstruction description.", "sources": [{"name": "2022 reconstruction", "url": "https://naapdovanojimai.lt/nominantai/lietuvos-nacionalinio-dramos-teatro-rekonstrukcija/"}, {"name": "Mapped complex", "url": "https://www.openstreetmap.org/way/112045115"}]},
+  {"name": "Museum of Culture and Identity of Lithuanian Jews", "target": "building-grpk-8e1e149c-7c31-407b-94d3-d29aae28773d", "recipe": "tarbut", "evidence": "The four-storey Tarbut school has a pale rusticated street elevation with arched openings, white-trimmed upper windows, end balconies and a central crown. Architectural details follow the ministry exterior photograph; their sizes and roof pitch are estimated.", "sources": [{"name": "Exterior and identity reference", "url": "https://www.jmuseum.lt/museum-of-lithuanian-jewish-culture-and-identity/"}, {"name": "Exterior and identity reference", "url": "https://lrkm.lrv.lt/en/news/museum-on-culture-and-identity-of-lithuanian-jews-will-open-doors/"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/554107986"}]},
+  {"name": "Museum of Occupations and Freedom Fights", "target": "building-grpk-882b379a-60ee-4750-9df5-147bae3c5fa3", "recipe": "court_wing", "evidence": "The museum occupies the Aukų Street wing of the former courts and security headquarters. Its rusticated base and paired columns framing the arched public door and triangular pediment distinguish the entrance. The mapped museum point selects the entrance bay approximately. Roof, openings and mouldings are estimates.", "sources": [{"name": "Exterior and identity reference", "url": "https://www.govilnius.lt/visit-vilnius/places/inscriptions-honouring-the-victims-of-soviet-occupation"}, {"name": "Exterior and identity reference", "url": "https://manelclemente.myportfolio.com/the-museum-of-occupations-and-freedom-fights-ii"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/node/427910141"}], "anchors": {"museum": [25.270689, 54.688023]}},
+  {"name": "Museum of the Radvilas Palace", "target": "building-grpk-b3a9e089-ccea-49a6-8d09-5d6f88571e06", "recipe": "radvila_south", "evidence": "The restored southern museum wing at Liejyklos Street has tall arched windows and a curved attic over a pale facade. The current exterior follows the museum photograph. The GRPK footprint, three mapped storeys and court-side entrance distinguish this wing from the northern pavilions.", "sources": [{"name": "Museum wings and construction history", "url": "https://www.lndm.lt/radvilu-rumu-dailes-muziejus/apie-radvilu-rumu-dailes-muzieju/"}, {"name": "Museum photograph of the southern street elevation", "url": "https://lndm.lt/wp-content/uploads/2023/03/Radvil%C5%B3_i%C5%A1-Ignoto-g.jpg"}, {"name": "Mapped museum site", "url": "https://www.openstreetmap.org/way/29493645"}], "anchors": {"show_front": [25.2798124, 54.6837313]}},
+  {"name": "Palace of the Grand Dukes of Lithuania", "target": "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e", "recipe": "grand_dukes", "evidence": "The reconstructed residence encloses the Grand Courtyard. Mapped building parts distinguish the elevated southern range, dormers and stair tower. The arched gallery faces into the courtyard. Window spacings, trim, arcades and remaining wing heights are estimated.", "sources": [{"name": "Museum courtyard and stair tower", "url": "https://www.valdovurumai.lt/en/open-expositions/i/8447/grand-courtyard-of-the-palace-of-the-grand-dukes-of-lithuania/"}, {"name": "Historical outline and arched galleries", "url": "https://www.valdovurumai.lt/en/palace-history/i/5371/historical-outline/"}, {"name": "Mapped palace", "url": "https://www.openstreetmap.org/way/52710382"}, {"name": "Southern roof and elevations", "url": "https://www.openstreetmap.org/way/531487450"}], "osm_part_minimum_overlap": 0.8, "osm_building_parts": {"front_tower": 531452624, "low_tower": 531452623, "west_roof": 531487449, "south": 531487450, "north": 531452626, "west": 531452627, "east": 531588037, "west_tower": 531487454, "stair_tower": 531487456, "tower_top_drum": 531487457, "tower_top_dome": 531487459, "tower_top_lantern": 531988010, "tower_top_spire": 531988263, "east_roof": 531990954, "dormer531990280": 531990280, "dormer531990282": 531990282, "dormer531990286": 531990286, "dormer531990289": 531990289, "dormer531990296": 531990296, "dormer531990299": 531990299, "dormer531990300": 531990300, "dormer531990301": 531990301, "dormer531991054": 531991054, "dormer531991057": 531991057, "dormer1182629508": 1182629508}},
+  {"name": "Pamėnkalnis Villa", "target": "building-grpk-a95176c5-77a2-428d-bab3-d7cc5c71736b", "recipe": "pamenkalnis_villa", "evidence": "GRPK anchors the two-storey shell. The curved central bay and projecting side volumes follow the Open House exterior photograph. Roof steps, apertures, colours and porch dimensions are estimated.", "sources": [{"name": "Exterior architectural reference", "url": "https://www.openhousevilnius.lt/2017/pastatai/43-venclovu-namai-muziejus/"}, {"name": "Museum and site identity", "url": "https://www.vilniusliterature.lt/nauja-paroda-kviecia-pazinti-pamenkalnio-vilos-istorija/"}]},
+  {"name": "Professors' House", "target": "building-grpk-3ff18206-3c0a-47a9-bb5a-83a9a67f5f1e", "recipe": "professors_house", "evidence": "GRPK anchors the four-storey residential block. The archive photograph reproduced on printed p. 55 shows the horizontal upper window bands and shallow solid balconies of the Tauro street elevation. Dimensions, rear openings and roof detail are approximate.", "sources": [{"name": "Exterior architectural reference", "url": "https://nzidinys.lt/wp-content/uploads/2023/03/NZ-A-2022-Nr-3-PRENUMERATA-2.pdf#page=57"}, {"name": "Museum and site identity", "url": "https://neakivaizdinisvilnius.lt/laisvalaikis/profesoriu-namas/"}, {"name": "National Museum research", "url": "https://lnm.lt/renginiai/m-d-dr-ingos-leonaviciutes-paskaita-tauro-g-10-gyventoju-kolektyvine-biografija/"}]},
+  {"target": "building-grpk-d87fe376-6594-4089-ad3b-d75c78dd1c74", "name": "State Small Theatre of Vilnius", "recipe": "small_theatre", "anchors": {"flank": [25.2764757, 54.6875923], "west": [25.2770713, 54.6874805], "east": [25.2772326, 54.6874519]}, "evidence": "The four-storey shared Bristol building follows the GRPK footprint. The north elevation photograph shows a passage below three arched windows and four columns. Heights, arch width, simplified capitals, roof and rear openings are estimated.", "sources": [{"name": "Site and architectural history", "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/9-vilniaus-mazasis-teatras/"}, {"name": "Exterior photograph", "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/state-small-theatre-of-vilnius-"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/node/325124121"}]},
+  {"target": "building-grpk-96e90cd4-3ea6-494c-9db6-5b43c29fdc79", "name": "Old Arsenal", "recipe": "old_arsenal", "anchors": {"start": [25.2906021, 54.6880136], "end": [25.2909376, 54.6875197], "rear": [25.2903841, 54.6879797], "rear_end": [25.2907399, 54.6874766]}, "evidence": "The long west wing faces the castle courtyard. Two storeys, an arched doorway and skylights in the steep hipped roof follow the Go Vilnius courtyard photograph. Ridge and eave heights, window spacing and chimneys are estimated.", "sources": [{"name": "Site and architectural history", "url": "https://lnm.lt/en/museums/old-arsenal/"}, {"name": "Exterior photograph", "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/senasis-arsenalas"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/52710379"}]},
+  {"target": "building-grpk-173a24d8-d49a-44e8-b34b-43dd3b848949", "name": "Old Arsenal North Wing", "recipe": "old_arsenal_north", "anchors": {"start": [25.2918842, 54.6881771], "end": [25.2906605, 54.6879276], "rear": [25.2918233, 54.6882589], "rear_end": [25.2906021, 54.6880136]}, "evidence": "The long northern courtyard wall follows the cadastral footprint and its exterior buttresses. Small openings, pale plaster and the red hipped roof follow municipal photographs. Heights, opening rhythm and masonry finish are estimated.", "sources": [{"name": "Site and architectural history", "url": "https://lnm.lt/en/museums/old-arsenal/"}, {"name": "Exterior photograph", "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/senasis-arsenalas"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/52710379"}]},
+  {"target": "building-grpk-58b08559-0339-4aaf-ac1d-3865f2f13164", "name": "Bristol Hotel East Wing", "recipe": "bristol_east", "anchors": {"west": [25.2772378, 54.6874621], "east": [25.2778787, 54.6873456]}, "evidence": "The former Bristol Hotel's eastern street wing follows the adjoining GRPK footprint. The shared cornice, balcony and pale metal roof correspond to the theatre exterior and Esri aerial image. Opening spacing, rear elevations and heights are estimated.", "sources": [{"name": "Site and architectural history", "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/9-vilniaus-mazasis-teatras/"}, {"name": "Exterior photograph", "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/state-small-theatre-of-vilnius-"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/node/325124121"}, {"name": "Roof configuration, Esri World Imagery", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"target": "building-grpk-1f5610bd-bf0b-4cbe-b013-c1c2cc63ac37", "name": "Europa Shopping Centre", "recipe": "europa_mall", "anchors": {"north0": [25.27651548, 54.69623579], "south0": [25.27651012, 54.69620789], "north1": [25.27661204, 54.69631019], "south1": [25.27661204, 54.69620789], "north2": [25.27676761, 54.69638769], "south2": [25.27677298, 54.69621099], "north3": [25.27694464, 54.69636909], "south3": [25.27693927, 54.69621099], "north4": [25.27712166, 54.69634119], "south4": [25.27711093, 54.69619238], "north5": [25.27730405, 54.69631019], "south5": [25.27729332, 54.69616138], "north6": [25.27749181, 54.69628849], "south6": [25.27745426, 54.69611798], "north7": [25.27769029, 54.69625439], "south7": [25.27762592, 54.69607458], "north8": [25.27785122, 54.69620789], "south8": [25.27771711, 54.69603738]}, "evidence": "The mapped three-storey retail building is 20 m high. The architect’s plan locates the curved glazed passage. The aerial image supplies the variable passage width, grouped plant and dark flat roof. Glazing, cladding, rib pitch and relative roof levels are estimated.", "sources": [{"name": "Architect’s site plan and photographs", "url": "https://www.ambrasas.lt/works/europa"}, {"name": "Architect’s account of the curved passage", "url": "https://www.ambrasas.lt/works/europa/info"}, {"name": "Shopping centre owner and exterior photograph", "url": "https://www.baltichorizon.com/properties/europa-shopping-center/"}, {"name": "Mapped shopping centre and height", "url": "https://www.openstreetmap.org/way/25489015"}, {"name": "Roof layout, Esri World Imagery", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"target": "building-grpk-e2cc4f90-e12f-4527-bece-94ed1264948c", "name": "Europa Shopping Centre Parking Wing", "recipe": "europa_parking", "anchors": {"deckSW": [25.275916, 54.696607], "deckNW": [25.276603, 54.697145], "deckNE": [25.277865, 54.696632], "inner": [25.277333, 54.696521]}, "evidence": "The registry footprint includes the car park and rear retail wing. OSM gives five levels and 20 m for parking. The northern parking deck, access cores and parking rows follow aerial and architect references. Markings, wall openings and the southern retail roof level are estimated.", "sources": [{"name": "Mapped five-storey parking structure", "url": "https://www.openstreetmap.org/way/229566279"}, {"name": "Architect’s site plan and photographs", "url": "https://www.ambrasas.lt/works/europa"}, {"name": "Architect’s account of the curved passage", "url": "https://www.ambrasas.lt/works/europa/info"}, {"name": "Roof layout, Esri World Imagery", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"target": "building-grpk-1ccc4457-20c0-4c1c-a4a5-46652285561f", "name": "Vaidila Theatre Building", "recipe": "vaidila_theatre", "anchors": {"turret": [25.276027, 54.689565]}, "evidence": "The angled corner at the courtyard entrance, corbelled balcony, arched window tiers and pointed metal cap follow the heritage-route and owner photographs. The cadastral footprint matches the mapped Jakšto 9 building. Storey heights, turret shaft, window spacings and blacksmith details are approximate.", "sources": [{"name": "Building owner and street details", "url": "https://en.kleta.lt/portfolio-item/a-jaksto-str-9-vilnius/"}, {"name": "Heritage route exterior views", "url": "https://ciurlioniokelias.lt/zemelapio-objektai/xix-a-pab-neogotikos-arcitekturinio-stiliaus-pastatas/"}, {"name": "Municipal film office on the historic hall", "url": "https://filmvilnius.com/kinematografiskos-vilniaus-vietos-prasmatnumu-issiskiriantis-vaidilos-teatras/"}, {"name": "Mapped Jakšto 9 exterior", "url": "https://www.openstreetmap.org/way/198415622"}, {"name": "Roof layout, Esri World Imagery", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"target": "building-grpk-426c8738-2b97-44a4-8f2b-d12ac7c21d43", "name": "Vytautas Kasiulis Museum of Art", "recipe": "kasiulis_museum", "anchors": {"frontWest": [25.27824211, 54.6902892], "frontEast": [25.27844232, 54.6902551], "back": [25.27831, 54.69018]}, "evidence": "The museum photograph records the freestanding two-storey block, shallow portico, four pale columns and pediment. The aerial view establishes the hipped roof and cross-ridge over the portico. Column dimensions, heights and window spacing are estimated.", "sources": [{"name": "Museum history and exterior photograph", "url": "https://www.lndm.lt/vytauto-kasiulio-dailes-muziejus/apie-vytauto-kasiulio-dailes-muzieju/"}, {"name": "Municipal museum entry", "url": "https://www.govilnius.lt/meet-in-vilnius/venue-finder/vytautas-kasiulis-museum-of-art"}, {"name": "Roof layout, Esri World Imagery", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"target": "building-grpk-8754f31c-6fb0-4cc3-9985-846b581e6f13", "name": "Hilary Raduszkiewicz Palace", "recipe": "raduszkiewicz_palace", "evidence": "The surviving palace has a round crenellated tower and a brick entrance bay lined with pointed windows and pinnacles. The GRPK polygon includes the surviving wings. Heights, colours and opening spacing are estimated from visual sources.", "sources": [{"name": "Publisher reference", "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/hilarijaus-raduskeviciaus-rumai/"}, {"name": "Exterior or plan reference", "url": "https://www.govilnius.lt/aplankykite/marsrutai/pasivaiksiojimas-po-snipiskes/h-raduskeviciaus-rumai"}, {"name": "OSM record", "url": "https://www.openstreetmap.org/node/2788680246"}, {"name": "Roof layout in Esri World Imagery, acquisition date unknown", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}], "anchors": {"round_tower": [25.281385,54.692132], "entry_west": [25.28148675832127, 54.6921047711545], "entry_east": [25.281588054004178, 54.69208667090229]}},
+  {
+    "target": "building-grpk-6bcb4424-3280-413b-b9e7-cf0e7eafefd2",
+    "name": "Church of Saints Philip and James",
+    "recipe": "twin_tower_church",
+    "anchors": {
+      "left": [
+        25.2724066,
+        54.6908236
+      ],
+      "right": [
+        25.2722761,
+        54.6905118
+      ],
+      "apse": [
+        25.271598,
+        54.690759
+      ],
+      "cloister": [
+        25.2717,
+        54.69106
+      ]
+    },
+    "evidence": "The carillon towers and terracotta front face the eastern side of the Dominican complex. The rounded western sanctuary and adjoining low monastery occupy the same cadastral record. Mapped church corners determine the axis. Exterior profiles, heights, belfry stages, openings and colours are estimated.",
+    "sources": [
+      {"name": "Street facade photograph", "url": "https://commons.wikimedia.org/wiki/File:Church_of_St._Philip_and_St._Jacob_in_Vilnius_main_facade.jpg"},
+      {
+        "name": "Exterior and architectural history",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-philip-and-st-jacob"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped church footprint",
+        "url": "https://www.openstreetmap.org/way/40221014"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-9d3e77bc-b9ac-4f36-840f-66e134cfe304",
+    "name": "Church of St Raphael the Archangel",
+    "recipe": "twin_tower_church",
+    "anchors": {
+      "left": [
+        25.2790977,
+        54.6926765
+      ],
+      "right": [
+        25.278782,
+        54.6925484
+      ],
+      "apse": [
+        25.278599,
+        54.692889
+      ]
+    },
+    "evidence": "The rose and cream front and paired rococo belfries rise above the Green Bridge approach. The steep clay-tile nave roof runs northwest from the front. Mapped church corners determine the axis. Exterior profiles, heights, belfry stages, openings and colours are estimated.",
+    "sources": [
+      {"name": "Street facade photograph", "url": "https://neakivaizdinisvilnius.lt/studijos/neries-pakranciu-marsrutas/"},
+      {
+        "name": "Exterior and architectural history",
+        "url": "https://kulturosic.lrv.lt/lt/naujienos/netiketi-radiniai-ant-vilniaus-sv-arkangelo-rapolo-baznycios-stogo/"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped church footprint",
+        "url": "https://www.openstreetmap.org/way/62045041"
+      }
+    ]
+  },
+  {"name": "Bank of Lithuania Palace", "target": "building-grpk-35ab31bc-b262-480a-bb78-42995c878422", "recipe": "land_bank", "anchors": {"avenue": [25.28336, 54.68635]}, "evidence": "The former Land Bank is the first purpose-built bank in Vilnius and a repeated Open House landmark on the Cathedral Square approach. Tall arched upper windows rise above a rusticated lower storey. A raised balustrade follows the long pale stone frontage. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.", "sources": [{"name": "Architectural and site reference", "url": "https://www.lb.lt/en/cultural-heritage-buildings"}, {"name": "Additional site reference", "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-bankas/"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/29544702"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"name": "Constitutional Court of Lithuania", "target": "building-grpk-23074dc5-f832-481f-b340-c62b394ec77c", "recipe": "constitutional_court", "anchors": {"avenue": [25.27295, 54.68818]}, "evidence": "The former Chamber of Commerce and Crafts is an interwar architectural catalogue site on Gedimino Avenue. The white street block projects in front of its recessed wing. An open ground-floor arcade sits below tall, narrow windows. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.", "sources": [{"name": "Architectural and site reference", "url": "https://www.openhousevilnius.lt/2019/pastatai/lr-konstitucinis-teismas/"}, {"name": "Additional site reference", "url": "https://www.lrkt.lt/lt"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/61676570"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {"name": "Court of Appeal of Lithuania", "target": "building-grpk-3eee24a6-1ee8-46ee-ac3f-cc906fb94459", "recipe": "appeal_palace", "anchors": {"avenue": [25.271357, 54.68845]}, "evidence": "The monumental courthouse facing Lukiškės Square contains the public court entrance and is historically associated with the Soviet occupation. The adjoining Aukų Street museum has its own cadastral wing. A triangular pediment and tall pilasters mark the five-bay central pavilion. The long square-facing frontage stands above a grey plinth. The enclosed cadastral courtyard is kept open. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.", "sources": [{"name": "Architectural and site reference", "url": "https://www.openhousevilnius.lt/2024/en/programme/court-of-appeal-of-lithuania/"}, {"name": "Additional site reference", "url": "https://www.govilnius.lt/visit-vilnius/places/inscriptions-honouring-the-victims-of-soviet-occupation"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/node/3950809064"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {
+    "name": "State Data Agency",
+    "target": "building-grpk-c51d98ed-57bf-4647-b0f9-1c0c8e375a81",
+    "recipe": "data_agency",
+    "anchors": {
+      "east": [
+        25.27354,
+        54.688279
+      ],
+      "join": [
+        25.273233,
+        54.688345
+      ],
+      "west": [
+        25.272736,
+        54.688426
+      ]
+    },
+    "evidence": "The Open House atlas documents the juxtaposition of the tall early twentieth-century frontage and the narrower vertical bays of the modern computing centre along Gediminas Avenue. Cadastral footprint, estimated facade subdivision and heights.",
+    "sources": [
+      {
+        "name": "Architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/valstybes-duomenu-agentura/"
+      },
+      {
+        "name": "Mapped site",
+        "url": "https://www.openstreetmap.org/way/61675631"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-27542b7b-10f3-441d-93ef-f7d4c6949304",
+    "name": "Church of St George",
+    "recipe": "st_george",
+    "evidence": "The national historic-centre visitor route includes this former Carmelite church, tucked behind Gediminas Avenue. Its towerless western screen and long clay-tile ridge rise above the low courtyard buildings. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://lithuania.travel/other_files/leidiniai/downloads/UNESCO%20EN.pdf#page=19"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Church_of_St_George_in_Vilnius_5.JPG"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/81299633"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://data.gov.lt/datasets/1302/"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2828474,
+        54.6875582
+      ],
+      "p1": [
+        25.2828444,
+        54.6875493
+      ],
+      "p2": [
+        25.2826655,
+        54.6875699
+      ],
+      "p3": [
+        25.2826575,
+        54.6875465
+      ],
+      "p4": [
+        25.2821646,
+        54.6876033
+      ],
+      "p5": [
+        25.282176,
+        54.6876362
+      ],
+      "p6": [
+        25.2820821,
+        54.6876471
+      ],
+      "p7": [
+        25.2820644,
+        54.6876416
+      ],
+      "p8": [
+        25.2820503,
+        54.6876528
+      ],
+      "p9": [
+        25.282065,
+        54.6876596
+      ],
+      "p10": [
+        25.282068,
+        54.6876691
+      ],
+      "p11": [
+        25.2820574,
+        54.687677
+      ],
+      "p12": [
+        25.2820749,
+        54.6876815
+      ],
+      "p13": [
+        25.2820827,
+        54.6876916
+      ],
+      "p14": [
+        25.2820831,
+        54.6877033
+      ],
+      "p15": [
+        25.282071,
+        54.6877119
+      ],
+      "p16": [
+        25.2820885,
+        54.6877155
+      ],
+      "p17": [
+        25.2820923,
+        54.6877253
+      ],
+      "p18": [
+        25.2820816,
+        54.6877401
+      ],
+      "p19": [
+        25.2821033,
+        54.6877455
+      ],
+      "p20": [
+        25.2821124,
+        54.6877349
+      ],
+      "p21": [
+        25.2822012,
+        54.6877247
+      ],
+      "p22": [
+        25.2822125,
+        54.6877575
+      ],
+      "p23": [
+        25.2824617,
+        54.6877288
+      ],
+      "p24": [
+        25.2827122,
+        54.6877
+      ],
+      "p25": [
+        25.282703,
+        54.6876734
+      ],
+      "p26": [
+        25.2828801,
+        54.6876531
+      ],
+      "left": [
+        25.2820821,
+        54.6876471
+      ],
+      "right": [
+        25.2821124,
+        54.6877349
+      ],
+      "end": [
+        25.28286375,
+        54.687605649999995
+      ]
+    }
+  },
+  {
+    "target": "building-grpk-b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8",
+    "name": "Church of the Holy Cross",
+    "recipe": "holy_cross",
+    "evidence": "The restored Bonifratri church marks the approach from the presidential-square quarter. Two close-set belfries with copper helmets, the small gable between them and the projecting porch distinguish this compact facade. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://kulturosic.lrv.lt/lt/naujienos/atnaujinta-vilniaus-bonifratru-sv-kryziaus-baznycia-sutvarkytas-stogas-bokstu-salmai-ir-grazintos-istorines-detales-gsK/"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://vilnensis.lt/baznycios/sv-kryziaus-baznycia/"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/81303383"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://data.gov.lt/datasets/1302/"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2847201,
+        54.6838309
+      ],
+      "p1": [
+        25.2852635,
+        54.683962
+      ],
+      "p2": [
+        25.2852237,
+        54.6840206
+      ],
+      "p3": [
+        25.2851993,
+        54.6840448
+      ],
+      "p4": [
+        25.2848583,
+        54.6839561
+      ],
+      "p5": [
+        25.2846982,
+        54.6839103
+      ],
+      "p6": [
+        25.2846544,
+        54.6838988
+      ],
+      "p7": [
+        25.2847069,
+        54.6838321
+      ],
+      "left": [
+        25.2847069,
+        54.6838321
+      ],
+      "right": [
+        25.2846544,
+        54.6838988
+      ],
+      "end": [
+        25.2852314,
+        54.6840034
+      ]
+    }
+  },
+  {
+    "target": "building-grpk-1de86068-a2c1-44f1-ac87-848cbbec1cb3",
+    "name": "St Vardan Armenian Church",
+    "recipe": "vardan_chapel",
+    "evidence": "The city visitor guide identifies this former cemetery chapel as the Armenian congregation’s place of worship. Its small white gable, entrance cross and rounded rear stand out among larger buildings. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.govilnius.lt/aplankykite/marsrutai/pasivaiksiojimas-po-snipiskes/sv-rapolo-kapines"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Saint_Vardan_Armenian_church_in_Vilnius.jpg"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/113525041"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://data.gov.lt/datasets/1302/"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2856242,
+        54.6915537
+      ],
+      "p1": [
+        25.2856016,
+        54.6914911
+      ],
+      "p2": [
+        25.285489,
+        54.6915046
+      ],
+      "p3": [
+        25.2854917,
+        54.691512
+      ],
+      "p4": [
+        25.2854495,
+        54.6915159
+      ],
+      "p5": [
+        25.285437,
+        54.6915215
+      ],
+      "p6": [
+        25.2854275,
+        54.6915312
+      ],
+      "p7": [
+        25.2854266,
+        54.6915443
+      ],
+      "p8": [
+        25.2854348,
+        54.6915543
+      ],
+      "p9": [
+        25.2854481,
+        54.6915609
+      ],
+      "p10": [
+        25.2854655,
+        54.691564
+      ],
+      "p11": [
+        25.2855088,
+        54.6915594
+      ],
+      "p12": [
+        25.285511,
+        54.6915655
+      ],
+      "left": [
+        25.2856242,
+        54.6915537
+      ],
+      "right": [
+        25.2856016,
+        54.6914911
+      ],
+      "end": [
+        25.2854266,
+        54.6915443
+      ]
+    }
+  },
+  {
+    "target": "building-grpk-be7ab76d-981a-4f5a-b84d-0761ac7dc6be",
+    "name": "CUP Department Store",
+    "recipe": "cup_store",
+    "anchors": {
+      "west": [
+        25.27542,
+        54.694005
+      ],
+      "east": [
+        25.276725,
+        54.693271
+      ],
+      "back": [
+        25.276037,
+        54.694358
+      ]
+    },
+    "evidence": "Long horizontal shop windows, stepped cream parapets and an inset roof level run along the southwest river frontage. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://cup.lt/index.php/en/press-releases/donalda-meizelyte-who-attended-the-oprning-of-the-exhibition"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://cup.lt/storage/app/media/CUP/Reklama/2026/PC_CUP_reklaminiu_poziciju_kainynas_2026_EN.pdf#page=2"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/24569934"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-cfcab444-5bd4-454d-bb8c-354cbff0eda3",
+    "name": "Lithuanian Medical Library",
+    "recipe": "medical_library",
+    "anchors": {
+      "left": [
+        25.274141,
+        54.689176
+      ],
+      "right": [
+        25.274719,
+        54.689093
+      ],
+      "yard": [
+        25.274099,
+        54.689082
+      ]
+    },
+    "evidence": "Six tall columns over three entry arches mark the subdued street elevation. A shallow projecting cornice fronts the roof. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-medicinos-biblioteka/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/wp-content/uploads/atlas/10041-1-Vytautas_Luchtanas.jpg"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/node/4423465882"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-grpk-763b3f98-e223-45b0-9d8b-c273b2589e48",
+    "name": "Vilnius Palace of Concerts and Sports",
+    "recipe": "sports_palace",
+    "anchors": {
+      "front_west": [
+        25.290614,
+        54.6907962
+      ],
+      "front_east": [
+        25.2916859,
+        54.6909375
+      ],
+      "rear_west": [
+        25.2903175,
+        54.6915472
+      ]
+    },
+    "evidence": "A rising concrete wave turns over the tall glazed river front. Along the cheek, five round openings precede ranks of deep ribs above the splayed ends and low entrance canopy. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-koncertu-ir-sporto-rumai/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-palace-of-concert-and-sports/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://autc.lt/en/architecture-object/?id=1106"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://epublications.vu.lt/object/elaba%3A185696913/185696913.pdf#page=4"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/24571600"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "recipe":"gediminas_lift_station",
+    "target":"building-grpk-bf588f3a-73ae-42d6-9885-73566e27ca83",
+    "name":"Gediminas Hill lift upper station",
+    "evidence":"The mapped service building and 4 m height replace a generic hipped-roof house; grey wall and roof colours are mapped. Flat roof and facade details are estimates.",
+    "sources":[{"name":"Mapped lift station","url":"https://www.openstreetmap.org/way/244924560"},{"name":"National Museum of Lithuania lift","url":"https://lnm.lt/en/museums/gediminas-castle-tower/"}]
+  },
+  {
+    "recipe":"gediminas_palace_ruin",
+    "target":"building-grpk-e3b4e6be-d7f3-48fd-bf84-43229e58302e",
+    "name":"Upper Castle palace remains",
+    "evidence":"The eastern cadastral outline lies within the mapped Upper Castle palace ruins. Its surviving brick walls, open bays and protective terracotta roof follow the 2024 aerial reference; bay count, roof profile and height are estimates.",
+    "sources":[{"name":"Upper Castle remains and site plan","url":"https://www.mdpi.com/2075-5309/12/8/1113"},{"name":"National Museum of Lithuania palace remains","url":"https://lnm.lt/en/news/in-spring-it-is-planned-to-start-renovating-the-southeastern-part-of-gediminas-hill-a-supplier-for-construction-works-is-being-sought/"}]
+  },
+  {
+    "target": "building-grpk-99c962c6-a3b1-4187-bd85-7524e2e6db83",
+    "name": "Lithuanian Academy of Music and Theatre",
+    "recipe": "domed_drum",
+    "anchors": {
+      "avenue": [
+        25.2696519,
+        54.68871504
+      ]
+    },
+    "params": {
+      "domes": [],
+      "body": {
+        "height_m": 17.5,
+        "color": "#efe3ce",
+        "roof": {
+          "ridge": "short",
+          "kind": "hip",
+          "height_m": 3.9,
+          "width_m": 29.8,
+          "offset_m": 0,
+          "start_m": 0.27,
+          "end_m": 28.42,
+          "color": "#53505a"
+        },
+        "front": {
+          "at": "avenue",
+          "width_m": 66.9,
+          "height_m": 15.55,
+          "depth_m": 2.73,
+          "setback_m": -0.05,
+          "color": "#efe3ce",
+          "top": {
+            "kind": "stepped",
+            "steps": 1,
+            "width_m": 25.1,
+            "height_m": 2.28,
+            "color": "#f5ead8"
+          },
+          "openings": [
+            {
+              "width_m": 1.82,
+              "height_m": 3.02,
+              "sill_m": 0.87,
+              "across_m": [
+                -30,
+                -25.8,
+                -21.6,
+                -17.4,
+                -10,
+                -5,
+                5,
+                10,
+                17.4,
+                21.6,
+                25.8,
+                30
+              ],
+              "color": "#485158"
+            },
+            {
+              "width_m": 2.74,
+              "height_m": 4.25,
+              "sill_m": 0,
+              "across_m": [
+                0
+              ],
+              "color": "#453633"
+            },
+            {
+              "width_m": 1.95,
+              "height_m": 3.1,
+              "sill_m": 6.05,
+              "across_m": [
+                -30,
+                -25.8,
+                -21.6,
+                -17.4,
+                -10,
+                -5,
+                0,
+                5,
+                10,
+                17.4,
+                21.6,
+                25.8,
+                30
+              ],
+              "color": "#42505a"
+            },
+            {
+              "width_m": 1.92,
+              "height_m": 3.35,
+              "sill_m": 10.86,
+              "across_m": [
+                -30,
+                -25.8,
+                -21.6,
+                -17.4,
+                -10,
+                -5,
+                0,
+                5,
+                10,
+                17.4,
+                21.6,
+                25.8,
+                30
+              ],
+              "color": "#414857"
+            },
+            {
+              "width_m": 65.6,
+              "height_m": 0.46,
+              "sill_m": 4.97,
+              "across_m": [
+                0
+              ],
+              "color": "#fff0d7"
+            },
+            {
+              "width_m": 65.6,
+              "height_m": 0.34,
+              "sill_m": 9.83,
+              "across_m": [
+                0
+              ],
+              "color": "#fff0d7"
+            },
+            {
+              "width_m": 65.6,
+              "height_m": 0.55,
+              "sill_m": 14.89,
+              "across_m": [
+                0
+              ],
+              "color": "#fff0d7"
+            },
+            {
+              "width_m": 0.58,
+              "height_m": 14.65,
+              "sill_m": 0,
+              "across_m": [
+                -32.43,
+                -13.45,
+                13.45,
+                32.43
+              ],
+              "color": "#fff0d7"
+            },
+            {
+              "width_m": 14.3,
+              "height_m": 0.47,
+              "sill_m": 5.47,
+              "across_m": [
+                0
+              ],
+              "color": "#716052"
+            }
+          ]
+        },
+        "wings": {
+          "height_m": 15.3,
+          "color": "#dfd5c6",
+          "roof": {
+            "kind": "hip",
+            "height_m": 3.6,
+            "color": "#53505a"
+          }
+        }
+      }
+    },
+    "sources": [
+      {
+        "name": "Augustas Didžgalvis (BigHead), 19 September 2020, Wikimedia Commons, CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:LMTA_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "Julius, April 2007, Wikimedia Commons, CC BY-SA 3.0",
+        "url": "https://commons.wikimedia.org/wiki/File:LMTA_Palace.jpg"
+      },
+      {
+        "name": "Vilnius municipal LiDAR, local high returns relative to surrounding class 2 samples. Estimated height.",
+        "url": "https://maps.vilnius.lt/lt"
+      },
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0. Location reference only.",
+        "url": "https://www.openstreetmap.org/way/89594175"
+      }
+    ],
+    "evidence": "Observed three light storeys, projecting central cornice and darker hipped roof ranges along Gedimino Avenue. The generic body alone is used with no dome. The existing GRPK shell retains both courtyard wings. Estimated roof heights and colours. Synthetic facade strips and windows. Dormers and relief omitted."
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "id": "ozo-viaduct",
+  "title": "Ozo Street Viaduct",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.249049,
+    54.708939,
+    25.253449,
+    54.711739
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "ozo-viaduct",
+      "name": "Ozo Street Viaduct",
+      "lon": 25.251249,
+      "lat": 54.710339,
+      "camera": {
+        "offset": [
+          56,
+          29,
+          64
+        ],
+        "target_height_m": 5
+      },
+      "bridge_centerlines": [
+        "463856736",
+        "5938807"
+      ],
+      "straight_deck_rise_m": {
+        "463856736": [
+          0,
+          1.5,
+          1.5,
+          0
+        ],
+        "5938807": [
+          0,
+          1.5,
+          1.5,
+          0
+        ]
+      },
+      "join_approaches": true
+    },
+    {
+      "id": "ozo-southern-deck",
+      "name": "Ozo Street Southern Deck",
+      "lon": 25.251477,
+      "lat": 54.710039,
+      "camera": {
+        "offset": [
+          56,
+          29,
+          64
+        ],
+        "target_height_m": 4
+      },
+      "bridge_centerlines": [
+        "463856741",
+        "5938794"
+      ],
+      "straight_deck_rise_m": {
+        "463856741": [
+          0,
+          1.5,
+          1.5,
+          0
+        ],
+        "5938794": [
+          0,
+          1.5,
+          1.5,
+          0
+        ]
+      },
+      "join_approaches": true
+    }
+  ]
+}

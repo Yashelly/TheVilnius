@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-710485999": {
+      "color": "#777d8a",
+      "finish": "felt",
+      "evidence": "Grey angular store with a block of pale fittings near the rear wall. Reference petrulio. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.41434253,
+              54.68175327
+            ],
+            [
+              25.41496407,
+              54.68192424
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.38
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.4144513,
+              54.68164529
+            ],
+            [
+              25.41460669,
+              54.68169028
+            ]
+          ],
+          "width_m": 2.3,
+          "rise_m": 0.74
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.41456007,
+              54.68153731
+            ],
+            [
+              25.41491746,
+              54.6816363
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.43
+        }
+      ]
+    },
+    "building-osm-way-79134562": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Lower warehouse and opposite service roof. Reference petrulio. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-499910589": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Lower warehouse and opposite service roof. Reference petrulio. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

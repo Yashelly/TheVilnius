@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Sapieha Palace",
+    "recipe": "sapieha_palace",
+    "target": "building-osm-way-51998637",
+    "evidence": "The mapped three-storey palace has a 23 m tagged height and circular east stair projection. The hipped corner pavilions, four arched north bays and roof dormers follow the operator photographs and aerial roof outline. Roof and gallery heights, window profiles and colours are estimated.",
+    "sources": [
+      {
+        "name": "Mapped palace outline and height",
+        "url": "https://www.openstreetmap.org/way/51998637"
+      },
+      {
+        "name": "Visitor information and north elevation photographs by Norbert Tukaj",
+        "url": "https://sapiegurumai.lt/en/visitor-information/"
+      },
+      {
+        "name": "Restoration and building history",
+        "url": "https://sapiegurumai.lt/en/conservation/"
+      },
+      {
+        "name": "Aerial roof orientation",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "main_nw": [
+        25.3136623,
+        54.6987338
+      ],
+      "main_se": [
+        25.3142732,
+        54.6985027
+      ],
+      "gallery_w": [
+        25.3138383,
+        54.6987338
+      ],
+      "gallery_e": [
+        25.3141311,
+        54.6987335
+      ],
+      "nw_a": [
+        25.3136623,
+        54.6987443
+      ],
+      "nw_b": [
+        25.3138387,
+        54.698659
+      ],
+      "ne_a": [
+        25.3141312,
+        54.6987472
+      ],
+      "ne_b": [
+        25.31427,
+        54.69866
+      ],
+      "sw_a": [
+        25.3136613,
+        54.698515
+      ],
+      "sw_b": [
+        25.3138387,
+        54.6984225
+      ],
+      "se_a": [
+        25.3141322,
+        54.69857
+      ],
+      "se_b": [
+        25.3142732,
+        54.6984895
+      ],
+      "rotunda": [
+        25.314356,
+        54.698622
+      ]
+    }
+  }
+]

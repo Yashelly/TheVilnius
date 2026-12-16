@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Akropolis Mall",
+    "recipe": "akropolis_hall",
+    "target": "building-osm-way-5097813",
+    "anchors": {
+      "front_west": [
+        25.2591714,
+        54.7098793
+      ],
+      "front_east": [
+        25.2634771,
+        54.7113453
+      ],
+      "seam_north": [
+        25.2634771,
+        54.7113453
+      ],
+      "north_corner": [
+        25.2655648,
+        54.7122115
+      ],
+      "east_corner": [
+        25.2666314,
+        54.7111574
+      ],
+      "south_corner": [
+        25.265304,
+        54.7104477
+      ],
+      "seam_south": [
+        25.2636051,
+        54.7099772
+      ],
+      "office_west": [
+        25.26489,
+        54.71053
+      ],
+      "office_east": [
+        25.26604,
+        54.71092
+      ],
+      "gantry_wall": [
+        25.25928,
+        54.70991
+      ],
+      "gantry_road": [
+        25.25897,
+        54.71022
+      ],
+      "entrance_3": [
+        25.262558,
+        54.7110314
+      ],
+      "entrance_4": [
+        25.2636051,
+        54.7099772
+      ],
+      "entrance_5": [
+        25.2633981,
+        54.7114249
+      ],
+      "entrance_6": [
+        25.2651285,
+        54.7103879
+      ],
+      "entrance_7": [
+        25.2660209,
+        54.7117587
+      ],
+      "entrance_8": [
+        25.2656891,
+        54.710677
+      ],
+      "entrance_2": [
+        25.2618321,
+        54.7093785
+      ],
+      "entrance_1": [
+        25.2610179,
+        54.7105075
+      ]
+    },
+    "evidence": "Observed broad retail mass, two roof finishes, brick-coloured cladding, raised office wing and west arrival truss. OSM supplies the building outline and two storeys. Heights, steel bays and roof plant are visual estimates. Eight doors follow the tagged entrance nodes on the retail outline. Red colour and lattice reference the operator photo. The arcade truss bracing and red accent are estimates. No advertising lettering is drawn.",
+    "sources": [
+      {
+        "name": "Owner’s project description",
+        "url": "https://www.akropolis.eu/en/projects/akropolis-vilnius"
+      },
+      {
+        "name": "Parking approach photograph by Augustas Didžgalvis",
+        "url": "https://commons.wikimedia.org/wiki/File:Acro_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "Mapped retail building",
+        "url": "https://www.openstreetmap.org/way/5097813"
+      },
+      {
+        "name": "Mapped entrance roof",
+        "url": "https://www.openstreetmap.org/way/108813357"
+      },
+      {
+        "name": "Esri World Imagery, roof layout",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior reference, reviewed 13 December 2026",
+        "url": "https://www.akropolis.eu/media/132.webp"
+      }
+    ]
+  },
+  {
+    "name": "Akropolis Entrance Colonnade",
+    "recipe": "akropolis_arcade",
+    "target": "building-osm-way-108813357",
+    "anchors": {
+      "outer_west": [
+        25.2605768,
+        54.7105357
+      ],
+      "outer_east": [
+        25.263344,
+        54.7114778
+      ]
+    },
+    "evidence": "The OSM roof outlines the open arcade along the parking frontage. Column spacing, clearance and colours are estimated from an exterior photograph.",
+    "sources": [
+      {
+        "name": "Owner’s project description",
+        "url": "https://www.akropolis.eu/en/projects/akropolis-vilnius"
+      },
+      {
+        "name": "Parking approach photograph by Augustas Didžgalvis",
+        "url": "https://commons.wikimedia.org/wiki/File:Acro_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "Mapped retail building",
+        "url": "https://www.openstreetmap.org/way/5097813"
+      },
+      {
+        "name": "Mapped entrance roof",
+        "url": "https://www.openstreetmap.org/way/108813357"
+      },
+      {
+        "name": "Esri World Imagery, roof layout",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

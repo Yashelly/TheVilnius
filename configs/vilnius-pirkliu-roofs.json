@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1103181483": {
+      "color": "#d7d8d6",
+      "finish": "felt",
+      "evidence": "Bright diagonal dealership roof with staggered banks of dark panels and a central strip of vents. Reference pirkliu. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15325694,
+              54.65260113
+            ],
+            [
+              25.15426622,
+              54.65218001
+            ]
+          ],
+          "width_m": 5,
+          "rise_m": 0.27
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15333939,
+              54.65266672
+            ],
+            [
+              25.15434867,
+              54.6522456
+            ]
+          ],
+          "width_m": 5,
+          "rise_m": 0.27
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.15351345,
+              54.65280521
+            ],
+            [
+              25.15452273,
+              54.65238409
+            ]
+          ],
+          "width_m": 5,
+          "rise_m": 0.27
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.1535959,
+              54.65287081
+            ],
+            [
+              25.15460518,
+              54.65244968
+            ]
+          ],
+          "width_m": 5,
+          "rise_m": 0.27
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.15358627,
+              54.65267392
+            ],
+            [
+              25.15431606,
+              54.65236888
+            ]
+          ],
+          "width_m": 1.85,
+          "rise_m": 0.54
+        }
+      ]
+    },
+    "building-osm-way-213874218": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Compact service bays southwest of the main hall. Reference pirkliu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-122574858": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Compact service bays southwest of the main hall. Reference pirkliu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-122574856": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Compact service bays southwest of the main hall. Reference pirkliu. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

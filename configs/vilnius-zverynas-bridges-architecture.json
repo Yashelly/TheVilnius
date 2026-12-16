@@ -1,0 +1,28 @@
+[
+  {
+    "target": "osm-way-391282316-bridge-0",
+    "recipe": "zverynas_bridge",
+    "anchors": {"bank_sample_1": [25.260133, 54.6904]},
+    "name": "Žvėryno Bridge",
+    "evidence": "The historic crossing retains its mapped deck and two shared paths, with segmental steel arches, granite piers and dark railings. The arc profile, heights and openings are estimated from photographs.",
+    "sources": [
+      {"name": "Municipal repair and bridge dimensions", "url": "https://vilnius.lt/naujienos/baigtas-tvarkyti-zveryno-tiltas-nuvalyti-graficiai-nudazytos-fasadines-sijos-sutvarkyta-tilto-danga"},
+      {"name": "Go Vilnius riverside photograph", "url": "https://www.govilnius.lt/visit-vilnius/places/zverynas"},
+      {"name": "Deck outline", "url": "https://www.openstreetmap.org/way/391282316"},
+      {"name": "Roadway", "url": "https://www.openstreetmap.org/way/4870067"}
+    ]
+  },
+  {
+    "target": "osm-way-391282318-bridge-0",
+    "recipe": "liubarto_bridge",
+    "name": "Liubarto Bridge",
+    "evidence": "Mapped deck and connected road axes, with a continuous steel beam section, concrete supports and two walking strips. The profile, width partition and supports are estimates. The December 2026 lane and cycling changes need a mapped alignment for a later update.",
+    "sources": [
+      {"name": "Municipal repair and photographs", "url": "https://vilnius.lt/naujienos/baigtas-liubarto-tilto-remontas-platesni-saligatviai-dviraciu-takas-ir-naujas-apsvietimas"},
+      {"name": "Repair contractor's beam photographs", "url": "https://www.transrifus.lt/projektai/pakabinamu-pastoliu-sistema-liubarto-tilto-remonto-darbams"},
+      {"name": "Deck outline", "url": "https://www.openstreetmap.org/way/391282318"},
+      {"name": "Western roadway", "url": "https://www.openstreetmap.org/way/5045820"},
+      {"name": "Eastern roadway", "url": "https://www.openstreetmap.org/way/363138924"}
+    ]
+  }
+]

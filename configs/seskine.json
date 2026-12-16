@@ -1,0 +1,123 @@
+{
+  "id": "seskine",
+  "title": "Šeškinė Market and the Ukmergės Approaches",
+  "bbox": [
+    25.2375,
+    54.7075,
+    25.262,
+    54.72
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-seskine-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "landmarks": [
+    {
+      "id": "seskine-market",
+      "name": "Šeškinė market and shopping court",
+      "lon": 25.24448,
+      "lat": 54.71571,
+      "camera": {
+        "eye": [
+          25.24263,
+          54.71494
+        ],
+        "eye_height_m": 71,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "seskine-market-entry",
+      "name": "Šeškinė Market entrance",
+      "lon": 25.24352,
+      "lat": 54.715632,
+      "camera": {
+        "eye": [
+          25.24285,
+          54.71566
+        ],
+        "eye_height_m": 7.5,
+        "target_height_m": 2,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "seskine-estate-roofs",
+      "name": "Šeškinės Street estate roofs",
+      "lon": 25.24423,
+      "lat": 54.71414,
+      "camera": {
+        "eye": [
+          25.24542,
+          54.71587
+        ],
+        "eye_height_m": 109,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "seskine-ukmerges-crossing",
+      "name": "Ukmergės Street and the clinic viaduct",
+      "lon": 25.2467,
+      "lat": 54.71668,
+      "camera": {
+        "eye": [
+          25.24805,
+          54.71488
+        ],
+        "eye_height_m": 77,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "seskine-ozo-approach",
+      "name": "Ozo Street and the western approaches",
+      "lon": 25.24994,
+      "lat": 54.71004,
+      "camera": {
+        "eye": [
+          25.2455,
+          54.70775
+        ],
+        "eye_height_m": 135,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "architecture_file": "vilnius-seskine-architecture.json",
+  "building_overrides": {
+    "building-osm-way-108318987": {
+      "name": "Šeškinė Produce Market Canopies",
+      "height_m": 3.39,
+      "height_method": "Estimated sidewalk-to-roof height from the municipal exterior photographs.",
+      "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+    },
+    "building-osm-way-667418893": {
+      "name": "Šeškinė Flower Market",
+      "height_m": 2.68,
+      "height_method": "Estimated sidewalk-to-roof height from the municipal exterior photographs.",
+      "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+    },
+    "building-osm-way-62292814": {
+      "height_m": 47,
+      "height_method": "Approximate Vilnius 3D height quoted for the 12-storey monolithic block south of Šeškinės Street in the planning report.",
+      "url": "https://vilnius.lt/rest/assets/8c6ceea7-a2f9-4ea4-9e3c-eec02d58d75f?download=#page=12"
+    }
+  }
+}

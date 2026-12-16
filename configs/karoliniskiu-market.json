@@ -1,0 +1,38 @@
+{
+  "id": "karoliniskiu-market",
+  "title": "Karoliniškės Market",
+  "bbox": [
+    25.21244,
+    54.690714,
+    25.21534,
+    54.692614
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "karoliniskiu-market",
+      "name": "Karoliniškės Market",
+      "lon": 25.21389,
+      "lat": 54.691664,
+      "camera": {
+        "offset": [
+          -31,
+          32,
+          55
+        ],
+        "target_height_m": 2
+      }
+    }
+  ],
+  "architecture_file": "vilnius-karoliniskiu-market-architecture.json",
+  "building_overrides": {
+    "building-osm-way-124485610": {
+      "name": "Karoliniškės Market",
+      "height_m": 3.54,
+      "height_method": "Estimated pavilion ridge from market photographs and the low roof visible in overhead imagery.",
+      "url": "https://karoliniskiu-turgus.mozello.lt/paslaugos/"
+    }
+  }
+}

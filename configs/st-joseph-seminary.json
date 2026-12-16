@@ -1,0 +1,42 @@
+{
+  "id": "st-joseph-seminary",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "St Joseph Seminary",
+  "bbox": [
+    25.2761,
+    54.7365,
+    25.2815,
+    54.7398
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "st-joseph-seminary",
+      "name": "Vilnius St Joseph Seminary",
+      "lon": 25.27873,
+      "lat": 54.73793,
+      "camera": {
+        "eye": [
+          25.27803,
+          54.73705
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.27873,
+          54.73793
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-st-joseph-seminary-architecture.json"
+}

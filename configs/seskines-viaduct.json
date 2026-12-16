@@ -1,0 +1,64 @@
+{
+  "id": "seskines-viaduct",
+  "title": "Šeškinės Street Viaduct",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.244507,
+    54.715547,
+    25.248907,
+    54.717947
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "seskines-viaduct",
+      "name": "Šeškinės Street Viaduct",
+      "lon": 25.246707,
+      "lat": 54.716747,
+      "camera": {
+        "eye": [
+          25.247407,
+          54.716147
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.246707,
+          54.716747
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "128595311",
+        "5783948",
+        "838801999"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "128595311": [
+          0,
+          1.9,
+          3.0,
+          1.9,
+          0
+        ],
+        "5783948": [
+          0,
+          1.9,
+          3.0,
+          1.9,
+          0
+        ],
+        "838801999": [
+          0,
+          1.9,
+          3.0,
+          1.9,
+          0
+        ]
+      }
+    }
+  ]
+}

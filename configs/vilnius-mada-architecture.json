@@ -1,0 +1,58 @@
+[
+  {
+    "target": "building-osm-way-77103757",
+    "name": "Mada Shopping Centre Reconstruction",
+    "recipe": "mada_structure",
+    "evidence": "Mada is an established retail anchor in Viršuliškės. The contractor documented topping out on 16 October 2026. The open concrete floors, columns and service core represent this construction phase. The old shopping frontage has been removed. The operator expects reopening in 2027. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.mada.lt/public/lt/naujienos/rekonstrukcija-jau-prasidejo-kuriame-nauja-traukos-centra-virsuliskese"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/77103757"
+      }
+    ],
+    "anchors": {
+      "concourse": [
+        25.2281,
+        54.70855
+      ]
+    }
+  },
+  {
+    "target": "building-osm-way-228422738",
+    "name": "Mada Construction · South Block",
+    "recipe": "mada_structure",
+    "evidence": "Mada is an established retail anchor in Viršuliškės. The contractor documented topping out on 16 October 2026. The open concrete floors, columns and service core represent this construction phase. The old shopping frontage has been removed. The operator expects reopening in 2027. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.mada.lt/public/lt/naujienos/rekonstrukcija-jau-prasidejo-kuriame-nauja-traukos-centra-virsuliskese"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/77103757"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/228422738"
+      }
+    ],
+    "anchors": {
+      "core": [
+        25.22813,
+        54.70828
+      ]
+    }
+  }
+]

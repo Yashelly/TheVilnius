@@ -1,0 +1,126 @@
+{
+  "sources": {
+    "heritage": {
+      "name": "Vilnius municipality, Lazdynai heritage planning, February 5, 2025",
+      "url": "https://vilnius.lt/naujienos/vilnius-rengia-lazdynu-paveldosaugines-teritorijos-tvarkymo-gaires-itrauks-ir-gyventojus"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-29389774",
+      "name": "Architektų Street 109",
+      "family": "Lazdynai apartment houses",
+      "variant": "concrete-panels",
+      "facing_deg": 150,
+      "depth_m": 22,
+      "display_floors": 5,
+      "body_color": "#CCC3AB",
+      "map": "https://www.openstreetmap.org/way/29389774",
+      "sources": [
+        "heritage"
+      ],
+      "additional_fronts": [
+        {
+          "facing_deg": 240,
+          "depth_m": 22
+        },
+        {
+          "facing_deg": 330,
+          "depth_m": 22
+        },
+        {
+          "facing_deg": 60,
+          "depth_m": 22
+        }
+      ],
+      "evidence": "The mapped apartment footprint and 5 storeys establish the placement and scale. The municipality records the district’s open-space and building-group layout. Panel seams, balcony positions and colors are an estimated family treatment."
+    },
+    {
+      "target": "building-osm-way-29389784",
+      "name": "Architektų Street 105",
+      "family": "Lazdynai apartment houses",
+      "variant": "concrete-panels",
+      "facing_deg": 150,
+      "depth_m": 22,
+      "display_floors": 5,
+      "body_color": "#C7BFAC",
+      "map": "https://www.openstreetmap.org/way/29389784",
+      "sources": [
+        "heritage"
+      ],
+      "additional_fronts": [
+        {
+          "facing_deg": 240,
+          "depth_m": 22
+        },
+        {
+          "facing_deg": 330,
+          "depth_m": 22
+        },
+        {
+          "facing_deg": 60,
+          "depth_m": 22
+        }
+      ],
+      "evidence": "The mapped apartment footprint and 5 storeys establish the placement and scale. The municipality records the district’s open-space and building-group layout. Panel seams, balcony positions and colors are an estimated family treatment."
+    },
+    {
+      "target": "building-osm-way-104028069",
+      "name": "Architektų Street 113",
+      "family": "Lazdynai apartment houses",
+      "variant": "concrete-panels",
+      "facing_deg": 165,
+      "depth_m": 11,
+      "display_floors": 5,
+      "body_color": "#C7BBAB",
+      "map": "https://www.openstreetmap.org/way/104028069",
+      "sources": [
+        "heritage"
+      ],
+      "additional_fronts": [
+        {
+          "facing_deg": 255,
+          "depth_m": 11
+        },
+        {
+          "facing_deg": 345,
+          "depth_m": 11
+        },
+        {
+          "facing_deg": 75,
+          "depth_m": 11
+        }
+      ],
+      "evidence": "The mapped apartment footprint and 5 storeys establish the placement and scale. The municipality records the district’s open-space and building-group layout. Panel seams, balcony positions and colors are an estimated family treatment."
+    },
+    {
+      "target": "building-osm-way-104028089",
+      "name": "Architektų Street 91",
+      "family": "Lazdynai apartment houses",
+      "variant": "concrete-panels",
+      "facing_deg": 180,
+      "depth_m": 4,
+      "display_floors": 16,
+      "body_color": "#C2BDAD",
+      "map": "https://www.openstreetmap.org/way/104028089",
+      "sources": [
+        "heritage"
+      ],
+      "additional_fronts": [
+        {
+          "facing_deg": 270,
+          "depth_m": 4
+        },
+        {
+          "facing_deg": 0,
+          "depth_m": 4
+        },
+        {
+          "facing_deg": 90,
+          "depth_m": 4
+        }
+      ],
+      "evidence": "The mapped apartment footprint and 16 storeys establish the placement and scale. The municipality records the district’s open-space and building-group layout. Panel seams, balcony positions and colors are an estimated family treatment."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-61189002",
+    "name": "Antakalnis Manor",
+    "recipe": "antakalnis_manor",
+    "evidence": "The community’s front photo of the listed timber manor shows a broad mansard, paired inset dormers and a central timber cross-gable over a carved porch. Surface colours and dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Site identity",
+        "url": "https://www.antakalnieciai.lt/medinis-antakalnio-paveldas/"
+      },
+      {
+        "name": "Exterior photograph",
+        "url": "https://www.antakalnieciai.lt/wp-content/uploads/2020/10/Antakalnio_8A_-1024x681.jpg"
+      },
+      {
+        "name": "Mapped building outline",
+        "url": "https://www.openstreetmap.org/way/61189002"
+      }
+    ],
+    "anchors": {
+      "front_south": [
+        25.3063582,
+        54.6960113
+      ],
+      "front_north": [
+        25.3065784,
+        54.696182
+      ]
+    }
+  }
+]

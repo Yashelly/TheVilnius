@@ -1,0 +1,54 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "laisves-crossing",
+  "title": "Laisves Avenue Interchange",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.216552,
+    54.693221,
+    25.220952,
+    54.695821
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "laisves-crossing",
+      "name": "Laisves Avenue Interchange",
+      "lon": 25.218752,
+      "lat": 54.694521,
+      "camera": {
+        "offset": [
+          60,
+          31,
+          76
+        ],
+        "target_height_m": 4
+      },
+      "osm_bridge_way": "5037103",
+      "osm_bridge_outline": "1412660694",
+      "road_deck": {
+        "walkways": [
+          "303178980",
+          "303204409"
+        ],
+        "carriageway_width_m": 20.4,
+        "parallel_carriageways": [
+          {
+            "way": "32562302",
+            "width_m": 10.2
+          }
+        ],
+        "axis_width_m": 10.2,
+        "deck_lift_m": 4.6,
+        "surface": "grass",
+        "estimated_lanes": {
+          "5037103": 3,
+          "32562302": 3
+        }
+      }
+    }
+  ]
+}

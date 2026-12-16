@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-203971510": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226422260": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-240236119": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-670424411": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-261247701": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1124356639": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-261247700": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-331917728": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-670226282": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-261247702": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Lanes on the Pavilnys slope, grey and red pitched roof groups. Reference pavilnys-ridge. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

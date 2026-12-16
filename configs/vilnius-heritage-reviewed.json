@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-15",
+  "note": "Reviewed architecture and height exceptions. Read by ./city heritage-gaps --reviewed.",
+  "buildings": {
+    "building-osm-way-81298425": {
+      "name": "Vilniaus Šv. Ignoto bažnyčia",
+      "date": "2026-12-15",
+      "architecture_reason": "The ORT10LT 2024-2026 orthophoto is masked over this block, so neither the roof colour nor tower positions can be read from above. Model it from an exterior photograph in a later pass.",
+      "height_reason": "St Ignatius has a masked reference image. Returns span 11.8–26.0 m and cannot separate church walls from roof and tower."
+    },
+    "building-osm-way-27267859": {
+      "name": "building-osm-way-27267859",
+      "date": "2026-12-15",
+      "height_reason": "The commercial footprint has separate bands at 11 and 18 m. With no section boundaries the upper band would lift the entire lower volume."
+    },
+    "building-osm-relation-7574685": {
+      "name": "Lietuvos vaikų ir jaunimo centras",
+      "date": "2026-12-15",
+      "height_reason": "Ground changes by 4.4 m around the youth centre. Roof returns span 7.9–16.8 m. A single level for these wings would conflate grade and roof shape."
+    },
+    "building-osm-way-89495628": {
+      "name": "Forum Palace",
+      "date": "2026-12-15",
+      "height_reason": "Forum Palace sits on a slope with 9.4 m ground variation. Qualify the river and street fronts separately before replacing its mass."
+    },
+    "building-osm-way-108189534": {
+      "name": "building-osm-way-108189534",
+      "date": "2026-12-15",
+      "height_reason": "The flat-roof tag does not resolve the paired 12 and 24 m levels above sloping ground. Split the office volumes first."
+    },
+    "building-osm-relation-15461919": {
+      "name": "building-osm-relation-15461919",
+      "date": "2026-12-15",
+      "height_reason": "The office relation has upper returns at 32 m but its lower quartile is under 9 m. Assigning the tower to the full 4,106 m² would raise the low wings."
+    },
+    "building-osm-way-126448284": {
+      "name": "building-osm-way-126448284",
+      "date": "2026-12-15",
+      "height_reason": "This is a construction footprint. The 2019 returns predate the current mapping. Verify whether the present building is complete."
+    },
+    "building-osm-relation-53519": {
+      "name": "Vilniaus Laterano kanauninkų vienuolynas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.4 m. The roof candidate at 14.8 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-913455846": {
+      "name": "building-osm-way-913455846",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 3.6 m. The roof candidate at 8.4 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-59559812": {
+      "name": "building-osm-way-59559812",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.670991, 25.269109. The mapped 3023.2 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-53276932": {
+      "name": "Meridiano Licėjus",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.674168, 25.292853. The mapped 2993.8 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-692563296": {
+      "name": "building-osm-way-692563296",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.673857, 25.27018. The mapped 2904.0 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-relation-1447676": {
+      "name": "Šv. arkangelo Mykolo bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "The outline combines St Michael and convent wings with roof levels from 11.2 to 24.3 m. Keep their mapped roof plan and defer the nave height until split."
+    },
+    "building-osm-way-82807780": {
+      "name": "Lietuvių kalbos institutas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 6.5 m. The roof candidate at 11.6 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-relation-15256339": {
+      "name": "building-osm-relation-15256339",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.674337, 25.298333. The mapped 2557.3 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-relation-1577739": {
+      "name": "building-osm-relation-1577739",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 6.6 m. The roof candidate at 13.6 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-69687241": {
+      "name": "Tarptautinė Amerikos mokykla Vilniuje",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 11.0 m. The roof candidate at 7.8 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-relation-1582115": {
+      "name": "Vilniaus basųjų karmelitų vienuolynas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.8 m. The roof candidate at 15.5 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-77915760": {
+      "name": "building-osm-way-77915760",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.669629, 25.273208. The mapped 2428.1 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-55356815": {
+      "name": "building-osm-way-55356815",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.67798, 25.316153. The mapped 2420.8 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-112383668": {
+      "name": "Lietuvos technikos biblioteka",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.8 m. The roof candidate at 18.6 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-152948529": {
+      "name": "building-osm-way-152948529",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.686447, 25.265045. The mapped 2379.3 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-relation-7649564": {
+      "name": "building-osm-relation-7649564",
+      "date": "2026-12-15",
+      "height_reason": "An upper tail at 20.8 m sits above a main roof near 10 m. The 4.9 m grade difference prevents choosing a reliable datum."
+    },
+    "building-osm-way-89613969": {
+      "name": "building-osm-way-89613969",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.689368, 25.26304. The mapped 2212.5 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-151276976": {
+      "name": "building-osm-way-151276976",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.677877, 25.312714. The mapped 1947.1 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-29491058": {
+      "name": "Vilniaus Šv. Pranciškaus Asyžiečio bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (31.3 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-1550624990": {
+      "name": "building-osm-way-1550624990",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.67333, 25.270588. The mapped 1903.7 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-grpk-dc0eae56-6cab-45e1-bdf9-037c5986ce0b": {
+      "name": "building-grpk-dc0eae56-6cab-45e1-bdf9-037c5986ce0b",
+      "date": "2026-12-15",
+      "height_reason": "The cadastral body has a 14.1 m upper band close to the 12.8 m proxy. No confirmed storey count for a cadastral override."
+    },
+    "building-grpk-98612ad2-13f3-485c-921d-35831c512eda": {
+      "name": "building-grpk-98612ad2-13f3-485c-921d-35831c512eda",
+      "date": "2026-12-15",
+      "height_reason": "The low cadastral structure has a 4.8 m upper band and 2.5 m ground variation. No reliable storey attribution for this body."
+    },
+    "building-osm-way-325068499": {
+      "name": "building-osm-way-325068499",
+      "date": "2026-12-15",
+      "height_reason": "The high tail reaches 21.7 m while P90 is 10.2 m. Separate canopy or roof outliers before assigning a height."
+    },
+    "building-osm-way-81434371": {
+      "name": "Šventosios Dvasios bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (33.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-24570120": {
+      "name": "Vilniaus santuokų rūmai",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (12.0 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-relation-15314542": {
+      "name": "Vilniaus dominikonų vienuolynas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 3.5 m. The roof candidate at 16.3 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-grpk-bfe1a887-f568-4061-b92e-f2ad0f77e7aa": {
+      "name": "building-grpk-bfe1a887-f568-4061-b92e-f2ad0f77e7aa",
+      "date": "2026-12-15",
+      "height_reason": "This cadastral outline mixes returns at 13.7 m and 62.7 m. The high part requires a separate mapped tower. A full-footprint extrusion is unsupported."
+    },
+    "building-osm-way-55447894": {
+      "name": "Vilniaus Švč. Mergelės Marijos Ėmimo į dangų bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (24.0 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-187685819": {
+      "name": "building-osm-way-187685819",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.675981, 25.267619. The mapped 1531.9 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-81308965": {
+      "name": "LR Krašto apsaugos ministerija",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 3.9 m. The roof candidate at 16.6 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-relation-1577694": {
+      "name": "Alumnatas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.1 m. The roof candidate at 14.9 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-24571052": {
+      "name": "Vilniaus senasis teatras",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (25.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-343751993": {
+      "name": "Vilniaus Dievo Motinos Ėmimo į Dangų katedra",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (29.3 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-relation-555955": {
+      "name": "Lietuvos Aukščiausiasis Teismas",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.691282, 25.265096. The mapped 1437.0 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-112746080": {
+      "name": "Švč. Trejybės Graikų apeigų katalikų bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (25.5 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-152948522": {
+      "name": "building-osm-way-152948522",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.686839, 25.265512. The mapped 1272.0 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-163827515": {
+      "name": "building-osm-way-163827515",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.675667, 25.299362. The mapped 1249.1 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-69686716": {
+      "name": "Vilniaus lopšelis-darželis „Rasa“",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.674417, 25.296298. The mapped 1216.4 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-111764029": {
+      "name": "Lietuvos nacionalinis kultūros centras",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (15.4 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-61978296": {
+      "name": "Šv. Teresės bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (27.6 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-306501699": {
+      "name": "building-osm-way-306501699",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.678644, 25.315837. The mapped 1046.8 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-136114838": {
+      "name": "Via Lietuva",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.680889, 25.264572. The mapped 1030.6 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-grpk-8a574cdf-154a-43d2-8f9e-eaf6917ee2b4": {
+      "name": "building-grpk-8a574cdf-154a-43d2-8f9e-eaf6917ee2b4",
+      "date": "2026-12-15",
+      "height_reason": "The apartment block has a candidate roof at 21.1 m. Confirm the floor count and the cadastral outline before a landmark override."
+    },
+    "building-osm-way-306501694": {
+      "name": "building-osm-way-306501694",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.678158, 25.314846. The mapped 1019.0 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-26282675": {
+      "name": "Vilniaus Viešpaties Dangun Žengimo bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (24.0 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-342104825": {
+      "name": "Švč. M. Marijos Ramintojos bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (22.3 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-36242889": {
+      "name": "Vilniaus Dievo Motinos ikonos „Ženklas iš dangaus“ cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-29503299": {
+      "name": "Vilniaus choralinė sinagoga",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (16.3 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-58887819": {
+      "name": "Vilniaus evangelikų reformatų bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (16.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-52461050": {
+      "name": "Vilniaus Šv. Konstantino ir Michailo cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-81437593": {
+      "name": "Vilniaus Švč. Jėzaus Širdies bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-849675873": {
+      "name": "building-osm-way-849675873",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.675408, 25.311198. The mapped 531.6 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-387669997": {
+      "name": "Šv. Onos bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (20.0 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-112892333": {
+      "name": "Vilniaus evangelikų liuteronų bažnyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (18.4 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-112743089": {
+      "name": "Domus Maria",
+      "date": "2026-12-15",
+      "height_reason": "The Domus Maria central band is at 9.7–11.8 m, with a 19.9 m upper tail. The attached volumes need separate evidence."
+    },
+    "building-osm-way-89614001": {
+      "name": "building-osm-way-89614001",
+      "date": "2026-12-15",
+      "height_reason": "Only 3,646 interior returns support this apartment footprint. It falls below the survey sample minimum for the centre pass."
+    },
+    "building-osm-way-55575103": {
+      "name": "Apaštališkoji nunciatūra",
+      "date": "2026-12-15",
+      "height_reason": "No usable interior and local ground pair in the cached survey at 54.692225, 25.300729. The mapped 445.6 m² outline lacks a reliable height. Keep the synthetic value pending a survey or storey count."
+    },
+    "building-osm-way-345476736": {
+      "name": "Šv. Mikalojaus Stebukladario cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-61979743": {
+      "name": "Vilniaus Šv. Mikolajaus Stebukladario palaikų Pernešimo cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (17.8 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-149063493": {
+      "name": "Filaretai Hostel",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.4 m. The roof candidate at 9.9 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-61189004": {
+      "name": "Vileišio rūmai",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 4.2 m. The roof candidate at 17.2 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-103894270": {
+      "name": "Moterų vienuolynas",
+      "date": "2026-12-15",
+      "height_reason": "Local ground P10–P90 spans 2.7 m. The roof candidate at 12.1 m is sensitive to the chosen base. Confirm the entrance grade before replacing the envelope."
+    },
+    "building-osm-way-112500528": {
+      "name": "Rumunijos ambasada",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (12.8 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-52074011": {
+      "name": "Vilniaus Arkangelo Mykolo cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (21.7 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-81296879": {
+      "name": "Dievo Gailestingumo šventovė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (15.6 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-112746030": {
+      "name": "Aušros Vartai",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (18.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-60774388": {
+      "name": "Vilniaus Šv. kankinės Paraskevos cerkvė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (16.6 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-231600652": {
+      "name": "Koplyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-55450403": {
+      "name": "Vilniaus kenesa",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-312142890": {
+      "name": "Bernardinų kapinių koplyčia",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-1519526052": {
+      "name": "Bazilijonų vienuolyno varpinė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (25.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-198415621": {
+      "name": "Suzinų koplyčia-mauzoliejus",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. The 2019 interior P90 (7.1 m) cannot distinguish wall, roof and ornamental volumes."
+    },
+    "building-osm-way-738932087": {
+      "name": "Šv. Jackaus koplytėlė",
+      "date": "2026-12-15",
+      "height_reason": "This host has a separate architectural model. Its generic envelope is not the height of the rendered landmark. No paired interior and ground samples in the local LAS survey support a separate envelope height."
+    },
+    "building-osm-way-25892959": {
+      "name": "Respublikinė Vilniaus psichiatrijos ligoninė",
+      "date": "2026-12-15",
+      "architecture_reason": "The hospital is a retained host from the previous release. One 96-vertex ring wraps several wings. The new-roof sampler skipped retained hosts. Survey each wing before dividing this 14,805 m² complex into roof planes.",
+      "height_reason": "The mapped 14805.1 m² host in naujoji-vilnia-darzelio has no storey-based height and no usable local LAS roof and ground pair. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1563708039": {
+      "name": "building-osm-way-1563708039",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 9706.3 m² host in pasilaiciai-vakarinis-aplinkkelis has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1289844348": {
+      "name": "building-osm-way-1289844348",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 7287.9 m² host in naujininkai-vikingu has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-121854116": {
+      "name": "Lietuvos Respublikos valstybės saugumo departamentas",
+      "date": "2026-12-15",
+      "architecture_reason": "This retained administrative block has no mapped roof shape or finish. It had no sample in the new-roof survey. Keep its existing footprint and generic roof until a source supports a change.",
+      "height_reason": "The mapped 5359.4 m² host in justiniskes-sidaroniu has no storey-based height and no usable local LAS roof and ground pair. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-66631698": {
+      "name": "Vilniaus technologijų, verslo ir žemės ūkio mokykla",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 5252.9 m² host in paneriai-kirtimu-5 has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-24761800": {
+      "name": "Vilniaus miesto apylinkės teismas",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 4686.9 m² host in pasilaiciai-laisves-3 has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1257184245": {
+      "name": "building-osm-way-1257184245",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 3228.3 m² host in paneriai-gariunu has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-121854690": {
+      "name": "building-osm-way-121854690",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 2300.9 m² host in justiniskes-sidaroniu has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1289844346": {
+      "name": "building-osm-way-1289844346",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 2157.5 m² host in naujininkai-vikingu has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1123825083": {
+      "name": "building-osm-way-1123825083",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 2012.1 m² host in pasilaiciai-ukmerges has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-1289844347": {
+      "name": "building-osm-way-1289844347",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 1540.1 m² host in naujininkai-vikingu has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    },
+    "building-osm-way-122909097": {
+      "name": "building-osm-way-122909097",
+      "date": "2026-12-15",
+      "height_reason": "The mapped 1538.8 m² host in verkiai-ateities has no storey-based height and no usable local LAS roof and ground pair. Only its roof plan has been reviewed. Keep the massing estimate until a dimension or storey count can be attributed to this footprint."
+    }
+  }
+}

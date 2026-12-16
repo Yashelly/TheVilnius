@@ -1,0 +1,25 @@
+{
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-street-vilniaus-south",
+  "title": "Business signs pilot: Vilniaus g. (central-blocks bbox, city form)",
+  "bbox": [
+    25.2745,
+    54.6725,
+    25.293,
+    54.6845
+  ],
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "names": false,
+    "inventory": "vilnius-inventory.json",
+    "form": "city",
+    "streets": [
+      "Vilniaus g."
+    ],
+    "note": "Pilot on Gedimino pr., Vilniaus g. and Pylimo g. (Viktoryia, 2026-12-12). The central-blocks area's bbox, so its cached OSM extract serves. Own sample scene; not part of the city bundle."
+  }
+}

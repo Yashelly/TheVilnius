@@ -1,0 +1,53 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "gelezinio-santariskiu",
+  "title": "Geležinio Vilko Street Viaduct at Ateities Street",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.261827,
+    54.735096,
+    25.267427,
+    54.737996
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gelezinio-santariskiu",
+      "name": "Geležinio Vilko Street Viaduct at Ateities Street",
+      "lon": 25.264627,
+      "lat": 54.736546,
+      "camera": {
+        "offset": [
+          90,
+          33,
+          55
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "624255930",
+      "osm_bridge_outline": "1026835841",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 7.0,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ],
+  "context_bridges": [
+    {
+      "id": "gelezinio-santariskiu-east",
+      "name": "Geležinio Vilko Street Viaduct at Ateities Street",
+      "osm_bridge_way": "26850547",
+      "osm_bridge_outline": "1026835842",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 7.0,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ]
+}

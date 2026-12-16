@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1239570072": {
+      "color": "#6a7080",
+      "finish": "tile",
+      "evidence": "Median of 177 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667047": {
+      "color": "#868994",
+      "finish": "tile",
+      "evidence": "Median of 68 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference verkiai-skersines-2-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667052": {
+      "color": "#7a757c",
+      "finish": "tile",
+      "evidence": "Median of 208 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667060": {
+      "color": "#8f7880",
+      "finish": "tile",
+      "evidence": "Median of 133 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667071": {
+      "color": "#6a6c79",
+      "finish": "tile",
+      "evidence": "Median of 39 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667074": {
+      "color": "#8595a3",
+      "finish": "tile",
+      "evidence": "Median of 205 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-274667092": {
+      "color": "#696c77",
+      "finish": "tile",
+      "evidence": "Median of 74 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference verkiai-skersines-20. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

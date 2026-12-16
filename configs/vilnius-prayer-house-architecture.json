@@ -1,0 +1,26 @@
+[
+  {
+    "target": "building-osm-way-245200695",
+    "name": "Biblijos Kelias Prayer House",
+    "recipe": "prayer_house",
+    "evidence": "The mapped rectangle, long dark red gable, light plaster and cross on the south end identify the prayer house inside the Ukmergės block. The published elevations distinguish the existing hall from a proposed taller north end. Window spacing, entrance detail and colours are estimated.",
+    "sources": [
+      {
+        "name": "Congregation address",
+        "url": "https://biblija.org/lt/biblija-contacts/vilniaus-etk-baznycia-biblijos-kelias-2/"
+      },
+      {
+        "name": "Regroup municipal reconstruction proposal, existing elevations",
+        "url": "https://vilnius.lt/rest/assets/eba45481-8210-4010-87b6-ab3c3fb4bcf3"
+      },
+      {
+        "name": "Esri aerial roof reference, image date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "OSM prayer house outline",
+        "url": "https://www.openstreetmap.org/way/245200695"
+      }
+    ]
+  }
+]

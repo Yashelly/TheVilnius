@@ -1,0 +1,36 @@
+{
+  "id": "pikas",
+  "title": "Pikas Shopping Centre",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.246714,
+    54.713607,
+    25.251114,
+    54.716007
+  ],
+  "landmarks": [
+    {
+      "id": "pikas",
+      "name": "Pikas Shopping Centre",
+      "lon": 25.248914,
+      "lat": 54.714807,
+      "camera": {
+        "eye": [
+          25.24827,
+          54.71387
+        ],
+        "eye_height_m": 52,
+        "look_at": [
+          25.24893,
+          54.71472
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pikas-architecture.json"
+}

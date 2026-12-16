@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Verkiai Palace Eastern Office",
+    "recipe": "verkiai_eastern_office",
+    "target": "building-osm-way-60113496",
+    "evidence": "Mapped OSM perimeter and orthophoto set the footprint and paired-courtyard orientation. The eastern office is an evolved, more ornate Classicist building with a central portico and triangular pediment. Window rhythm, floor heights, portico dimensions, colours and roof form are simplified visual estimates; the tower and garden structures are excluded unless separately mapped.",
+    "sources": [
+      {
+        "name": "Verkiai Manor Homestead architectural description",
+        "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/verkiu-dvaro-sodyba/"
+      },
+      {
+        "name": "Go Vilnius exterior and history",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/verkiai-manor"
+      },
+      {
+        "name": "Park authority brochure and historic photographs",
+        "url": "https://www.pavilniai-verkiai.lt/uploads/pdf/Broshure.pdf#page=22"
+      },
+      {
+        "name": "Mapped eastern office",
+        "url": "https://www.openstreetmap.org/way/60113496"
+      },
+      {
+        "name": "Orthophoto reference supplied with task",
+        "url": "https://www.ort10lt.lt/"
+      }
+    ]
+  },
+  {
+    "name": "Verkiai Palace Western Office",
+    "recipe": "verkiai_western_office",
+    "target": "building-osm-way-60113497",
+    "evidence": "Mapped OSM perimeter and orthophoto set the footprint and orientation toward the elliptical forecourt. The western office preserves the plainer early Classicist composition: central Ionic portico, restrained pilaster rhythm, two-storey body and semi-floor attic. Elevation proportions, window detail and roof finish are simplified visual estimates.",
+    "sources": [
+      {
+        "name": "Verkiai Manor Homestead architectural description",
+        "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/verkiu-dvaro-sodyba/"
+      },
+      {
+        "name": "Go Vilnius exterior and history",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/verkiai-manor"
+      },
+      {
+        "name": "Park authority brochure and historic photographs",
+        "url": "https://www.pavilniai-verkiai.lt/uploads/pdf/Broshure.pdf#page=22"
+      },
+      {
+        "name": "Mapped western office",
+        "url": "https://www.openstreetmap.org/way/60113497"
+      },
+      {
+        "name": "Orthophoto reference supplied with task",
+        "url": "https://www.ort10lt.lt/"
+      }
+    ]
+  },
+  {
+    "name": "Verkiai · Round annex",
+    "target": "building-osm-way-277505533",
+    "recipe": "verkiai_round_annex",
+    "evidence": "Circular outline and light roof beside the eastern office are visible in ORT10LT 2024–2026. Height, glazing and material colours estimated. Use unconfirmed.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, way 277505533",
+        "url": "https://www.openstreetmap.org/way/277505533"
+      },
+      {
+        "name": "ORT10LT 2024–2026, visual reference only",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

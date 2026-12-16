@@ -1,0 +1,40 @@
+{
+  "id": "casimir-naujoji",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Church of St Casimir in Naujoji Vilnia",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.408769,
+    54.696206,
+    25.412569,
+    54.698506
+  ],
+  "landmarks": [
+    {
+      "id": "casimir-naujoji",
+      "name": "Church of St Casimir in Naujoji Vilnia",
+      "lon": 25.41067,
+      "lat": 54.6973,
+      "camera": {
+        "eye": [
+          25.41022,
+          54.69656
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.41066,
+          54.69731
+        ],
+        "target_height_m": 14,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-casimir-naujoji-architecture.json"
+}

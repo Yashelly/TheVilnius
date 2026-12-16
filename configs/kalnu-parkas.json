@@ -1,0 +1,341 @@
+{
+  "id": "kalnu-parkas",
+  "title": "Kalnų Park and the Vilnelė",
+  "bbox": [
+    25.2875,
+    54.678,
+    25.3035,
+    54.6915
+  ],
+  "building_source": "osm",
+  "sparse_woodlands": [
+    "osm-relation-8031041-cover"
+  ],
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "existing_building_shells": {
+      "building-osm-relation-1573892": [
+        "building-grpk-6cfef76a-b45a-4ac5-a54d-182e63ce7568",
+        "building-grpk-b4799da6-73bb-46d4-9c28-c79264563cc5"
+      ],
+      "building-osm-relation-571284": [
+        "building-grpk-0909f4a4-f8bc-4ed8-b973-7e8770119010"
+      ],
+      "building-osm-relation-59508": [
+        "building-grpk-e3b4e6be-d7f3-48fd-bf84-43229e58302e"
+      ],
+      "building-osm-way-1026560321": [
+        "building-grpk-4ffb1b8b-5b54-4bf3-bfb3-7672fbd1a02b"
+      ],
+      "building-osm-way-1088749984": [
+        "building-grpk-eba16c40-4ee4-4141-92dc-0d0d8c6ff7dd"
+      ],
+      "building-osm-way-110022848": [
+        "building-grpk-f32613a3-d8fe-49be-ac3c-4777f461b975"
+      ],
+      "building-osm-way-110022851": [
+        "building-grpk-3da2eed3-c2a1-4844-be7a-26b47189ab81"
+      ],
+      "building-osm-way-110022858": [
+        "building-grpk-49201f4d-31ec-439f-95a0-df8ad66364da"
+      ],
+      "building-osm-way-110022867": [
+        "building-grpk-fdd3302c-d859-4039-9fe5-5773ba756685"
+      ],
+      "building-osm-way-110022878": [
+        "building-grpk-b801ab33-9915-4818-a622-e339aecf126a"
+      ],
+      "building-osm-way-110022884": [
+        "building-grpk-969763b0-9d47-4fdc-bac0-aaa23e2edd22"
+      ],
+      "building-osm-way-111860600": [
+        "building-grpk-80d01948-43d3-4440-8cc9-3e8f2548bcef"
+      ],
+      "building-osm-way-111860602": [
+        "building-grpk-fb630216-21b0-49fd-bd79-c3a801bf9473"
+      ],
+      "building-osm-way-111860603": [
+        "building-grpk-7bbdb419-96c0-4d51-9005-b4dd686d4c2c"
+      ],
+      "building-osm-way-111860604": [
+        "building-grpk-80d01948-43d3-4440-8cc9-3e8f2548bcef",
+        "building-grpk-8831eef2-13a9-4557-b6c5-a70c4eec109d"
+      ],
+      "building-osm-way-111860605": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d"
+      ],
+      "building-osm-way-111860606": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d",
+        "building-grpk-7bbdb419-96c0-4d51-9005-b4dd686d4c2c"
+      ],
+      "building-osm-way-111860607": [
+        "building-grpk-eb70325f-d128-4610-98ab-8b504fd25974",
+        "building-grpk-f60c2a6b-0f26-42d4-b636-20a9c25a0bc5"
+      ],
+      "building-osm-way-111860612": [
+        "building-grpk-4d35759a-8161-46f2-b03c-8c7fd1584a5d",
+        "building-grpk-b4799da6-73bb-46d4-9c28-c79264563cc5",
+        "building-grpk-f60c2a6b-0f26-42d4-b636-20a9c25a0bc5"
+      ],
+      "building-osm-way-112965963": [
+        "building-grpk-23dea7a6-8a1e-4e1d-8669-c190ca39b391"
+      ],
+      "building-osm-way-1131926086": [
+        "building-grpk-81b4f147-0689-44c3-a810-c6eec2527c16"
+      ],
+      "building-osm-way-1132102684": [
+        "building-grpk-81b4f147-0689-44c3-a810-c6eec2527c16"
+      ],
+      "building-osm-way-1217251925": [
+        "building-grpk-b606407d-0858-44b6-86e4-838e9e877dbf"
+      ],
+      "building-osm-way-225888971": [
+        "building-grpk-c499ce1e-5b4d-4967-b66f-bb89da5b1b7d"
+      ],
+      "building-osm-way-225888972": [
+        "building-grpk-9fc92f4e-c16f-4a8c-9681-42b155c3a66b",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2",
+        "building-grpk-c499ce1e-5b4d-4967-b66f-bb89da5b1b7d"
+      ],
+      "building-osm-way-225888973": [
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-225888974": [
+        "building-grpk-6a09ca23-2492-406f-b35e-276144081a73",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-226358906": [
+        "building-grpk-0900588d-3ed4-4cad-a0fe-0d8690b8f7df"
+      ],
+      "building-osm-way-244924560": [
+        "building-grpk-bf588f3a-73ae-42d6-9885-73566e27ca83"
+      ],
+      "building-osm-way-24569542": [
+        "building-grpk-5f630807-1418-432b-a2dd-06f2c399b242"
+      ],
+      "building-osm-way-24598347": [
+        "building-grpk-bed5d665-d4a6-4050-a5db-72632874fabb"
+      ],
+      "building-osm-way-24598892": [
+        "building-grpk-94a92d87-59c3-463f-8fac-14edb1c22135"
+      ],
+      "building-osm-way-24599061": [
+        "building-grpk-fdd2ed87-b2cb-4297-a446-6519e73e0b5a"
+      ],
+      "building-osm-way-288105985": [
+        "building-grpk-677a1e82-75d6-46b6-9fd3-2525a3b6e9b3"
+      ],
+      "building-osm-way-29490346": [
+        "building-grpk-354b7c7f-0eb7-443f-8000-dc14ffd65804"
+      ],
+      "building-osm-way-29495665": [
+        "building-grpk-bcc8e5a0-813d-4594-b8c3-b1b24b25a69e"
+      ],
+      "building-osm-way-318804917": [
+        "building-grpk-c4460e2c-2111-499c-93bc-104be190d7f4"
+      ],
+      "building-osm-way-318804918": [
+        "building-grpk-e58866ba-0e91-470c-b17d-1ff686238eec"
+      ],
+      "building-osm-way-318804919": [
+        "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e"
+      ],
+      "building-osm-way-355230250": [
+        "building-grpk-fe24ff54-d194-4cd6-b216-aa48b5a75984"
+      ],
+      "building-osm-way-4870323": [
+        "building-grpk-dfa25394-3e0c-4a7c-a7ff-895c887cfc0a"
+      ],
+      "building-osm-way-495729673": [
+        "building-grpk-8e605c43-f554-442d-96fc-aa0e0e4a64b4"
+      ],
+      "building-osm-way-52710379": [
+        "building-grpk-173a24d8-d49a-44e8-b34b-43dd3b848949",
+        "building-grpk-96e90cd4-3ea6-494c-9db6-5b43c29fdc79"
+      ],
+      "building-osm-way-52710380": [
+        "building-grpk-542fa1fe-5fec-4e36-ae5e-391d4eb17187"
+      ],
+      "building-osm-way-52710382": [
+        "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e"
+      ],
+      "building-osm-way-531589971": [
+        "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e"
+      ],
+      "building-osm-way-531589974": [
+        "building-grpk-20758473-25e7-443a-88cc-ff5026c4e18e"
+      ],
+      "building-osm-way-532027229": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-d5de9370-f2e1-441d-85da-3c315c0bc1d0"
+      ],
+      "building-osm-way-532027230": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2",
+        "building-grpk-d5de9370-f2e1-441d-85da-3c315c0bc1d0"
+      ],
+      "building-osm-way-532027231": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3"
+      ],
+      "building-osm-way-532027234": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-c824c7ec-f0dd-4403-ab29-3f7dcb661a82",
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c"
+      ],
+      "building-osm-way-532027235": [
+        "building-grpk-5a24dcf1-f778-49b0-b472-9554bad772b4",
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027236": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027237": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027239": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027240": [
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c"
+      ],
+      "building-osm-way-532027241": [
+        "building-grpk-cc123e2c-6391-466e-9591-f12489e2a62c",
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532027242": [
+        "building-grpk-f65cf614-52fc-4d35-9ece-5277d725d849"
+      ],
+      "building-osm-way-532141516": [
+        "building-grpk-45d81204-7161-4739-b28f-7e75ee04e2c3",
+        "building-grpk-aba380ca-5619-41a1-812e-f21eacf739d2"
+      ],
+      "building-osm-way-572846152": [
+        "building-grpk-833bead3-9dfc-4b96-8f32-e025b0b5d072"
+      ],
+      "building-osm-way-68586429": [
+        "building-grpk-befc71ed-cafc-407e-a801-24b9e37517b9"
+      ],
+      "building-osm-way-768330991": [
+        "building-grpk-207bb126-7422-4ffa-9a9d-196c5432a5c2"
+      ],
+      "building-osm-way-77169949": [
+        "building-grpk-ede17c09-1b09-46ea-b168-c05ee36ba828"
+      ],
+      "building-osm-way-77169954": [
+        "building-grpk-bcc1e92e-f0da-4efa-a8c3-37607cf405bd",
+        "building-grpk-ff791c04-0e2d-4109-9817-5996655272b0"
+      ],
+      "building-osm-way-89510729": [
+        "building-grpk-f5feb9eb-0343-4be8-a12b-25aa4970d67f"
+      ],
+      "building-osm-way-89510739": [
+        "building-grpk-f257ceb3-8a80-4d5a-a9b2-900adbaf6030"
+      ]
+    },
+    "water_surface": {
+      "id": "neris",
+      "name": "Neris",
+      "source_ids": [
+        "osm-relation-968968",
+        "osm-relation-3678462"
+      ],
+      "level": {
+        "origin": [
+          25.274750069117907,
+          54.6920297
+        ],
+        "elevation": 86.846,
+        "east": 0.00033,
+        "north": 0.00014,
+        "evidence": "Estimated from the Pilot and Tuskulėnai lidar water profiles. Vertical datum unverified."
+      },
+      "bbox": [
+        25.2875,
+        54.678,
+        25.3035,
+        54.6915
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "kalnu-park-overlook",
+      "name": "Kalnų Park from the Vilnelė",
+      "lon": 25.2988,
+      "lat": 54.6858,
+      "camera": {
+        "eye": [
+          25.2923,
+          54.6823
+        ],
+        "eye_height_m": 180,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "dainu-slenis",
+      "name": "Dainų slėnis amphitheatre",
+      "lon": 25.29915,
+      "lat": 54.68774,
+      "camera": {
+        "eye": [
+          25.29745,
+          54.68945
+        ],
+        "eye_height_m": 66,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "pilies-quarter",
+      "name": "Pilies Street and the university quarter",
+      "lon": 25.28965,
+      "lat": 54.6827,
+      "camera": {
+        "eye": [
+          25.288,
+          54.6836
+        ],
+        "eye_height_m": 80,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "national-culture-centre",
+      "name": "Lithuanian National Culture Centre",
+      "lon": 25.295272,
+      "lat": 54.685066,
+      "camera": {
+        "eye": [
+          25.29465,
+          54.68435
+        ],
+        "eye_height_m": 4,
+        "target_height_m": 7.5,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "architecture_file": "vilnius-kalnu-park-architecture.json",
+  "monuments_file": "vilnius-kalnu-park-monuments.json",
+  "paved_square_ways": [
+    "1059393283",
+    "1061542944"
+  ],
+  "water_names": {
+    "968968": "Neris",
+    "3678462": "Neris",
+    "3316378": "Vilnia"
+  }
+}

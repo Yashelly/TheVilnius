@@ -1,0 +1,64 @@
+{
+  "id": "naujamiestis-south",
+  "title": "Southern Naujamiestis · Industrial Courtyards",
+  "bbox": [
+    25.252608,
+    54.6647,
+    25.271217,
+    54.6725
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-naujamiestis-south-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "lelija",
+      "name": "Former Lelija sewing factory",
+      "lon": 25.264849,
+      "lat": 54.669302,
+      "camera": {
+        "eye": [
+          25.262449,
+          54.668712
+        ],
+        "eye_height_m": 88,
+        "look_at": [
+          25.264849,
+          54.669302
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "building_overrides": {
+    "building-osm-way-38907737": {
+      "name": "Former Lelija sewing factory"
+    }
+  },
+  "architecture_file": "vilnius-naujamiestis-south-architecture.json"
+}

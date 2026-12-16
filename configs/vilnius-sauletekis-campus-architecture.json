@@ -1,0 +1,26 @@
+[
+  {
+    "target": "building-osm-way-166802541",
+    "name": "Vilnius University MKIC",
+    "recipe": "mkic_lobe",
+    "evidence": "Mapped building outline and aerial imagery establish an irregular angular footprint. The three connected, faceted volumes, narrow glazed joints, pale roof planes and restrained horizontal glazing are supported by the architect and Open House Vilnius descriptions and exterior photographs. The listed heights, setback and exact facade banding are model estimates; individual volume boundaries are not separately mapped in this extract.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0, way 166802541",
+        "url": "https://www.openstreetmap.org/way/166802541"
+      },
+      {
+        "name": "Palekas, MKIC project page, accessed 2026-12-14",
+        "url": "https://palekas.lt/projektai/visuomeniniai/mkic/"
+      },
+      {
+        "name": "Open House Vilnius, MKIC building profile, accessed 2026-12-14",
+        "url": "https://www.openhousevilnius.lt/2018-en/buildings/27-scholarly-communication-and-information-center-mkic/"
+      },
+      {
+        "name": "Vilnius University Library, MKIC project page, accessed 2026-12-14",
+        "url": "https://biblioteka.vu.lt/apie-biblioteka/projektai/ivykdyti-projektai/mkic"
+      }
+    ]
+  }
+]

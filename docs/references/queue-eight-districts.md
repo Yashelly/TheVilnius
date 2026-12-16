@@ -1,0 +1,21 @@
+# Domus Pro, Balsiai football ground and Gudeliai hillfort
+
+Reviewed on December 5, 2026. Locations use WGS84 (EPSG:4326). The game converts them to local metres. The mapped outlines come from the Lithuanian OpenStreetMap extract under ODbL. Photographs and aerial images served as visual references for original geometry. The imagery acquisition dates are unknown. [OSM terms](https://www.openstreetmap.org/copyright) · [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)
+
+## Domus Pro
+
+The architects describe three construction phases from 2013 to 2017. A retail hall gained a two-storey sports club with pools, followed by a six-storey office building. The retail/sports complex occupies an L-shaped OSM footprint. The office at its southern end has a separate outline and six mapped levels. The primary models can be selected individually. [Architect’s project description and photographs](https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html) · [Retail footprint](https://www.openstreetmap.org/way/96581345) · [Office footprint](https://www.openstreetmap.org/way/348013604)
+
+The owner’s aerial photograph shows red frontage panels wrapping the road corner, glazing around the open car park, arrays of photovoltaic panels on the low hall, steps in the fitness wing roof, and a taller office block with vertical fins and a recessed roof enclosure. Those changes in height and the L-shaped court are visible in the daytime game view with names hidden. Most of the surrounding apartment and office blocks have flat roofs. The low-rise construction site west of the centre uses an estimated flat profile. The PV array layout, height of the roof steps, signs, street-facing glazing, plant and fins are estimates. The car park uses the mapped access lanes. [Owner’s aerial photograph](https://domus-pro.lt/file/2022/12/05/B_DJI_0021_2.jpg) · [Operator’s gallery](https://domus-pro.lt/en/galerija/) · Daylight game view
+
+In the local preview the retail centre opened its reconstruction card at 1320 × 840 and 390 × 844. At desktop size the office also opened its own card when selected along the left edge of the frame. The two area scenes and their source manifests reproduced byte for byte from the cache.
+
+## Balsiai Community Football Ground
+
+The Balsiai community association documents a small public football ground beside the dog exercise area on Ragučio Street and published photographs of its September 2022 opening. The mapped rectangle measures approximately 41 × 20 m and follows the east–west playing axis. An adapted small-sided pitch follows its four corners. Green turf, compact red-and-white goal frames and upright ball-stop nets are visible in the association’s pictures. Net heights, their mesh density and the precise pitch markings are estimated. The annotated ground has open sidelines and trees around its perimeter. The municipal lidar index had incomplete coverage here, so the area uses the coarser Skadi elevation grid. Heights and local grading of the playing surface are approximate. [Community project](https://www.balsiai.org/category/projektai/aikstele/) · [Opening photographs](https://www.balsiai.org/2022/09/balsiu-stadiono-atidarymo-svente-ivyko/) · [Mapped ground](https://www.openstreetmap.org/way/1120163732)
+
+The oblique daylight camera shows both striped goals, end nets, centre circle and the tree-lined open recreation ground. Distant house roofs are approximate family models. The small pitch opened its inspection card on desktop and phone. Daylight game view
+
+## Gudeliai Hillfort
+
+The municipal landscape survey locates protected archaeological site 31474 on a pine-covered spur above the Sudervėlė. Its photographs show wooded slopes, gardens at the eastern foot and a foot approach. Its 1.38 ha heritage area occupies part of the larger landform. The OSM node identifies that location. Retain the site as landscape context in the inventory. The surviving visible landform supplies its identity. The sources do not establish an above-ground fort building. [Municipal survey and site photographs](https://vilnius.lt/rest/assets/43a4aa92-432c-49b9-b1da-774bc9a5c7b2) · [Vilnius Central Library’s city hillfort survey](https://www.vcb.lt/lt/naujienos/piliakalniai-vilniaus-mieste) · [Mapped location](https://www.openstreetmap.org/node/3858611310)

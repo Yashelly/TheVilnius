@@ -1,0 +1,63 @@
+{
+  "id": "saltoniskiu-roundabout",
+  "title": "Saltoniškių Roundabout",
+  "bbox": [
+    25.2615,
+    54.69635,
+    25.26575,
+    54.7002
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "saltoniskiu-south-deck",
+      "name": "Saltoniškių Roundabout Southern Deck",
+      "lon": 25.263727,
+      "lat": 54.69783,
+      "camera": {
+        "offset": [
+          -27,
+          34,
+          73
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "334067380",
+        "240230338"
+      ],
+      "join_approaches": true
+    },
+    {
+      "id": "saltoniskiu-north-deck",
+      "name": "Saltoniškių Roundabout Northern Deck",
+      "lon": 25.26355,
+      "lat": 54.69913,
+      "camera": {
+        "offset": [
+          27,
+          30,
+          -65
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "334067866",
+        "176663511"
+      ],
+      "join_approaches": true
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-375701352": {
+      "height_m": 24.5,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0146.las, 76_32-0166.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0146.las"
+    }
+  }
+}

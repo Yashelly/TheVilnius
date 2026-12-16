@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1115911232": {
+      "color": "#616f81",
+      "finish": "tile",
+      "evidence": "Median of 382 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1240361946": {
+      "color": "#516476",
+      "finish": "tile",
+      "evidence": "Median of 62 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-237235772": {
+      "color": "#74747b",
+      "finish": "tile",
+      "evidence": "Median of 171 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-237235773": {
+      "color": "#6c6c75",
+      "finish": "tile",
+      "evidence": "Median of 170 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-288157884": {
+      "color": "#676776",
+      "finish": "tile",
+      "evidence": "Median of 183 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-363489479": {
+      "color": "#54606d",
+      "finish": "tile",
+      "evidence": "Median of 216 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-481780747": {
+      "color": "#5c535a",
+      "finish": "tile",
+      "evidence": "Median of 35 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-481780749": {
+      "color": "#848d93",
+      "finish": "tile",
+      "evidence": "Median of 182 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-481780760": {
+      "color": "#5a5e69",
+      "finish": "tile",
+      "evidence": "Median of 143 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-482790330": {
+      "color": "#617782",
+      "finish": "tile",
+      "evidence": "Median of 150 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-482790331": {
+      "color": "#97a7ad",
+      "finish": "tile",
+      "evidence": "Median of 113 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-482790332": {
+      "color": "#5a6a7c",
+      "finish": "tile",
+      "evidence": "Median of 198 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-523698420": {
+      "color": "#707c82",
+      "finish": "tile",
+      "evidence": "Median of 280 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-523698421": {
+      "color": "#777472",
+      "finish": "tile",
+      "evidence": "Median of 51 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-617837192": {
+      "color": "#4b5569",
+      "finish": "tile",
+      "evidence": "Median of 47 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-617837193": {
+      "color": "#7c8692",
+      "finish": "tile",
+      "evidence": "Median of 208 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-617837195": {
+      "color": "#8d97a1",
+      "finish": "tile",
+      "evidence": "Median of 46 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-617837196": {
+      "color": "#878f99",
+      "finish": "tile",
+      "evidence": "Median of 135 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-658086784": {
+      "color": "#756e7b",
+      "finish": "tile",
+      "evidence": "Median of 107 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-658086786": {
+      "color": "#6c7e90",
+      "finish": "tile",
+      "evidence": "Median of 119 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409709": {
+      "color": "#7c7576",
+      "finish": "tile",
+      "evidence": "Median of 181 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409710": {
+      "color": "#717481",
+      "finish": "tile",
+      "evidence": "Median of 191 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409713": {
+      "color": "#5a646c",
+      "finish": "tile",
+      "evidence": "Median of 28 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409715": {
+      "color": "#9c9a9d",
+      "finish": "tile",
+      "evidence": "Median of 184 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409718": {
+      "color": "#6f777d",
+      "finish": "tile",
+      "evidence": "Median of 28 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-668409720": {
+      "color": "#99a6a8",
+      "finish": "tile",
+      "evidence": "Median of 246 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671080341": {
+      "color": "#5b6473",
+      "finish": "tile",
+      "evidence": "Median of 216 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671080343": {
+      "color": "#7e8087",
+      "finish": "tile",
+      "evidence": "Median of 67 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671080344": {
+      "color": "#798289",
+      "finish": "tile",
+      "evidence": "Median of 288 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671080345": {
+      "color": "#43565a",
+      "finish": "tile",
+      "evidence": "Median of 32 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218655": {
+      "color": "#817e87",
+      "finish": "tile",
+      "evidence": "Median of 132 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218656": {
+      "color": "#7e8790",
+      "finish": "tile",
+      "evidence": "Median of 67 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218657": {
+      "color": "#9ea0a2",
+      "finish": "tile",
+      "evidence": "Median of 166 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218658": {
+      "color": "#80878f",
+      "finish": "tile",
+      "evidence": "Median of 54 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218659": {
+      "color": "#8e9397",
+      "finish": "tile",
+      "evidence": "Median of 214 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218662": {
+      "color": "#6c6e72",
+      "finish": "tile",
+      "evidence": "Median of 157 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218665": {
+      "color": "#707783",
+      "finish": "tile",
+      "evidence": "Median of 104 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671218666": {
+      "color": "#67717a",
+      "finish": "tile",
+      "evidence": "Median of 57 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671542070": {
+      "color": "#6a707c",
+      "finish": "tile",
+      "evidence": "Median of 155 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671542088": {
+      "color": "#7e565b",
+      "finish": "tile",
+      "evidence": "Median of 155 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671971547": {
+      "color": "#6b6c78",
+      "finish": "tile",
+      "evidence": "Median of 137 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671971552": {
+      "color": "#6c7583",
+      "finish": "tile",
+      "evidence": "Median of 150 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-671971555": {
+      "color": "#90989f",
+      "finish": "tile",
+      "evidence": "Median of 77 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672344198": {
+      "color": "#696c75",
+      "finish": "tile",
+      "evidence": "Median of 361 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672344204": {
+      "color": "#475669",
+      "finish": "tile",
+      "evidence": "Median of 274 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672344206": {
+      "color": "#6c6a75",
+      "finish": "tile",
+      "evidence": "Median of 165 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672344207": {
+      "color": "#546871",
+      "finish": "tile",
+      "evidence": "Median of 129 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672344208": {
+      "color": "#607476",
+      "finish": "tile",
+      "evidence": "Median of 97 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672445238": {
+      "color": "#b6c3c5",
+      "finish": "tile",
+      "evidence": "Median of 210 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-672871217": {
+      "color": "#6e6e78",
+      "finish": "tile",
+      "evidence": "Median of 235 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798941": {
+      "color": "#908d90",
+      "finish": "tile",
+      "evidence": "Median of 157 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798945": {
+      "color": "#6c7e83",
+      "finish": "tile",
+      "evidence": "Median of 70 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798946": {
+      "color": "#685b6a",
+      "finish": "tile",
+      "evidence": "Median of 179 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798947": {
+      "color": "#64717d",
+      "finish": "tile",
+      "evidence": "Median of 73 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798950": {
+      "color": "#7c717d",
+      "finish": "tile",
+      "evidence": "Median of 210 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798951": {
+      "color": "#666c78",
+      "finish": "tile",
+      "evidence": "Median of 290 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-673798953": {
+      "color": "#4e5a6c",
+      "finish": "tile",
+      "evidence": "Median of 30 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-674237440": {
+      "color": "#bac7cf",
+      "finish": "tile",
+      "evidence": "Median of 412 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-702373630": {
+      "color": "#73737b",
+      "finish": "tile",
+      "evidence": "Median of 83 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-71108283": {
+      "color": "#8a737c",
+      "finish": "tile",
+      "evidence": "Median of 149 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-71218697": {
+      "color": "#c1cdcb",
+      "finish": "tile",
+      "evidence": "Median of 194 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference voldemaro-gardens-03. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "geniu-market",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Naujoji Vilnia Market at Genių Street",
+  "bbox": [
+    25.420714,
+    54.686096,
+    25.423614,
+    54.688196
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "landmarks": [
+    {
+      "id": "geniu-market",
+      "name": "Naujoji Vilnia Market at Genių Street",
+      "lon": 25.42224,
+      "lat": 54.68731,
+      "camera": {
+        "eye": [
+          25.42287,
+          54.68694
+        ],
+        "eye_height_m": 25,
+        "look_at": [
+          25.42219,
+          54.68729
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-geniu-market-architecture.json",
+  "building_overrides": {
+    "building-osm-way-749863636": {
+      "name": "Genių Market Main Hall",
+      "height_m": 4.15,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.openstreetmap.org/way/749863636"
+    },
+    "building-osm-way-749863637": {
+      "name": "Genių Market North Pavilion",
+      "height_m": 4.15,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.openstreetmap.org/way/749863636"
+    },
+    "building-osm-way-702373629": {
+      "name": "Genių Market West Pavilion",
+      "height_m": 4.15,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.openstreetmap.org/way/749863636"
+    }
+  }
+}

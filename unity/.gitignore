@@ -1,0 +1,10 @@
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/Obj/
+/Builds/
+/MemoryCaptures/
+/.vs/
+*.csproj
+*.sln

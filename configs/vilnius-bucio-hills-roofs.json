@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1112017318": {
+      "color": "#626b77",
+      "finish": "felt",
+      "evidence": "Supermarket with a pale service bank above the main volume. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.38468875,
+              54.6776837
+            ],
+            [
+              25.38495288,
+              54.6776972
+            ]
+          ],
+          "width_m": 4.6,
+          "rise_m": 1.08
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.38464214,
+              54.67783667
+            ],
+            [
+              25.38509272,
+              54.67785827
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.44
+        }
+      ]
+    },
+    "building-osm-way-103701218": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Muted hip roofs on the upper side of the shop. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103701216": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Muted hip roofs on the upper side of the shop. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103701210": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Muted hip roofs on the upper side of the shop. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103698575": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Muted hip roofs on the upper side of the shop. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-103701204": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Muted hip roofs on the upper side of the shop. Reference bucio-hills. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

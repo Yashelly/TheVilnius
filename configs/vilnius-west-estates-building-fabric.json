@@ -1,0 +1,55 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-06",
+  "method": "Estimated WGS84 zones based on mapped footprints, architectural accounts and ORT10LT 2024–2026 imagery. Mapped roof and facade tags take precedence.",
+  "areas": {
+    "karoliniskes-blocks": {
+      "default": "estate",
+      "zones": [
+        {
+          "bbox": [
+            25.201,
+            54.69,
+            25.2085,
+            54.693
+          ],
+          "context": "mixed"
+        },
+        {
+          "bbox": [
+            25.2155,
+            54.6942,
+            25.2205,
+            54.6955
+          ],
+          "context": "market"
+        }
+      ]
+    },
+    "virsuliskes-blocks": {
+      "default": "estate",
+      "zones": [
+        {
+          "bbox": [
+            25.2115,
+            54.6997,
+            25.2235,
+            54.703
+          ],
+          "context": "office"
+        },
+        {
+          "bbox": [
+            25.2328,
+            54.7045,
+            25.2385,
+            54.7093
+          ],
+          "context": "market"
+        }
+      ]
+    }
+  },
+  "source": "https://www.geoportal.lt/arcgis/rest/services/NZT/ORT10LT_2024_2026/MapServer"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "zalgiris-training-stadium",
+  "title": "Former Žalgiris Training Ground",
+  "bbox": [
+    25.323372,
+    54.706798,
+    25.328372,
+    54.709998
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "zalgiris-training-stadium",
+      "name": "Former Žalgiris Training Ground",
+      "lon": 25.325872,
+      "lat": 54.708398,
+      "camera": {
+        "offset": [
+          88,
+          55,
+          104
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "24033403"
+  ],
+  "architecture_file": "vilnius-zalgiris-training-stadium-architecture.json",
+  "graded_sports_surfaces": {
+    "osm-way-24033403-stadium-0": {
+      "level_m": 125,
+      "level_margin_m": 12,
+      "blend_width_m": 18,
+      "evidence": "Estimated sports ground elevation in the Skadi sample at the midpoint. Aerial imagery shows a levelled grass surface within a wooded fringe."
+    }
+  }
+}

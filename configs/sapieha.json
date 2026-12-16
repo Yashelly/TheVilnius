@@ -1,0 +1,35 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "id": "sapieha",
+  "title": "Sapieha Palace and Park",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.3125,
+    54.69785,
+    25.31545,
+    54.69955
+  ],
+  "landmarks": [
+    {
+      "id": "sapieha-palace",
+      "name": "Sapieha Palace",
+      "lon": 25.313979,
+      "lat": 54.698608,
+      "camera": {
+        "offset": [
+          -25,
+          12,
+          -49
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-sapieha-architecture.json"
+}

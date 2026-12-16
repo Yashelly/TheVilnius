@@ -1,0 +1,44 @@
+{
+  "id": "pilaites-prayer-house",
+  "title": "Pilaitė Evangelical Church",
+  "bbox": [
+    25.170373,
+    54.701776,
+    25.173973,
+    54.703776
+  ],
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "pilaites-prayer-house",
+      "name": "Vilnius Evangelical Church and Christian Gymnasium",
+      "lon": 25.172173,
+      "lat": 54.702776,
+      "camera": {
+        "eye": [
+          25.17288,
+          54.70235
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.17217,
+          54.70277
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pilaites-prayer-house-architecture.json",
+  "building_overrides": {
+    "building-osm-way-69079365": {
+      "name": "Vilnius Evangelical Church and Christian Gymnasium",
+      "height_m": 10,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://vilnius.evangelija.lt/"
+    }
+  }
+}

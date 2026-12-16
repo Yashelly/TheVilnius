@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-334560255": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-334560256": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-116765364": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-116765362": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-334560257": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-727036607": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "River and hillside homes with a varied ridge line. Reference murine-voke. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

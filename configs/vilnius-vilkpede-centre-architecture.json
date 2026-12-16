@@ -1,0 +1,137 @@
+[
+  {
+    "target": "building-osm-way-1111560293",
+    "name": "Elmoris",
+    "recipe": "factory_hall",
+    "params": {
+      "wall": "#979da2",
+      "roof": "#747d84",
+      "edge": "#535a61",
+      "accent": "#ca2328",
+      "glass": "#354957",
+      "sky": "#cdd6da",
+      "skirt_m": 4.8,
+      "accent_span": [
+        0.01,
+        0.31
+      ],
+      "entrance_span": [
+        0.32,
+        0.55
+      ],
+      "roof_rows": [
+        {
+          "axis": [
+            "n0",
+            "s0"
+          ],
+          "count": 8,
+          "width_m": 2,
+          "rise_m": 0.65,
+          "fill": 0.36
+        },
+        {
+          "axis": [
+            "n1",
+            "s1"
+          ],
+          "count": 8,
+          "width_m": 2,
+          "rise_m": 0.65,
+          "fill": 0.36
+        },
+        {
+          "axis": [
+            "n2",
+            "s2"
+          ],
+          "count": 1,
+          "width_m": 7.4,
+          "rise_m": 2.1,
+          "fill": 0.97
+        },
+        {
+          "axis": [
+            "n3",
+            "s3"
+          ],
+          "count": 7,
+          "width_m": 2.6,
+          "rise_m": 0.7,
+          "fill": 0.36
+        },
+        {
+          "axis": [
+            "n4",
+            "s4"
+          ],
+          "count": 7,
+          "width_m": 2.6,
+          "rise_m": 0.7,
+          "fill": 0.36
+        }
+      ]
+    },
+    "evidence": "Mapped stepped shell. Project photographs show grey metal walls, a red front corner, glazed entrance, long raised spine and repeated roof lights. Placement on the parking side, heights, opening spacing and vent count estimated.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/1111560293"
+      },
+      {
+        "name": "Kingsbud, Elmoris industrial project, facade reference only",
+        "url": "https://www.kingsbud.lt/projektai/pramoniniai-pastatai/elmoris-gamykla-vilnius"
+      },
+      {
+        "name": "PST Group, overhead exterior reference only",
+        "url": "https://www.pst.lt/lt/projektai/elmoris-gamykla"
+      }
+    ],
+    "anchors": {
+      "front": [
+        25.1962,
+        54.64528
+      ],
+      "n0": [
+        25.19584,
+        54.64666
+      ],
+      "s0": [
+        25.195795,
+        54.64556
+      ],
+      "n1": [
+        25.19624,
+        54.64666
+      ],
+      "s1": [
+        25.196195,
+        54.64556
+      ],
+      "n2": [
+        25.19669,
+        54.64666
+      ],
+      "s2": [
+        25.196645,
+        54.64556
+      ],
+      "n3": [
+        25.19704,
+        54.64666
+      ],
+      "s3": [
+        25.196995,
+        54.64556
+      ],
+      "n4": [
+        25.19739,
+        54.64666
+      ],
+      "s4": [
+        25.197345,
+        54.64556
+      ]
+    }
+  }
+]

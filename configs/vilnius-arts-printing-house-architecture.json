@@ -1,0 +1,60 @@
+[
+  {
+    "target": "building-osm-way-107619714",
+    "name": "Arts Printing House",
+    "recipe": "arts_printing_house",
+    "anchors": {},
+    "evidence": "Red hipped ranges around the irregular former printing yard Rows of factory windows and a green enclosed upper link. Open House Vilnius includes this performing arts venue in the architectural atlas. Its former industrial courtyard is unusually large for the Old Town. Heights, materials and secondary dimensions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/menu-spaustuve-arts-printing-house/"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.govilnius.lt/susitikite/vietu-paieska/menu-spaustuve"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/node/1236533332"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/107619714"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/1194211688"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-1194211688",
+    "name": "Arts Printing House Enclosed Link",
+    "recipe": "printing_link",
+    "anchors": {},
+    "evidence": "Red hipped ranges around the irregular former printing yard Rows of factory windows and a green enclosed upper link. Open House Vilnius includes this performing arts venue in the architectural atlas. Its former industrial courtyard is unusually large for the Old Town. Heights, materials and secondary dimensions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/menu-spaustuve-arts-printing-house/"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.govilnius.lt/susitikite/vietu-paieska/menu-spaustuve"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/node/1236533332"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/107619714"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/1194211688"
+      }
+    ]
+  }
+]

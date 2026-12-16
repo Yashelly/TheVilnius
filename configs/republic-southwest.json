@@ -1,0 +1,42 @@
+{
+  "id": "republic-southwest",
+  "title": "Abiejų Tautų Respublikos Southwestern Crossing",
+  "bbox": [
+    25.118014,
+    54.624254,
+    25.124214,
+    54.627854
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "republic-southwest",
+      "name": "Abiejų Tautų Respublikos Southwestern Crossing",
+      "lon": 25.121114,
+      "lat": 54.626054,
+      "camera": {
+        "offset": [
+          -58,
+          76,
+          -47
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "47301253",
+      "osm_bridge_outline": "586922057",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 7.6,
+        "surface": "asphalt",
+        "deck_lift_m": 1.6,
+        "axis_width_m": 7.6
+      },
+      "profile_method": "Mapped bridge outline and road alignment. Width and clearance are estimated."
+    }
+  ]
+}

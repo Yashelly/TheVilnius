@@ -1,0 +1,49 @@
+{
+  "id": "voke-halt",
+  "title": "Vokė Railway Halt",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.12637,
+    54.632384,
+    25.13017,
+    54.634584
+  ],
+  "landmarks": [
+    {
+      "id": "voke-halt",
+      "name": "Vokė Railway Halt",
+      "lon": 25.12827,
+      "lat": 54.633484,
+      "camera": {
+        "eye": [
+          25.12789,
+          54.63311
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.12827,
+          54.633484
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "station_rail": true,
+  "architecture_file": "vilnius-voke-halt-architecture.json",
+  "platform_decks": {
+    "106898724": {
+      "name": "Vokė North Platform",
+      "width_m": 2.4,
+      "evidence": "Mapped platform centreline and unsheltered status. Width estimated."
+    },
+    "109281628": {
+      "name": "Vokė South Platform",
+      "width_m": 2.4,
+      "evidence": "Mapped platform centreline and unsheltered status. Width estimated."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "jeruzales-market",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Jeruzalė Market",
+  "bbox": [
+    25.276818,
+    54.742731,
+    25.279718,
+    54.744631
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "jeruzales-market",
+      "name": "Jeruzalė Market",
+      "lon": 25.27841,
+      "lat": 54.74365,
+      "camera": {
+        "eye": [
+          25.27811,
+          54.74414
+        ],
+        "eye_height_m": 48,
+        "look_at": [
+          25.27828,
+          54.74365
+        ],
+        "target_height_m": 1.6
+      }
+    }
+  ],
+  "architecture_file": "vilnius-jeruzales-market-architecture.json",
+  "building_overrides": {
+    "building-osm-way-1528049645": {
+      "name": "Jeruzalė Market · West pavilion",
+      "height_m": 3.54,
+      "height_method": "Estimated ridge for the low covered stalls visible in overhead imagery.",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    },
+    "building-osm-way-1528049646": {
+      "name": "Jeruzalė Market · Central pavilion",
+      "height_m": 3.54,
+      "height_method": "Estimated ridge for the low covered stalls visible in overhead imagery.",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    },
+    "building-osm-way-1528049647": {
+      "name": "Jeruzalė Market · South pavilion",
+      "height_m": 3.54,
+      "height_method": "Estimated ridge for the low covered stalls visible in overhead imagery.",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    },
+    "building-osm-way-1528049648": {
+      "name": "Jeruzalė Market · North pavilion",
+      "height_m": 3.54,
+      "height_method": "Estimated ridge for the low covered stalls visible in overhead imagery.",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    },
+    "building-osm-way-51850642": {
+      "height_m": 6.5,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.5 m, body 6.5 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/661430990"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-51850642"
+    ]
+  }
+}

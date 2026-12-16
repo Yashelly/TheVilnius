@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-103687050",
+    "name": "Second Chapel of the Vilnius Calvary",
+    "recipe": "calvary_second",
+    "anchors": {
+      "left": [
+        25.2942893,
+        54.728398
+      ],
+      "right": [
+        25.294369,
+        54.7284042
+      ]
+    },
+    "evidence": "Low red gable above a rounded apse Pale triangular pediment and arched iron gate. The second station belongs to the city pilgrimage route. The surviving chapel has a simple exterior identified by its footprint and entrance. Heights, materials and secondary dimensions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://cityofmercy.lt/lt_LT/marsrutai/vilniaus-kalvariju-kryziaus-kelias/"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://cityofmercy.lt/wp-content/uploads/2017/12/2-2-600x400.jpg"
+      },
+      {
+        "name": "Exterior, context or mapped geometry",
+        "url": "https://www.openstreetmap.org/way/103687050"
+      }
+    ]
+  }
+]

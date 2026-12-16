@@ -1,0 +1,52 @@
+[
+  {
+    "target": "building-osm-way-38169160",
+    "name": "BIG Vilnius Shopping Centre",
+    "recipe": "big_vilnius",
+    "evidence": "The low shopping centre folds around an open car park. Orange shopfront bands, a rounded glazed corner entrance and a flat roof with distinct raised service boxes identify the hall. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Centre operator and address",
+        "url": "https://www.big-vilnius.lt/kontaktai/"
+      },
+      {
+        "name": "Parking-side facade photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Prekybos_centro_Big_Vilnius_fasadas.jpg"
+      },
+      {
+        "name": "OSM building outline",
+        "url": "https://www.openstreetmap.org/way/38169160"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "forecourt_n": [
+        25.228568,
+        54.7401634
+      ],
+      "forecourt_w": [
+        25.2278297,
+        54.7398188
+      ],
+      "forecourt_e": [
+        25.2290519,
+        54.7398318
+      ],
+      "roof_n": [
+        25.2287085,
+        54.7410294
+      ],
+      "roof_e": [
+        25.2298578,
+        54.7402226
+      ],
+      "street_end": [
+        25.2272376,
+        54.7402317
+      ]
+    }
+  }
+]

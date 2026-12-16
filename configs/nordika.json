@@ -1,0 +1,55 @@
+{
+  "id": "nordika",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Nordika Shopping Valley",
+  "bbox": [
+    25.2728,
+    54.6496,
+    25.281,
+    54.6541
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "nordika",
+      "name": "Nordika Shopping Valley",
+      "lon": 25.27748,
+      "lat": 54.65238,
+      "camera": {
+        "eye": [
+          25.27819,
+          54.65165
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.27748,
+          54.65238
+        ],
+        "target_height_m": 4.7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-nordika-architecture.json",
+  "building_overrides": {
+    "building-osm-way-232491805": {
+      "height_m": 14.0,
+      "height_status": "Estimated",
+      "height_method": "Blue walls about 14 m, scaled from the 2015 photograph (the municipal LAS does not cover the site); the yellow front is the entrance canopy (2025 photographs); docs/evidence/claude-retail-2026-12-15",
+      "url": "https://commons.wikimedia.org/wiki/File:Ikea_in_Vlnius_-_panoramio.jpg"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-232491805"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Banginis Retail Park",
+    "recipe": "banginis_retail",
+    "target": "building-osm-way-93394101",
+    "anchors": {
+      "entrance_a": [
+        25.2990009,
+        54.7096423
+      ],
+      "entrance_b": [
+        25.2988445,
+        54.7093287
+      ],
+      "entrance_c": [
+        25.3001275,
+        54.7098712
+      ],
+      "entrance_d": [
+        25.3010798,
+        54.7097127
+      ],
+      "roof_n": [
+        25.29941,
+        54.71081
+      ],
+      "roof_s": [
+        25.29903,
+        54.70931
+      ]
+    },
+    "evidence": "The published operating retail park and exterior image identify the frontage, its outdoor entrances and its deep car park. Later redevelopment drawings describe a separate proposal. Model dimensions and materials are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.balticred.com/object/banginis-prekybos-parkas-vilniuje/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.architekturumai.lt/wp-content/uploads/2025-02-05_-VRAT_-P.-Luksio-g.-_isvada_DDred_2025-03-03.pdf"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/93394101"
+      }
+    ]
+  }
+]

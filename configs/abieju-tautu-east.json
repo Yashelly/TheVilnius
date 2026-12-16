@@ -1,0 +1,40 @@
+{
+  "id": "abieju-tautu-east",
+  "title": "Abiejų Tautų Respublikos Road Viaduct",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.141518,
+    54.629753,
+    25.148918,
+    54.633053
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "abieju-tautu-east",
+      "name": "Abiejų Tautų Respublikos Road Viaduct",
+      "lon": 25.145218,
+      "lat": 54.631403,
+      "camera": {
+        "offset": [
+          22,
+          53,
+          102
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "18603386",
+      "osm_bridge_outline": "586922053",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 10.6,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ],
+  "station_rail": true,
+  "terrain_source": "skadi"
+}

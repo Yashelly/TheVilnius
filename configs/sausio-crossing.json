@@ -1,0 +1,46 @@
+{
+  "id": "sausio-crossing",
+  "title": "Sausio 13-osios Street Crossing",
+  "bbox": [
+    25.206258,
+    54.686189,
+    25.212058,
+    54.689389
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "sausio-crossing",
+      "name": "Sausio 13-osios Street Crossing",
+      "lon": 25.209158,
+      "lat": 54.687789,
+      "camera": {
+        "eye": [
+          25.2096,
+          54.68829
+        ],
+        "eye_height_m": 30,
+        "look_at": [
+          25.209158,
+          54.687789
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "4963504",
+      "osm_bridge_outline": "1412476673",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 13.2,
+        "parallel_carriageways": [],
+        "deck_lift_m": 4.8,
+        "surface": "asphalt"
+      },
+      "profile_method": "Mapped beam deck boundary and road axis. Deck rise above terrain is estimated from the lower road and the mapped crossing order."
+    }
+  ]
+}

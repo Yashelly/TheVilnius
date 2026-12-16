@@ -1,0 +1,219 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-12",
+  "method": "Estimated building context zones in WGS84. Mapped roof and facade tags take precedence.",
+  "areas": {
+    "justiniskes-east": {
+      "default": "estate",
+      "zones": []
+    }
+  },
+  "source": {
+    "name": "Justiniškės obliques · Wikimedia Commons (see each roof for its file)",
+    "url": "https://commons.wikimedia.org/wiki/Category:Justini%C5%A1k%C4%97s",
+    "license": "See individual credits in docs/references/justiniskes-detail.md. No photographs embedded."
+  },
+  "sources": {
+    "pair": {
+      "name": "Umnik, 14 August 2009, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Justinishkes_Vilnius2.JPG"
+    },
+    "approach": {
+      "name": "Augustas Didžgalvis (BigHead), 5 November 2023, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Justiniskes_2023_by_Augustas_Didzgalvis.jpg"
+    },
+    "8444750": {
+      "name": "Augustas Didžgalvis (BigHead), November 2023, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sietuvos_by_Augustas_Didzgalvis.jpg"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-60597764",
+      "name": "Justiniškių g. 103",
+      "family": "Justiniškės residential towers",
+      "variant": "concrete-panels",
+      "body_color": "#99735e",
+      "display_floors": 17,
+      "facing_deg": 180,
+      "depth_m": 4.5,
+      "secondary_elevations": true,
+      "sources": [
+        "pair",
+        "approach"
+      ],
+      "map": "https://www.openstreetmap.org/way/60597764",
+      "evidence": "Observed warm wall fields and pale stacked balconies on the market approach. Derived tower identity from the pair flanking the road. Estimated tone. Synthetic panel joints and balcony spacing, not a structural material survey."
+    },
+    {
+      "target": "building-osm-relation-8444750",
+      "name": "Sietuvos progimnazija",
+      "family": "Justiniškės classroom ranges",
+      "variant": "interwar",
+      "body_color": "#d6d3c7",
+      "display_floors": 3,
+      "facing_deg": 180,
+      "depth_m": 7,
+      "secondary_elevations": true,
+      "sources": [
+        "8444750"
+      ],
+      "map": "https://www.openstreetmap.org/relation/8444750",
+      "evidence": "Observed pale wall fields and regular classroom windows. Derived mapped ranges and storeys. Estimated tone. Synthetic rows of paired openings use the masonry window template. The template name does not date the building."
+    }
+  ],
+  "buildings": {
+    "building-osm-way-60597764": {
+      "color": "#695951",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Justinishkes_Vilnius2.JPG",
+      "evidence": "Umnik, 2009. Broad flat crown under a smaller central headhouse. Mapped outline retained. Estimated positions, finish and relief.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22317992,
+              54.71868223
+            ],
+            [
+              25.22345364,
+              54.71868223
+            ]
+          ],
+          "width_m": 11,
+          "rise_m": 0.65
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22325457,
+              54.71868223
+            ],
+            [
+              25.22337899,
+              54.71868223
+            ]
+          ],
+          "width_m": 6.6,
+          "rise_m": 3.3
+        }
+      ]
+    },
+    "building-osm-relation-8444750": {
+      "color": "#606971",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Sietuvos_by_Augustas_Didzgalvis.jpg",
+      "evidence": "Didžgalvis, 2023. Raised teaching ranges, lower stadium-side hall with roof services and three mapped voids. Mapped outline retained. Estimated positions, finish and relief.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22727707,
+              54.72133179
+            ],
+            [
+              25.22772813,
+              54.72133179
+            ]
+          ],
+          "width_m": 14,
+          "rise_m": 1.1
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22718375,
+              54.72162873
+            ],
+            [
+              25.22772813,
+              54.72162873
+            ]
+          ],
+          "width_m": 14,
+          "rise_m": 1.1
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22730818,
+              54.72139478
+            ],
+            [
+              25.22730818,
+              54.72156574
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 1.1
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22777479,
+              54.7212418
+            ],
+            [
+              25.22777479,
+              54.72169172
+            ]
+          ],
+          "width_m": 5.9,
+          "rise_m": 1.1
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22690378,
+              54.72136778
+            ],
+            [
+              25.22709042,
+              54.72136778
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.85
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22691933,
+              54.72137678
+            ],
+            [
+              25.22691933,
+              54.72142177
+            ]
+          ],
+          "width_m": 1.7,
+          "rise_m": 0.85
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.22698155,
+              54.72130479
+            ],
+            [
+              25.22705932,
+              54.72130479
+            ]
+          ],
+          "width_m": 1.7,
+          "rise_m": 0.7
+        }
+      ]
+    }
+  }
+}

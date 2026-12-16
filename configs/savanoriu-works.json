@@ -1,0 +1,50 @@
+{
+  "id": "savanoriu-works",
+  "title": "Elektrinės and Geležinio Vilko",
+  "bbox": [
+    25.22655,
+    54.664,
+    25.239,
+    54.675
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-central-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "replace_geography": [
+      "osm-way-151571033-bridge-0"
+    ]
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "savanoriu-works",
+      "name": "Elektrinės and Geležinio Vilko",
+      "lon": 25.236646,
+      "lat": 54.671006,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-savanoriu-works-roofs.json"
+}

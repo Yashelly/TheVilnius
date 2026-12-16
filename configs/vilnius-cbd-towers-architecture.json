@@ -1,0 +1,1806 @@
+[
+ {
+  "recipe": "measured_massing",
+  "target": "building-grpk-626b7fe6-8be4-48a7-9e97-37f30e622f66",
+  "name": "3 Burės · Didžioji and Mažoji burė on their podium",
+  "areas": [
+   "pilot"
+  ],
+  "anchors": {
+   "base_l2_0": [
+    25.2793648,
+    54.696765
+   ],
+   "base_l2_1": [
+    25.2793304,
+    54.6967851
+   ],
+   "base_l2_2": [
+    25.2793333,
+    54.6968151
+   ],
+   "base_l2_3": [
+    25.279354,
+    54.6968189
+   ],
+   "base_l2_4": [
+    25.279457,
+    54.6968837
+   ],
+   "base_l2_5": [
+    25.2794921,
+    54.6968847
+   ],
+   "base_l2_6": [
+    25.2795173,
+    54.6968717
+   ],
+   "base_l2_7": [
+    25.2795178,
+    54.6968441
+   ],
+   "base_l2_8": [
+    25.2795364,
+    54.6968413
+   ],
+   "base_l2_9": [
+    25.2796091,
+    54.6967893
+   ],
+   "base_l2_10": [
+    25.279651,
+    54.6967862
+   ],
+   "base_l2_11": [
+    25.2796552,
+    54.6967753
+   ],
+   "base_l2_12": [
+    25.2796986,
+    54.6967574
+   ],
+   "base_l2_13": [
+    25.2797004,
+    54.6967416
+   ],
+   "base_l2_14": [
+    25.2796298,
+    54.6967081
+   ],
+   "base_l2_15": [
+    25.2796222,
+    54.6966949
+   ],
+   "base_l2_16": [
+    25.2795721,
+    54.6966955
+   ],
+   "base_l2_17": [
+    25.2794687,
+    54.6967638
+   ],
+   "base_l2_18": [
+    25.2794304,
+    54.6967652
+   ],
+   "base_l2_19": [
+    25.2794222,
+    54.6967777
+   ],
+   "didzioji_c": [
+    25.2792465,
+    54.6966339
+   ],
+   "didzioji_0": [
+    25.2789904,
+    54.6966102
+   ],
+   "didzioji_1": [
+    25.2789459,
+    54.6966501
+   ],
+   "didzioji_2": [
+    25.2790088,
+    54.6967061
+   ],
+   "didzioji_3": [
+    25.2791004,
+    54.6967748
+   ],
+   "didzioji_4": [
+    25.2791956,
+    54.6968175
+   ],
+   "didzioji_5": [
+    25.2792686,
+    54.6967938
+   ],
+   "didzioji_6": [
+    25.2793452,
+    54.6967597
+   ],
+   "didzioji_7": [
+    25.2794015,
+    54.6967179
+   ],
+   "didzioji_8": [
+    25.2794337,
+    54.6966814
+   ],
+   "didzioji_9": [
+    25.279474,
+    54.6966163
+   ],
+   "didzioji_10": [
+    25.2794773,
+    54.6965809
+   ],
+   "didzioji_11": [
+    25.2794086,
+    54.696535
+   ],
+   "didzioji_12": [
+    25.2793984,
+    54.6965282
+   ],
+   "didzioji_13": [
+    25.27939,
+    54.6965225
+   ],
+   "didzioji_14": [
+    25.2793224,
+    54.6965213
+   ],
+   "didzioji_15": [
+    25.2792465,
+    54.6965275
+   ],
+   "didzioji_16": [
+    25.279168,
+    54.6965399
+   ],
+   "didzioji_17": [
+    25.2791038,
+    54.6965578
+   ],
+   "didzioji_18": [
+    25.2790047,
+    54.6966036
+   ],
+   "mazoji_c": [
+    25.2797693,
+    54.6965607
+   ],
+   "mazoji_0": [
+    25.2796896,
+    54.6964778
+   ],
+   "mazoji_1": [
+    25.2796263,
+    54.6965029
+   ],
+   "mazoji_2": [
+    25.2795896,
+    54.6965175
+   ],
+   "mazoji_3": [
+    25.27956,
+    54.6965362
+   ],
+   "mazoji_4": [
+    25.2795675,
+    54.6965643
+   ],
+   "mazoji_5": [
+    25.279611,
+    54.6966428
+   ],
+   "mazoji_6": [
+    25.279658,
+    54.6966488
+   ],
+   "mazoji_7": [
+    25.2797193,
+    54.6966552
+   ],
+   "mazoji_8": [
+    25.2798666,
+    54.6966524
+   ],
+   "mazoji_9": [
+    25.2799175,
+    54.6966445
+   ],
+   "mazoji_10": [
+    25.2799979,
+    54.6966195
+   ],
+   "mazoji_11": [
+    25.2799971,
+    54.6965919
+   ],
+   "mazoji_12": [
+    25.2799474,
+    54.6964652
+   ],
+   "mazoji_13": [
+    25.2799165,
+    54.6964487
+   ],
+   "mazoji_14": [
+    25.2798753,
+    54.6964431
+   ]
+  },
+  "params": {
+   "fill": {
+    "height_m": 23.6,
+    "facade": "bands",
+    "color": "#7d8a8e"
+   },
+   "parts": [
+    {
+     "ring": [
+      "base_l2_0",
+      "base_l2_1",
+      "base_l2_2",
+      "base_l2_3",
+      "base_l2_4",
+      "base_l2_5",
+      "base_l2_6",
+      "base_l2_7",
+      "base_l2_8",
+      "base_l2_9",
+      "base_l2_10",
+      "base_l2_11",
+      "base_l2_12",
+      "base_l2_13",
+      "base_l2_14",
+      "base_l2_15",
+      "base_l2_16",
+      "base_l2_17",
+      "base_l2_18",
+      "base_l2_19"
+     ],
+     "base_m": 0,
+     "facade": "bands",
+     "color": "#8e989b",
+     "top": {
+      "height_m": 28.5
+     }
+    },
+    {
+     "ring": [
+      "didzioji_0",
+      "didzioji_1",
+      "didzioji_2",
+      "didzioji_3",
+      "didzioji_4",
+      "didzioji_5",
+      "didzioji_6",
+      "didzioji_7",
+      "didzioji_8",
+      "didzioji_9",
+      "didzioji_10",
+      "didzioji_11",
+      "didzioji_12",
+      "didzioji_13",
+      "didzioji_14",
+      "didzioji_15",
+      "didzioji_16",
+      "didzioji_17",
+      "didzioji_18"
+     ],
+     "base_m": 20,
+     "facade": "curtain",
+     "color": "#4c7182",
+     "top": {
+      "plane": {
+       "origin": "didzioji_c",
+       "z0_m": 84.1,
+       "rise_per_m": 0.184,
+       "bearing_deg": 310.7
+      },
+      "min_m": 82.0,
+      "max_m": 86.8
+     }
+    },
+    {
+     "ring": [
+      "mazoji_0",
+      "mazoji_1",
+      "mazoji_2",
+      "mazoji_3",
+      "mazoji_4",
+      "mazoji_5",
+      "mazoji_6",
+      "mazoji_7",
+      "mazoji_8",
+      "mazoji_9",
+      "mazoji_10",
+      "mazoji_11",
+      "mazoji_12",
+      "mazoji_13",
+      "mazoji_14"
+     ],
+     "base_m": 0,
+     "facade": "curtain",
+     "color": "#557a88",
+     "top": {
+      "plane": {
+       "origin": "mazoji_c",
+       "z0_m": 60.3,
+       "rise_per_m": 0.17,
+       "bearing_deg": 100.2
+      },
+      "min_m": 58.9,
+      "max_m": 62.4
+     }
+    }
+   ]
+  },
+  "evidence": "The cadastral footprint groups the podium and both original towers. The tower outlines are the OSM ways 90983867 (Didžioji burė, building part from min_height 20 m) and 90983865 (Mažoji burė). Roof planes are least-squares fits to 2 m cells of the municipal LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified): Didžioji 82.0–86.8 m, Mažoji 58.9–62.4 m above local ground, rms 1.03 and 0.36 m. Podium levels 23.6 and 28.5 m from the same LAS. The developer publishes 24 and 17 storeys, which the measured tops match. Facade colours and mullion spacing are illustrative.",
+  "sources": [
+   {
+    "name": "Developer project",
+    "url": "https://www.releven.lt/projects/3-bures/"
+   },
+   {
+    "name": "Owner property page (24 and 17 storeys)",
+    "url": "https://www.eastnine.com/en/properties/3bures-12"
+   },
+   {
+    "name": "Didžioji burė outline",
+    "url": "https://www.openstreetmap.org/way/90983867"
+   },
+   {
+    "name": "Mažoji burė outline",
+    "url": "https://www.openstreetmap.org/way/90983865"
+   },
+   {
+    "name": "Municipal LiDAR (see the study's las.json for files and dates)",
+    "url": "https://www.vilnius.lt/"
+   }
+  ]
+ },
+ {
+  "recipe": "measured_massing",
+  "target": "building-grpk-e84c1b47-8144-4248-a592-ce0b3e5dc0ab",
+  "name": "3 Burės · Trečioji burė",
+  "areas": [
+   "pilot"
+  ],
+  "anchors": {
+   "trecioji_c": [
+    25.2786096,
+    54.6974525
+   ],
+   "trecioji_0": [
+    25.2784905,
+    54.6976446
+   ],
+   "trecioji_1": [
+    25.2784641,
+    54.6976177
+   ],
+   "trecioji_2": [
+    25.278444,
+    54.6975839
+   ],
+   "trecioji_3": [
+    25.2784279,
+    54.6975332
+   ],
+   "trecioji_4": [
+    25.2784232,
+    54.69742
+   ],
+   "trecioji_5": [
+    25.2784098,
+    54.6973844
+   ],
+   "trecioji_6": [
+    25.2783611,
+    54.6973085
+   ],
+   "trecioji_7": [
+    25.278554,
+    54.6973208
+   ],
+   "trecioji_8": [
+    25.2786163,
+    54.697315
+   ],
+   "trecioji_9": [
+    25.2788178,
+    54.6972907
+   ],
+   "trecioji_10": [
+    25.2788319,
+    54.6973403
+   ],
+   "trecioji_11": [
+    25.2788664,
+    54.6974619
+   ],
+   "trecioji_12": [
+    25.2789089,
+    54.6975476
+   ],
+   "trecioji_13": [
+    25.2789183,
+    54.6975666
+   ]
+  },
+  "params": {
+   "parts": [
+    {
+     "ring": [
+      "trecioji_0",
+      "trecioji_1",
+      "trecioji_2",
+      "trecioji_3",
+      "trecioji_4",
+      "trecioji_5",
+      "trecioji_6",
+      "trecioji_7",
+      "trecioji_8",
+      "trecioji_9",
+      "trecioji_10",
+      "trecioji_11",
+      "trecioji_12",
+      "trecioji_13"
+     ],
+     "base_m": 0,
+     "facade": "curtain",
+     "color": "#4a6f84",
+     "top": {
+      "plane": {
+       "origin": "trecioji_c",
+       "z0_m": 75.5,
+       "rise_per_m": 0.387,
+       "bearing_deg": 226.6
+      },
+      "min_m": 69.5,
+      "max_m": 80.4
+     }
+    }
+   ]
+  },
+  "evidence": "The OSM outline 434901446 (967.3 m²) is wider than its cadastral host (710.8 m²); the LAS returns over the whole outline reach the tower top, so the tower follows the outline. Roof plane fitted to the LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified): 69.5–80.4 m, rms 1.97 m. The registry-based 73.6 m flat estimate is replaced by this measured sail.",
+  "sources": [
+   {
+    "name": "Trečioji burė outline",
+    "url": "https://www.openstreetmap.org/way/434901446"
+   },
+   {
+    "name": "Municipal LiDAR",
+    "url": "https://www.vilnius.lt/"
+   }
+  ]
+ },
+ {
+  "recipe": "measured_massing",
+  "target": "building-grpk-ac6ee626-76f0-4864-b502-7a3c6be6e5ee",
+  "name": "Lvivo g. 25 · lower body by 3 Burės",
+  "areas": [
+   "pilot"
+  ],
+  "anchors": {
+   "ac6e_l2_0": [
+    25.2784308,
+    54.6971463
+   ],
+   "ac6e_l2_1": [
+    25.278398,
+    54.6971692
+   ],
+   "ac6e_l2_2": [
+    25.2784055,
+    54.6972299
+   ],
+   "ac6e_l2_3": [
+    25.2784223,
+    54.6972373
+   ],
+   "ac6e_l2_4": [
+    25.2787749,
+    54.6971284
+   ],
+   "ac6e_l2_5": [
+    25.2787869,
+    54.6971403
+   ],
+   "ac6e_l2_6": [
+    25.2788062,
+    54.697141
+   ],
+   "ac6e_l2_7": [
+    25.2791376,
+    54.6970307
+   ],
+   "ac6e_l2_8": [
+    25.2792297,
+    54.6970079
+   ],
+   "ac6e_l2_9": [
+    25.2793879,
+    54.6969353
+   ],
+   "ac6e_l2_10": [
+    25.2793914,
+    54.6969253
+   ],
+   "ac6e_l2_11": [
+    25.2793301,
+    54.696883
+   ],
+   "ac6e_l2_12": [
+    25.2793054,
+    54.6968813
+   ],
+   "ac6e_l2_13": [
+    25.2792505,
+    54.6969216
+   ],
+   "ac6e_l2_14": [
+    25.2792109,
+    54.6969236
+   ],
+   "ac6e_l2_15": [
+    25.2791587,
+    54.696963
+   ],
+   "ac6e_l2_16": [
+    25.2791232,
+    54.6969638
+   ],
+   "ac6e_l2_17": [
+    25.2791126,
+    54.696977
+   ],
+   "ac6e_l2_18": [
+    25.279073,
+    54.6969789
+   ],
+   "ac6e_l2_19": [
+    25.2790437,
+    54.6970047
+   ],
+   "ac6e_l2_20": [
+    25.2790054,
+    54.6970061
+   ],
+   "ac6e_l2_21": [
+    25.2789976,
+    54.6970186
+   ],
+   "ac6e_l2_22": [
+    25.2789593,
+    54.6970201
+   ],
+   "ac6e_l2_23": [
+    25.2789515,
+    54.6970326
+   ],
+   "ac6e_l2_24": [
+    25.2789132,
+    54.6970341
+   ],
+   "ac6e_l2_25": [
+    25.2789054,
+    54.6970466
+   ],
+   "ac6e_l2_26": [
+    25.2788684,
+    54.6970476
+   ],
+   "ac6e_l2_27": [
+    25.2788593,
+    54.6970605
+   ],
+   "ac6e_l2_28": [
+    25.2788238,
+    54.6970613
+   ],
+   "ac6e_l2_29": [
+    25.2788132,
+    54.6970745
+   ],
+   "ac6e_l2_30": [
+    25.2787736,
+    54.6970764
+   ],
+   "ac6e_l2_31": [
+    25.278767,
+    54.6970885
+   ],
+   "ac6e_l2_32": [
+    25.2787083,
+    54.6970895
+   ],
+   "ac6e_l2_33": [
+    25.2786977,
+    54.6971027
+   ],
+   "ac6e_l2_34": [
+    25.2786569,
+    54.6971051
+   ],
+   "ac6e_l2_35": [
+    25.2786516,
+    54.6971166
+   ],
+   "ac6e_l2_36": [
+    25.2785928,
+    54.6971177
+   ],
+   "ac6e_l2_37": [
+    25.2785822,
+    54.6971308
+   ],
+   "ac6e_l2_38": [
+    25.2785002,
+    54.6971321
+   ],
+   "ac6e_l2_39": [
+    25.2784896,
+    54.6971453
+   ],
+   "ac6e_l3_0": [
+    25.2787824,
+    54.6968367
+   ],
+   "ac6e_l3_1": [
+    25.2788059,
+    54.6968455
+   ],
+   "ac6e_l3_2": [
+    25.2788078,
+    54.6968668
+   ],
+   "ac6e_l3_3": [
+    25.2788301,
+    54.6968722
+   ],
+   "ac6e_l3_4": [
+    25.2788319,
+    54.6968935
+   ],
+   "ac6e_l3_5": [
+    25.2788542,
+    54.6968989
+   ],
+   "ac6e_l3_6": [
+    25.2788632,
+    54.6969125
+   ],
+   "ac6e_l3_7": [
+    25.2789134,
+    54.6969113
+   ],
+   "ac6e_l3_8": [
+    25.278924,
+    54.6968981
+   ],
+   "ac6e_l3_9": [
+    25.2789685,
+    54.6968929
+   ],
+   "ac6e_l3_10": [
+    25.2789676,
+    54.696862
+   ],
+   "ac6e_l3_11": [
+    25.2788986,
+    54.696831
+   ],
+   "ac6e_l3_12": [
+    25.2788967,
+    54.6968096
+   ],
+   "ac6e_l3_13": [
+    25.2788659,
+    54.696792
+   ],
+   "ac6e_l3_14": [
+    25.27881,
+    54.6967935
+   ],
+   "ac6e_l3_15": [
+    25.2788047,
+    54.696805
+   ],
+   "ac6e_l3_16": [
+    25.2787828,
+    54.6968108
+   ],
+   "ac6e_l4_0": [
+    25.2787871,
+    54.6966475
+   ],
+   "ac6e_l4_1": [
+    25.278295,
+    54.6968075
+   ],
+   "ac6e_l4_2": [
+    25.2783411,
+    54.6969397
+   ],
+   "ac6e_l4_3": [
+    25.2783545,
+    54.6969468
+   ],
+   "ac6e_l4_4": [
+    25.2784257,
+    54.6969434
+   ],
+   "ac6e_l4_5": [
+    25.2784363,
+    54.6969302
+   ],
+   "ac6e_l4_6": [
+    25.2784792,
+    54.6969265
+   ],
+   "ac6e_l4_7": [
+    25.2784814,
+    54.6969066
+   ],
+   "ac6e_l4_8": [
+    25.2784355,
+    54.6969033
+   ],
+   "ac6e_l4_9": [
+    25.278435,
+    54.6968898
+   ],
+   "ac6e_l4_10": [
+    25.2784815,
+    54.6968893
+   ],
+   "ac6e_l4_11": [
+    25.278495,
+    54.6969037
+   ],
+   "ac6e_l4_12": [
+    25.2786133,
+    54.6969003
+   ],
+   "ac6e_l4_13": [
+    25.2787125,
+    54.696833
+   ],
+   "ac6e_l4_14": [
+    25.2787533,
+    54.6968305
+   ],
+   "ac6e_l4_15": [
+    25.2788271,
+    54.6967778
+   ],
+   "ac6e_l4_16": [
+    25.2788504,
+    54.6967776
+   ],
+   "ac6e_l4_17": [
+    25.2788553,
+    54.6967884
+   ],
+   "ac6e_l4_18": [
+    25.2788977,
+    54.696804
+   ],
+   "ac6e_l4_19": [
+    25.2789011,
+    54.696827
+   ],
+   "ac6e_l4_20": [
+    25.2789692,
+    54.6968572
+   ],
+   "ac6e_l4_21": [
+    25.2789765,
+    54.6968691
+   ],
+   "ac6e_l4_22": [
+    25.279086,
+    54.6968695
+   ],
+   "ac6e_l4_23": [
+    25.2790893,
+    54.6968924
+   ],
+   "ac6e_l4_24": [
+    25.2791574,
+    54.6969226
+   ],
+   "ac6e_l4_25": [
+    25.2791679,
+    54.6969366
+   ],
+   "ac6e_l4_26": [
+    25.2791975,
+    54.6969341
+   ],
+   "ac6e_l4_27": [
+    25.279204,
+    54.6969221
+   ],
+   "ac6e_l4_28": [
+    25.2792448,
+    54.6969196
+   ],
+   "ac6e_l4_29": [
+    25.2793089,
+    54.6968727
+   ],
+   "ac6e_l4_30": [
+    25.2792498,
+    54.6968288
+   ],
+   "ac6e_l4_31": [
+    25.2791778,
+    54.696828
+   ],
+   "ac6e_l4_32": [
+    25.2791096,
+    54.6967903
+   ],
+   "ac6e_l4_33": [
+    25.2790834,
+    54.6967886
+   ],
+   "ac6e_l4_34": [
+    25.2790762,
+    54.6967767
+   ],
+   "ac6e_l4_35": [
+    25.2790365,
+    54.6967756
+   ],
+   "ac6e_l4_36": [
+    25.2790339,
+    54.6967534
+   ],
+   "ac6e_l4_37": [
+    25.2789887,
+    54.6967357
+   ],
+   "ac6e_l4_38": [
+    25.2789835,
+    54.6967236
+   ],
+   "ac6e_l4_39": [
+    25.2789185,
+    54.6967229
+   ],
+   "ac6e_l4_40": [
+    25.2789136,
+    54.6967121
+   ],
+   "ac6e_l5_0": [
+    25.2783752,
+    54.6969454
+   ],
+   "ac6e_l5_1": [
+    25.2783508,
+    54.6969669
+   ],
+   "ac6e_l5_2": [
+    25.2783697,
+    54.6970218
+   ],
+   "ac6e_l5_3": [
+    25.2783507,
+    54.6970319
+   ],
+   "ac6e_l5_4": [
+    25.2783641,
+    54.6970771
+   ],
+   "ac6e_l5_5": [
+    25.2783873,
+    54.6970822
+   ],
+   "ac6e_l5_6": [
+    25.2783947,
+    54.6971396
+   ],
+   "ac6e_l5_7": [
+    25.2784084,
+    54.6971461
+   ],
+   "ac6e_l5_8": [
+    25.2784741,
+    54.6971455
+   ],
+   "ac6e_l5_9": [
+    25.2784892,
+    54.6971318
+   ],
+   "ac6e_l5_10": [
+    25.2785507,
+    54.6971301
+   ],
+   "ac6e_l5_11": [
+    25.2785586,
+    54.6971176
+   ],
+   "ac6e_l5_12": [
+    25.2786187,
+    54.6971163
+   ],
+   "ac6e_l5_13": [
+    25.2786279,
+    54.6971034
+   ],
+   "ac6e_l5_14": [
+    25.2786881,
+    54.6971021
+   ],
+   "ac6e_l5_15": [
+    25.2786973,
+    54.6970892
+   ],
+   "ac6e_l5_16": [
+    25.2787381,
+    54.6970867
+   ],
+   "ac6e_l5_17": [
+    25.2787434,
+    54.6970752
+   ],
+   "ac6e_l5_18": [
+    25.2788036,
+    54.6970739
+   ],
+   "ac6e_l5_19": [
+    25.2788128,
+    54.697061
+   ],
+   "ac6e_l5_20": [
+    25.2788497,
+    54.69706
+   ],
+   "ac6e_l5_21": [
+    25.2788589,
+    54.6970471
+   ],
+   "ac6e_l5_22": [
+    25.2788944,
+    54.6970463
+   ],
+   "ac6e_l5_23": [
+    25.278905,
+    54.6970331
+   ],
+   "ac6e_l5_24": [
+    25.2789445,
+    54.6970312
+   ],
+   "ac6e_l5_25": [
+    25.2789511,
+    54.6970191
+   ],
+   "ac6e_l5_26": [
+    25.2789894,
+    54.6970177
+   ],
+   "ac6e_l5_27": [
+    25.2789972,
+    54.6970052
+   ],
+   "ac6e_l5_28": [
+    25.2790355,
+    54.6970037
+   ],
+   "ac6e_l5_29": [
+    25.2790661,
+    54.6969775
+   ],
+   "ac6e_l5_30": [
+    25.2791016,
+    54.6969767
+   ],
+   "ac6e_l5_31": [
+    25.2791122,
+    54.6969635
+   ],
+   "ac6e_l5_32": [
+    25.2791541,
+    54.6969604
+   ],
+   "ac6e_l5_33": [
+    25.2791577,
+    54.6969316
+   ],
+   "ac6e_l5_34": [
+    25.2790868,
+    54.6968964
+   ],
+   "ac6e_l5_35": [
+    25.2790804,
+    54.6968715
+   ],
+   "ac6e_l5_36": [
+    25.2790317,
+    54.69687
+   ],
+   "ac6e_l5_37": [
+    25.2790166,
+    54.6968836
+   ],
+   "ac6e_l5_38": [
+    25.2789758,
+    54.6968861
+   ],
+   "ac6e_l5_39": [
+    25.2789705,
+    54.6968976
+   ],
+   "ac6e_l5_40": [
+    25.2789309,
+    54.6968996
+   ],
+   "ac6e_l5_41": [
+    25.2789015,
+    54.6969253
+   ],
+   "ac6e_l5_42": [
+    25.2788633,
+    54.6969268
+   ],
+   "ac6e_l5_43": [
+    25.2788554,
+    54.6969393
+   ],
+   "ac6e_l5_44": [
+    25.2788172,
+    54.6969407
+   ],
+   "ac6e_l5_45": [
+    25.2788093,
+    54.6969532
+   ],
+   "ac6e_l5_46": [
+    25.2787724,
+    54.6969543
+   ],
+   "ac6e_l5_47": [
+    25.2787632,
+    54.6969672
+   ],
+   "ac6e_l5_48": [
+    25.2787277,
+    54.696968
+   ],
+   "ac6e_l5_49": [
+    25.2787171,
+    54.6969812
+   ],
+   "ac6e_l5_50": [
+    25.2786776,
+    54.6969831
+   ],
+   "ac6e_l5_51": [
+    25.278671,
+    54.6969951
+   ],
+   "ac6e_l5_52": [
+    25.2786478,
+    54.6969954
+   ],
+   "ac6e_l5_53": [
+    25.2786429,
+    54.6969846
+   ],
+   "ac6e_l5_54": [
+    25.2786241,
+    54.6969821
+   ],
+   "ac6e_l5_55": [
+    25.2786228,
+    54.6969616
+   ],
+   "ac6e_l5_56": [
+    25.2786,
+    54.6969554
+   ],
+   "ac6e_l5_57": [
+    25.2785975,
+    54.6969333
+   ],
+   "ac6e_l5_58": [
+    25.2785393,
+    54.6969023
+   ],
+   "ac6e_l5_59": [
+    25.278511,
+    54.6969045
+   ],
+   "ac6e_l5_60": [
+    25.2784828,
+    54.6969297
+   ],
+   "ac6e_l5_61": [
+    25.2784432,
+    54.6969317
+   ],
+   "ac6e_l5_62": [
+    25.2784367,
+    54.6969437
+   ]
+  },
+  "params": {
+   "fill": {
+    "height_m": 8.9,
+    "facade": "bands",
+    "color": "#8e989b"
+   },
+   "parts": [
+    {
+     "ring": [
+      "ac6e_l2_0",
+      "ac6e_l2_1",
+      "ac6e_l2_2",
+      "ac6e_l2_3",
+      "ac6e_l2_4",
+      "ac6e_l2_5",
+      "ac6e_l2_6",
+      "ac6e_l2_7",
+      "ac6e_l2_8",
+      "ac6e_l2_9",
+      "ac6e_l2_10",
+      "ac6e_l2_11",
+      "ac6e_l2_12",
+      "ac6e_l2_13",
+      "ac6e_l2_14",
+      "ac6e_l2_15",
+      "ac6e_l2_16",
+      "ac6e_l2_17",
+      "ac6e_l2_18",
+      "ac6e_l2_19",
+      "ac6e_l2_20",
+      "ac6e_l2_21",
+      "ac6e_l2_22",
+      "ac6e_l2_23",
+      "ac6e_l2_24",
+      "ac6e_l2_25",
+      "ac6e_l2_26",
+      "ac6e_l2_27",
+      "ac6e_l2_28",
+      "ac6e_l2_29",
+      "ac6e_l2_30",
+      "ac6e_l2_31",
+      "ac6e_l2_32",
+      "ac6e_l2_33",
+      "ac6e_l2_34",
+      "ac6e_l2_35",
+      "ac6e_l2_36",
+      "ac6e_l2_37",
+      "ac6e_l2_38",
+      "ac6e_l2_39"
+     ],
+     "base_m": 0,
+     "facade": "bands",
+     "color": "#8e989b",
+     "top": {
+      "height_m": 12.6
+     }
+    },
+    {
+     "ring": [
+      "ac6e_l3_0",
+      "ac6e_l3_1",
+      "ac6e_l3_2",
+      "ac6e_l3_3",
+      "ac6e_l3_4",
+      "ac6e_l3_5",
+      "ac6e_l3_6",
+      "ac6e_l3_7",
+      "ac6e_l3_8",
+      "ac6e_l3_9",
+      "ac6e_l3_10",
+      "ac6e_l3_11",
+      "ac6e_l3_12",
+      "ac6e_l3_13",
+      "ac6e_l3_14",
+      "ac6e_l3_15",
+      "ac6e_l3_16"
+     ],
+     "base_m": 0,
+     "facade": "bands",
+     "color": "#8e989b",
+     "top": {
+      "height_m": 12.6
+     }
+    },
+    {
+     "ring": [
+      "ac6e_l4_0",
+      "ac6e_l4_1",
+      "ac6e_l4_2",
+      "ac6e_l4_3",
+      "ac6e_l4_4",
+      "ac6e_l4_5",
+      "ac6e_l4_6",
+      "ac6e_l4_7",
+      "ac6e_l4_8",
+      "ac6e_l4_9",
+      "ac6e_l4_10",
+      "ac6e_l4_11",
+      "ac6e_l4_12",
+      "ac6e_l4_13",
+      "ac6e_l4_14",
+      "ac6e_l4_15",
+      "ac6e_l4_16",
+      "ac6e_l4_17",
+      "ac6e_l4_18",
+      "ac6e_l4_19",
+      "ac6e_l4_20",
+      "ac6e_l4_21",
+      "ac6e_l4_22",
+      "ac6e_l4_23",
+      "ac6e_l4_24",
+      "ac6e_l4_25",
+      "ac6e_l4_26",
+      "ac6e_l4_27",
+      "ac6e_l4_28",
+      "ac6e_l4_29",
+      "ac6e_l4_30",
+      "ac6e_l4_31",
+      "ac6e_l4_32",
+      "ac6e_l4_33",
+      "ac6e_l4_34",
+      "ac6e_l4_35",
+      "ac6e_l4_36",
+      "ac6e_l4_37",
+      "ac6e_l4_38",
+      "ac6e_l4_39",
+      "ac6e_l4_40"
+     ],
+     "base_m": 0,
+     "facade": "bands",
+     "color": "#8e989b",
+     "top": {
+      "height_m": 22.9
+     }
+    },
+    {
+     "ring": [
+      "ac6e_l5_0",
+      "ac6e_l5_1",
+      "ac6e_l5_2",
+      "ac6e_l5_3",
+      "ac6e_l5_4",
+      "ac6e_l5_5",
+      "ac6e_l5_6",
+      "ac6e_l5_7",
+      "ac6e_l5_8",
+      "ac6e_l5_9",
+      "ac6e_l5_10",
+      "ac6e_l5_11",
+      "ac6e_l5_12",
+      "ac6e_l5_13",
+      "ac6e_l5_14",
+      "ac6e_l5_15",
+      "ac6e_l5_16",
+      "ac6e_l5_17",
+      "ac6e_l5_18",
+      "ac6e_l5_19",
+      "ac6e_l5_20",
+      "ac6e_l5_21",
+      "ac6e_l5_22",
+      "ac6e_l5_23",
+      "ac6e_l5_24",
+      "ac6e_l5_25",
+      "ac6e_l5_26",
+      "ac6e_l5_27",
+      "ac6e_l5_28",
+      "ac6e_l5_29",
+      "ac6e_l5_30",
+      "ac6e_l5_31",
+      "ac6e_l5_32",
+      "ac6e_l5_33",
+      "ac6e_l5_34",
+      "ac6e_l5_35",
+      "ac6e_l5_36",
+      "ac6e_l5_37",
+      "ac6e_l5_38",
+      "ac6e_l5_39",
+      "ac6e_l5_40",
+      "ac6e_l5_41",
+      "ac6e_l5_42",
+      "ac6e_l5_43",
+      "ac6e_l5_44",
+      "ac6e_l5_45",
+      "ac6e_l5_46",
+      "ac6e_l5_47",
+      "ac6e_l5_48",
+      "ac6e_l5_49",
+      "ac6e_l5_50",
+      "ac6e_l5_51",
+      "ac6e_l5_52",
+      "ac6e_l5_53",
+      "ac6e_l5_54",
+      "ac6e_l5_55",
+      "ac6e_l5_56",
+      "ac6e_l5_57",
+      "ac6e_l5_58",
+      "ac6e_l5_59",
+      "ac6e_l5_60",
+      "ac6e_l5_61",
+      "ac6e_l5_62"
+     ],
+     "base_m": 0,
+     "facade": "bands",
+     "color": "#8e989b",
+     "top": {
+      "height_m": 27.6
+     }
+    }
+   ]
+  },
+  "evidence": "The cadastral footprint has no registry storeys and carried a 12.8 m footprint-rule height. The municipal LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified) shows roof levels at 8.9, 12.6, 22.9, 27.6 m; each level's outline is the union of its 1.5 m cells, opened by 1 m and simplified by 0.6 m. A small strip of Didžioji burė over this footprint is drawn with that tower.",
+  "sources": [
+   {
+    "name": "Municipal LiDAR",
+    "url": "https://www.vilnius.lt/"
+   }
+  ]
+ },
+ {
+  "recipe": "measured_massing",
+  "target": "building-osm-way-122570868",
+  "name": "Grand Office",
+  "areas": [
+   "vilnius-outlet"
+  ],
+  "anchors": {
+   "grand_l1_0": [
+    25.2106521,
+    54.7024409
+   ],
+   "grand_l1_1": [
+    25.2105886,
+    54.7024604
+   ],
+   "grand_l1_2": [
+    25.2105834,
+    54.7024699
+   ],
+   "grand_l1_3": [
+    25.2106917,
+    54.7026265
+   ],
+   "grand_l1_4": [
+    25.2107083,
+    54.7026312
+   ],
+   "grand_l1_5": [
+    25.2107661,
+    54.7026179
+   ],
+   "grand_l1_6": [
+    25.2107623,
+    54.7025674
+   ],
+   "grand_l1_7": [
+    25.2107395,
+    54.7025612
+   ],
+   "grand_l1_8": [
+    25.2107352,
+    54.7025376
+   ],
+   "grand_l1_9": [
+    25.2107154,
+    54.7025345
+   ],
+   "grand_l1_10": [
+    25.2107141,
+    54.7025013
+   ],
+   "grand_l1_11": [
+    25.210691,
+    54.7024943
+   ],
+   "grand_l1_12": [
+    25.210688,
+    54.7024587
+   ],
+   "grand_l2_0": [
+    25.2106985,
+    54.7024276
+   ],
+   "grand_l2_1": [
+    25.2106944,
+    54.702491
+   ],
+   "grand_l2_2": [
+    25.2107607,
+    54.7024937
+   ],
+   "grand_l2_3": [
+    25.2107594,
+    54.7025101
+   ],
+   "grand_l2_4": [
+    25.2107174,
+    54.7025102
+   ],
+   "grand_l2_5": [
+    25.2107179,
+    54.7025305
+   ],
+   "grand_l2_6": [
+    25.2107505,
+    54.7025351
+   ],
+   "grand_l2_7": [
+    25.2107633,
+    54.7025176
+   ],
+   "grand_l2_8": [
+    25.2107848,
+    54.7025204
+   ],
+   "grand_l2_9": [
+    25.2107861,
+    54.7025409
+   ],
+   "grand_l2_10": [
+    25.2108089,
+    54.7025471
+   ],
+   "grand_l2_11": [
+    25.2108122,
+    54.70257
+   ],
+   "grand_l2_12": [
+    25.2108562,
+    54.7025736
+   ],
+   "grand_l2_13": [
+    25.2108652,
+    54.7025872
+   ],
+   "grand_l2_14": [
+    25.2109046,
+    54.702586
+   ],
+   "grand_l2_15": [
+    25.2110606,
+    54.7025477
+   ],
+   "grand_l2_16": [
+    25.2109492,
+    54.7023847
+   ],
+   "grand_l2_17": [
+    25.2108864,
+    54.7023847
+   ],
+   "grand_l2_18": [
+    25.2108742,
+    54.7023982
+   ],
+   "grand_l2_19": [
+    25.2108127,
+    54.7023998
+   ],
+   "grand_l2_20": [
+    25.2108048,
+    54.7024123
+   ],
+   "grand_l2_21": [
+    25.2107461,
+    54.7024133
+   ],
+   "grand_l2_22": [
+    25.2107337,
+    54.7024295
+   ]
+  },
+  "params": {
+   "fill": {
+    "height_m": 9.0,
+    "facade": "bands",
+    "color": "#7f8a8e"
+   },
+   "parts": [
+    {
+     "ring": [
+      "grand_l1_0",
+      "grand_l1_1",
+      "grand_l1_2",
+      "grand_l1_3",
+      "grand_l1_4",
+      "grand_l1_5",
+      "grand_l1_6",
+      "grand_l1_7",
+      "grand_l1_8",
+      "grand_l1_9",
+      "grand_l1_10",
+      "grand_l1_11",
+      "grand_l1_12"
+     ],
+     "base_m": 0,
+     "facade": "curtain",
+     "color": "#3f6276",
+     "top": {
+      "height_m": 77.2
+     }
+    },
+    {
+     "ring": [
+      "grand_l2_0",
+      "grand_l2_1",
+      "grand_l2_2",
+      "grand_l2_3",
+      "grand_l2_4",
+      "grand_l2_5",
+      "grand_l2_6",
+      "grand_l2_7",
+      "grand_l2_8",
+      "grand_l2_9",
+      "grand_l2_10",
+      "grand_l2_11",
+      "grand_l2_12",
+      "grand_l2_13",
+      "grand_l2_14",
+      "grand_l2_15",
+      "grand_l2_16",
+      "grand_l2_17",
+      "grand_l2_18",
+      "grand_l2_19",
+      "grand_l2_20",
+      "grand_l2_21",
+      "grand_l2_22"
+     ],
+     "base_m": 0,
+     "facade": "curtain",
+     "color": "#3f6276",
+     "top": {
+      "height_m": 81.2
+     }
+    }
+   ]
+  },
+  "evidence": "The OSM outline (1,995 m²) covers the podium and the tower. The municipal LAS (municipal-lidar-75_32-0112.las, municipal-lidar-75_32-0113.las; LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified) separates a 9.0 m podium from the tower: levels at 77.2, 81.2 m, each outline the union of its 1.5 m cells, opened by 1 m and simplified by 0.6 m. CTBUH publishes 82.4 m to the architectural top, which the measured 81.2 m roof matches. Facade colours and mullion spacing are illustrative.",
+  "sources": [
+   {
+    "name": "CTBUH Skyscraper Center (82.4 m)",
+    "url": "https://www.skyscrapercenter.com/building/grand-office/5350"
+   },
+   {
+    "name": "Architect",
+    "url": "https://www.architekturoslinija.lt/index.php?pid=627"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/122570868"
+   },
+   {
+    "name": "Municipal LiDAR tile",
+    "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/75_32-0113.las"
+   }
+  ]
+ },
+ {
+  "recipe": "measured_massing",
+  "target": "building-osm-relation-7054284",
+  "name": "Verslo centras City",
+  "areas": [
+   "snipiskes"
+  ],
+  "anchors": {
+   "city_l1_0": [
+    25.2772149,
+    54.7030425
+   ],
+   "city_l1_1": [
+    25.2774043,
+    54.7038396
+   ],
+   "city_l1_2": [
+    25.2774206,
+    54.7038447
+   ],
+   "city_l1_3": [
+    25.2776924,
+    54.7038221
+   ],
+   "city_l1_4": [
+    25.2776941,
+    54.7037082
+   ],
+   "city_l1_5": [
+    25.2776706,
+    54.7037003
+   ],
+   "city_l1_6": [
+    25.2775464,
+    54.7031883
+   ],
+   "city_l1_7": [
+    25.2775609,
+    54.7031806
+   ],
+   "city_l1_8": [
+    25.2775599,
+    54.7031435
+   ],
+   "city_l1_9": [
+    25.2775365,
+    54.7031356
+   ],
+   "city_l1_10": [
+    25.2775361,
+    54.7031222
+   ],
+   "city_l1_11": [
+    25.2776167,
+    54.7031211
+   ],
+   "city_l1_12": [
+    25.2776287,
+    54.7031077
+   ],
+   "city_l1_13": [
+    25.2776695,
+    54.7031052
+   ],
+   "city_l1_14": [
+    25.2776749,
+    54.7030937
+   ],
+   "city_l1_15": [
+    25.2777772,
+    54.7030926
+   ],
+   "city_l1_16": [
+    25.2777908,
+    54.703079
+   ],
+   "city_l1_17": [
+    25.2778495,
+    54.703078
+   ],
+   "city_l1_18": [
+    25.2778552,
+    54.703054
+   ],
+   "city_l1_19": [
+    25.2777791,
+    54.7030524
+   ],
+   "city_l1_20": [
+    25.277767,
+    54.7030658
+   ],
+   "city_l1_21": [
+    25.2775949,
+    54.7030677
+   ],
+   "city_l1_22": [
+    25.2775813,
+    54.7030812
+   ],
+   "city_l1_23": [
+    25.2775348,
+    54.7030817
+   ],
+   "city_l1_24": [
+    25.2775326,
+    54.7030342
+   ],
+   "city_l1_25": [
+    25.2774983,
+    54.7030185
+   ],
+   "court_0": [
+    25.2775463,
+    54.7031881
+   ],
+   "court_1": [
+    25.2782287,
+    54.7031321
+   ],
+   "court_2": [
+    25.2783556,
+    54.7036485
+   ],
+   "court_3": [
+    25.2778679,
+    54.7036885
+   ],
+   "court_4": [
+    25.2778634,
+    54.7036703
+   ],
+   "court_5": [
+    25.2776687,
+    54.7036863
+   ]
+  },
+  "params": {
+   "fill": {
+    "height_m": 18.9,
+    "facade": "curtain",
+    "color": "#5f7d8a"
+   },
+   "parts": [
+    {
+     "ring": [
+      "city_l1_0",
+      "city_l1_1",
+      "city_l1_2",
+      "city_l1_3",
+      "city_l1_4",
+      "city_l1_5",
+      "city_l1_6",
+      "city_l1_7",
+      "city_l1_8",
+      "city_l1_9",
+      "city_l1_10",
+      "city_l1_11",
+      "city_l1_12",
+      "city_l1_13",
+      "city_l1_14",
+      "city_l1_15",
+      "city_l1_16",
+      "city_l1_17",
+      "city_l1_18",
+      "city_l1_19",
+      "city_l1_20",
+      "city_l1_21",
+      "city_l1_22",
+      "city_l1_23",
+      "city_l1_24",
+      "city_l1_25"
+     ],
+     "base_m": 0,
+     "facade": "curtain",
+     "color": "#5f7d8a",
+     "top": {
+      "height_m": 22.4
+     }
+    },
+    {
+     "ring": [
+      "court_0",
+      "court_1",
+      "court_2",
+      "court_3",
+      "court_4",
+      "court_5"
+     ],
+     "base_m": 0,
+     "facade": "plain",
+     "color": "#cfd2d0",
+     "roof_color": "#d9dbd8",
+     "top": {
+      "height_m": 4.0
+     }
+    }
+   ]
+  },
+  "evidence": "The developer describes a refurbished original with additions of five and six storeys, so the 22.4 m envelope is split into the measured wing levels 18.9 and 22.4 m (municipal LAS, LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified). The relation's inner ring is a roofed courtyard: the LAS shows a roof at 4.0 m over it and the orthophoto a pale roof; it is not mapped as a building and is drawn as part of this model with a pale roof. The glazed facade follows the refurbished A-class centre; its colour is illustrative. Which wing is original and which are additions is not assigned.",
+  "sources": [
+   {
+    "name": "Developer (two additions of five and six storeys)",
+    "url": "https://hanner.lt/vilniuje-verslo-centras-su-didziausia-biuro-erdve-ir-be-saskaitu-uz-sildyma-2/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/relation/7054284"
+   },
+   {
+    "name": "Municipal LiDAR tile",
+    "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0090.las"
+   }
+  ]
+ }
+]

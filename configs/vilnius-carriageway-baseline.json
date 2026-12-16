@@ -1,0 +1,7 @@
+{
+ "version": 1,
+ "margin_m": 10.0,
+ "limit_m": 25.0,
+ "about": "Leaves known to carry more than limit_m of lanes or transit routes off every drawn carriageway (harness/carriageway_gate.py). Shrinks only by an explicit --write-baseline; the district queue lists them as re-work.",
+ "leaves": {}
+}

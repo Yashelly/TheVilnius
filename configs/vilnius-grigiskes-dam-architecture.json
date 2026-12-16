@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Grigiškės Dam Crossing",
+    "recipe": "grigiskes_dam",
+    "target": "osm-way-544350338-footbridge-deck-0",
+    "evidence": "Municipal planning documents distinguish the path across the dam from Lentvario Street Bridge. The reused crossing geometry follows the mapped approach. Water levels and dam components are approximate. Railings, deck width and surface material are estimated.",
+    "sources": [
+      {
+        "name": "Mapped detail or site reference",
+        "url": "https://vilnius.lt/rest/assets/db0b944a-90d4-4a05-aa2f-bd82a356f06c?download=#page=4"
+      },
+      {
+        "name": "Mapped detail or site reference",
+        "url": "https://gogrigiskes.lt/antra-stotele/"
+      },
+      {
+        "name": "Mapped detail or site reference",
+        "url": "https://www.openstreetmap.org/way/544350338"
+      }
+    ]
+  }
+]

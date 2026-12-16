@@ -1,0 +1,66 @@
+{
+  "id": "grigiskes-dam",
+  "title": "Grigiškės Dam Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.079885,
+    54.674549,
+    25.084285,
+    54.676949
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "grigiskes-dam",
+      "name": "Grigiškės Dam Crossing",
+      "lon": 25.082085,
+      "lat": 54.675749,
+      "camera": {
+        "eye": [
+          25.0814,
+          54.67602
+        ],
+        "eye_height_m": 22,
+        "look_at": [
+          25.08206,
+          54.67574
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "544350338"
+    },
+    {
+      "id": "lentvario-bridge",
+      "name": "Lentvario Street Vokė Crossing",
+      "lon": 25.082384,
+      "lat": 54.67564,
+      "camera": {
+        "offset": [
+          43,
+          28,
+          58
+        ],
+        "target_height_m": 4
+      },
+      "bridge_centerlines": [
+        "460746848",
+        "1414227514",
+        "1414227516"
+      ],
+      "join_approaches": true
+    }
+  ],
+  "terrain_source": "skadi",
+  "footbridge_decks": {
+    "544350338": {
+      "name": "Grigiškės Dam Crossing",
+      "width_m": 2.1,
+      "deck_lift_m": 0.35,
+      "width_method": "Estimated width along the mapped OSM bridge centreline."
+    }
+  },
+  "architecture_file": "vilnius-grigiskes-dam-architecture.json"
+}

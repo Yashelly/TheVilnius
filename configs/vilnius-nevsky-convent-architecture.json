@@ -1,0 +1,172 @@
+[
+  {
+    "target": "building-osm-way-56160343",
+    "name": "Church of St Alexander Nevsky",
+    "recipe": "nevsky_church",
+    "evidence": "The Naujininkai community records the convent church as a local landmark. Its large onion dome, narrow entrance belfry and ochre masonry stand above the cross-shaped roof. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://naujininkai.org/wp-content/uploads/2023/08/Apie-mus.pdf#page=3"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/naujininku-seniunija/"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Naujininkai_Church.jpg"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/56160343"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2872391,
+        54.6658806
+      ],
+      "p1": [
+        25.2873189,
+        54.6658027
+      ],
+      "p2": [
+        25.2870928,
+        54.6657252
+      ],
+      "p3": [
+        25.2869985,
+        54.6658172
+      ],
+      "p4": [
+        25.2869971,
+        54.6658186
+      ],
+      "p5": [
+        25.2869582,
+        54.6658053
+      ],
+      "p6": [
+        25.2869564,
+        54.6657957
+      ],
+      "p7": [
+        25.28691,
+        54.6657798
+      ],
+      "p8": [
+        25.286885,
+        54.6657833
+      ],
+      "p9": [
+        25.2868347,
+        54.6658323
+      ],
+      "p10": [
+        25.2868376,
+        54.6658481
+      ],
+      "p11": [
+        25.286884,
+        54.6658638
+      ],
+      "p12": [
+        25.2869021,
+        54.6658597
+      ],
+      "p13": [
+        25.2869413,
+        54.6658731
+      ],
+      "p14": [
+        25.2868427,
+        54.6659693
+      ],
+      "p15": [
+        25.2870688,
+        54.6660468
+      ],
+      "p16": [
+        25.2871624,
+        54.6659555
+      ],
+      "p17": [
+        25.2871826,
+        54.6659615
+      ],
+      "p18": [
+        25.287205,
+        54.6659638
+      ],
+      "p19": [
+        25.2872276,
+        54.6659621
+      ],
+      "p20": [
+        25.2872483,
+        54.6659566
+      ],
+      "p21": [
+        25.2872652,
+        54.6659478
+      ],
+      "p22": [
+        25.2872768,
+        54.6659364
+      ],
+      "p23": [
+        25.287282,
+        54.6659236
+      ],
+      "p24": [
+        25.2872804,
+        54.6659105
+      ],
+      "p25": [
+        25.2872722,
+        54.6658983
+      ],
+      "p26": [
+        25.287258,
+        54.665888
+      ],
+      "left": [
+        25.286885,
+        54.6657833
+      ],
+      "right": [
+        25.2868376,
+        54.6658481
+      ],
+      "end": [
+        25.2870808,
+        54.665886
+      ],
+      "drum": [
+        25.2870808,
+        54.665886
+      ],
+      "bell": [
+        25.286895725,
+        54.665824099999995
+      ],
+      "south_left": [
+        25.2873189,
+        54.6658027
+      ],
+      "south_right": [
+        25.2870928,
+        54.6657252
+      ],
+      "north": [
+        25.28695575,
+        54.66600805
+      ]
+    }
+  }
+]

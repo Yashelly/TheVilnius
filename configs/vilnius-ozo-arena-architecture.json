@@ -1,0 +1,21 @@
+[
+  {
+    "recipe": "arena_vilnius",
+    "name": "Arena Vilnius",
+    "target": "building-osm-way-87207750",
+    "anchors": {
+      "east": [25.2805969, 54.7165631],
+      "vip": [25.2799961, 54.7167629],
+      "north": [25.2797254, 54.7166350],
+      "lounge": [25.2795089, 54.7165020],
+      "west": [25.2793559, 54.7164292]
+    },
+    "evidence": "OSM supplies the commercial building outline and five entrance nodes. The facade uses the operator's 2024 exterior study and the architect's photographs. Roof profile, panel grid, facade openings and portal dimensions are photographic estimates. The tourism office describes five levels and OSM records three mapped levels.",
+    "sources": [
+      {"name":"Building outline and entrances","url":"https://www.openstreetmap.org/way/87207750"},
+      {"name":"Architect's project gallery","url":"https://www.unitectus.lt/en/project/siemens-arena-vilnius.html"},
+      {"name":"Operator's 2024 exterior footage","url":"https://www.youtube.com/watch?v=RAcKn96Tb88"},
+      {"name":"City venue information","url":"https://www.govilnius.lt/susitikite/vietu-paieska/twinsbet-arena"}
+    ]
+  }
+]

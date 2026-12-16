@@ -1,0 +1,80 @@
+{
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-sample-a",
+  "title": "Business signs sample A (colour only)",
+  "bbox": [
+    25.28686,
+    54.69147,
+    25.29406,
+    54.69607
+  ],
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "names": false,
+    "inventory": "vilnius-inventory.json",
+    "note": "Sample for Viktoryia's three questions (reviewer, 2026-12-12): the Business Stadium quarter's bbox (its cached OSM extract), round the Ibis at 54.6940 N 25.2881 E. Not part of the city bundle.",
+    "form": "sample"
+  },
+  "street_views": [
+    {
+      "id": "signs-ibis-front",
+      "name": "Ibis street front",
+      "lon": 25.288268,
+      "lat": 54.694031,
+      "camera": {
+        "offset": [
+          63.6,
+          30,
+          -13.5
+        ],
+        "target_height_m": 18
+      }
+    },
+    {
+      "id": "signs-courtyard-front",
+      "name": "Courtyard by Marriott street front",
+      "lon": 25.289218,
+      "lat": 54.692822,
+      "camera": {
+        "offset": [
+          -63.6,
+          30,
+          13.5
+        ],
+        "target_height_m": 18
+      }
+    },
+    {
+      "id": "signs-stadium-offices",
+      "name": "From above the Business Stadium offices towards the Ibis",
+      "lon": 25.288268,
+      "lat": 54.694031,
+      "camera": {
+        "offset": [
+          150,
+          75,
+          -20
+        ],
+        "target_height_m": 15
+      }
+    },
+    {
+      "id": "signs-south-east",
+      "name": "The Ibis from the south-east",
+      "lon": 25.2884,
+      "lat": 54.6937,
+      "camera": {
+        "offset": [
+          80,
+          50,
+          80
+        ],
+        "target_height_m": 12
+      }
+    }
+  ]
+}

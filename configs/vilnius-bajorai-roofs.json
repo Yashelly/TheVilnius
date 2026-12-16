@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-207762455": {
+      "color": "#d7d6cd",
+      "finish": "felt",
+      "evidence": "Dark bank and separate equipment on the roadside building. Reference bajorai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.27249281,
+              54.76765145
+            ],
+            [
+              25.27248814,
+              54.76773244
+            ]
+          ],
+          "width_m": 1.9,
+          "rise_m": 0.25
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27256756,
+              54.76772794
+            ],
+            [
+              25.27256756,
+              54.76776843
+            ]
+          ],
+          "width_m": 1.4,
+          "rise_m": 0.62
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "areas": 132,
+  "missing": [
+    {
+      "owner": "traku-voke-chapel",
+      "target": "building-osm-way-29040679",
+      "candidates": [
+        [
+          "traku-voke-stables",
+          "Trakų Vokė Manor Stables · Paneriai Eldership",
+          "traku_stables"
+        ]
+      ]
+    },
+    {
+      "owner": "seb-arena",
+      "target": "building-osm-way-297892394",
+      "candidates": [
+        [
+          "sportima",
+          "Sportima Arena North Wings",
+          "sportima_wings"
+        ]
+      ]
+    },
+    {
+      "owner": "seb-arena",
+      "target": "building-osm-way-5974324",
+      "candidates": [
+        [
+          "sportima",
+          "Sportima Arena",
+          "sportima"
+        ]
+      ]
+    },
+    {
+      "owner": "tyzenhauz-eye-hospital",
+      "target": "building-osm-way-231806525",
+      "candidates": [
+        [
+          "liepkalnis",
+          "West Stand Service Building",
+          "stadium_west_block"
+        ]
+      ]
+    },
+    {
+      "owner": "arts-printing-house",
+      "target": "building-osm-way-29491058",
+      "candidates": [
+        [
+          "st-anne",
+          "Bernardine Church",
+          "bernardine_nave"
+        ]
+      ]
+    },
+    {
+      "owner": "arts-printing-house",
+      "target": "building-osm-way-387669997",
+      "candidates": [
+        [
+          "st-anne",
+          "Church of St Anne",
+          "st_anne"
+        ]
+      ]
+    },
+    {
+      "owner": "neris-riverfront",
+      "target": "building-osm-way-51998637",
+      "candidates": [
+        [
+          "sapieha",
+          "Sapieha Palace",
+          "sapieha_palace"
+        ]
+      ]
+    },
+    {
+      "owner": "central-blocks",
+      "target": "building-osm-way-69976649",
+      "candidates": [
+        [
+          "kablys",
+          "Kablys Cultural Centre",
+          "kablys"
+        ]
+      ]
+    },
+    {
+      "owner": "zverynas-blocks",
+      "target": "building-osm-way-105552829",
+      "candidates": [
+        [
+          "czech-embassy",
+          "Czech Embassy",
+          "czech_embassy"
+        ]
+      ]
+    },
+    {
+      "owner": "zverynas-blocks",
+      "target": "building-osm-way-105628125",
+      "candidates": [
+        [
+          "composers-house",
+          "Composers’ House",
+          "composers_house"
+        ]
+      ]
+    },
+    {
+      "owner": "zverynas-blocks",
+      "target": "building-osm-way-69010463",
+      "candidates": [
+        [
+          "estonian-embassy",
+          "Embassy of Estonia in Vilnius",
+          "estonian_embassy"
+        ]
+      ]
+    },
+    {
+      "owner": "karoliniskes-blocks",
+      "target": "building-osm-way-124485610",
+      "candidates": [
+        [
+          "karoliniskiu-market",
+          "Karoliniškės Market",
+          "market_pavilion"
+        ]
+      ]
+    },
+    {
+      "owner": "virsuliskes-blocks",
+      "target": "building-osm-way-228422738",
+      "candidates": [
+        [
+          "mada",
+          "Mada Construction · South Block",
+          "mada_structure"
+        ]
+      ]
+    },
+    {
+      "owner": "virsuliskes-blocks",
+      "target": "building-osm-way-60494716",
+      "candidates": [
+        [
+          "virsuliskiu-maxima",
+          "Viršuliškės Maxima XX",
+          "virsuliskiu_store"
+        ]
+      ]
+    },
+    {
+      "owner": "virsuliskes-blocks",
+      "target": "building-osm-way-77103757",
+      "candidates": [
+        [
+          "mada",
+          "Mada Shopping Centre Reconstruction",
+          "mada_structure"
+        ]
+      ]
+    },
+    {
+      "owner": "pilaite-centre",
+      "target": "building-osm-way-63564344",
+      "candidates": [
+        [
+          "pupa",
+          "Pupa Shopping Centre",
+          "pupa"
+        ]
+      ]
+    }
+  ]
+}

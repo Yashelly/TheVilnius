@@ -1,0 +1,90 @@
+[
+  {
+    "target": "building-osm-way-111866535",
+    "name": "Vilnius Town Hall",
+    "recipe": "town_hall",
+    "anchors": {
+      "body_nw": [
+        25.2867439,
+        54.6783389
+      ],
+      "body_ne": [
+        25.2873169,
+        54.6781873
+      ],
+      "body_sw": [
+        25.2864748,
+        54.6780018
+      ],
+      "body_se": [
+        25.287047,
+        54.6778491
+      ],
+      "portico_w": [
+        25.2868587,
+        54.6783698
+      ],
+      "portico_e": [
+        25.2872791,
+        54.6782584
+      ]
+    },
+    "evidence": "A recessed entrance and six-column portico face the public square. The main roof slopes down behind the pediment. Plan and orientation use the OSM footprint. Heights, spacing and colours are estimated from exterior and aerial references.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/town-hall-of-vilnius"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://lublin4.eu/"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/111866535"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-relation-3630209",
+    "name": "Kazys Varnelis House-Museum",
+    "recipe": "varnelis_museum",
+    "anchors": {
+      "street_south": [
+        25.2876765,
+        54.6782466
+      ],
+      "street_north": [
+        25.2877177,
+        54.6784731
+      ]
+    },
+    "evidence": "The Old Town visitor point lies inside the mapped courtyard relation. The gray Masalskis frontage and longer cream Small Guild frontage face Town Hall Square beneath separate red tile roof volumes. The street entrance is placed in the cream range. The division within the common footprint and the roof heights are estimated.",
+    "sources": [
+      {
+        "name": "National Museum of Lithuania",
+        "url": "https://lnm.lt/muziejai/kazio-varnelio-namai-muziejus/"
+      },
+      {
+        "name": "Open House Vilnius architectural entry and exterior",
+        "url": "https://www.openhousevilnius.lt/programa/kazio-varnelio-namai-muziejus/"
+      },
+      {
+        "name": "OpenStreetMap museum point",
+        "url": "https://www.openstreetmap.org/node/3259752814"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/relation/3630209"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

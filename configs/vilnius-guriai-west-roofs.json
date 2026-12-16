@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-282637632": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-282637640": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-282637642": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-456576950": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-282637600": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-282637605": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Garden street opposite the newer staggered housing. Reference guriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

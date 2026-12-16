@@ -1,0 +1,102 @@
+{
+  "water_file": "vilnius-water.json",
+  "id": "markuciai-manor",
+  "title": "Markučiai Manor",
+  "bbox": [
+    25.324024,
+    54.67155,
+    25.326924,
+    54.674733
+  ],
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "markuciai-manor",
+      "name": "Markučiai Manor",
+      "lon": 25.325474,
+      "lat": 54.673863,
+      "camera": {
+        "eye": [
+          25.32512,
+          54.67381
+        ],
+        "eye_height_m": 11,
+        "look_at": [
+          25.32546,
+          54.67393
+        ],
+        "target_height_m": 3.8,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "markuciai-estate",
+      "name": "Markučiai Manor Estate",
+      "lon": 25.32547,
+      "lat": 54.6739,
+      "camera": {
+        "eye": [
+          25.32557,
+          54.674127500000004
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.32547,
+          54.6739
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-markuciai-manor-architecture.json",
+  "water_views": [
+    {
+      "id": "manor-water",
+      "name": "Manor pond and stream",
+      "lon": 25.32583,
+      "lat": 54.67255,
+      "camera": {
+        "eye": [
+          25.32676,
+          54.67298
+        ],
+        "eye_height_m": 28,
+        "look_at": [
+          25.32583,
+          54.67255
+        ],
+        "target_height_m": 0.55
+      }
+    },
+    {
+      "id": "manor-stream",
+      "name": "Manor stream",
+      "lon": 25.32642,
+      "lat": 54.67328,
+      "camera": {
+        "eye": [
+          25.3267,
+          54.67362
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.32642,
+          54.67328
+        ],
+        "target_height_m": 0.55
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-53811988": {
+      "name": "Markučiai Manor",
+      "height_m": 8,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://vilniausmuziejus.lt/muziejaus-padalinys/markuciu-dvaras/"
+    }
+  }
+}

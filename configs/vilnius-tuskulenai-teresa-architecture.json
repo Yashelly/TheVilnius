@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Tuskulėnai St Teresa Chapel",
+    "recipe": "tuskulenai_teresa",
+    "target": "building-osm-way-973355587",
+    "evidence": "Mapped concrete chapel footprint and 4 m height. Operator photographs show the projecting tiled gable, paired portal supports, and a cross above a small belfry. Trim dimensions and the portal orientation are visual estimates.",
+    "sources": [
+      {
+        "name": "Memorial operator and photographs",
+        "url": "https://www.tuskulenumemorialas.lt/apie-mus/pastatai/baltasis-dvarelis-ir-sv-tereses-koplytele/"
+      },
+      {
+        "name": "Cultural property record",
+        "url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/7d96131d-c5c8-4082-b68c-6c66a663d277#page=22"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/973355587"
+      }
+    ],
+    "anchors": {
+      "portal_w": [
+        25.3027075,
+        54.6974637
+      ],
+      "portal_e": [
+        25.3026634,
+        54.6974769
+      ]
+    }
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-265819134": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265819159": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1282725517": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265819127": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265817068": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265819055": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-629013203": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1282725519": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265819193": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "A mixed garden lane with a pale corner and dark adjoining roofs. Reference pagube-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

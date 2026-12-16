@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-56116042": {
+      "color": "#716e71",
+      "finish": "felt",
+      "evidence": "One of three parallel apartment slabs with short crosswise vents. Approximate colour and dimensions from the n-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.27871923,
+              54.66369838
+            ],
+            [
+              25.27777577,
+              54.66402562
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    },
+    "building-osm-way-56116044": {
+      "color": "#626876",
+      "finish": "felt",
+      "evidence": "One of three parallel apartment slabs with short crosswise vents. Approximate colour and dimensions from the n-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.27801151,
+              54.6643545
+            ],
+            [
+              25.27887109,
+              54.66405268
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    },
+    "building-osm-way-56116045": {
+      "color": "#585f6c",
+      "finish": "felt",
+      "evidence": "One of three parallel apartment slabs with short crosswise vents. Approximate colour and dimensions from the n-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.27813305,
+              54.66471551
+            ],
+            [
+              25.27900163,
+              54.66441917
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    }
+  }
+}

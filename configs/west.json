@@ -1,0 +1,216 @@
+{
+  "road_traffic_file": "vilnius-road-traffic.json",
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "vehicle_fleet_file": "vilnius-vehicle-fleet.json",
+  "fleet_demo_stop": "1635",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-west-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "west",
+  "title": "Lazdynai and the Television Tower",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.208,
+    54.675,
+    25.2185,
+    54.689
+  ],
+  "building_source": "osm",
+  "streetscapes_file": "vilnius-west-streetscapes.json",
+  "landmarks": [
+    {
+      "id": "tv-tower",
+      "name": "Vilnius Television Tower",
+      "lon": 25.214721,
+      "lat": 54.687147,
+      "camera": {
+        "offset": [
+          215,
+          80,
+          440
+        ],
+        "target_height_m": 158
+      }
+    },
+    {
+      "id": "lazdynai-pool",
+      "name": "Lazdynai Olympic Pool",
+      "lon": 25.209345,
+      "lat": 54.678007,
+      "camera": {
+        "eye": [
+          25.210445,
+          54.677147
+        ],
+        "eye_height_m": 47,
+        "look_at": [
+          25.209345,
+          54.678007
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "architektu-viaduct",
+      "name": "Architektų Street Viaduct",
+      "osm_bridge_way": "4964174",
+      "osm_bridge_outline": "1412490710",
+      "road_deck": {
+        "walkways": [
+          "549990146",
+          "551197350"
+        ],
+        "carriageway_width_m": 10.5
+      },
+      "lon": 25.216663,
+      "lat": 54.678253,
+      "camera": {
+        "eye": [
+          25.21736,
+          54.67802
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.216663,
+          54.678253
+        ],
+        "target_height_m": 1.8
+      }
+    },
+    {
+      "id": "architektu-laisves-viaduct",
+      "name": "Architektų Street over Laisvės Avenue",
+      "osm_bridge_way": "4964176",
+      "osm_bridge_outline": "1412490711",
+      "road_deck": {
+        "walkways": [
+          "701720205",
+          "739950641"
+        ],
+        "carriageway_width_m": 10.5
+      },
+      "lon": 25.208507,
+      "lat": 54.680957,
+      "camera": {
+        "eye": [
+          25.20811,
+          54.68122
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.208507,
+          54.680957
+        ],
+        "target_height_m": 2
+      }
+    },
+    {
+      "id": "lazdynai-court",
+      "name": "Lazdynai courtyard",
+      "lon": 25.21439,
+      "lat": 54.67998,
+      "camera": {
+        "eye": [
+          25.21392,
+          54.67992
+        ],
+        "eye_height_m": 16,
+        "look_at": [
+          25.21439,
+          54.67998
+        ],
+        "target_height_m": 1.4
+      },
+      "approach": {
+        "eye": [
+          25.2143359,
+          54.6798848
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.21493,
+          54.6801
+        ],
+        "target_height_m": 1.35
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "architektu-blocks",
+      "name": "Architektų Street apartments",
+      "lon": 25.21161,
+      "lat": 54.6824,
+      "camera": {
+        "offset": [
+          -47,
+          22,
+          54
+        ],
+        "target_height_m": 10
+      }
+    },
+    {
+      "id": "lazdynai-family",
+      "name": "Lazdynai apartment courts",
+      "lon": 25.21412,
+      "lat": 54.67995,
+      "camera": {
+        "offset": [
+          -89,
+          84,
+          119
+        ],
+        "target_height_m": 8
+      },
+      "approach": {
+        "eye": [
+          25.2143359,
+          54.6798848
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.21493,
+          54.6801
+        ],
+        "target_height_m": 5.5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-west-architecture.json",
+  "building_overrides": {
+    "building-osm-way-25097768": {
+      "name": "Vilnius Television Tower",
+      "height_m": 326.4,
+      "height_status": "Observed",
+      "height_method": "Tower operator's published total height including the antenna",
+      "url": "https://tvbokstas.lt/"
+    },
+    "building-osm-way-104028057": {
+      "height_m": 7.8,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.8 m, body 4.7 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/104028057"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-104028057"
+    ]
+  }
+}

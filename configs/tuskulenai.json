@@ -1,0 +1,215 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "id": "tuskulenai",
+  "title": "Tuskulėnai and the Neris Riverfront",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-tuskulenai-building-fabric.json",
+  "bbox": [
+    25.2959,
+    54.6956,
+    25.3074,
+    54.704
+  ],
+  "landmarks": [
+    {
+      "id": "tuskulenai-riverfront",
+      "name": "Tuskulėnai riverfront and Peace Park",
+      "lon": 25.30263,
+      "lat": 54.69881,
+      "camera": {
+        "eye": [
+          25.30715,
+          54.6978
+        ],
+        "eye_height_m": 221,
+        "look_at": [
+          25.3031,
+          54.69925
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 10
+      }
+    },
+    {
+      "id": "tuskulenai-manor",
+      "name": "Tuskulėnai Manor Court",
+      "lon": 25.30302,
+      "lat": 54.69888,
+      "camera": {
+        "offset": [
+          -36,
+          32,
+          -66
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4,
+        "look_at": [
+          25.3031,
+          54.69891
+        ]
+      }
+    },
+    {
+      "id": "tuskulenai-palace",
+      "name": "Tuskulėnai Manor Palace",
+      "lon": 25.30337,
+      "lat": 54.69882,
+      "camera": {
+        "eye": [
+          25.30282,
+          54.699006
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.30337,
+          54.69882
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "tuskulenai-teresa",
+      "name": "Tuskulėnai St Teresa Chapel",
+      "lon": 25.302698,
+      "lat": 54.697484,
+      "camera": {
+        "offset": [
+          -12,
+          9,
+          10
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "zirmunai-palace",
+      "name": "Žirmūnai Culture and Sports Palace",
+      "lon": 25.301112,
+      "lat": 54.696905,
+      "camera": {
+        "eye": [
+          25.29993,
+          54.69597
+        ],
+        "eye_height_m": 31,
+        "look_at": [
+          25.30069,
+          54.69663
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "tuskulenai-riverside-path",
+      "name": "Neris path below Tuskulėnai Peace Park",
+      "lon": 25.303519,
+      "lat": 54.697869,
+      "camera": {
+        "eye": [
+          25.30585,
+          54.69653
+        ],
+        "eye_height_m": 55,
+        "look_at": [
+          25.30355,
+          54.69816
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 5
+      }
+    },
+    {
+      "id": "white-mansion",
+      "name": "Tuskulėnai White Mansion",
+      "lon": 25.301855,
+      "lat": 54.696729,
+      "camera": {
+        "offset": [
+          42,
+          22,
+          32
+        ],
+        "target_height_m": 3.87,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-tuskulenai-architecture.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "street_views": [
+    {
+      "id": "tuskulenai-apartment-courts",
+      "name": "Žirmūnų Street apartment courts",
+      "lon": 25.30024,
+      "lat": 54.70045,
+      "camera": {
+        "eye": [
+          25.30178,
+          54.69955
+        ],
+        "eye_height_m": 69,
+        "look_at": [
+          25.29998,
+          54.70062
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "tuskulenai-memorial-street",
+      "name": "Žirmūnų Street at Tuskulėnai Memorial",
+      "lon": 25.30095,
+      "lat": 54.69881,
+      "camera": {
+        "eye": [
+          25.30012,
+          54.69755
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.30096,
+          54.69892
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 8
+      },
+      "approach": {
+        "eye": [
+          25.3004383,
+          54.6988788
+        ],
+        "eye_height_m": 2.0,
+        "look_at": [
+          25.3006141,
+          54.6990859
+        ],
+        "target_height_m": 2.2
+      }
+    }
+  ],
+  "architecture_imports": {
+    "vilnius-river-approaches-architecture.json": [
+      "building-osm-way-107079414"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-107079414": {
+      "name": "Tuskulėnai White Mansion",
+      "height_m": 9,
+      "height_status": "Estimated",
+      "height_method": "Roof and floor heights estimated from the linked exterior photograph and mapped footprint",
+      "url": "https://tuskulenumemorialas.lt/apie-mus/pastatai/baltasis-dvarelis-ir-sv-tereses-koplytele/"
+    }
+  }
+}

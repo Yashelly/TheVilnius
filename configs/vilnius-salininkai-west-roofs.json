@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-630147795": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147792": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147794": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147814": {
+      "color": "#5b756e",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147790": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147796": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-630147788": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-223060470": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-223060506": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-625258891": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Salininkai allotment lanes, charcoal, muted green and brick roof clusters. Reference salininkai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

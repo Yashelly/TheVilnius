@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-594490041": {
+      "color": "#6e6373",
+      "finish": "tile",
+      "evidence": "Median of 86 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-31-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490042": {
+      "color": "#47495d",
+      "finish": "tile",
+      "evidence": "Median of 31 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-31-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490043": {
+      "color": "#32455c",
+      "finish": "tile",
+      "evidence": "Median of 62 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-31-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490044": {
+      "color": "#4d5a71",
+      "finish": "tile",
+      "evidence": "Median of 230 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-34-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490078": {
+      "color": "#45485a",
+      "finish": "tile",
+      "evidence": "Median of 30 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-31-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490080": {
+      "color": "#4c5465",
+      "finish": "tile",
+      "evidence": "Median of 56 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-34-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490081": {
+      "color": "#7d8490",
+      "finish": "tile",
+      "evidence": "Median of 39 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-34-oji-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-594490082": {
+      "color": "#959aa7",
+      "finish": "tile",
+      "evidence": "Median of 42 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference naujininkai-kelmijos-sodu-34-oji-00. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

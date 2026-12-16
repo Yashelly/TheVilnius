@@ -1,0 +1,38 @@
+{
+  "id": "vingis-park-bridge",
+  "title": "Vingis Park Footbridge",
+  "bbox": [
+    25.239266,
+    54.689283,
+    25.246466,
+    54.693483
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "vingis-park-bridge",
+      "name": "Vingis Park Footbridge",
+      "lon": 25.242866,
+      "lat": 54.691383,
+      "camera": {
+        "eye": [
+          25.24245,
+          54.69001
+        ],
+        "eye_height_m": 47,
+        "look_at": [
+          25.242866,
+          54.691383
+        ],
+        "target_height_m": 14,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "4964274",
+      "osm_bridge_outline": "407539267"
+    }
+  ],
+  "architecture_file": "vilnius-vingis-park-bridge-architecture.json"
+}

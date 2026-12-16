@@ -1,0 +1,78 @@
+[
+  {
+    "target": "building-osm-way-585113659",
+    "name": "Pavilnys North Platform Shelter",
+    "recipe": "pavilnys_shelter",
+    "anchors": {
+      "track": [
+        25.35477,
+        54.67859
+      ]
+    },
+    "evidence": "Two unequal red-roofed waiting structures face the rail corridor on opposite platform edges at the pedestrian crossing. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://doc.ltginfra.lt/lt/infrastruktura/GPI/aprasai/24-25_A01_LGI_I_II_kat_keleiviu_stotys_GPI_aprasas.pdf#page=7"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.vilnijosvartai.lt/vietoves/pavilnys/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/585113659"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/606796947"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/node/1463020574"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-606796947",
+    "name": "Pavilnys South Platform Shelter",
+    "recipe": "pavilnys_shelter",
+    "anchors": {
+      "track": [
+        25.35479,
+        54.67851
+      ]
+    },
+    "evidence": "Two unequal red-roofed waiting structures face the rail corridor on opposite platform edges at the pedestrian crossing. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://doc.ltginfra.lt/lt/infrastruktura/GPI/aprasai/24-25_A01_LGI_I_II_kat_keleiviu_stotys_GPI_aprasas.pdf#page=7"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.vilnijosvartai.lt/vietoves/pavilnys/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/585113659"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/606796947"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/node/1463020574"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

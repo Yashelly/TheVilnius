@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-670393459": {
+      "color": "#946a6c",
+      "finish": "tile",
+      "evidence": "Median of 276 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393460": {
+      "color": "#7c7c85",
+      "finish": "tile",
+      "evidence": "Median of 151 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393461": {
+      "color": "#585f74",
+      "finish": "tile",
+      "evidence": "Median of 58 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393463": {
+      "color": "#4a6263",
+      "finish": "tile",
+      "evidence": "Median of 47 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393464": {
+      "color": "#5d6c76",
+      "finish": "tile",
+      "evidence": "Median of 98 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393465": {
+      "color": "#424c61",
+      "finish": "tile",
+      "evidence": "Median of 57 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-670393473": {
+      "color": "#4b5e6d",
+      "finish": "tile",
+      "evidence": "Median of 235 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference pavilnys-south-sliver-10. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

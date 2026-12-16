@@ -1,0 +1,36 @@
+[
+  {
+    "target": "building-osm-way-58887818",
+    "name": "Umiastowski Palace",
+    "recipe": "umiastowski_palace",
+    "evidence": "The architectural atlas identifies the restored late-eighteenth-century Old Town palace at Trakų Street 2. The heritage act records the street pediments, balconies and the corner guard sculpture. Red roof ranges around a narrow open courtyard. Pale neoclassical street elevations with relief shields and a corner statue. Model dimensions, decorative details and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/umiastovskiu-rumai/"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://vsaa.lt/sena/baze/_Traku_2_2012_AKTAS.pdf"
+      },
+      {
+        "name": "Site, geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/58887818"
+      }
+    ],
+    "anchors": {
+      "street_west": [
+        25.2781562,
+        54.6799369
+      ],
+      "street_east": [
+        25.2786552,
+        54.6799476
+      ],
+      "corner": [
+        25.2781562,
+        54.6799369
+      ]
+    }
+  }
+]

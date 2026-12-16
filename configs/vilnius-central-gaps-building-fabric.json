@@ -1,0 +1,132 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-14",
+  "method": "Estimated per-block contexts in EPSG:4326. Mapped use and roof attributes take precedence. Terrain from the existing Skadi cache.",
+  "areas": {
+    "erfurto-bend": {
+      "default": "mixed",
+      "zones": []
+    },
+    "bukciu-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pakalnuciu-bank": {
+      "default": "mixed",
+      "zones": []
+    },
+    "vingis-south": {
+      "default": "mixed",
+      "zones": []
+    },
+    "vingis-paths": {
+      "default": "mixed",
+      "zones": []
+    },
+    "konarskio-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "savanoriu-works": {
+      "default": "mixed",
+      "zones": []
+    },
+    "skroblu-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "station-west": {
+      "default": "mixed",
+      "zones": []
+    },
+    "saltkalviu-west": {
+      "default": "mixed",
+      "zones": []
+    },
+    "saltkalviu-east": {
+      "default": "mixed",
+      "zones": []
+    },
+    "burbiskiu-strip": {
+      "default": "mixed",
+      "zones": []
+    },
+    "kapsu-south": {
+      "default": "mixed",
+      "zones": []
+    },
+    "kapsu-east": {
+      "default": "mixed",
+      "zones": []
+    },
+    "rasos-west": {
+      "default": "mixed",
+      "zones": []
+    },
+    "rasos-east": {
+      "default": "mixed",
+      "zones": []
+    },
+    "rasos-north": {
+      "default": "mixed",
+      "zones": []
+    },
+    "markuciai-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "polocko-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "filaretu-strip": {
+      "default": "mixed",
+      "zones": []
+    },
+    "belmonto-lanes": {
+      "default": "mixed",
+      "zones": []
+    },
+    "batoro-valley": {
+      "default": "mixed",
+      "zones": []
+    },
+    "filaretu-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "ribiskiu-meadows": {
+      "default": "mixed",
+      "zones": []
+    },
+    "ribiskiu-east": {
+      "default": "mixed",
+      "zones": []
+    },
+    "ribiskiu-west": {
+      "default": "mixed",
+      "zones": []
+    },
+    "pavilnys-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "unguriu-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "skroblu-corner": {
+      "default": "mixed",
+      "zones": []
+    },
+    "valonu-link": {
+      "default": "mixed",
+      "zones": []
+    },
+    "vikingai-link": {
+      "default": "mixed",
+      "zones": []
+    }
+  }
+}

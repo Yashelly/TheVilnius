@@ -1,0 +1,72 @@
+[
+  {
+    "target": "building-osm-way-225924077",
+    "name": "Paneriai Passenger Station",
+    "recipe": "paneriai_station",
+    "evidence": "The railway station point identifies the whole rail yard. Its passenger building sits about 80 m east on an independently mapped train-station footprint. The two-storey pale yellow volume, dark hipped roof and low wing face the railway. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://doc.ltginfra.lt/lt/infrastruktura/NTD/ES01_prieziuros_remonto_taisykles.pdf#page=20"
+      },
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Paneri%C5%B3_gele%C5%BEinkelio_stotis.JPG"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/225924077"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/node/570118106"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.1785663,
+        54.6296481
+      ],
+      "p1": [
+        25.1785783,
+        54.6296104
+      ],
+      "p2": [
+        25.178458,
+        54.6295976
+      ],
+      "p3": [
+        25.1784767,
+        54.6295389
+      ],
+      "p4": [
+        25.1782179,
+        54.6295112
+      ],
+      "p5": [
+        25.1781897,
+        54.6295998
+      ],
+      "p6": [
+        25.1781748,
+        54.6295982
+      ],
+      "p7": [
+        25.1781676,
+        54.6296209
+      ],
+      "p8": [
+        25.1783841,
+        54.629644
+      ],
+      "p9": [
+        25.1783888,
+        54.6296292
+      ]
+    }
+  }
+]

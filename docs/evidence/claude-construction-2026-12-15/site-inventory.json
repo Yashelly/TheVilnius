@@ -1,0 +1,5654 @@
+{
+ "date": "2026-12-15",
+ "source": "full-ring released tile properties (activity.condition = under construction), grouped by a 25 m buffer in EPSG:3346",
+ "ortho_capture": "2025-06-15 at every checked site",
+ "sites": [
+  {
+   "site": 0,
+   "footprints": 1,
+   "area_m2": 32670,
+   "osm_edits": [
+    "2026-04-15",
+    "2026-04-15"
+   ],
+   "names": [],
+   "lon": 25.30686,
+   "lat": 54.62739,
+   "members": [
+    "building-osm-way-1499670068"
+   ]
+  },
+  {
+   "site": 1,
+   "footprints": 4,
+   "area_m2": 23193,
+   "osm_edits": [
+    "2026-06-12",
+    "2026-06-12"
+   ],
+   "names": [],
+   "lon": 25.30263,
+   "lat": 54.62724,
+   "members": [
+    "building-osm-way-1528775201",
+    "building-osm-way-1528775203",
+    "building-osm-way-1528775204",
+    "building-osm-way-1528775211"
+   ]
+  },
+  {
+   "site": 2,
+   "footprints": 1,
+   "area_m2": 14520,
+   "osm_edits": [
+    "2026-03-26",
+    "2026-03-26"
+   ],
+   "names": [],
+   "lon": 25.25959,
+   "lat": 54.70743,
+   "members": [
+    "building-osm-way-1493050408"
+   ]
+  },
+  {
+   "site": 3,
+   "footprints": 1,
+   "area_m2": 12826,
+   "osm_edits": [
+    "2026-10-04",
+    "2026-10-04"
+   ],
+   "names": [
+    "Nacionalinis stadionas"
+   ],
+   "lon": 25.25541,
+   "lat": 54.7087,
+   "members": [
+    "building-osm-relation-21493267"
+   ]
+  },
+  {
+   "site": 4,
+   "footprints": 1,
+   "area_m2": 10138,
+   "osm_edits": [
+    "2026-06-03",
+    "2026-06-03"
+   ],
+   "names": [
+    "Mada Construction · South Block"
+   ],
+   "lon": 25.22791,
+   "lat": 54.70798,
+   "members": [
+    "building-osm-way-228422738"
+   ]
+  },
+  {
+   "site": 5,
+   "footprints": 1,
+   "area_m2": 9533,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.22105,
+   "lat": 54.67472,
+   "members": [
+    "building-osm-way-1563706178"
+   ]
+  },
+  {
+   "site": 6,
+   "footprints": 11,
+   "area_m2": 5024,
+   "osm_edits": [
+    "2024-09-10",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.20423,
+   "lat": 54.71212,
+   "members": [
+    "building-osm-way-1314601886",
+    "building-osm-way-1367616725",
+    "building-osm-way-1389972843",
+    "building-osm-way-1389972844",
+    "building-osm-way-1389972845",
+    "building-osm-way-1389972846",
+    "building-osm-way-1389972847",
+    "building-osm-way-1461848045",
+    "building-osm-way-1461848046",
+    "building-osm-way-1461848047",
+    "building-osm-way-1461848048"
+   ]
+  },
+  {
+   "site": 7,
+   "footprints": 2,
+   "area_m2": 5019,
+   "osm_edits": [
+    "2026-09-29",
+    "2026-09-29"
+   ],
+   "names": [],
+   "lon": 25.2649,
+   "lat": 54.73041,
+   "members": [
+    "building-osm-way-1563658612",
+    "building-osm-way-1563658613"
+   ]
+  },
+  {
+   "site": 8,
+   "footprints": 1,
+   "area_m2": 4933,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.31114,
+   "lat": 54.67675,
+   "members": [
+    "building-osm-way-1563770984"
+   ]
+  },
+  {
+   "site": 9,
+   "footprints": 1,
+   "area_m2": 4724,
+   "osm_edits": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "names": [
+    "Progimnazija"
+   ],
+   "lon": 25.38792,
+   "lat": 54.67328,
+   "members": [
+    "building-osm-way-1585832436"
+   ]
+  },
+  {
+   "site": 10,
+   "footprints": 11,
+   "area_m2": 4497,
+   "osm_edits": [
+    "2026-07-29",
+    "2026-07-29"
+   ],
+   "names": [],
+   "lon": 25.28753,
+   "lat": 54.79696,
+   "members": [
+    "building-osm-way-1460420963",
+    "building-osm-way-1460420964",
+    "building-osm-way-1460420965",
+    "building-osm-way-1460420967",
+    "building-osm-way-1460420968",
+    "building-osm-way-1460420969",
+    "building-osm-way-1460420966",
+    "building-osm-way-1460420970",
+    "building-osm-way-1460420971",
+    "building-osm-way-1460420972",
+    "building-osm-way-1460420973"
+   ]
+  },
+  {
+   "site": 11,
+   "footprints": 1,
+   "area_m2": 3695,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [
+    "Maxima statybos"
+   ],
+   "lon": 25.23906,
+   "lat": 54.73655,
+   "members": [
+    "building-osm-way-1563718603"
+   ]
+  },
+  {
+   "site": 12,
+   "footprints": 10,
+   "area_m2": 3483,
+   "osm_edits": [
+    "2025-04-10",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.28443,
+   "lat": 54.67226,
+   "members": [
+    "building-osm-way-1376379035",
+    "building-osm-way-1376379036",
+    "building-osm-way-1376379037",
+    "building-osm-way-1376379038",
+    "building-osm-way-1376379039",
+    "building-osm-way-1376379040",
+    "building-osm-way-1376379041",
+    "building-osm-way-1376379042",
+    "building-osm-way-1376379044",
+    "building-osm-way-1376379045"
+   ]
+  },
+  {
+   "site": 13,
+   "footprints": 29,
+   "area_m2": 3432,
+   "osm_edits": [
+    "2025-12-29",
+    "2026-06-12"
+   ],
+   "names": [],
+   "lon": 25.39508,
+   "lat": 54.68248,
+   "members": [
+    "building-osm-way-1456902239",
+    "building-osm-way-1456902262",
+    "building-osm-way-1456902268",
+    "building-osm-way-1456902234",
+    "building-osm-way-1456902235",
+    "building-osm-way-1456902240",
+    "building-osm-way-1456902241",
+    "building-osm-way-1456902245",
+    "building-osm-way-1456902252",
+    "building-osm-way-1456902253",
+    "building-osm-way-1456902256",
+    "building-osm-way-1456902260",
+    "building-osm-way-1456902261",
+    "building-osm-way-1456902263",
+    "building-osm-way-1456902264",
+    "building-osm-way-1456902265",
+    "building-osm-way-1456902266",
+    "building-osm-way-1456902267",
+    "building-osm-way-1456902254",
+    "building-osm-way-1456902255",
+    "building-osm-way-1456902259",
+    "building-osm-way-1456902236",
+    "building-osm-way-1456902237",
+    "building-osm-way-1456902238",
+    "building-osm-way-1456902243",
+    "building-osm-way-1456902244",
+    "building-osm-way-1456902251",
+    "building-osm-way-1456902257",
+    "building-osm-way-1456902258"
+   ]
+  },
+  {
+   "site": 14,
+   "footprints": 1,
+   "area_m2": 3431,
+   "osm_edits": [
+    "2026-07-12",
+    "2026-07-12"
+   ],
+   "names": [],
+   "lon": 25.27378,
+   "lat": 54.78719,
+   "members": [
+    "building-osm-way-1460418500"
+   ]
+  },
+  {
+   "site": 15,
+   "footprints": 5,
+   "area_m2": 3376,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.31485,
+   "lat": 54.67651,
+   "members": [
+    "building-osm-way-1389360450",
+    "building-osm-way-1456768899",
+    "building-osm-way-1456768900",
+    "building-osm-way-1563770981",
+    "building-osm-way-1563770983"
+   ]
+  },
+  {
+   "site": 16,
+   "footprints": 6,
+   "area_m2": 3362,
+   "osm_edits": [
+    "2026-03-26",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.263,
+   "lat": 54.70732,
+   "members": [
+    "building-osm-way-1493050409",
+    "building-osm-way-1493050410",
+    "building-osm-way-1493050411",
+    "building-osm-way-1493050412",
+    "building-osm-way-1493050413",
+    "building-osm-way-1493050414"
+   ]
+  },
+  {
+   "site": 17,
+   "footprints": 3,
+   "area_m2": 3271,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.25535,
+   "lat": 54.66885,
+   "members": [
+    "building-osm-way-1563761252",
+    "building-osm-way-1563761254",
+    "building-osm-way-1563761253"
+   ]
+  },
+  {
+   "site": 18,
+   "footprints": 1,
+   "area_m2": 3270,
+   "osm_edits": [
+    "2026-05-02",
+    "2026-05-02"
+   ],
+   "names": [],
+   "lon": 25.27088,
+   "lat": 54.70172,
+   "members": [
+    "building-osm-way-126448284"
+   ]
+  },
+  {
+   "site": 19,
+   "footprints": 1,
+   "area_m2": 3217,
+   "osm_edits": [
+    "2026-07-14",
+    "2026-07-14"
+   ],
+   "names": [
+    "VU chemijos fakultetas"
+   ],
+   "lon": 25.325,
+   "lat": 54.7225,
+   "members": [
+    "building-osm-way-1457767025"
+   ]
+  },
+  {
+   "site": 20,
+   "footprints": 1,
+   "area_m2": 3178,
+   "osm_edits": [
+    "2026-10-18",
+    "2026-10-18"
+   ],
+   "names": [],
+   "lon": 25.27347,
+   "lat": 54.70141,
+   "members": [
+    "building-osm-way-1472681980"
+   ]
+  },
+  {
+   "site": 21,
+   "footprints": 2,
+   "area_m2": 2400,
+   "osm_edits": [
+    "2025-09-26",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.21567,
+   "lat": 54.73516,
+   "members": [
+    "building-osm-way-1318991991",
+    "building-osm-way-1563709318"
+   ]
+  },
+  {
+   "site": 22,
+   "footprints": 5,
+   "area_m2": 2393,
+   "osm_edits": [
+    "2025-12-06",
+    "2026-06-10"
+   ],
+   "names": [],
+   "lon": 25.22508,
+   "lat": 54.7302,
+   "members": [
+    "building-osm-way-1456489388",
+    "building-osm-way-1456489389",
+    "building-osm-way-1456489390",
+    "building-osm-way-1456489391",
+    "building-osm-way-1456489392"
+   ]
+  },
+  {
+   "site": 23,
+   "footprints": 1,
+   "area_m2": 2315,
+   "osm_edits": [
+    "2024-09-05",
+    "2024-09-05"
+   ],
+   "names": [
+    "Miesto vilos"
+   ],
+   "lon": 25.27861,
+   "lat": 54.67672,
+   "members": [
+    "building-osm-way-1313453172"
+   ]
+  },
+  {
+   "site": 24,
+   "footprints": 1,
+   "area_m2": 2201,
+   "osm_edits": [
+    "2026-10-19",
+    "2026-10-19"
+   ],
+   "names": [],
+   "lon": 25.17729,
+   "lat": 54.70842,
+   "members": [
+    "building-osm-way-1569830891"
+   ]
+  },
+  {
+   "site": 25,
+   "footprints": 4,
+   "area_m2": 2073,
+   "osm_edits": [
+    "2025-12-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.29489,
+   "lat": 54.67341,
+   "members": [
+    "building-osm-way-1374682887",
+    "building-osm-way-1374682888",
+    "building-osm-way-1419960818",
+    "building-osm-way-69686813"
+   ]
+  },
+  {
+   "site": 26,
+   "footprints": 9,
+   "area_m2": 1949,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.0675,
+   "lat": 54.60953,
+   "members": [
+    "building-osm-way-1456702316",
+    "building-osm-way-1456702317",
+    "building-osm-way-1456702318",
+    "building-osm-way-1456702319",
+    "building-osm-way-1456702320",
+    "building-osm-way-1456702321",
+    "building-osm-way-1456702322",
+    "building-osm-way-1456702323",
+    "building-osm-way-1456702324"
+   ]
+  },
+  {
+   "site": 27,
+   "footprints": 3,
+   "area_m2": 1884,
+   "osm_edits": [
+    "2026-08-20",
+    "2026-09-29"
+   ],
+   "names": [],
+   "lon": 25.29097,
+   "lat": 54.71468,
+   "members": [
+    "building-osm-way-1348938503",
+    "building-osm-way-1348938504",
+    "building-osm-way-1348938505"
+   ]
+  },
+  {
+   "site": 28,
+   "footprints": 1,
+   "area_m2": 1865,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.27641,
+   "lat": 54.78724,
+   "members": [
+    "building-osm-way-1460418499"
+   ]
+  },
+  {
+   "site": 29,
+   "footprints": 1,
+   "area_m2": 1850,
+   "osm_edits": [
+    "2026-03-26",
+    "2026-03-26"
+   ],
+   "names": [],
+   "lon": 25.2582,
+   "lat": 54.70936,
+   "members": [
+    "building-osm-way-1493050407"
+   ]
+  },
+  {
+   "site": 30,
+   "footprints": 1,
+   "area_m2": 1699,
+   "osm_edits": [
+    "2026-05-26",
+    "2026-05-26"
+   ],
+   "names": [],
+   "lon": 25.22314,
+   "lat": 54.73982,
+   "members": [
+    "building-osm-way-1522065359"
+   ]
+  },
+  {
+   "site": 31,
+   "footprints": 8,
+   "area_m2": 1690,
+   "osm_edits": [
+    "2024-01-17",
+    "2024-01-17"
+   ],
+   "names": [],
+   "lon": 25.0599,
+   "lat": 54.62949,
+   "members": [
+    "building-osm-way-1202765792",
+    "building-osm-way-1202765793",
+    "building-osm-way-1202765794",
+    "building-osm-way-1202765795",
+    "building-osm-way-1240496262",
+    "building-osm-way-1240496263",
+    "building-osm-way-1240496264",
+    "building-osm-way-1240496265"
+   ]
+  },
+  {
+   "site": 32,
+   "footprints": 1,
+   "area_m2": 1610,
+   "osm_edits": [
+    "2025-04-07",
+    "2025-04-07"
+   ],
+   "names": [],
+   "lon": 25.36803,
+   "lat": 54.72557,
+   "members": [
+    "building-osm-way-1375570683"
+   ]
+  },
+  {
+   "site": 33,
+   "footprints": 3,
+   "area_m2": 1581,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.3954,
+   "lat": 54.71039,
+   "members": [
+    "building-osm-way-1367360967",
+    "building-osm-way-1367360968",
+    "building-osm-way-1367360969"
+   ]
+  },
+  {
+   "site": 34,
+   "footprints": 2,
+   "area_m2": 1520,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.26794,
+   "lat": 54.68049,
+   "members": [
+    "building-osm-way-1563696327",
+    "building-osm-way-1563696328"
+   ]
+  },
+  {
+   "site": 35,
+   "footprints": 1,
+   "area_m2": 1497,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.25389,
+   "lat": 54.73507,
+   "members": [
+    "building-osm-way-1457063248"
+   ]
+  },
+  {
+   "site": 36,
+   "footprints": 7,
+   "area_m2": 1481,
+   "osm_edits": [
+    "2024-01-17",
+    "2024-01-17"
+   ],
+   "names": [],
+   "lon": 25.05745,
+   "lat": 54.62908,
+   "members": [
+    "building-osm-way-1202765789",
+    "building-osm-way-1202765790",
+    "building-osm-way-1202765791",
+    "building-osm-way-1240496266",
+    "building-osm-way-1240496267",
+    "building-osm-way-1240496268",
+    "building-osm-way-1240497486"
+   ]
+  },
+  {
+   "site": 37,
+   "footprints": 1,
+   "area_m2": 1354,
+   "osm_edits": [
+    "2026-06-23",
+    "2026-06-23"
+   ],
+   "names": [],
+   "lon": 25.27458,
+   "lat": 54.70695,
+   "members": [
+    "building-osm-way-62043016"
+   ]
+  },
+  {
+   "site": 38,
+   "footprints": 12,
+   "area_m2": 1323,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.10824,
+   "lat": 54.67552,
+   "members": [
+    "building-osm-way-1462019030",
+    "building-osm-way-1462019031",
+    "building-osm-way-1462019032",
+    "building-osm-way-1462019033",
+    "building-osm-way-1462019034",
+    "building-osm-way-1462019035",
+    "building-osm-way-1462019036",
+    "building-osm-way-1462019037",
+    "building-osm-way-1462019038",
+    "building-osm-way-1462019039",
+    "building-osm-way-1462019040",
+    "building-osm-way-1462019041"
+   ]
+  },
+  {
+   "site": 39,
+   "footprints": 5,
+   "area_m2": 1222,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.19302,
+   "lat": 54.65954,
+   "members": [
+    "building-osm-way-1457072496",
+    "building-osm-way-1457072497",
+    "building-osm-way-1457072498",
+    "building-osm-way-1457072495",
+    "building-osm-way-1457072494"
+   ]
+  },
+  {
+   "site": 40,
+   "footprints": 4,
+   "area_m2": 1217,
+   "osm_edits": [
+    "2025-11-02",
+    "2025-11-02"
+   ],
+   "names": [],
+   "lon": 25.28345,
+   "lat": 54.78015,
+   "members": [
+    "building-osm-way-1446667304",
+    "building-osm-way-1446667305",
+    "building-osm-way-1446667306",
+    "building-osm-way-1446667307"
+   ]
+  },
+  {
+   "site": 41,
+   "footprints": 1,
+   "area_m2": 1114,
+   "osm_edits": [
+    "2025-11-01",
+    "2025-11-01"
+   ],
+   "names": [],
+   "lon": 25.23158,
+   "lat": 54.61764,
+   "members": [
+    "building-osm-way-1446663654"
+   ]
+  },
+  {
+   "site": 42,
+   "footprints": 6,
+   "area_m2": 1112,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1161,
+   "lat": 54.64529,
+   "members": [
+    "building-osm-way-1462028820",
+    "building-osm-way-1462028821",
+    "building-osm-way-1462028823",
+    "building-osm-way-1462028824",
+    "building-osm-way-1462028825",
+    "building-osm-way-1462028826"
+   ]
+  },
+  {
+   "site": 43,
+   "footprints": 2,
+   "area_m2": 1068,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.28425,
+   "lat": 54.78782,
+   "members": [
+    "building-osm-way-1460709824",
+    "building-osm-way-1460709825"
+   ]
+  },
+  {
+   "site": 44,
+   "footprints": 1,
+   "area_m2": 1014,
+   "osm_edits": [
+    "2026-01-27",
+    "2026-01-27"
+   ],
+   "names": [],
+   "lon": 25.27074,
+   "lat": 54.65228,
+   "members": [
+    "building-osm-way-1471529430"
+   ]
+  },
+  {
+   "site": 45,
+   "footprints": 3,
+   "area_m2": 978,
+   "osm_edits": [
+    "2023-01-08",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.30671,
+   "lat": 54.68157,
+   "members": [
+    "building-osm-way-1101884056",
+    "building-osm-way-1101884057",
+    "building-osm-way-1101884058"
+   ]
+  },
+  {
+   "site": 46,
+   "footprints": 4,
+   "area_m2": 943,
+   "osm_edits": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "names": [],
+   "lon": 25.39963,
+   "lat": 54.67169,
+   "members": [
+    "building-osm-way-1564015973",
+    "building-osm-way-1564015974",
+    "building-osm-way-1585837725",
+    "building-osm-way-1585837726"
+   ]
+  },
+  {
+   "site": 47,
+   "footprints": 4,
+   "area_m2": 898,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.4394,
+   "lat": 54.74203,
+   "members": [
+    "building-osm-way-1382208721",
+    "building-osm-way-1462547865",
+    "building-osm-way-1462547866",
+    "building-osm-way-1462547867"
+   ]
+  },
+  {
+   "site": 48,
+   "footprints": 1,
+   "area_m2": 891,
+   "osm_edits": [
+    "2025-11-18",
+    "2025-11-18"
+   ],
+   "names": [
+    "Santaros klinikų biobanko, ląstelių terapijos ir gamybos centras"
+   ],
+   "lon": 25.27878,
+   "lat": 54.75315,
+   "members": [
+    "building-osm-way-1451569147"
+   ]
+  },
+  {
+   "site": 49,
+   "footprints": 4,
+   "area_m2": 833,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.36722,
+   "lat": 54.65475,
+   "members": [
+    "building-osm-way-1420832935",
+    "building-osm-way-1420832937",
+    "building-osm-way-1456714109",
+    "building-osm-way-1456714110"
+   ]
+  },
+  {
+   "site": 50,
+   "footprints": 1,
+   "area_m2": 829,
+   "osm_edits": [
+    "2026-06-08",
+    "2026-06-08"
+   ],
+   "names": [
+    "\"EMSI\" Degalinė ir automobilių plovykla"
+   ],
+   "lon": 25.20646,
+   "lat": 54.71967,
+   "members": [
+    "building-osm-way-1527433123"
+   ]
+  },
+  {
+   "site": 51,
+   "footprints": 1,
+   "area_m2": 816,
+   "osm_edits": [
+    "2026-06-08",
+    "2026-06-08"
+   ],
+   "names": [],
+   "lon": 25.21088,
+   "lat": 54.71687,
+   "members": [
+    "building-osm-way-1527633526"
+   ]
+  },
+  {
+   "site": 52,
+   "footprints": 1,
+   "area_m2": 803,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.43275,
+   "lat": 54.68741,
+   "members": [
+    "building-osm-way-1456902221"
+   ]
+  },
+  {
+   "site": 53,
+   "footprints": 3,
+   "area_m2": 802,
+   "osm_edits": [
+    "2025-12-13",
+    "2026-02-04"
+   ],
+   "names": [],
+   "lon": 25.38784,
+   "lat": 54.68165,
+   "members": [
+    "building-osm-way-1335714850",
+    "building-osm-way-1112020120",
+    "building-osm-way-1367360957"
+   ]
+  },
+  {
+   "site": 54,
+   "footprints": 2,
+   "area_m2": 789,
+   "osm_edits": [
+    "2025-01-18",
+    "2025-11-04"
+   ],
+   "names": [],
+   "lon": 25.2126,
+   "lat": 54.7433,
+   "members": [
+    "building-osm-way-1113546424",
+    "building-osm-way-1113546425"
+   ]
+  },
+  {
+   "site": 55,
+   "footprints": 4,
+   "area_m2": 765,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.29908,
+   "lat": 54.78446,
+   "members": [
+    "building-osm-way-1460709842",
+    "building-osm-way-1460709843",
+    "building-osm-way-1460709844",
+    "building-osm-way-1460709845"
+   ]
+  },
+  {
+   "site": 56,
+   "footprints": 1,
+   "area_m2": 746,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.28433,
+   "lat": 54.66516,
+   "members": [
+    "building-osm-way-1456856493"
+   ]
+  },
+  {
+   "site": 57,
+   "footprints": 4,
+   "area_m2": 711,
+   "osm_edits": [
+    "2026-08-24",
+    "2026-08-24"
+   ],
+   "names": [],
+   "lon": 25.16622,
+   "lat": 54.72324,
+   "members": [
+    "building-osm-way-1456945726",
+    "building-osm-way-1456945727",
+    "building-osm-way-1456945728",
+    "building-osm-way-1456945730"
+   ]
+  },
+  {
+   "site": 58,
+   "footprints": 1,
+   "area_m2": 692,
+   "osm_edits": [
+    "2025-06-05",
+    "2025-06-05"
+   ],
+   "names": [],
+   "lon": 25.29239,
+   "lat": 54.67804,
+   "members": [
+    "building-osm-way-194602341"
+   ]
+  },
+  {
+   "site": 59,
+   "footprints": 4,
+   "area_m2": 660,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.17649,
+   "lat": 54.74647,
+   "members": [
+    "building-osm-way-1306134999",
+    "building-osm-way-1457082632",
+    "building-osm-way-1457082633",
+    "building-osm-way-1459914511"
+   ]
+  },
+  {
+   "site": 60,
+   "footprints": 3,
+   "area_m2": 656,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.1614,
+   "lat": 54.72287,
+   "members": [
+    "building-osm-way-1457082676",
+    "building-osm-way-1457082677",
+    "building-osm-way-1457082675"
+   ]
+  },
+  {
+   "site": 61,
+   "footprints": 4,
+   "area_m2": 636,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32632,
+   "lat": 54.80895,
+   "members": [
+    "building-osm-way-1460538608",
+    "building-osm-way-1460538609",
+    "building-osm-way-1460538610",
+    "building-osm-way-1460538611"
+   ]
+  },
+  {
+   "site": 62,
+   "footprints": 1,
+   "area_m2": 632,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.30211,
+   "lat": 54.68109,
+   "members": [
+    "building-osm-way-1127462119"
+   ]
+  },
+  {
+   "site": 63,
+   "footprints": 3,
+   "area_m2": 621,
+   "osm_edits": [
+    "2026-11-29",
+    "2026-11-29"
+   ],
+   "names": [],
+   "lon": 25.14187,
+   "lat": 54.71153,
+   "members": [
+    "building-osm-way-1456945743",
+    "building-osm-way-1456945744",
+    "building-osm-way-1456945746"
+   ]
+  },
+  {
+   "site": 64,
+   "footprints": 1,
+   "area_m2": 619,
+   "osm_edits": [
+    "2026-10-18",
+    "2026-10-18"
+   ],
+   "names": [],
+   "lon": 25.28595,
+   "lat": 54.70226,
+   "members": [
+    "building-osm-way-1446664275"
+   ]
+  },
+  {
+   "site": 65,
+   "footprints": 2,
+   "area_m2": 614,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.29392,
+   "lat": 54.73372,
+   "members": [
+    "building-osm-way-1462561165",
+    "building-osm-way-1238077748"
+   ]
+  },
+  {
+   "site": 66,
+   "footprints": 2,
+   "area_m2": 605,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.4056,
+   "lat": 54.80639,
+   "members": [
+    "building-osm-way-1382756667",
+    "building-osm-way-1382756668"
+   ]
+  },
+  {
+   "site": 67,
+   "footprints": 1,
+   "area_m2": 604,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.37332,
+   "lat": 54.66052,
+   "members": [
+    "building-osm-way-1458452562"
+   ]
+  },
+  {
+   "site": 68,
+   "footprints": 3,
+   "area_m2": 589,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.07806,
+   "lat": 54.68304,
+   "members": [
+    "building-osm-way-1462019019",
+    "building-osm-way-1462019020",
+    "building-osm-way-1462019021"
+   ]
+  },
+  {
+   "site": 69,
+   "footprints": 3,
+   "area_m2": 581,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.22789,
+   "lat": 54.75432,
+   "members": [
+    "building-osm-way-1460048327",
+    "building-osm-way-1460048328",
+    "building-osm-way-1460048330"
+   ]
+  },
+  {
+   "site": 70,
+   "footprints": 2,
+   "area_m2": 556,
+   "osm_edits": [
+    "2025-12-26",
+    "2026-08-28"
+   ],
+   "names": [],
+   "lon": 25.19464,
+   "lat": 54.73554,
+   "members": [
+    "building-osm-way-1456773967",
+    "building-osm-way-1456773968"
+   ]
+  },
+  {
+   "site": 71,
+   "footprints": 2,
+   "area_m2": 554,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.39969,
+   "lat": 54.6817,
+   "members": [
+    "building-osm-way-1456902226",
+    "building-osm-way-1456902227"
+   ]
+  },
+  {
+   "site": 72,
+   "footprints": 4,
+   "area_m2": 530,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06991,
+   "lat": 54.60784,
+   "members": [
+    "building-osm-way-1456702306",
+    "building-osm-way-1456702307",
+    "building-osm-way-1456702308",
+    "building-osm-way-1456702309"
+   ]
+  },
+  {
+   "site": 73,
+   "footprints": 2,
+   "area_m2": 530,
+   "osm_edits": [
+    "2026-01-19",
+    "2026-01-19"
+   ],
+   "names": [],
+   "lon": 25.30155,
+   "lat": 54.82788,
+   "members": [
+    "building-osm-way-1468139302",
+    "building-osm-way-1468139304"
+   ]
+  },
+  {
+   "site": 74,
+   "footprints": 1,
+   "area_m2": 527,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.32527,
+   "lat": 54.7064,
+   "members": [
+    "building-osm-way-1563791805"
+   ]
+  },
+  {
+   "site": 75,
+   "footprints": 1,
+   "area_m2": 524,
+   "osm_edits": [
+    "2025-12-06",
+    "2025-12-06"
+   ],
+   "names": [],
+   "lon": 25.25006,
+   "lat": 54.70289,
+   "members": [
+    "building-osm-way-1456460988"
+   ]
+  },
+  {
+   "site": 76,
+   "footprints": 3,
+   "area_m2": 522,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.12776,
+   "lat": 54.69833,
+   "members": [
+    "building-osm-way-1321447599",
+    "building-osm-way-1321447600",
+    "building-osm-way-1462019066"
+   ]
+  },
+  {
+   "site": 77,
+   "footprints": 3,
+   "area_m2": 519,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.44406,
+   "lat": 54.74198,
+   "members": [
+    "building-osm-way-1462547862",
+    "building-osm-way-1462547860",
+    "building-osm-way-1462547861"
+   ]
+  },
+  {
+   "site": 78,
+   "footprints": 4,
+   "area_m2": 510,
+   "osm_edits": [
+    "2025-12-16",
+    "2025-12-16"
+   ],
+   "names": [],
+   "lon": 25.15166,
+   "lat": 54.71434,
+   "members": [
+    "building-osm-way-1456945737",
+    "building-osm-way-1456945738",
+    "building-osm-way-1456945739",
+    "building-osm-way-1456945740"
+   ]
+  },
+  {
+   "site": 79,
+   "footprints": 8,
+   "area_m2": 509,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.34039,
+   "lat": 54.65744,
+   "members": [
+    "building-osm-way-1212594176",
+    "building-osm-way-1212594177",
+    "building-osm-way-1212594178",
+    "building-osm-way-1212594180",
+    "building-osm-way-1212594173",
+    "building-osm-way-1212594174",
+    "building-osm-way-1212594175",
+    "building-osm-way-1212594179"
+   ]
+  },
+  {
+   "site": 80,
+   "footprints": 3,
+   "area_m2": 504,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15761,
+   "lat": 54.59315,
+   "members": [
+    "building-osm-way-1452818992",
+    "building-osm-way-1452818993",
+    "building-osm-way-1458958024"
+   ]
+  },
+  {
+   "site": 81,
+   "footprints": 3,
+   "area_m2": 502,
+   "osm_edits": [
+    "2026-01-10",
+    "2026-01-10"
+   ],
+   "names": [],
+   "lon": 25.45268,
+   "lat": 54.68657,
+   "members": [
+    "building-osm-way-1465797776",
+    "building-osm-way-1465797777",
+    "building-osm-way-1465797778"
+   ]
+  },
+  {
+   "site": 82,
+   "footprints": 1,
+   "area_m2": 498,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.40154,
+   "lat": 54.67859,
+   "members": [
+    "building-osm-way-1456902222"
+   ]
+  },
+  {
+   "site": 83,
+   "footprints": 3,
+   "area_m2": 486,
+   "osm_edits": [
+    "2025-12-28",
+    "2026-10-14"
+   ],
+   "names": [],
+   "lon": 25.32611,
+   "lat": 54.60707,
+   "members": [
+    "building-osm-way-1462330974",
+    "building-osm-way-1462330975",
+    "building-osm-way-677024492"
+   ]
+  },
+  {
+   "site": 84,
+   "footprints": 2,
+   "area_m2": 473,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.18434,
+   "lat": 54.7551,
+   "members": [
+    "building-osm-way-1461844101",
+    "building-osm-way-1461844102"
+   ]
+  },
+  {
+   "site": 85,
+   "footprints": 2,
+   "area_m2": 460,
+   "osm_edits": [
+    "2025-12-27",
+    "2026-01-03"
+   ],
+   "names": [],
+   "lon": 25.11631,
+   "lat": 54.63871,
+   "members": [
+    "building-osm-way-1348024060",
+    "building-osm-way-1446501842"
+   ]
+  },
+  {
+   "site": 86,
+   "footprints": 1,
+   "area_m2": 455,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.31805,
+   "lat": 54.74167,
+   "members": [
+    "building-osm-way-1462561170"
+   ]
+  },
+  {
+   "site": 87,
+   "footprints": 2,
+   "area_m2": 451,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.44406,
+   "lat": 54.73461,
+   "members": [
+    "building-osm-way-1458228989",
+    "building-osm-way-1458228990"
+   ]
+  },
+  {
+   "site": 88,
+   "footprints": 2,
+   "area_m2": 447,
+   "osm_edits": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "names": [],
+   "lon": 25.39103,
+   "lat": 54.67463,
+   "members": [
+    "building-osm-way-1585837728",
+    "building-osm-way-1585837729"
+   ]
+  },
+  {
+   "site": 89,
+   "footprints": 1,
+   "area_m2": 446,
+   "osm_edits": [
+    "2026-05-17",
+    "2026-05-17"
+   ],
+   "names": [
+    "Švitrigailos 37 statybos"
+   ],
+   "lon": 25.27036,
+   "lat": 54.66872,
+   "members": [
+    "building-osm-way-1514051789"
+   ]
+  },
+  {
+   "site": 90,
+   "footprints": 2,
+   "area_m2": 438,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15005,
+   "lat": 54.7074,
+   "members": [
+    "building-osm-way-1462012936",
+    "building-osm-way-1462012937"
+   ]
+  },
+  {
+   "site": 91,
+   "footprints": 2,
+   "area_m2": 436,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.07131,
+   "lat": 54.60888,
+   "members": [
+    "building-osm-way-1456702301",
+    "building-osm-way-1456702304"
+   ]
+  },
+  {
+   "site": 92,
+   "footprints": 2,
+   "area_m2": 436,
+   "osm_edits": [
+    "2025-12-16",
+    "2025-12-16"
+   ],
+   "names": [],
+   "lon": 25.15164,
+   "lat": 54.71654,
+   "members": [
+    "building-osm-way-1459086303",
+    "building-osm-way-1459086304"
+   ]
+  },
+  {
+   "site": 93,
+   "footprints": 4,
+   "area_m2": 436,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.17698,
+   "lat": 54.723,
+   "members": [
+    "building-osm-way-1456945713",
+    "building-osm-way-1456945714",
+    "building-osm-way-1456945716",
+    "building-osm-way-1461854865"
+   ]
+  },
+  {
+   "site": 94,
+   "footprints": 2,
+   "area_m2": 424,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.17112,
+   "lat": 54.57494,
+   "members": [
+    "building-osm-way-1462037242",
+    "building-osm-way-1462037243"
+   ]
+  },
+  {
+   "site": 95,
+   "footprints": 1,
+   "area_m2": 414,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1201,
+   "lat": 54.6749,
+   "members": [
+    "building-osm-way-1311456190"
+   ]
+  },
+  {
+   "site": 96,
+   "footprints": 1,
+   "area_m2": 411,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.3282,
+   "lat": 54.6052,
+   "members": [
+    "building-osm-way-1429201693"
+   ]
+  },
+  {
+   "site": 97,
+   "footprints": 1,
+   "area_m2": 393,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06662,
+   "lat": 54.60798,
+   "members": [
+    "building-osm-way-1456702336"
+   ]
+  },
+  {
+   "site": 98,
+   "footprints": 2,
+   "area_m2": 392,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16732,
+   "lat": 54.59059,
+   "members": [
+    "building-osm-way-1336521551",
+    "building-osm-way-1363639629"
+   ]
+  },
+  {
+   "site": 99,
+   "footprints": 2,
+   "area_m2": 388,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16721,
+   "lat": 54.5937,
+   "members": [
+    "building-osm-way-1458461072",
+    "building-osm-way-1458461073"
+   ]
+  },
+  {
+   "site": 100,
+   "footprints": 1,
+   "area_m2": 385,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16036,
+   "lat": 54.59552,
+   "members": [
+    "building-osm-way-1219250477"
+   ]
+  },
+  {
+   "site": 101,
+   "footprints": 3,
+   "area_m2": 380,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.3019,
+   "lat": 54.60331,
+   "members": [
+    "building-osm-way-1456714150",
+    "building-osm-way-1456714151",
+    "building-osm-way-1456714152"
+   ]
+  },
+  {
+   "site": 102,
+   "footprints": 2,
+   "area_m2": 376,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.15959,
+   "lat": 54.72667,
+   "members": [
+    "building-osm-way-1457082640",
+    "building-osm-way-1457082641"
+   ]
+  },
+  {
+   "site": 103,
+   "footprints": 2,
+   "area_m2": 373,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.48254,
+   "lat": 54.69163,
+   "members": [
+    "building-osm-way-1462530801",
+    "building-osm-way-1462530802"
+   ]
+  },
+  {
+   "site": 104,
+   "footprints": 1,
+   "area_m2": 370,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.08868,
+   "lat": 54.65484,
+   "members": [
+    "building-osm-way-1412678919"
+   ]
+  },
+  {
+   "site": 105,
+   "footprints": 1,
+   "area_m2": 368,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15195,
+   "lat": 54.70684,
+   "members": [
+    "building-osm-way-1368285518"
+   ]
+  },
+  {
+   "site": 106,
+   "footprints": 2,
+   "area_m2": 365,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.37934,
+   "lat": 54.6699,
+   "members": [
+    "building-osm-way-1462522706",
+    "building-osm-way-1462522705"
+   ]
+  },
+  {
+   "site": 107,
+   "footprints": 1,
+   "area_m2": 359,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.433,
+   "lat": 54.73891,
+   "members": [
+    "building-osm-way-1314856934"
+   ]
+  },
+  {
+   "site": 108,
+   "footprints": 3,
+   "area_m2": 354,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.36339,
+   "lat": 54.65019,
+   "members": [
+    "building-osm-way-1202486237",
+    "building-osm-way-1202486238",
+    "building-osm-way-1202486239"
+   ]
+  },
+  {
+   "site": 109,
+   "footprints": 4,
+   "area_m2": 349,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30071,
+   "lat": 54.77858,
+   "members": [
+    "building-osm-way-1460709871",
+    "building-osm-way-1460709872",
+    "building-osm-way-1460709873",
+    "building-osm-way-1460709874"
+   ]
+  },
+  {
+   "site": 110,
+   "footprints": 3,
+   "area_m2": 349,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.40122,
+   "lat": 54.68138,
+   "members": [
+    "building-osm-way-1456902225",
+    "building-osm-way-1456902229",
+    "building-osm-way-1458234126"
+   ]
+  },
+  {
+   "site": 111,
+   "footprints": 2,
+   "area_m2": 348,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.34677,
+   "lat": 54.79928,
+   "members": [
+    "building-osm-way-1457063291",
+    "building-osm-way-1457063292"
+   ]
+  },
+  {
+   "site": 112,
+   "footprints": 1,
+   "area_m2": 348,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.44103,
+   "lat": 54.73448,
+   "members": [
+    "building-osm-way-1458228987"
+   ]
+  },
+  {
+   "site": 113,
+   "footprints": 1,
+   "area_m2": 347,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.1957,
+   "lat": 54.73994,
+   "members": [
+    "building-osm-way-1461848051"
+   ]
+  },
+  {
+   "site": 114,
+   "footprints": 1,
+   "area_m2": 342,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.21701,
+   "lat": 54.62611,
+   "members": [
+    "building-osm-way-1318968799"
+   ]
+  },
+  {
+   "site": 115,
+   "footprints": 1,
+   "area_m2": 336,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09033,
+   "lat": 54.64711,
+   "members": [
+    "building-osm-way-1462023587"
+   ]
+  },
+  {
+   "site": 116,
+   "footprints": 2,
+   "area_m2": 331,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.15399,
+   "lat": 54.72814,
+   "members": [
+    "building-osm-way-1456945719",
+    "building-osm-way-1456945720"
+   ]
+  },
+  {
+   "site": 117,
+   "footprints": 3,
+   "area_m2": 330,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.30607,
+   "lat": 54.60233,
+   "members": [
+    "building-osm-way-1462325481",
+    "building-osm-way-1462325482",
+    "building-osm-way-1462325483"
+   ]
+  },
+  {
+   "site": 118,
+   "footprints": 2,
+   "area_m2": 328,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.43016,
+   "lat": 54.70998,
+   "members": [
+    "building-osm-way-1208436868",
+    "building-osm-way-1462533890"
+   ]
+  },
+  {
+   "site": 119,
+   "footprints": 2,
+   "area_m2": 321,
+   "osm_edits": [
+    "2026-12-14",
+    "2026-12-14"
+   ],
+   "names": [],
+   "lon": 25.09907,
+   "lat": 54.65431,
+   "members": [
+    "building-osm-way-1458506727",
+    "building-osm-way-1458506732"
+   ]
+  },
+  {
+   "site": 120,
+   "footprints": 2,
+   "area_m2": 320,
+   "osm_edits": [
+    "2026-02-23",
+    "2026-02-23"
+   ],
+   "names": [],
+   "lon": 25.39217,
+   "lat": 54.71444,
+   "members": [
+    "building-osm-way-1482108823",
+    "building-osm-way-1482108824"
+   ]
+  },
+  {
+   "site": 121,
+   "footprints": 1,
+   "area_m2": 319,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.39613,
+   "lat": 54.69899,
+   "members": [
+    "building-osm-way-684110042"
+   ]
+  },
+  {
+   "site": 122,
+   "footprints": 1,
+   "area_m2": 316,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.14317,
+   "lat": 54.7196,
+   "members": [
+    "building-osm-way-1456951119"
+   ]
+  },
+  {
+   "site": 123,
+   "footprints": 2,
+   "area_m2": 316,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.17521,
+   "lat": 54.57862,
+   "members": [
+    "building-osm-way-1462037244",
+    "building-osm-way-1462037245"
+   ]
+  },
+  {
+   "site": 124,
+   "footprints": 1,
+   "area_m2": 315,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.32882,
+   "lat": 54.70674,
+   "members": [
+    "building-osm-way-1563791804"
+   ]
+  },
+  {
+   "site": 125,
+   "footprints": 1,
+   "area_m2": 314,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.42288,
+   "lat": 54.70085,
+   "members": [
+    "building-osm-way-1458231864"
+   ]
+  },
+  {
+   "site": 126,
+   "footprints": 2,
+   "area_m2": 313,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.25479,
+   "lat": 54.60948,
+   "members": [
+    "building-osm-way-1317816411",
+    "building-osm-way-1317816412"
+   ]
+  },
+  {
+   "site": 127,
+   "footprints": 1,
+   "area_m2": 312,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.35363,
+   "lat": 54.65006,
+   "members": [
+    "building-osm-way-1456714090"
+   ]
+  },
+  {
+   "site": 128,
+   "footprints": 2,
+   "area_m2": 310,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16583,
+   "lat": 54.59446,
+   "members": [
+    "building-osm-way-1336518943",
+    "building-osm-way-1458461079"
+   ]
+  },
+  {
+   "site": 129,
+   "footprints": 1,
+   "area_m2": 308,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1426,
+   "lat": 54.69968,
+   "members": [
+    "building-osm-way-1457072471"
+   ]
+  },
+  {
+   "site": 130,
+   "footprints": 2,
+   "area_m2": 301,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15182,
+   "lat": 54.69889,
+   "members": [
+    "building-osm-way-1457072481",
+    "building-osm-way-1457072480"
+   ]
+  },
+  {
+   "site": 131,
+   "footprints": 2,
+   "area_m2": 298,
+   "osm_edits": [
+    "2026-01-10",
+    "2026-01-10"
+   ],
+   "names": [],
+   "lon": 25.44917,
+   "lat": 54.68768,
+   "members": [
+    "building-osm-way-1465797785",
+    "building-osm-way-1465797786"
+   ]
+  },
+  {
+   "site": 132,
+   "footprints": 2,
+   "area_m2": 294,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.39993,
+   "lat": 54.72194,
+   "members": [
+    "building-osm-way-1317523832",
+    "building-osm-way-1317523831"
+   ]
+  },
+  {
+   "site": 133,
+   "footprints": 1,
+   "area_m2": 293,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.26906,
+   "lat": 54.72005,
+   "members": [
+    "building-osm-way-1348957041"
+   ]
+  },
+  {
+   "site": 134,
+   "footprints": 1,
+   "area_m2": 290,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.18161,
+   "lat": 54.6928,
+   "members": [
+    "building-osm-way-1462019044"
+   ]
+  },
+  {
+   "site": 135,
+   "footprints": 2,
+   "area_m2": 288,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.08152,
+   "lat": 54.65002,
+   "members": [
+    "building-osm-way-1368283668",
+    "building-osm-way-1368283669"
+   ]
+  },
+  {
+   "site": 136,
+   "footprints": 1,
+   "area_m2": 288,
+   "osm_edits": [
+    "2026-09-30",
+    "2026-09-30"
+   ],
+   "names": [],
+   "lon": 25.32029,
+   "lat": 54.70329,
+   "members": [
+    "building-osm-way-1563791806"
+   ]
+  },
+  {
+   "site": 137,
+   "footprints": 1,
+   "area_m2": 285,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.08292,
+   "lat": 54.65333,
+   "members": [
+    "building-osm-way-1462023579"
+   ]
+  },
+  {
+   "site": 138,
+   "footprints": 2,
+   "area_m2": 285,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.35198,
+   "lat": 54.80015,
+   "members": [
+    "building-osm-way-1457063285",
+    "building-osm-way-1457063286"
+   ]
+  },
+  {
+   "site": 139,
+   "footprints": 1,
+   "area_m2": 285,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32181,
+   "lat": 54.80703,
+   "members": [
+    "building-osm-way-1460538591"
+   ]
+  },
+  {
+   "site": 140,
+   "footprints": 4,
+   "area_m2": 285,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.42947,
+   "lat": 54.67492,
+   "members": [
+    "building-osm-way-1462519218",
+    "building-osm-way-1462519219",
+    "building-osm-way-1462519220",
+    "building-osm-way-1462519221"
+   ]
+  },
+  {
+   "site": 141,
+   "footprints": 1,
+   "area_m2": 283,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06844,
+   "lat": 54.61407,
+   "members": [
+    "building-osm-way-1458502828"
+   ]
+  },
+  {
+   "site": 142,
+   "footprints": 1,
+   "area_m2": 280,
+   "osm_edits": [
+    "2026-10-01",
+    "2026-10-01"
+   ],
+   "names": [],
+   "lon": 25.40287,
+   "lat": 54.67156,
+   "members": [
+    "building-osm-way-1564015975"
+   ]
+  },
+  {
+   "site": 143,
+   "footprints": 4,
+   "area_m2": 277,
+   "osm_edits": [
+    "2026-02-03",
+    "2026-02-03"
+   ],
+   "names": [],
+   "lon": 25.36444,
+   "lat": 54.6515,
+   "members": [
+    "building-osm-way-1456714096",
+    "building-osm-way-1456714097",
+    "building-osm-way-1473969946",
+    "building-osm-way-1473969952"
+   ]
+  },
+  {
+   "site": 144,
+   "footprints": 3,
+   "area_m2": 275,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32102,
+   "lat": 54.80575,
+   "members": [
+    "building-osm-way-1460538592",
+    "building-osm-way-1460538593",
+    "building-osm-way-1460538594"
+   ]
+  },
+  {
+   "site": 145,
+   "footprints": 1,
+   "area_m2": 275,
+   "osm_edits": [
+    "2026-01-04",
+    "2026-01-04"
+   ],
+   "names": [],
+   "lon": 25.38646,
+   "lat": 54.68218,
+   "members": [
+    "building-osm-way-1456902291"
+   ]
+  },
+  {
+   "site": 146,
+   "footprints": 1,
+   "area_m2": 275,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.45764,
+   "lat": 54.70798,
+   "members": [
+    "building-osm-way-1429893161"
+   ]
+  },
+  {
+   "site": 147,
+   "footprints": 1,
+   "area_m2": 274,
+   "osm_edits": [
+    "2026-10-14",
+    "2026-10-14"
+   ],
+   "names": [],
+   "lon": 25.37173,
+   "lat": 54.67288,
+   "members": [
+    "building-osm-way-1462522707"
+   ]
+  },
+  {
+   "site": 148,
+   "footprints": 2,
+   "area_m2": 273,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06742,
+   "lat": 54.61375,
+   "members": [
+    "building-osm-way-1322610522",
+    "building-osm-way-1374935773"
+   ]
+  },
+  {
+   "site": 149,
+   "footprints": 1,
+   "area_m2": 273,
+   "osm_edits": [
+    "2026-01-15",
+    "2026-01-15"
+   ],
+   "names": [],
+   "lon": 25.11279,
+   "lat": 54.6447,
+   "members": [
+    "building-osm-way-1368283656"
+   ]
+  },
+  {
+   "site": 150,
+   "footprints": 1,
+   "area_m2": 272,
+   "osm_edits": [
+    "2026-11-18",
+    "2026-11-18"
+   ],
+   "names": [],
+   "lon": 25.33307,
+   "lat": 54.61607,
+   "members": [
+    "building-osm-way-1456768929"
+   ]
+  },
+  {
+   "site": 151,
+   "footprints": 1,
+   "area_m2": 269,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16209,
+   "lat": 54.72388,
+   "members": [
+    "building-osm-way-1457082674"
+   ]
+  },
+  {
+   "site": 152,
+   "footprints": 1,
+   "area_m2": 269,
+   "osm_edits": [
+    "2025-08-14",
+    "2025-08-14"
+   ],
+   "names": [],
+   "lon": 25.29832,
+   "lat": 54.66108,
+   "members": [
+    "building-osm-way-1271937978"
+   ]
+  },
+  {
+   "site": 153,
+   "footprints": 1,
+   "area_m2": 268,
+   "osm_edits": [
+    "2026-01-28",
+    "2026-01-28"
+   ],
+   "names": [],
+   "lon": 25.15348,
+   "lat": 54.72363,
+   "members": [
+    "building-osm-way-1457082668"
+   ]
+  },
+  {
+   "site": 154,
+   "footprints": 2,
+   "area_m2": 266,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.17737,
+   "lat": 54.588,
+   "members": [
+    "building-osm-way-1462037246",
+    "building-osm-way-1462037247"
+   ]
+  },
+  {
+   "site": 155,
+   "footprints": 1,
+   "area_m2": 264,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.3036,
+   "lat": 54.78701,
+   "members": [
+    "building-osm-way-1460709839"
+   ]
+  },
+  {
+   "site": 156,
+   "footprints": 1,
+   "area_m2": 259,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.33663,
+   "lat": 54.65768,
+   "members": [
+    "building-osm-way-1317587312"
+   ]
+  },
+  {
+   "site": 157,
+   "footprints": 1,
+   "area_m2": 257,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16131,
+   "lat": 54.71956,
+   "members": [
+    "building-osm-way-1456945731"
+   ]
+  },
+  {
+   "site": 158,
+   "footprints": 2,
+   "area_m2": 254,
+   "osm_edits": [
+    "2025-08-14",
+    "2025-08-14"
+   ],
+   "names": [],
+   "lon": 25.29372,
+   "lat": 54.65954,
+   "members": [
+    "building-osm-way-1203006438",
+    "building-osm-way-1167940382"
+   ]
+  },
+  {
+   "site": 159,
+   "footprints": 1,
+   "area_m2": 254,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.38501,
+   "lat": 54.71289,
+   "members": [
+    "building-osm-way-1452824280"
+   ]
+  },
+  {
+   "site": 160,
+   "footprints": 1,
+   "area_m2": 253,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.10241,
+   "lat": 54.66666,
+   "members": [
+    "building-osm-way-1238597520"
+   ]
+  },
+  {
+   "site": 161,
+   "footprints": 2,
+   "area_m2": 252,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.33243,
+   "lat": 54.60687,
+   "members": [
+    "building-osm-way-1197269831",
+    "building-osm-way-1197269832"
+   ]
+  },
+  {
+   "site": 162,
+   "footprints": 1,
+   "area_m2": 251,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.24937,
+   "lat": 54.75616,
+   "members": [
+    "building-osm-way-275478686"
+   ]
+  },
+  {
+   "site": 163,
+   "footprints": 1,
+   "area_m2": 249,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.28521,
+   "lat": 54.80255,
+   "members": [
+    "building-osm-way-1457835583"
+   ]
+  },
+  {
+   "site": 164,
+   "footprints": 1,
+   "area_m2": 248,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.39905,
+   "lat": 54.70492,
+   "members": [
+    "building-osm-way-1456862003"
+   ]
+  },
+  {
+   "site": 165,
+   "footprints": 1,
+   "area_m2": 247,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16224,
+   "lat": 54.72536,
+   "members": [
+    "building-osm-way-1199692813"
+   ]
+  },
+  {
+   "site": 166,
+   "footprints": 2,
+   "area_m2": 245,
+   "osm_edits": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "names": [],
+   "lon": 25.40176,
+   "lat": 54.6762,
+   "members": [
+    "building-osm-way-1585834048",
+    "building-osm-way-1585834050"
+   ]
+  },
+  {
+   "site": 167,
+   "footprints": 1,
+   "area_m2": 243,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.38736,
+   "lat": 54.71446,
+   "members": [
+    "building-osm-way-1462536154"
+   ]
+  },
+  {
+   "site": 168,
+   "footprints": 1,
+   "area_m2": 242,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.31786,
+   "lat": 54.78041,
+   "members": [
+    "building-osm-way-1368618732"
+   ]
+  },
+  {
+   "site": 169,
+   "footprints": 1,
+   "area_m2": 241,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15079,
+   "lat": 54.69957,
+   "members": [
+    "building-osm-way-1457072479"
+   ]
+  },
+  {
+   "site": 170,
+   "footprints": 1,
+   "area_m2": 240,
+   "osm_edits": [
+    "2026-01-22",
+    "2026-01-22"
+   ],
+   "names": [],
+   "lon": 25.07776,
+   "lat": 54.64425,
+   "members": [
+    "building-osm-way-1469375283"
+   ]
+  },
+  {
+   "site": 171,
+   "footprints": 2,
+   "area_m2": 238,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.32274,
+   "lat": 54.63117,
+   "members": [
+    "building-osm-way-1462342897",
+    "building-osm-way-1462342898"
+   ]
+  },
+  {
+   "site": 172,
+   "footprints": 1,
+   "area_m2": 236,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1529,
+   "lat": 54.70633,
+   "members": [
+    "building-osm-way-1462012935"
+   ]
+  },
+  {
+   "site": 173,
+   "footprints": 1,
+   "area_m2": 235,
+   "osm_edits": [
+    "2025-06-28",
+    "2025-06-28"
+   ],
+   "names": [],
+   "lon": 25.08829,
+   "lat": 54.62523,
+   "members": [
+    "building-osm-way-1125633117"
+   ]
+  },
+  {
+   "site": 174,
+   "footprints": 1,
+   "area_m2": 235,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.05256,
+   "lat": 54.62811,
+   "members": [
+    "building-osm-way-1456704180"
+   ]
+  },
+  {
+   "site": 175,
+   "footprints": 1,
+   "area_m2": 234,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.28032,
+   "lat": 54.68087,
+   "members": [
+    "building-osm-way-226361619"
+   ]
+  },
+  {
+   "site": 176,
+   "footprints": 1,
+   "area_m2": 233,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.13348,
+   "lat": 54.7055,
+   "members": [
+    "building-osm-way-1457072463"
+   ]
+  },
+  {
+   "site": 177,
+   "footprints": 1,
+   "area_m2": 232,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.3993,
+   "lat": 54.67977,
+   "members": [
+    "building-osm-way-1144344280"
+   ]
+  },
+  {
+   "site": 178,
+   "footprints": 1,
+   "area_m2": 231,
+   "osm_edits": [
+    "2026-10-14",
+    "2026-10-14"
+   ],
+   "names": [],
+   "lon": 25.37467,
+   "lat": 54.67597,
+   "members": [
+    "building-osm-way-1112006324"
+   ]
+  },
+  {
+   "site": 179,
+   "footprints": 1,
+   "area_m2": 230,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.35527,
+   "lat": 54.65771,
+   "members": [
+    "building-osm-way-1456902310"
+   ]
+  },
+  {
+   "site": 180,
+   "footprints": 1,
+   "area_m2": 226,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06649,
+   "lat": 54.61306,
+   "members": [
+    "building-osm-way-1115164877"
+   ]
+  },
+  {
+   "site": 181,
+   "footprints": 1,
+   "area_m2": 226,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32301,
+   "lat": 54.80718,
+   "members": [
+    "building-osm-way-1460538589"
+   ]
+  },
+  {
+   "site": 182,
+   "footprints": 2,
+   "area_m2": 224,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.18768,
+   "lat": 54.71889,
+   "members": [
+    "building-osm-way-1459897475",
+    "building-osm-way-1459897476"
+   ]
+  },
+  {
+   "site": 183,
+   "footprints": 1,
+   "area_m2": 223,
+   "osm_edits": [
+    "2026-11-18",
+    "2026-11-18"
+   ],
+   "names": [],
+   "lon": 25.33025,
+   "lat": 54.61628,
+   "members": [
+    "building-osm-way-1462330971"
+   ]
+  },
+  {
+   "site": 184,
+   "footprints": 1,
+   "area_m2": 222,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09229,
+   "lat": 54.65456,
+   "members": [
+    "building-osm-way-1462023597"
+   ]
+  },
+  {
+   "site": 185,
+   "footprints": 1,
+   "area_m2": 218,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.44599,
+   "lat": 54.74044,
+   "members": [
+    "building-osm-way-1462547852"
+   ]
+  },
+  {
+   "site": 186,
+   "footprints": 1,
+   "area_m2": 217,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.13025,
+   "lat": 54.70576,
+   "members": [
+    "building-osm-way-1457072464"
+   ]
+  },
+  {
+   "site": 187,
+   "footprints": 1,
+   "area_m2": 217,
+   "osm_edits": [
+    "2025-12-16",
+    "2025-12-16"
+   ],
+   "names": [],
+   "lon": 25.15561,
+   "lat": 54.71426,
+   "members": [
+    "building-osm-way-1456945733"
+   ]
+  },
+  {
+   "site": 188,
+   "footprints": 1,
+   "area_m2": 217,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.17008,
+   "lat": 54.58722,
+   "members": [
+    "building-osm-way-1410347719"
+   ]
+  },
+  {
+   "site": 189,
+   "footprints": 1,
+   "area_m2": 215,
+   "osm_edits": [
+    "2026-11-28",
+    "2026-11-28"
+   ],
+   "names": [],
+   "lon": 25.39524,
+   "lat": 54.67496,
+   "members": [
+    "building-osm-way-1585837727"
+   ]
+  },
+  {
+   "site": 190,
+   "footprints": 1,
+   "area_m2": 213,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.15883,
+   "lat": 54.59587,
+   "members": [
+    "building-osm-way-1458461074"
+   ]
+  },
+  {
+   "site": 191,
+   "footprints": 1,
+   "area_m2": 212,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.40642,
+   "lat": 54.80593,
+   "members": [
+    "building-osm-way-1382756669"
+   ]
+  },
+  {
+   "site": 192,
+   "footprints": 1,
+   "area_m2": 211,
+   "osm_edits": [
+    "2026-03-21",
+    "2026-03-21"
+   ],
+   "names": [],
+   "lon": 25.36655,
+   "lat": 54.73049,
+   "members": [
+    "building-osm-way-1491278329"
+   ]
+  },
+  {
+   "site": 193,
+   "footprints": 1,
+   "area_m2": 211,
+   "osm_edits": [
+    "2026-01-10",
+    "2026-01-10"
+   ],
+   "names": [],
+   "lon": 25.4451,
+   "lat": 54.68827,
+   "members": [
+    "building-osm-way-1465797790"
+   ]
+  },
+  {
+   "site": 194,
+   "footprints": 1,
+   "area_m2": 209,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.18659,
+   "lat": 54.59222,
+   "members": [
+    "building-osm-way-1201244044"
+   ]
+  },
+  {
+   "site": 195,
+   "footprints": 1,
+   "area_m2": 209,
+   "osm_edits": [
+    "2025-03-17",
+    "2025-03-17"
+   ],
+   "names": [],
+   "lon": 25.31309,
+   "lat": 54.69653,
+   "members": [
+    "building-osm-way-176708545"
+   ]
+  },
+  {
+   "site": 196,
+   "footprints": 1,
+   "area_m2": 209,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.38915,
+   "lat": 54.68297,
+   "members": [
+    "building-osm-way-408200296"
+   ]
+  },
+  {
+   "site": 197,
+   "footprints": 1,
+   "area_m2": 208,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.22763,
+   "lat": 54.75321,
+   "members": [
+    "building-osm-way-1460048329"
+   ]
+  },
+  {
+   "site": 198,
+   "footprints": 1,
+   "area_m2": 207,
+   "osm_edits": [
+    "2026-10-05",
+    "2026-10-05"
+   ],
+   "names": [],
+   "lon": 25.28493,
+   "lat": 54.7078,
+   "members": [
+    "building-osm-way-62042665"
+   ]
+  },
+  {
+   "site": 199,
+   "footprints": 2,
+   "area_m2": 206,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30476,
+   "lat": 54.78808,
+   "members": [
+    "building-osm-way-1460709836",
+    "building-osm-way-1460709837"
+   ]
+  },
+  {
+   "site": 200,
+   "footprints": 1,
+   "area_m2": 206,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.3633,
+   "lat": 54.76799,
+   "members": [
+    "building-osm-way-1460760629"
+   ]
+  },
+  {
+   "site": 201,
+   "footprints": 1,
+   "area_m2": 205,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15887,
+   "lat": 54.58743,
+   "members": [
+    "building-osm-way-1462037248"
+   ]
+  },
+  {
+   "site": 202,
+   "footprints": 1,
+   "area_m2": 205,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.19447,
+   "lat": 54.60155,
+   "members": [
+    "building-osm-way-750563041"
+   ]
+  },
+  {
+   "site": 203,
+   "footprints": 1,
+   "area_m2": 205,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.44092,
+   "lat": 54.7423,
+   "members": [
+    "building-osm-way-1462547868"
+   ]
+  },
+  {
+   "site": 204,
+   "footprints": 2,
+   "area_m2": 204,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09126,
+   "lat": 54.65187,
+   "members": [
+    "building-osm-way-1462023590",
+    "building-osm-way-1462023591"
+   ]
+  },
+  {
+   "site": 205,
+   "footprints": 1,
+   "area_m2": 204,
+   "osm_edits": [
+    "2026-01-19",
+    "2026-01-19"
+   ],
+   "names": [],
+   "lon": 25.30315,
+   "lat": 54.82717,
+   "members": [
+    "building-osm-way-1468139301"
+   ]
+  },
+  {
+   "site": 206,
+   "footprints": 1,
+   "area_m2": 202,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.14741,
+   "lat": 54.71999,
+   "members": [
+    "building-osm-way-1457082655"
+   ]
+  },
+  {
+   "site": 207,
+   "footprints": 1,
+   "area_m2": 201,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.0537,
+   "lat": 54.62961,
+   "members": [
+    "building-osm-way-1456704183"
+   ]
+  },
+  {
+   "site": 208,
+   "footprints": 2,
+   "area_m2": 201,
+   "osm_edits": [
+    "2025-12-14",
+    "2026-09-04"
+   ],
+   "names": [],
+   "lon": 25.05177,
+   "lat": 54.63101,
+   "members": [
+    "building-osm-way-1343817216",
+    "building-osm-way-1343817217"
+   ]
+  },
+  {
+   "site": 209,
+   "footprints": 1,
+   "area_m2": 198,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.098,
+   "lat": 54.66307,
+   "members": [
+    "building-osm-way-1462021111"
+   ]
+  },
+  {
+   "site": 210,
+   "footprints": 2,
+   "area_m2": 198,
+   "osm_edits": [
+    "2024-01-13",
+    "2024-01-13"
+   ],
+   "names": [],
+   "lon": 25.15446,
+   "lat": 54.6999,
+   "members": [
+    "building-osm-way-1200236538",
+    "building-osm-way-1200236539"
+   ]
+  },
+  {
+   "site": 211,
+   "footprints": 2,
+   "area_m2": 197,
+   "osm_edits": [
+    "2026-09-04",
+    "2026-09-04"
+   ],
+   "names": [],
+   "lon": 25.05041,
+   "lat": 54.63118,
+   "members": [
+    "building-osm-way-1343817218",
+    "building-osm-way-1343817219"
+   ]
+  },
+  {
+   "site": 212,
+   "footprints": 1,
+   "area_m2": 197,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09023,
+   "lat": 54.663,
+   "members": [
+    "building-osm-way-1346361888"
+   ]
+  },
+  {
+   "site": 213,
+   "footprints": 1,
+   "area_m2": 197,
+   "osm_edits": [
+    "2025-08-02",
+    "2025-08-02"
+   ],
+   "names": [],
+   "lon": 25.18305,
+   "lat": 54.74162,
+   "members": [
+    "building-osm-way-1117547529"
+   ]
+  },
+  {
+   "site": 214,
+   "footprints": 1,
+   "area_m2": 197,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.31223,
+   "lat": 54.77744,
+   "members": [
+    "building-osm-way-1460709856"
+   ]
+  },
+  {
+   "site": 215,
+   "footprints": 1,
+   "area_m2": 197,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.36046,
+   "lat": 54.65836,
+   "members": [
+    "building-osm-way-1462522713"
+   ]
+  },
+  {
+   "site": 216,
+   "footprints": 1,
+   "area_m2": 195,
+   "osm_edits": [
+    "2026-01-27",
+    "2026-01-27"
+   ],
+   "names": [],
+   "lon": 25.22184,
+   "lat": 54.62918,
+   "members": [
+    "building-osm-way-1471610085"
+   ]
+  },
+  {
+   "site": 217,
+   "footprints": 1,
+   "area_m2": 194,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.40159,
+   "lat": 54.80583,
+   "members": [
+    "building-osm-way-1460763572"
+   ]
+  },
+  {
+   "site": 218,
+   "footprints": 1,
+   "area_m2": 193,
+   "osm_edits": [
+    "2025-12-16",
+    "2025-12-16"
+   ],
+   "names": [],
+   "lon": 25.24082,
+   "lat": 54.76074,
+   "members": [
+    "building-osm-way-1116745752"
+   ]
+  },
+  {
+   "site": 219,
+   "footprints": 1,
+   "area_m2": 193,
+   "osm_edits": [
+    "2026-07-07",
+    "2026-07-07"
+   ],
+   "names": [],
+   "lon": 25.24536,
+   "lat": 54.76708,
+   "members": [
+    "building-osm-way-1460039952"
+   ]
+  },
+  {
+   "site": 220,
+   "footprints": 1,
+   "area_m2": 193,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30885,
+   "lat": 54.78355,
+   "members": [
+    "building-osm-way-1175898377"
+   ]
+  },
+  {
+   "site": 221,
+   "footprints": 1,
+   "area_m2": 190,
+   "osm_edits": [
+    "2026-06-08",
+    "2026-06-08"
+   ],
+   "names": [],
+   "lon": 25.09437,
+   "lat": 54.65346,
+   "members": [
+    "building-osm-way-1462023595"
+   ]
+  },
+  {
+   "site": 222,
+   "footprints": 1,
+   "area_m2": 189,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.28265,
+   "lat": 54.79386,
+   "members": [
+    "building-osm-way-1460420975"
+   ]
+  },
+  {
+   "site": 223,
+   "footprints": 2,
+   "area_m2": 188,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.1689,
+   "lat": 54.5919,
+   "members": [
+    "building-osm-way-1363639634",
+    "building-osm-way-1363639635"
+   ]
+  },
+  {
+   "site": 224,
+   "footprints": 1,
+   "area_m2": 188,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.1767,
+   "lat": 54.74556,
+   "members": [
+    "building-osm-way-1459914512"
+   ]
+  },
+  {
+   "site": 225,
+   "footprints": 1,
+   "area_m2": 188,
+   "osm_edits": [
+    "2026-02-01",
+    "2026-02-01"
+   ],
+   "names": [],
+   "lon": 25.25018,
+   "lat": 54.73996,
+   "members": [
+    "building-osm-way-1457063251"
+   ]
+  },
+  {
+   "site": 226,
+   "footprints": 1,
+   "area_m2": 187,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30063,
+   "lat": 54.77632,
+   "members": [
+    "building-osm-way-1460709875"
+   ]
+  },
+  {
+   "site": 227,
+   "footprints": 1,
+   "area_m2": 187,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.29795,
+   "lat": 54.78734,
+   "members": [
+    "building-osm-way-1175873088"
+   ]
+  },
+  {
+   "site": 228,
+   "footprints": 1,
+   "area_m2": 186,
+   "osm_edits": [
+    "2026-07-08",
+    "2026-07-08"
+   ],
+   "names": [],
+   "lon": 25.28368,
+   "lat": 54.75778,
+   "members": [
+    "building-osm-way-1460418518"
+   ]
+  },
+  {
+   "site": 229,
+   "footprints": 1,
+   "area_m2": 185,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.15906,
+   "lat": 54.59482,
+   "members": [
+    "building-osm-way-1458461075"
+   ]
+  },
+  {
+   "site": 230,
+   "footprints": 1,
+   "area_m2": 185,
+   "osm_edits": [
+    "2026-03-02",
+    "2026-03-02"
+   ],
+   "names": [],
+   "lon": 25.3091,
+   "lat": 54.69874,
+   "members": [
+    "building-osm-way-1334166002"
+   ]
+  },
+  {
+   "site": 231,
+   "footprints": 1,
+   "area_m2": 183,
+   "osm_edits": [
+    "2026-01-10",
+    "2026-01-10"
+   ],
+   "names": [],
+   "lon": 25.44696,
+   "lat": 54.68861,
+   "members": [
+    "building-osm-way-1465797789"
+   ]
+  },
+  {
+   "site": 232,
+   "footprints": 1,
+   "area_m2": 181,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09344,
+   "lat": 54.62112,
+   "members": [
+    "building-osm-way-1462032176"
+   ]
+  },
+  {
+   "site": 233,
+   "footprints": 1,
+   "area_m2": 181,
+   "osm_edits": [
+    "2026-10-02",
+    "2026-10-02"
+   ],
+   "names": [],
+   "lon": 25.0998,
+   "lat": 54.64668,
+   "members": [
+    "building-osm-way-1564535390"
+   ]
+  },
+  {
+   "site": 234,
+   "footprints": 1,
+   "area_m2": 181,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30455,
+   "lat": 54.77194,
+   "members": [
+    "building-osm-way-1460709876"
+   ]
+  },
+  {
+   "site": 235,
+   "footprints": 1,
+   "area_m2": 181,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30781,
+   "lat": 54.77457,
+   "members": [
+    "building-osm-way-1311215478"
+   ]
+  },
+  {
+   "site": 236,
+   "footprints": 1,
+   "area_m2": 180,
+   "osm_edits": [
+    "2025-08-16",
+    "2025-08-16"
+   ],
+   "names": [],
+   "lon": 25.15112,
+   "lat": 54.71056,
+   "members": [
+    "building-osm-way-1422725439"
+   ]
+  },
+  {
+   "site": 237,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.05312,
+   "lat": 54.6258,
+   "members": [
+    "building-osm-way-1368283638"
+   ]
+  },
+  {
+   "site": 238,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.15865,
+   "lat": 54.72394,
+   "members": [
+    "building-osm-way-1457082671"
+   ]
+  },
+  {
+   "site": 239,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.14626,
+   "lat": 54.72512,
+   "members": [
+    "building-osm-way-1456951110"
+   ]
+  },
+  {
+   "site": 240,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.18236,
+   "lat": 54.75501,
+   "members": [
+    "building-osm-way-1461844104"
+   ]
+  },
+  {
+   "site": 241,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.28097,
+   "lat": 54.60595,
+   "members": [
+    "building-osm-way-1462325485"
+   ]
+  },
+  {
+   "site": 242,
+   "footprints": 2,
+   "area_m2": 176,
+   "osm_edits": [
+    "2023-06-24",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.2834,
+   "lat": 54.65879,
+   "members": [
+    "building-osm-way-1125335807",
+    "building-osm-way-1125335808"
+   ]
+  },
+  {
+   "site": 243,
+   "footprints": 1,
+   "area_m2": 176,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.38764,
+   "lat": 54.71781,
+   "members": [
+    "building-osm-way-1219824528"
+   ]
+  },
+  {
+   "site": 244,
+   "footprints": 2,
+   "area_m2": 175,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.13389,
+   "lat": 54.60594,
+   "members": [
+    "building-osm-way-1462037249",
+    "building-osm-way-1462037250"
+   ]
+  },
+  {
+   "site": 245,
+   "footprints": 1,
+   "area_m2": 175,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16041,
+   "lat": 54.72437,
+   "members": [
+    "building-osm-way-1457082672"
+   ]
+  },
+  {
+   "site": 246,
+   "footprints": 1,
+   "area_m2": 174,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.31683,
+   "lat": 54.78199,
+   "members": [
+    "building-osm-way-1460709855"
+   ]
+  },
+  {
+   "site": 247,
+   "footprints": 1,
+   "area_m2": 173,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.14463,
+   "lat": 54.72455,
+   "members": [
+    "building-osm-way-1456951111"
+   ]
+  },
+  {
+   "site": 248,
+   "footprints": 1,
+   "area_m2": 173,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.3408,
+   "lat": 54.80038,
+   "members": [
+    "building-osm-way-1460760635"
+   ]
+  },
+  {
+   "site": 249,
+   "footprints": 1,
+   "area_m2": 173,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32215,
+   "lat": 54.80606,
+   "members": [
+    "building-osm-way-1460538595"
+   ]
+  },
+  {
+   "site": 250,
+   "footprints": 1,
+   "area_m2": 172,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1314,
+   "lat": 54.60961,
+   "members": [
+    "building-osm-way-1462037252"
+   ]
+  },
+  {
+   "site": 251,
+   "footprints": 1,
+   "area_m2": 171,
+   "osm_edits": [
+    "2026-09-07",
+    "2026-09-07"
+   ],
+   "names": [],
+   "lon": 25.37902,
+   "lat": 54.67731,
+   "members": [
+    "building-osm-way-1336017738"
+   ]
+  },
+  {
+   "site": 252,
+   "footprints": 1,
+   "area_m2": 170,
+   "osm_edits": [
+    "2026-11-29",
+    "2026-11-29"
+   ],
+   "names": [],
+   "lon": 25.14381,
+   "lat": 54.71205,
+   "members": [
+    "building-osm-way-1456945742"
+   ]
+  },
+  {
+   "site": 253,
+   "footprints": 1,
+   "area_m2": 170,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.29386,
+   "lat": 54.6157,
+   "members": [
+    "building-osm-way-1462325487"
+   ]
+  },
+  {
+   "site": 254,
+   "footprints": 1,
+   "area_m2": 169,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.34876,
+   "lat": 54.78908,
+   "members": [
+    "building-osm-way-265950872"
+   ]
+  },
+  {
+   "site": 255,
+   "footprints": 2,
+   "area_m2": 167,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1517,
+   "lat": 54.70009,
+   "members": [
+    "building-osm-way-1462019064",
+    "building-osm-way-1462019065"
+   ]
+  },
+  {
+   "site": 256,
+   "footprints": 1,
+   "area_m2": 166,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.06816,
+   "lat": 54.61278,
+   "members": [
+    "building-osm-way-1458502827"
+   ]
+  },
+  {
+   "site": 257,
+   "footprints": 1,
+   "area_m2": 166,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.11042,
+   "lat": 54.63717,
+   "members": [
+    "building-osm-way-1335106601"
+   ]
+  },
+  {
+   "site": 258,
+   "footprints": 1,
+   "area_m2": 165,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.2726,
+   "lat": 54.71851,
+   "members": [
+    "building-osm-way-1462867650"
+   ]
+  },
+  {
+   "site": 259,
+   "footprints": 1,
+   "area_m2": 165,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.29308,
+   "lat": 54.61484,
+   "members": [
+    "building-osm-way-1462325489"
+   ]
+  },
+  {
+   "site": 260,
+   "footprints": 1,
+   "area_m2": 165,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.36653,
+   "lat": 54.76744,
+   "members": [
+    "building-osm-way-1363638572"
+   ]
+  },
+  {
+   "site": 261,
+   "footprints": 1,
+   "area_m2": 164,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.15116,
+   "lat": 54.70921,
+   "members": [
+    "building-osm-way-1462012934"
+   ]
+  },
+  {
+   "site": 262,
+   "footprints": 1,
+   "area_m2": 164,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.21879,
+   "lat": 54.62459,
+   "members": [
+    "building-osm-way-1462320878"
+   ]
+  },
+  {
+   "site": 263,
+   "footprints": 1,
+   "area_m2": 164,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.2852,
+   "lat": 54.81842,
+   "members": [
+    "building-osm-way-1457568509"
+   ]
+  },
+  {
+   "site": 264,
+   "footprints": 1,
+   "area_m2": 164,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.38294,
+   "lat": 54.65532,
+   "members": [
+    "building-osm-way-1452809581"
+   ]
+  },
+  {
+   "site": 265,
+   "footprints": 1,
+   "area_m2": 162,
+   "osm_edits": [
+    "2026-01-15",
+    "2026-01-15"
+   ],
+   "names": [],
+   "lon": 25.1489,
+   "lat": 54.61055,
+   "members": [
+    "building-osm-way-1467204666"
+   ]
+  },
+  {
+   "site": 266,
+   "footprints": 1,
+   "area_m2": 162,
+   "osm_edits": [
+    "2026-01-04",
+    "2026-01-04"
+   ],
+   "names": [],
+   "lon": 25.13297,
+   "lat": 54.68158,
+   "members": [
+    "building-osm-way-1464098433"
+   ]
+  },
+  {
+   "site": 267,
+   "footprints": 1,
+   "area_m2": 161,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.16555,
+   "lat": 54.58802,
+   "members": [
+    "building-osm-way-1336518960"
+   ]
+  },
+  {
+   "site": 268,
+   "footprints": 1,
+   "area_m2": 161,
+   "osm_edits": [
+    "2026-08-24",
+    "2026-08-24"
+   ],
+   "names": [],
+   "lon": 25.16373,
+   "lat": 54.72429,
+   "members": [
+    "building-osm-way-677633264"
+   ]
+  },
+  {
+   "site": 269,
+   "footprints": 1,
+   "area_m2": 161,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.40641,
+   "lat": 54.72029,
+   "members": [
+    "building-osm-way-1462547828"
+   ]
+  },
+  {
+   "site": 270,
+   "footprints": 1,
+   "area_m2": 160,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16403,
+   "lat": 54.72568,
+   "members": [
+    "building-osm-way-1199692818"
+   ]
+  },
+  {
+   "site": 271,
+   "footprints": 1,
+   "area_m2": 160,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.35627,
+   "lat": 54.79582,
+   "members": [
+    "building-osm-way-1368618683"
+   ]
+  },
+  {
+   "site": 272,
+   "footprints": 1,
+   "area_m2": 159,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.13045,
+   "lat": 54.70501,
+   "members": [
+    "building-osm-way-1457072465"
+   ]
+  },
+  {
+   "site": 273,
+   "footprints": 1,
+   "area_m2": 158,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.3071,
+   "lat": 54.60402,
+   "members": [
+    "building-osm-way-1462325484"
+   ]
+  },
+  {
+   "site": 274,
+   "footprints": 1,
+   "area_m2": 158,
+   "osm_edits": [
+    "2026-10-30",
+    "2026-10-30"
+   ],
+   "names": [],
+   "lon": 25.32155,
+   "lat": 54.64063,
+   "members": [
+    "building-osm-way-1366181071"
+   ]
+  },
+  {
+   "site": 275,
+   "footprints": 1,
+   "area_m2": 157,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.43162,
+   "lat": 54.71583,
+   "members": [
+    "building-osm-way-1208436856"
+   ]
+  },
+  {
+   "site": 276,
+   "footprints": 1,
+   "area_m2": 156,
+   "osm_edits": [
+    "2025-08-14",
+    "2025-08-14"
+   ],
+   "names": [],
+   "lon": 25.29552,
+   "lat": 54.663,
+   "members": [
+    "building-osm-way-233257996"
+   ]
+  },
+  {
+   "site": 277,
+   "footprints": 1,
+   "area_m2": 155,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16494,
+   "lat": 54.59361,
+   "members": [
+    "building-osm-way-1458461078"
+   ]
+  },
+  {
+   "site": 278,
+   "footprints": 1,
+   "area_m2": 154,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09272,
+   "lat": 54.65388,
+   "members": [
+    "building-osm-way-1462023594"
+   ]
+  },
+  {
+   "site": 279,
+   "footprints": 1,
+   "area_m2": 154,
+   "osm_edits": [
+    "2026-05-21",
+    "2026-05-21"
+   ],
+   "names": [],
+   "lon": 25.22913,
+   "lat": 54.67665,
+   "members": [
+    "building-osm-way-1517950982"
+   ]
+  },
+  {
+   "site": 280,
+   "footprints": 1,
+   "area_m2": 154,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.33314,
+   "lat": 54.62117,
+   "members": [
+    "building-osm-way-1456768923"
+   ]
+  },
+  {
+   "site": 281,
+   "footprints": 1,
+   "area_m2": 151,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.27849,
+   "lat": 54.6074,
+   "members": [
+    "building-osm-way-1456856025"
+   ]
+  },
+  {
+   "site": 282,
+   "footprints": 1,
+   "area_m2": 150,
+   "osm_edits": [
+    "2025-12-30",
+    "2025-12-30"
+   ],
+   "names": [],
+   "lon": 25.32178,
+   "lat": 54.68709,
+   "members": [
+    "building-osm-way-1368381147"
+   ]
+  },
+  {
+   "site": 283,
+   "footprints": 1,
+   "area_m2": 148,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.08202,
+   "lat": 54.64628,
+   "members": [
+    "building-osm-way-1462023585"
+   ]
+  },
+  {
+   "site": 284,
+   "footprints": 1,
+   "area_m2": 147,
+   "osm_edits": [
+    "2026-01-03",
+    "2026-01-03"
+   ],
+   "names": [],
+   "lon": 25.40153,
+   "lat": 54.67413,
+   "members": [
+    "building-osm-way-1240464062"
+   ]
+  },
+  {
+   "site": 285,
+   "footprints": 1,
+   "area_m2": 145,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09063,
+   "lat": 54.65627,
+   "members": [
+    "building-osm-way-1462023601"
+   ]
+  },
+  {
+   "site": 286,
+   "footprints": 1,
+   "area_m2": 143,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.17467,
+   "lat": 54.71819,
+   "members": [
+    "building-osm-way-561026657"
+   ]
+  },
+  {
+   "site": 287,
+   "footprints": 1,
+   "area_m2": 143,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.16531,
+   "lat": 54.72407,
+   "members": [
+    "building-osm-way-1199692808"
+   ]
+  },
+  {
+   "site": 288,
+   "footprints": 1,
+   "area_m2": 143,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.40299,
+   "lat": 54.71999,
+   "members": [
+    "building-osm-way-1462547832"
+   ]
+  },
+  {
+   "site": 289,
+   "footprints": 1,
+   "area_m2": 142,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.28444,
+   "lat": 54.77492,
+   "members": [
+    "building-osm-way-1460418506"
+   ]
+  },
+  {
+   "site": 290,
+   "footprints": 1,
+   "area_m2": 142,
+   "osm_edits": [
+    "2026-03-30",
+    "2026-03-30"
+   ],
+   "names": [],
+   "lon": 25.31005,
+   "lat": 54.78298,
+   "members": [
+    "building-osm-way-1494334508"
+   ]
+  },
+  {
+   "site": 291,
+   "footprints": 1,
+   "area_m2": 141,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.0832,
+   "lat": 54.65012,
+   "members": [
+    "building-osm-way-1462023581"
+   ]
+  },
+  {
+   "site": 292,
+   "footprints": 1,
+   "area_m2": 141,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.3514,
+   "lat": 54.71078,
+   "members": [
+    "building-osm-way-1462561172"
+   ]
+  },
+  {
+   "site": 293,
+   "footprints": 1,
+   "area_m2": 139,
+   "osm_edits": [
+    "2025-12-19",
+    "2025-12-19"
+   ],
+   "names": [],
+   "lon": 25.18908,
+   "lat": 54.72087,
+   "members": [
+    "building-osm-way-1459897479"
+   ]
+  },
+  {
+   "site": 294,
+   "footprints": 1,
+   "area_m2": 139,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.29422,
+   "lat": 54.77823,
+   "members": [
+    "building-osm-way-1368426676"
+   ]
+  },
+  {
+   "site": 295,
+   "footprints": 1,
+   "area_m2": 139,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.28594,
+   "lat": 54.79408,
+   "members": [
+    "building-osm-way-1460712465"
+   ]
+  },
+  {
+   "site": 296,
+   "footprints": 1,
+   "area_m2": 138,
+   "osm_edits": [
+    "2026-09-23",
+    "2026-09-23"
+   ],
+   "names": [],
+   "lon": 25.1633,
+   "lat": 54.58628,
+   "members": [
+    "building-osm-way-1336518958"
+   ]
+  },
+  {
+   "site": 297,
+   "footprints": 1,
+   "area_m2": 138,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.37218,
+   "lat": 54.66214,
+   "members": [
+    "building-osm-way-1458452561"
+   ]
+  },
+  {
+   "site": 298,
+   "footprints": 1,
+   "area_m2": 137,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.33047,
+   "lat": 54.80685,
+   "members": [
+    "building-osm-way-1460538599"
+   ]
+  },
+  {
+   "site": 299,
+   "footprints": 1,
+   "area_m2": 136,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.15834,
+   "lat": 54.72765,
+   "members": [
+    "building-osm-way-1456945721"
+   ]
+  },
+  {
+   "site": 300,
+   "footprints": 2,
+   "area_m2": 136,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.42827,
+   "lat": 54.70068,
+   "members": [
+    "building-osm-way-1462533881",
+    "building-osm-way-1462533882"
+   ]
+  },
+  {
+   "site": 301,
+   "footprints": 1,
+   "area_m2": 135,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.43889,
+   "lat": 54.74157,
+   "members": [
+    "building-osm-way-1382208720"
+   ]
+  },
+  {
+   "site": 302,
+   "footprints": 1,
+   "area_m2": 133,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.26629,
+   "lat": 54.60075,
+   "members": [
+    "building-osm-way-1226392886"
+   ]
+  },
+  {
+   "site": 303,
+   "footprints": 2,
+   "area_m2": 133,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.26625,
+   "lat": 54.77543,
+   "members": [
+    "building-osm-way-1460703025",
+    "building-osm-way-324969993"
+   ]
+  },
+  {
+   "site": 304,
+   "footprints": 1,
+   "area_m2": 133,
+   "osm_edits": [
+    "2026-01-09",
+    "2026-01-09"
+   ],
+   "names": [],
+   "lon": 25.40296,
+   "lat": 54.67685,
+   "members": [
+    "building-osm-way-1307613555"
+   ]
+  },
+  {
+   "site": 305,
+   "footprints": 1,
+   "area_m2": 132,
+   "osm_edits": [
+    "2025-08-23",
+    "2025-08-23"
+   ],
+   "names": [],
+   "lon": 25.20942,
+   "lat": 54.65196,
+   "members": [
+    "building-osm-way-1424456775"
+   ]
+  },
+  {
+   "site": 306,
+   "footprints": 1,
+   "area_m2": 127,
+   "osm_edits": [
+    "2023-08-20",
+    "2023-08-20"
+   ],
+   "names": [],
+   "lon": 25.10777,
+   "lat": 54.70282,
+   "members": [
+    "building-osm-way-279080674"
+   ]
+  },
+  {
+   "site": 307,
+   "footprints": 1,
+   "area_m2": 126,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30271,
+   "lat": 54.78281,
+   "members": [
+    "building-osm-way-1460709861"
+   ]
+  },
+  {
+   "site": 308,
+   "footprints": 1,
+   "area_m2": 125,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.29589,
+   "lat": 54.61322,
+   "members": [
+    "building-osm-way-1462325486"
+   ]
+  },
+  {
+   "site": 309,
+   "footprints": 1,
+   "area_m2": 125,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.3673,
+   "lat": 54.6738,
+   "members": [
+    "building-osm-way-1456902301"
+   ]
+  },
+  {
+   "site": 310,
+   "footprints": 1,
+   "area_m2": 125,
+   "osm_edits": [
+    "2026-02-23",
+    "2026-02-23"
+   ],
+   "names": [],
+   "lon": 25.38565,
+   "lat": 54.7155,
+   "members": [
+    "building-osm-way-1462536155"
+   ]
+  },
+  {
+   "site": 311,
+   "footprints": 1,
+   "area_m2": 124,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.25087,
+   "lat": 54.60845,
+   "members": [
+    "building-osm-way-395251081"
+   ]
+  },
+  {
+   "site": 312,
+   "footprints": 2,
+   "area_m2": 124,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.36208,
+   "lat": 54.65705,
+   "members": [
+    "building-osm-way-667913028",
+    "building-osm-way-668821974"
+   ]
+  },
+  {
+   "site": 313,
+   "footprints": 1,
+   "area_m2": 123,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.35042,
+   "lat": 54.71487,
+   "members": [
+    "building-osm-way-620569011"
+   ]
+  },
+  {
+   "site": 314,
+   "footprints": 1,
+   "area_m2": 120,
+   "osm_edits": [
+    "2026-01-10",
+    "2026-01-10"
+   ],
+   "names": [],
+   "lon": 25.17633,
+   "lat": 54.58625,
+   "members": [
+    "building-osm-way-1458958033"
+   ]
+  },
+  {
+   "site": 315,
+   "footprints": 1,
+   "area_m2": 120,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.35508,
+   "lat": 54.79458,
+   "members": [
+    "building-osm-way-1460760630"
+   ]
+  },
+  {
+   "site": 316,
+   "footprints": 1,
+   "area_m2": 117,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09069,
+   "lat": 54.63292,
+   "members": [
+    "building-osm-way-390797347"
+   ]
+  },
+  {
+   "site": 317,
+   "footprints": 1,
+   "area_m2": 117,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.36439,
+   "lat": 54.7683,
+   "members": [
+    "building-osm-way-1460760628"
+   ]
+  },
+  {
+   "site": 318,
+   "footprints": 1,
+   "area_m2": 116,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.16266,
+   "lat": 54.59446,
+   "members": [
+    "building-osm-way-1458461082"
+   ]
+  },
+  {
+   "site": 319,
+   "footprints": 1,
+   "area_m2": 114,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.194,
+   "lat": 54.75408,
+   "members": [
+    "building-osm-way-1461839763"
+   ]
+  },
+  {
+   "site": 320,
+   "footprints": 1,
+   "area_m2": 114,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.2468,
+   "lat": 54.76388,
+   "members": [
+    "building-osm-way-1311174375"
+   ]
+  },
+  {
+   "site": 321,
+   "footprints": 1,
+   "area_m2": 114,
+   "osm_edits": [
+    "2026-02-07",
+    "2026-02-07"
+   ],
+   "names": [],
+   "lon": 25.28174,
+   "lat": 54.60971,
+   "members": [
+    "building-osm-way-1456856022"
+   ]
+  },
+  {
+   "site": 322,
+   "footprints": 1,
+   "area_m2": 112,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.21977,
+   "lat": 54.62418,
+   "members": [
+    "building-osm-way-1462320877"
+   ]
+  },
+  {
+   "site": 323,
+   "footprints": 1,
+   "area_m2": 111,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.07182,
+   "lat": 54.68764,
+   "members": [
+    "building-osm-way-1347371408"
+   ]
+  },
+  {
+   "site": 324,
+   "footprints": 1,
+   "area_m2": 110,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.10018,
+   "lat": 54.64028,
+   "members": [
+    "building-osm-way-1458984666"
+   ]
+  },
+  {
+   "site": 325,
+   "footprints": 1,
+   "area_m2": 110,
+   "osm_edits": [
+    "2025-12-22",
+    "2025-12-22"
+   ],
+   "names": [],
+   "lon": 25.32924,
+   "lat": 54.80749,
+   "members": [
+    "building-osm-way-1460538601"
+   ]
+  },
+  {
+   "site": 326,
+   "footprints": 1,
+   "area_m2": 107,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.30089,
+   "lat": 54.78581,
+   "members": [
+    "building-osm-way-1460709841"
+   ]
+  },
+  {
+   "site": 327,
+   "footprints": 1,
+   "area_m2": 106,
+   "osm_edits": [
+    "2025-12-26",
+    "2025-12-26"
+   ],
+   "names": [],
+   "lon": 25.19923,
+   "lat": 54.74747,
+   "members": [
+    "building-osm-way-1461841197"
+   ]
+  },
+  {
+   "site": 328,
+   "footprints": 1,
+   "area_m2": 105,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.24997,
+   "lat": 54.61252,
+   "members": [
+    "building-osm-way-1462323485"
+   ]
+  },
+  {
+   "site": 329,
+   "footprints": 1,
+   "area_m2": 104,
+   "osm_edits": [
+    "2025-12-13",
+    "2025-12-13"
+   ],
+   "names": [],
+   "lon": 25.4224,
+   "lat": 54.70004,
+   "members": [
+    "building-osm-way-1146451895"
+   ]
+  },
+  {
+   "site": 330,
+   "footprints": 1,
+   "area_m2": 103,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.1119,
+   "lat": 54.62068,
+   "members": [
+    "building-osm-way-1410319889"
+   ]
+  },
+  {
+   "site": 331,
+   "footprints": 1,
+   "area_m2": 102,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.42639,
+   "lat": 54.70936,
+   "members": [
+    "building-osm-way-1462533884"
+   ]
+  },
+  {
+   "site": 332,
+   "footprints": 1,
+   "area_m2": 100,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.24821,
+   "lat": 54.76141,
+   "members": [
+    "building-osm-way-275295143"
+   ]
+  },
+  {
+   "site": 333,
+   "footprints": 1,
+   "area_m2": 100,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.33567,
+   "lat": 54.657,
+   "members": [
+    "building-osm-way-1119117527"
+   ]
+  },
+  {
+   "site": 334,
+   "footprints": 1,
+   "area_m2": 99,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.24876,
+   "lat": 54.76083,
+   "members": [
+    "building-osm-way-1460062235"
+   ]
+  },
+  {
+   "site": 335,
+   "footprints": 1,
+   "area_m2": 98,
+   "osm_edits": [
+    "2026-11-21",
+    "2026-11-21"
+   ],
+   "names": [],
+   "lon": 25.19956,
+   "lat": 54.71584,
+   "members": [
+    "building-osm-way-1582765744"
+   ]
+  },
+  {
+   "site": 336,
+   "footprints": 1,
+   "area_m2": 98,
+   "osm_edits": [
+    "2026-02-14",
+    "2026-02-14"
+   ],
+   "names": [],
+   "lon": 25.34056,
+   "lat": 54.7153,
+   "members": [
+    "building-osm-way-1478673450"
+   ]
+  },
+  {
+   "site": 337,
+   "footprints": 1,
+   "area_m2": 98,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.44024,
+   "lat": 54.74087,
+   "members": [
+    "building-osm-way-1462547863"
+   ]
+  },
+  {
+   "site": 338,
+   "footprints": 1,
+   "area_m2": 96,
+   "osm_edits": [
+    "2025-08-22",
+    "2025-08-22"
+   ],
+   "names": [],
+   "lon": 25.25115,
+   "lat": 54.66015,
+   "members": [
+    "building-osm-way-1424222654"
+   ]
+  },
+  {
+   "site": 339,
+   "footprints": 1,
+   "area_m2": 96,
+   "osm_edits": [
+    "2025-09-06",
+    "2025-09-06"
+   ],
+   "names": [],
+   "lon": 25.21779,
+   "lat": 54.66509,
+   "members": [
+    "building-osm-way-1427560961"
+   ]
+  },
+  {
+   "site": 340,
+   "footprints": 1,
+   "area_m2": 95,
+   "osm_edits": [
+    "2025-12-14",
+    "2025-12-14"
+   ],
+   "names": [],
+   "lon": 25.08225,
+   "lat": 54.63502,
+   "members": [
+    "building-osm-way-1125629635"
+   ]
+  },
+  {
+   "site": 341,
+   "footprints": 1,
+   "area_m2": 94,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.26229,
+   "lat": 54.59913,
+   "members": [
+    "building-osm-way-1462323475"
+   ]
+  },
+  {
+   "site": 342,
+   "footprints": 1,
+   "area_m2": 93,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.46223,
+   "lat": 54.70502,
+   "members": [
+    "building-osm-way-1462533898"
+   ]
+  },
+  {
+   "site": 343,
+   "footprints": 1,
+   "area_m2": 88,
+   "osm_edits": [
+    "2025-12-08",
+    "2025-12-08"
+   ],
+   "names": [],
+   "lon": 25.1557,
+   "lat": 54.73009,
+   "members": [
+    "building-osm-way-1154598924"
+   ]
+  },
+  {
+   "site": 344,
+   "footprints": 1,
+   "area_m2": 86,
+   "osm_edits": [
+    "2025-12-23",
+    "2025-12-23"
+   ],
+   "names": [],
+   "lon": 25.34685,
+   "lat": 54.79854,
+   "members": [
+    "building-osm-way-1457063284"
+   ]
+  },
+  {
+   "site": 345,
+   "footprints": 1,
+   "area_m2": 85,
+   "osm_edits": [
+    "2025-12-05",
+    "2025-12-05"
+   ],
+   "names": [],
+   "lon": 25.17419,
+   "lat": 54.74247,
+   "members": [
+    "building-osm-way-1456345957"
+   ]
+  },
+  {
+   "site": 346,
+   "footprints": 1,
+   "area_m2": 84,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.11445,
+   "lat": 54.69844,
+   "members": [
+    "building-osm-way-1456951131"
+   ]
+  },
+  {
+   "site": 347,
+   "footprints": 1,
+   "area_m2": 84,
+   "osm_edits": [
+    "2024-10-05",
+    "2024-10-05"
+   ],
+   "names": [],
+   "lon": 25.11992,
+   "lat": 54.70536,
+   "members": [
+    "building-osm-way-1200482363"
+   ]
+  },
+  {
+   "site": 348,
+   "footprints": 1,
+   "area_m2": 81,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.24571,
+   "lat": 54.75902,
+   "members": [
+    "building-osm-way-1460062240"
+   ]
+  },
+  {
+   "site": 349,
+   "footprints": 1,
+   "area_m2": 75,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.09599,
+   "lat": 54.5846,
+   "members": [
+    "building-osm-way-814675595"
+   ]
+  },
+  {
+   "site": 350,
+   "footprints": 1,
+   "area_m2": 71,
+   "osm_edits": [
+    "2025-12-27",
+    "2025-12-27"
+   ],
+   "names": [],
+   "lon": 25.17622,
+   "lat": 54.59535,
+   "members": [
+    "building-osm-way-1410347705"
+   ]
+  },
+  {
+   "site": 351,
+   "footprints": 1,
+   "area_m2": 71,
+   "osm_edits": [
+    "2025-12-28",
+    "2025-12-28"
+   ],
+   "names": [],
+   "lon": 25.26096,
+   "lat": 54.59884,
+   "members": [
+    "building-osm-way-1462323474"
+   ]
+  },
+  {
+   "site": 352,
+   "footprints": 1,
+   "area_m2": 68,
+   "osm_edits": [
+    "2026-11-29",
+    "2026-11-29"
+   ],
+   "names": [],
+   "lon": 25.13993,
+   "lat": 54.71065,
+   "members": [
+    "building-osm-way-1462012933"
+   ]
+  },
+  {
+   "site": 353,
+   "footprints": 1,
+   "area_m2": 67,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.3404,
+   "lat": 54.6615,
+   "members": [
+    "building-osm-way-1456768906"
+   ]
+  },
+  {
+   "site": 354,
+   "footprints": 1,
+   "area_m2": 67,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.46349,
+   "lat": 54.70467,
+   "members": [
+    "building-osm-way-1240456679"
+   ]
+  },
+  {
+   "site": 355,
+   "footprints": 1,
+   "area_m2": 63,
+   "osm_edits": [
+    "2025-12-29",
+    "2025-12-29"
+   ],
+   "names": [],
+   "lon": 25.42821,
+   "lat": 54.70946,
+   "members": [
+    "building-osm-way-1462533889"
+   ]
+  },
+  {
+   "site": 356,
+   "footprints": 1,
+   "area_m2": 46,
+   "osm_edits": [
+    "2025-12-05",
+    "2025-12-05"
+   ],
+   "names": [],
+   "lon": 25.18554,
+   "lat": 54.73972,
+   "members": [
+    "building-osm-way-1456345968"
+   ]
+  },
+  {
+   "site": 357,
+   "footprints": 1,
+   "area_m2": 44,
+   "osm_edits": [
+    "2025-12-20",
+    "2025-12-20"
+   ],
+   "names": [],
+   "lon": 25.24919,
+   "lat": 54.75522,
+   "members": [
+    "building-osm-way-275478696"
+   ]
+  }
+ ]
+}

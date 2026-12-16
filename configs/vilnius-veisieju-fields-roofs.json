@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1379359284": {
+      "color": "#e1e0db",
+      "finish": "felt",
+      "evidence": "Very wide pale warehouse with narrow lines of roof lights following its long axis. Reference veisieju-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.06830017,
+              54.61720394
+            ],
+            [
+              25.07149609,
+              54.61771684
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.36
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.06830017,
+              54.6173839
+            ],
+            [
+              25.07149609,
+              54.61789681
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.36
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.06830017,
+              54.61756387
+            ],
+            [
+              25.07149609,
+              54.61807677
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.36
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.06830017,
+              54.61774384
+            ],
+            [
+              25.07149609,
+              54.61825674
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.36
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.07214768,
+              54.61805878
+            ],
+            [
+              25.0736991,
+              54.61827474
+            ]
+          ],
+          "width_m": 1.35,
+          "rise_m": 0.67
+        }
+      ]
+    }
+  }
+}

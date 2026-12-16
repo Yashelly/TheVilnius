@@ -1,0 +1,47 @@
+{
+  "id": "grigiskes-vokes-sodu-3-ioji",
+  "title": "Vokės Sodų 3-ioji street, Grigiškės",
+  "bbox": [
+    25.0667,
+    54.6855,
+    25.0736,
+    54.6916
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-west-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "grigiskes-vokes-sodu-3-ioji",
+      "name": "Vokės Sodų 3-ioji street, Grigiškės",
+      "lon": 25.07015,
+      "lat": 54.68855,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-grigiskes-vokes-sodu-3-ioji-roofs.json"
+}

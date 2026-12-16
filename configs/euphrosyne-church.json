@@ -1,0 +1,36 @@
+{
+  "id": "euphrosyne-church",
+  "title": "Church of Saint Euphrosyne of Polotsk",
+  "bbox": [
+    25.294229,
+    54.663676,
+    25.298429,
+    54.666076
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "euphrosyne-church",
+      "name": "Church of Saint Euphrosyne of Polotsk",
+      "lon": 25.296329,
+      "lat": 54.664876,
+      "camera": {
+        "eye": [
+          25.295889,
+          54.664629
+        ],
+        "eye_height_m": 34,
+        "look_at": [
+          25.296329,
+          54.664876
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-euphrosyne-church-architecture.json"
+}

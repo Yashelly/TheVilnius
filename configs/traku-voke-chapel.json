@@ -1,0 +1,83 @@
+{
+  "id": "traku-voke-chapel",
+  "title": "Trakų Vokė Chapel",
+  "bbox": [
+    25.1047,
+    54.628,
+    25.1091,
+    54.6308
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "traku-voke-chapel",
+      "name": "Trakų Vokė Chapel",
+      "lon": 25.107274,
+      "lat": 54.629041,
+      "camera": {
+        "eye": [
+          25.10689,
+          54.62874
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.107274,
+          54.629041
+        ],
+        "target_height_m": 3.8,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.10742,
+          54.62881
+        ],
+        "eye_height_m": 3.7,
+        "look_at": [
+          25.10727,
+          54.629027
+        ],
+        "target_height_m": 4.0
+      }
+    },
+    {
+      "id": "traku-voke-stables",
+      "name": "Trakų Vokė Manor Stables · Paneriai Eldership",
+      "lon": 25.105334,
+      "lat": 54.630026,
+      "camera": {
+        "eye": [
+          25.10451,
+          54.6299
+        ],
+        "eye_height_m": 13.8,
+        "look_at": [
+          25.10534,
+          54.63003
+        ],
+        "target_height_m": 4.7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-traku-voke-chapel-architecture.json",
+  "architecture_imports": {
+    "vilnius-traku-voke-stables-architecture.json": [
+      "building-osm-way-29040679"
+    ],
+    "vilnius-voke-palace-architecture.json": [
+      "building-osm-way-419999164"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-29040679": {
+      "name": "Trakų Vokė Manor Stables · Paneriai Eldership",
+      "height_m": 11.1,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://kpc.kpd.lt/dvaras-227/Traku-Vokes/"
+    }
+  }
+}

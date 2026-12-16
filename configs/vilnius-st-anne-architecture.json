@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Church of St Anne",
+    "target": "building-osm-way-387669997",
+    "recipe": "st_anne",
+    "anchors": {
+      "south": [
+        25.292962,
+        54.6831176
+      ],
+      "north": [
+        25.2930022,
+        54.6832493
+      ],
+      "campanile": [
+        25.293175,
+        54.68298
+      ]
+    },
+    "evidence": "The city photo guide singles out the west facade. Three slender pinnacles, curved brick tracery above three portals and the detached belfry frame the approach from Maironio Street. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-anne-and-bernardine-complex"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/instagram-vilnius"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/387669997"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Bernardine Church",
+    "target": "building-osm-way-29491058",
+    "recipe": "bernardine_nave",
+    "anchors": {
+      "south": [
+        25.293616,
+        54.6828952
+      ],
+      "north": [
+        25.2935133,
+        54.6831888
+      ]
+    },
+    "evidence": "The larger adjoining church has a stepped west gable behind the Gothic tracery. The nave roof crest follows the mapped 24 m part. Facade recesses are approximate.",
+    "sources": [
+      {
+        "name": "Architectural ensemble",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-anne-and-bernardine-complex"
+      },
+      {
+        "name": "Mapped nave roof",
+        "url": "https://www.openstreetmap.org/way/537085016"
+      }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1112950787": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950786": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950785": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950782": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950783": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950775": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950780": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950779": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-272377330": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1112950777": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Short repeated terraces separated by landscaped yards. Reference fabijoniskes-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

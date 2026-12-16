@@ -1,0 +1,56 @@
+{
+  "id": "old-theatre",
+  "title": "Vilnius Old Theatre",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.271376,
+    54.679908,
+    25.275176,
+    54.682108
+  ],
+  "landmarks": [
+    {
+      "id": "old-theatre",
+      "name": "Vilnius Old Theatre",
+      "lon": 25.273276,
+      "lat": 54.681008,
+      "camera": {
+        "eye": [
+          25.27384,
+          54.68062
+        ],
+        "eye_height_m": 26,
+        "look_at": [
+          25.273276,
+          54.681008
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.2737,
+          54.68065
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.27344,
+          54.68085
+        ],
+        "target_height_m": 7
+      }
+    }
+  ],
+  "architecture_file": "vilnius-old-theatre-architecture.json",
+  "roof_plans_file": "vilnius-old-theatre-roofs.json",
+  "building_overrides": {
+    "building-osm-way-58888247": {
+      "height_m": 15.2,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0289.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0289.las"
+    }
+  }
+}

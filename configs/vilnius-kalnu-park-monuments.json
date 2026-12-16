@@ -1,0 +1,32 @@
+[
+  {
+    "id": "three-crosses",
+    "name": "Three Crosses",
+    "target": "osm-node-325083016-memorial-0",
+    "recipe": "three_crosses",
+    "reviewed": "2026-12-06",
+    "observed": "Three white reinforced-concrete crosses rise from a shared faceted plinth above the Vilnelė. The middle cross is taller. Go Vilnius reports a 12 m overall height.",
+    "estimated": "Crossbar spans, plinth section, concrete finish and orientation are estimated from photographs and the mapped viewpoint. The rendering omits commemorative light programs.",
+    "sources": [
+      {
+        "name": "Go Vilnius · height and oblique photographs",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/the-hill-of-three-crosses"
+      },
+      {
+        "name": "Vilnius municipality · restoration photographs",
+        "url": "https://vilnius.lt/naujienos/pamatykite-kaip-atnaujintas-nubaltintas-triju-kryziu-paminklas"
+      },
+      {
+        "name": "Mapped monument",
+        "url": "https://www.openstreetmap.org/node/325083016"
+      }
+    ],
+    "yaw_deg": -42,
+    "camera": {
+      "eye": [25.29678, 54.68621],
+      "eye_height_m": 42,
+      "target_height_m": 5.2,
+      "min_distance_m": 8
+    }
+  }
+]

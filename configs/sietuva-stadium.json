@@ -1,0 +1,39 @@
+{
+  "id": "sietuva-stadium",
+  "title": "Sietuva School Stadium",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.224655,
+    54.720587,
+    25.228455,
+    54.722887
+  ],
+  "landmarks": [
+    {
+      "id": "sietuva-stadium",
+      "name": "Sietuva School Stadium",
+      "lon": 25.226231108023647,
+      "lat": 54.72173722471945,
+      "camera": {
+        "eye": [
+          25.226981108023647,
+          54.72104722471945
+        ],
+        "eye_height_m": 43,
+        "look_at": [
+          25.226231108023647,
+          54.72173722471945
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "607470396"
+  ],
+  "architecture_file": "vilnius-sietuva-stadium-architecture.json"
+}

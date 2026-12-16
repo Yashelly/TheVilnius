@@ -1,0 +1,357 @@
+{
+  "id": "zverynas-blocks",
+  "title": "Žvėrynas Streets and Neris Crossings",
+  "bbox": [
+    25.238,
+    54.682,
+    25.27,
+    54.7025
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-northwest-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "bridge_lighting_margins_m": {
+    "osm-way-391282316-bridge-0": 1.3
+  },
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "existing_building_shells": {
+      "building-osm-way-105400920": [
+        "building-grpk-7e9db8f1-276b-4da0-91a6-d8dbcfae8255"
+      ],
+      "building-osm-way-125677049": [
+        "building-grpk-d5cc6b04-40ef-4239-b0f2-058dfef8947d"
+      ],
+      "building-osm-way-178430006": [
+        "building-grpk-9507df97-86cc-4658-8726-b5a32a70892e"
+      ],
+      "building-osm-way-24569949": [
+        "building-grpk-4fc66f69-0ffa-4e31-886f-35436cc8528b"
+      ],
+      "building-osm-way-24571293": [
+        "building-grpk-6baa5f81-94d4-448e-92c0-f71cccde51b1"
+      ],
+      "building-osm-way-375704170": [
+        "building-grpk-9507df97-86cc-4658-8726-b5a32a70892e"
+      ],
+      "building-osm-way-40221012": [
+        "building-grpk-a8ba335a-533f-4c22-9a75-67d1b4c1f40f"
+      ],
+      "building-osm-way-89613972": [
+        "building-grpk-fa4fcfbe-7e22-4b42-8d16-77b8e05dc6ac"
+      ],
+      "building-osm-way-89613974": [
+        "building-grpk-eba7b065-1bb1-4918-94f9-be24d2adbd00"
+      ],
+      "building-osm-way-89613983": [
+        "building-grpk-dcac8480-a2e0-4663-827f-c8ec1260d65f"
+      ],
+      "building-osm-way-89613984": [
+        "building-grpk-4ec74b32-b99b-402c-b2bf-a84e7f5cc8de"
+      ],
+      "building-osm-way-89613993": [
+        "building-grpk-50553b12-e0c8-4c32-b296-835586ebe995"
+      ],
+      "building-osm-way-89613995": [
+        "building-grpk-a99e5de6-c5d6-4fa2-a9e6-acd14cf44091"
+      ],
+      "building-osm-way-89613999": [
+        "building-grpk-782ce2f0-9237-4aa2-8e1d-a706b52574be"
+      ],
+      "building-osm-way-89614006": [
+        "building-grpk-005a31b6-010a-48ef-bc97-4c32e7fcc219"
+      ]
+    },
+    "replace_geography": [
+      "osm-way-4946802-bridge-0",
+      "osm-way-4946805-bridge-0",
+      "osm-way-1274719452-path-0",
+      "osm-way-1274719453-bridge-0",
+      "osm-way-1274719454-bridge-0",
+      "osm-way-1274719455-path-0",
+      "osm-way-1274719456-path-0",
+      "osm-way-1274719457-path-0",
+      "osm-way-363138924-bridge-0",
+      "osm-way-391282316-bridge-0",
+      "osm-way-391282317-road-0",
+      "osm-way-391282318-bridge-0",
+      "osm-way-439924550-bridge-0",
+      "osm-way-439924551-bridge-0",
+      "osm-way-4870067-bridge-0",
+      "osm-way-4870069-road-0",
+      "osm-way-5045820-bridge-0",
+      "osm-way-5045822-road-0",
+      "osm-way-531391281-road-0",
+      "osm-way-784763553-road-0",
+      "osm-way-1274714416-bridge-0",
+      "osm-way-391277033-bridge-0",
+      "osm-way-1274714415-bridge-0"
+    ],
+    "water_surface": {
+      "id": "neris",
+      "name": "Neris",
+      "source_ids": [
+        "osm-relation-968968",
+        "osm-relation-3678462"
+      ],
+      "level": {
+        "origin": [
+          25.274750069117907,
+          54.6920297
+        ],
+        "elevation": 86.846,
+        "east": 0.00033,
+        "north": 0.00014,
+        "evidence": "Estimated from the Pilot and Tuskulėnai lidar water profiles. Vertical datum unverified."
+      },
+      "bbox": [
+        25.238,
+        54.682,
+        25.27,
+        54.7025
+      ]
+    }
+  },
+  "landmarks": [
+    {
+      "id": "zverynas-roofs",
+      "name": "Žvėrynas residential block roofs",
+      "lon": 25.251,
+      "lat": 54.692,
+      "camera": {
+        "eye": [
+          25.248,
+          54.6896
+        ],
+        "eye_height_m": 106,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "zverynas-neris-bridges",
+      "name": "Žvėryno and Liubarto bridges",
+      "lon": 25.25905,
+      "lat": 54.68962,
+      "camera": {
+        "eye": [
+          25.2632,
+          54.6879
+        ],
+        "eye_height_m": 105,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "zverynas-panorama-approach",
+      "name": "Žvėrynas to Panorama",
+      "lon": 25.257,
+      "lat": 54.6987,
+      "camera": {
+        "eye": [
+          25.254,
+          54.6957
+        ],
+        "eye_height_m": 110,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "czech-embassy",
+      "name": "Czech Embassy",
+      "lon": 25.247749,
+      "lat": 54.687991,
+      "camera": {
+        "eye": [
+          25.24843,
+          54.68758
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.247749,
+          54.687991
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "composers-house",
+      "name": "Composers’ House",
+      "lon": 25.249047,
+      "lat": 54.690036,
+      "camera": {
+        "eye": [
+          25.24945859,
+          54.68984303
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.24907,
+          54.689978
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "estonian-embassy",
+      "name": "Embassy of Estonia in Vilnius",
+      "lon": 25.255444,
+      "lat": 54.690144,
+      "camera": {
+        "eye": [
+          25.25587,
+          54.69053
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.25545,
+          54.69017
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-zverynas-bridges-architecture.json",
+  "context_bridges": [
+    {
+      "id": "zverynas-bridge",
+      "name": "Žvėryno Bridge",
+      "osm_bridge_way": "4870067",
+      "osm_bridge_outline": "391282316",
+      "road_deck": {
+        "carriageway_width_m": 6.2,
+        "walkways": [
+          "1274719453",
+          "1274719454"
+        ]
+      }
+    },
+    {
+      "id": "liubarto-bridge",
+      "name": "Liubarto Bridge",
+      "osm_bridge_way": "5045820",
+      "osm_bridge_outline": "391282318",
+      "road_deck": {
+        "carriageway_width_m": 11.0,
+        "additional_ways": [
+          "363138924"
+        ],
+        "walkways": [
+          "439924550",
+          "439924551"
+        ],
+        "parallel_carriageways": [
+          {
+            "way": "391282320",
+            "width_m": 7.0
+          },
+          {
+            "way": "391282321",
+            "width_m": 7.0
+          }
+        ],
+        "parallel_carriageways_reason": "Ramps 391282320 and 391282321 to Geležinio Vilko g. are mapped as separate bridge ways that run under the modelled outline 391282318 before joining the deck; as members they take the deck profile (docs/evidence/bridges-tunnels/REPORT.md, follow-up 2). Width estimated: two 3.5 m lanes."
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "old-zverynas-bridge",
+      "name": "Žvėryno Bridge",
+      "lon": 25.258852,
+      "lat": 54.690468,
+      "camera": {
+        "eye": [
+          25.2593,
+          54.68975
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.258852,
+          54.690468
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "liubarto-road-bridge",
+      "name": "Liubarto Bridge",
+      "lon": 25.25984,
+      "lat": 54.688637,
+      "camera": {
+        "eye": [
+          25.2602,
+          54.68774
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.25984,
+          54.688637
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "architecture_imports": {
+    "vilnius-czech-embassy-architecture.json": [
+      "building-osm-way-105552829"
+    ],
+    "vilnius-composers-house-architecture.json": [
+      "building-osm-way-105628125"
+    ],
+    "vilnius-estonian-embassy-architecture.json": [
+      "building-osm-way-69010463"
+    ],
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-345476736",
+      "building-osm-way-36242889"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-26729408"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-105552829": {
+      "name": "Czech Embassy",
+      "height_m": 8.65,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/embassy-of-the-czech-republic/"
+    },
+    "building-osm-way-105628125": {
+      "name": "Composers’ House",
+      "height_m": 8.4,
+      "height_method": "Estimated high butterfly eave from the two-storey clubhouse exterior photograph",
+      "url": "https://www.lks.lt/en/services/the-composers-house/"
+    },
+    "building-osm-way-69010463": {
+      "name": "Embassy of Estonia in Vilnius",
+      "height_m": 10.7,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.openhousevilnius.lt/atlasas/estijos-respublikos-ambasada/"
+    },
+    "building-osm-way-26729408": {
+      "height_m": 4.6,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 4.6 m, body 4.6 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/26729408"
+    }
+  },
+  "roof_plans_file": "vilnius-zverynas-blocks-roofs.json"
+}

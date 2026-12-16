@@ -1,0 +1,705 @@
+[
+  {
+    "id": "kudirka-monument",
+    "name": "Monument to Vincas Kudirka",
+    "target": "osm-node-283241379-memorial-0",
+    "recipe": "kudirka_memorial",
+    "reviewed": "2026-12-05",
+    "observed": "A standing bronze figure in front of a 12.5 m tapering obelisk. The figure is nearly 4 m tall.",
+    "estimated": "The steps, split crown, inscription marks, figure pose and orientation are approximations.",
+    "sources": [
+      {
+        "name": "Go Vilnius · photograph and published heights",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-vincas-kudirka"
+      },
+      {
+        "name": "Mapped memorial",
+        "url": "https://www.openstreetmap.org/node/283241379"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28049,
+        54.6873
+      ],
+      "eye_height_m": 1.8,
+      "target_height_m": 5.3,
+      "min_distance_m": 2
+    }
+  },
+  {
+    "id": "ray-spear",
+    "name": "Ray-Spear",
+    "target": "osm-node-5859260786-memorial-0",
+    "recipe": "ray_spear",
+    "deck_axis": "osm-way-4870120-bridge-0",
+    "deck_outline": "osm-way-391282314-bridge-0",
+    "reviewed": "2026-12-05",
+    "observed": "A long, tapering metal spear pierces the White Bridge walkway at an angle.",
+    "estimated": "The upper and lower profiles, lean, thickness and deck elevation are modeled.",
+    "sources": [
+      {
+        "name": "Vilnius regional library · artwork record",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-spindulys-ietis/"
+      },
+      {
+        "name": "Architectural study · artwork photograph",
+        "url": "https://journals.vilniustech.lt/index.php/JAU/article/download/14441/10412#page=6"
+      },
+      {
+        "name": "Mapped artwork",
+        "url": "https://www.openstreetmap.org/node/5859260786"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.27296394,
+        54.69301606
+      ],
+      "eye_height_m": 1.75,
+      "target_height_m": 5.4,
+      "min_distance_m": 2
+    }
+  },
+  {
+    "id": "art-60464945",
+    "name": "Grand Duke Gediminas",
+    "target": "osm-node-60464945-memorial-0",
+    "recipe": "gediminas_group",
+    "reviewed": "2026-12-05",
+    "observed": "The duke stands beside his horse on a raised stone base.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/60464945"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-grand-duke-gediminas"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28865,
+        54.68518
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.75,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-267135062",
+    "name": "First Swallows",
+    "target": "osm-node-267135062-memorial-0",
+    "recipe": "swallows",
+    "reviewed": "2026-12-05",
+    "observed": "An ascending flight of birds rises from the open hand of a standing figure.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/267135062"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.limis.lt/valuables/e/805191/966269948"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.272482817,
+        54.696326604
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 3.8,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-2523981388",
+    "name": "Quay Arch",
+    "target": "osm-node-2523981388-memorial-0",
+    "recipe": "quay_arch",
+    "reviewed": "2026-12-05",
+    "observed": "Welded gas pipes form an arch descending toward the river.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/2523981388"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://mo.lt/wp-content/uploads/2021/06/Vilniaus-kalbancios-skulpturos_2021_el-versija.pdf"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2850776,
+        54.6911761
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 8.9,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-4301251039",
+    "name": "Monsignor Kazimieras Vasiliauskas",
+    "target": "osm-node-4301251039-memorial-0",
+    "recipe": "stone",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stone at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/4301251039"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.279084601,
+        54.692411274
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.57,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-5167418039",
+    "name": "Miracle Tile",
+    "target": "osm-node-5167418039-memorial-0",
+    "recipe": "paving_tile",
+    "reviewed": "2026-12-05",
+    "observed": "A distinctive wish-making tile is set into Cathedral Square.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/5167418039"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/miracle-tile"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2870122,
+        54.685635500000004
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.45,
+      "min_distance_m": 1.2
+    },
+    "surface_offset_m": 0.44,
+    "footprints": false
+  },
+  {
+    "id": "art-5828900237",
+    "name": "Memorial",
+    "target": "osm-node-5828900237-memorial-0",
+    "recipe": "stele",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stele at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/5828900237"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.270275164,
+        54.688051604
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.93,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-5917653686",
+    "name": "In memory of Chyune Sugihara (1900-1986)",
+    "target": "osm-node-5917653686-memorial-0",
+    "recipe": "stele",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stele at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/5917653686"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.273127213,
+        54.695037485
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.93,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-6421361808",
+    "name": "The Stone for Peace",
+    "target": "osm-node-6421361808-memorial-0",
+    "recipe": "stele",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stele at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/6421361808"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.27285676,
+        54.695097402
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.93,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-9230594382",
+    "name": "Baltic Way Footprints",
+    "target": "osm-node-9230594382-memorial-0",
+    "recipe": "paving_tile",
+    "reviewed": "2026-12-05",
+    "observed": "A pair of footprints is set into the paving in front of the cathedral.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/9230594382"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/api/files/5e7aa8d7aff50997346e466a"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2866246,
+        54.6857775
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.45,
+      "min_distance_m": 1.2
+    },
+    "surface_offset_m": 0.44,
+    "footprints": true
+  },
+  {
+    "id": "art-10862081337",
+    "name": "1863",
+    "target": "osm-node-10862081337-memorial-0",
+    "recipe": "stone",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stone at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/10862081337"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.271403096,
+        54.690153207
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.57,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-89501116",
+    "name": "King Mindaugas",
+    "target": "osm-way-89501116-memorial-0",
+    "recipe": "mindaugas_throne",
+    "reviewed": "2026-12-05",
+    "observed": "A seated crowned ruler holds an orb and sceptre.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/way/89501116"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-king-mindaugas"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.288515981,
+        54.687411838
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.25,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-283241039",
+    "name": "Kipras Petrauskas",
+    "target": "osm-node-283241039-memorial-0",
+    "recipe": "portrait",
+    "reviewed": "2026-12-05",
+    "observed": "The bronze singer wears formal concert dress near the opera house.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/283241039"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/paminklas-kiprui-petrauskui/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.27943,
+        54.68889
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.5,
+      "min_distance_m": 1.2
+    },
+    "figure_m": 2.8,
+    "lamp": false,
+    "gown": false,
+    "seated": false
+  },
+  {
+    "id": "art-283241661",
+    "name": "Žemaitė",
+    "target": "osm-node-283241661-memorial-0",
+    "recipe": "portrait",
+    "reviewed": "2026-12-05",
+    "observed": "The seated writer has a broad draped silhouette.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/283241661"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-zemaite"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.27412,
+        54.68841
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.27,
+      "min_distance_m": 1.2
+    },
+    "figure_m": 2.0,
+    "lamp": false,
+    "gown": false,
+    "seated": true,
+    "pedestal_m": 0.38
+  },
+  {
+    "id": "art-1403336851",
+    "name": "Laurynas Gucevičius",
+    "target": "osm-node-1403336851-memorial-0",
+    "recipe": "portrait",
+    "reviewed": "2026-12-05",
+    "observed": "A standing monument to the cathedral architect occupies the church forecourt.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/1403336851"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/sculpture-of-laurynas-gucevicius"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28429,
+        54.68385
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.6,
+      "min_distance_m": 1.2
+    },
+    "figure_m": 2.65,
+    "lamp": false,
+    "gown": false,
+    "seated": false
+  },
+  {
+    "id": "art-12805715488",
+    "name": "Vytautas Kernagis Memorial Bench",
+    "target": "osm-node-12805715488-memorial-0",
+    "recipe": "guitar_bench",
+    "reviewed": "2026-12-05",
+    "observed": "A guitar rests against the right side of the bronze bench.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/12805715488"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/paminklinis-suoliukas-vytautui-kernagiui/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.270109606,
+        54.68885091
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.57,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-2674956265",
+    "name": "Lithuanian Ballad",
+    "target": "osm-node-2674956265-memorial-0",
+    "recipe": "ballad",
+    "reviewed": "2026-12-05",
+    "observed": "Three closely grouped, upright abstract figures form a single composition.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/2674956265"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-lietuviska-balade-katedros-a/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2878482,
+        54.686577414
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.07,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-9875994900",
+    "name": "Martynas Kukta",
+    "target": "osm-node-9875994900-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/9875994900"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.282359788,
+        54.684426987
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.282396968,
+        54.684463942
+      ]
+    },
+    "wall_target": "building-grpk-68bf668f-6d83-4f87-a284-a1a70fb8466d",
+    "center_m": [
+      -0.208,
+      1.85,
+      0.062
+    ],
+    "yaw": -1.28231
+  },
+  {
+    "id": "art-14055751486",
+    "name": "Valentinas Adamkevičius Memorial Plaque",
+    "target": "osm-node-14055751486-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Three adjacent records share this facade. Panel heights and separation are estimated so each dedication can be inspected.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/14055751486"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.277836463,
+        54.690706581
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.53,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.277775491,
+        54.690682485
+      ]
+    },
+    "wall_target": "building-grpk-edc426bd-1f14-4d4b-942e-c4fda2dbea97",
+    "center_m": [
+      0.141,
+      2.48,
+      0.035
+    ],
+    "yaw": 1.32871
+  },
+  {
+    "id": "art-14055751487",
+    "name": "Romualdas Juknevičius Memorial Plaque",
+    "target": "osm-node-14055751487-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Three adjacent records share this facade. Panel heights and separation are estimated so each dedication can be inspected.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/14055751487"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.277836511,
+        54.690706574
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.95,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.277774423,
+        54.690679985
+      ]
+    },
+    "wall_target": "building-grpk-edc426bd-1f14-4d4b-942e-c4fda2dbea97",
+    "center_m": [
+      0.143,
+      1.9,
+      0.035
+    ],
+    "yaw": 1.32871
+  },
+  {
+    "id": "art-14055751488",
+    "name": "Juozas Rudzinskas Memorial Plaque",
+    "target": "osm-node-14055751488-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Three adjacent records share this facade. Panel heights and separation are estimated so each dedication can be inspected.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/14055751488"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.277836702,
+        54.690706544
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.37,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.277773398,
+        54.690677603
+      ]
+    },
+    "wall_target": "building-grpk-edc426bd-1f14-4d4b-942e-c4fda2dbea97",
+    "center_m": [
+      0.135,
+      1.32,
+      0.033
+    ],
+    "yaw": 1.32871
+  },
+  {
+    "id": "art-5624460821",
+    "name": "Victims of Soviet Occupation",
+    "target": "osm-node-5624460821-memorial-0",
+    "recipe": "fieldstone_cairn",
+    "reviewed": "2026-12-05",
+    "observed": "Fieldstones form a tapering mound outside the former KGB headquarters.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/5624460821"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://pamatyklietuvoje.lt/details/inskripcijos-sovietiniu-represiju-aukoms/24902"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.270527322,
+        54.688542197
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.02,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-6916502572",
+    "name": "Chiune Sugihara Memorial",
+    "target": "osm-node-6916502572-memorial-0",
+    "recipe": "granite_slab",
+    "reviewed": "2026-12-05",
+    "observed": "A sloping, warm-coloured granite slab rests on a paler upright stone support.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/6916502572"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/gv-campaigns-archive-lt/atostogos-vilniuje/atsotogos-vilniuje-renginiai/savarankiskas-pazinimas/japoniskas-vilnius/paminklas-cijunei-sugiharai-pamenkalnio-g-12"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2748795,
+        54.6851213
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.0,
+      "min_distance_m": 1.2
+    }
+  }
+]

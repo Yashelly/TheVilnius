@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Šeškinė Produce Market Canopies",
+    "target": "building-osm-way-108318987",
+    "recipe": "seskine_market_canopy",
+    "evidence": "The photographed market has parallel shallow gables with open sides and yellow counters. The OSM footprint encloses the principal covered trading strip. Canopy levels, ridge positions and counter spacing are estimated. Slender verge beams and outer posts are estimated and clipped to the mapped canopy.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/108318987"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "ridge_west": [
+        25.24313,
+        54.715632
+      ],
+      "ridge_east": [
+        25.24389,
+        54.71566
+      ]
+    }
+  },
+  {
+    "name": "Šeškinė Flower Market",
+    "target": "building-osm-way-667418893",
+    "recipe": "seskine_market_canopy",
+    "evidence": "A low enclosed line of kiosks turns with Šeškinės Street. The mapped outline and flat, pale roof follow the aerial view. Glazing and opening spacing are estimated.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/667418893"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Šeškinė Market Court South Wing",
+    "target": "building-osm-way-108319006",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/108319006"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "roof_northwest": [
+        25.24394,
+        54.715534
+      ],
+      "roof_northeast": [
+        25.24461,
+        54.715442
+      ]
+    }
+  },
+  {
+    "name": "Šeškinė Market Court West Wing",
+    "target": "building-osm-way-667418896",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/667418896"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Šeškinė Market Court West Pavilion",
+    "target": "building-osm-way-228113227",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/228113227"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  },
+  {
+    "name": "Šeškinė Shopping Centre North Wing",
+    "target": "building-osm-way-107365607",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/107365607"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "roof_northwest": [
+        25.24535,
+        54.71631
+      ],
+      "roof_northeast": [
+        25.24591,
+        54.71636
+      ]
+    }
+  },
+  {
+    "name": "Šeškinė Shopping Centre East Wing",
+    "target": "building-osm-way-29286504",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/29286504"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "roof_northwest": [
+        25.24527,
+        54.71578
+      ],
+      "roof_northeast": [
+        25.24583,
+        54.71577
+      ],
+      "roof_southwest": [
+        25.24526,
+        54.71527
+      ],
+      "roof_southeast": [
+        25.24575,
+        54.71526
+      ]
+    }
+  },
+  {
+    "name": "Ukmergės Street Shopping Centre Wing",
+    "target": "building-osm-way-62380614",
+    "recipe": "seskine_brick_wing",
+    "evidence": "The mapped brick wing defines one edge of the open shopping court. The aerial reference shows a flat roof with distinct upper sections. Parapet, roof height steps, glazing and facade colors are estimated from published views.",
+    "sources": [
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/62380614"
+      },
+      {
+        "name": "Vilnius public-space plan and market photographs",
+        "url": "https://vilnius.lt/rest/assets/5efa7f11-e203-4366-a88a-31a2f5d8c3d9#page=12"
+      },
+      {
+        "name": "Architecture and Urbanism Research Centre profile",
+        "url": "https://autc.lt/architekturos-objektas/?id=1981"
+      },
+      {
+        "name": "Esri World Imagery roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

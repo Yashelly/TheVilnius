@@ -1,0 +1,57 @@
+{
+  "id": "rupert",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Valakampiai Arts Centre and Riverside",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.29389,
+    54.74223,
+    25.29612,
+    54.74362
+  ],
+  "landmarks": [
+    {
+      "id": "rupert-arts-centre",
+      "name": "Former Rupert Arts and Education Centre",
+      "lon": 25.295046,
+      "lat": 54.742919,
+      "camera": {
+        "eye": [
+          25.29576,
+          54.74321
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.295046,
+          54.742919
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "building_overrides": {
+    "building-osm-way-93374521": {
+      "name": "Former Rupert Arts and Education Centre",
+      "height_m": 10.4,
+      "height_method": "Estimated highest roof ridge from published two-storey elevations and photographs",
+      "url": "https://archmap.lt/en/objects/rupert-arts-and-education-centre/"
+    },
+    "building-osm-way-594878339": {
+      "name": "Valakampiai Service Shelter",
+      "height_m": 3,
+      "height_method": "Estimated single storey for the small shelter visible northeast of the centre in aerial imagery",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+    }
+  },
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-rupert-architecture.json"
+}

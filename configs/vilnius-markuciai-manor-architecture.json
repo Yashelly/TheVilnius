@@ -1,0 +1,73 @@
+[
+  {
+    "target": "building-osm-way-53811988",
+    "name": "Markučiai Manor",
+    "recipe": "markuciai_manor",
+    "evidence": "The park villa has ochre timber siding, a west bay and balcony, a glazed veranda and staggered pitched metal roofs. The museum and Open House photographs show the surviving house. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Vilnius Museum",
+        "url": "https://vilniausmuziejus.lt/muziejaus-padalinys/markuciu-dvaras/"
+      },
+      {
+        "name": "Open House Vilnius architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/markuciu-dvaro-muziejus/"
+      },
+      {
+        "name": "OSM museum point",
+        "url": "https://www.openstreetmap.org/node/5107229119"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "bay_center": [
+        25.3254,
+        54.673911
+      ],
+      "veranda_s": [
+        25.3253885,
+        54.6738157
+      ],
+      "veranda_n": [
+        25.3254159,
+        54.6738839
+      ]
+    }
+  },
+  {
+    "target": "building-osm-way-388820955",
+    "name": "St Barbara’s Chapel",
+    "recipe": "scalloped_chapel",
+    "areas": [
+      "paupys-markuciai"
+    ],
+    "evidence": "Pale walls, arched entrance, narrow openings, scalloped crown, small drum and onion dome. The entrance faces away from the mapped apse. The repeated arches approximate the ornament. The 2017 park view is the design reference. Temporary scaffolding is omitted. Reviewed 2026-12-13. Plan and axes from OSM in EPSG:4326. Heights, spacing and colours estimated from exterior photographs. No imagery is embedded.",
+    "anchors": {
+      "west": [
+        25.3237228,
+        54.6734714
+      ],
+      "east": [
+        25.3238318,
+        54.6734655
+      ]
+    },
+    "sources": [
+      {
+        "name": "Mapped outline · OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/388820955"
+      },
+      {
+        "name": "Park trail, 2017 · Neakivaizdinis Vilnius",
+        "url": "https://neakivaizdinis-vilnius-uploads.s3-accelerate.amazonaws.com/2019/03/03.-%C5%A0v.-Varvaros-koply%C4%8Dia-2017-1.jpg"
+      },
+      {
+        "name": "Manor grounds · Trip.lt",
+        "url": "https://photos.trip.lt/b81b6edd-39bf-4cdf-81b0-60db3357e242/1920x1080?crop=true"
+      }
+    ]
+  }
+]

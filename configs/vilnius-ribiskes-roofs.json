@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-265634521": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-937046340": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-685838908": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265634523": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-685838906": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265634517": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference ribiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

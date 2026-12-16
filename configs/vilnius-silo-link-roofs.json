@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-202698677": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Slate apartment wings mingled with older garden roofs. Reference silo-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-875858170": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Slate apartment wings mingled with older garden roofs. Reference silo-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-202698669": {
+      "color": "#a75b4b",
+      "finish": "felt",
+      "evidence": "Slate apartment wings mingled with older garden roofs. Reference silo-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-126979566": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Slate apartment wings mingled with older garden roofs. Reference silo-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

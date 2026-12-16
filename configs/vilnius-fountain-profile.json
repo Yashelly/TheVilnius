@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "city": "Vilnius",
+  "reviewed_date": "2026-12-05",
+  "scenario_date": "2026-06-04",
+  "terms": {
+    "openstreetmap": "Open Database License 1.0; attribution: © OpenStreetMap contributors.",
+    "municipal_and_tourism_pages": "Public factual reference; no reuse of text or photographs. No explicit open-data license identified.",
+    "supplier_page": "Supplier project reference; used only for stated technical dimensions and specification."
+  },
+  "references": [
+    {
+      "url": "https://vilnius.lt/naujienos/pradeje-veikti-sostines-fontanai-i-miesta-inesa-gyvybes",
+      "checked_on": "2026-12-05",
+      "source_date": "2016-05-04",
+      "purpose": "Municipal seasonal fountain list; distinguishes drinking-water fixtures and lists Town Hall and Bernardine Garden fountains.",
+      "terms": "Public factual reference; no explicit open-data license identified."
+    },
+    {
+      "url": "https://vilnius.lt/naujienos/vilnius-turi-vieninteli-pasaulyje-fontana-kuriam-galima-diriguoti",
+      "checked_on": "2026-12-05",
+      "source_date": "2018-06-21",
+      "purpose": "Municipal description and imagery of the flush, movement-reactive Lukiškės Square fountain.",
+      "terms": "Public factual reference; no explicit open-data license identified."
+    },
+    {
+      "url": "https://poolservice.lt/project_list/interaktyvus-dinaminis-fontanas-lukiskiu-aiksteje/",
+      "checked_on": "2026-12-05",
+      "purpose": "Supplier specification: 40 nozzles in four rows of ten, 215.36 m² fountain area, and 3 m maximum jet height.",
+      "http_status": 200,
+      "terms": "Supplier project reference; used only for stated technical dimensions and specification."
+    },
+    {
+      "url": "https://vilnius.lt/naujienos/atgimsta-viesoji-erdve-prie-operos-ir-baleto-teatro-rekonstruotas-legendinis-fontanas",
+      "checked_on": "2026-12-05",
+      "source_date": "2019-07-02",
+      "purpose": "Municipal account of the Opera fountain reconstruction; low cascades creating a stream effect, pink granite, basin and terrace setting.",
+      "terms": "Public factual reference; no explicit open-data license identified."
+    },
+    {
+      "url": "https://neakivaizdinisvilnius.lt/en/routes/in-the-splash-of-the-fountains/",
+      "checked_on": "2026-12-05",
+      "purpose": "Municipal tourism route with named views including Town Hall, Lukiškės, Opera, Bernardine Garden, and Business Stadium fountains.",
+      "terms": "Public factual reference; no reuse of text or photographs."
+    },
+    {
+      "url": "https://vilnius.lt/savivaldybe/miesto-pletra/naujai-irengiami-ir-tvarkomi-zeldynai/bernardinu-sodas",
+      "checked_on": "2026-12-05",
+      "source_date": "2026-04-07",
+      "purpose": "Municipal park description locates the central musical fountain along the main path.",
+      "terms": "Public factual reference; no explicit open-data license identified."
+    },
+    {
+      "url": "https://www.govilnius.lt/visit-vilnius/places/bernardine-garden",
+      "checked_on": "2026-12-05",
+      "purpose": "Official tourism description and photographs identify the main rosary musical fountain in Bernardine Garden.",
+      "terms": "Public factual reference; no reuse of text or photographs."
+    }
+  ],
+  "exclusions": {
+    "way/319997719": {
+      "reason": "OSM name explicitly identifies this as the former Trolleybus Park fountain; do not present it as a current fountain."
+    }
+  },
+  "overrides": {
+    "way/111866534": {
+      "name": "Town Hall Square Fountain",
+      "family": "tiered_bowl",
+      "water_pattern": "central elevated bowl",
+      "review_view": true,
+      "position": [
+        25.2877358,
+        54.6793486
+      ],
+      "operation_status": "unverified",
+      "evidence": "The mapped polygon is the named Town Hall Square fountain. The route photograph shows a central elevated bowl; seasonal operation is not verified.",
+      "sources": [
+        "https://vilnius.lt/naujienos/pradeje-veikti-sostines-fontanai-i-miesta-inesa-gyvybes",
+        "https://neakivaizdinisvilnius.lt/en/routes/in-the-splash-of-the-fountains/"
+      ],
+      "render": {
+        "form": "tiered_bowl",
+        "material": "unknown"
+      },
+      "camera": {
+        "offset": [
+          9,
+          6.8,
+          -19
+        ],
+        "target_height_m": 1.2,
+        "min_distance_m": 3
+      }
+    },
+    "way/602249083": {
+      "name": "Lukiškės Square Fountain",
+      "family": "interactive_jets",
+      "water_pattern": "movement-reactive pavement jets",
+      "review_view": true,
+      "position": [
+        25.2700185,
+        54.6891287
+      ],
+      "operation_status": "unverified",
+      "evidence": "The mapped fountain area is embedded flush in the square paving; no permanent open basin. Jet dimensions are supplier specifications.",
+      "sources": [
+        "https://vilnius.lt/naujienos/vilnius-turi-vieninteli-pasaulyje-fontana-kuriam-galima-diriguoti",
+        "https://poolservice.lt/project_list/interaktyvus-dinaminis-fontanas-lukiskiu-aiksteje/"
+      ],
+      "render": {
+        "jet_grid": [
+          4,
+          10
+        ],
+        "max_jet_height_m": 3,
+        "flush": true,
+        "documented_area_m2": 215.36
+      },
+      "camera": {
+        "offset": [
+          22,
+          8,
+          23
+        ],
+        "target_height_m": 0.9,
+        "min_distance_m": 3
+      }
+    },
+    "way/455031319": {
+      "name": "Opera Fountain",
+      "family": "stepped_cascade",
+      "water_pattern": "low terrace cascades with stream effect",
+      "basin_material": "pink granite",
+      "review_view": true,
+      "position": [
+        25.2794973,
+        54.689643
+      ],
+      "operation_status": "unverified",
+      "evidence": "The municipal reconstruction account describes low jets and architectural cascades, with pink granite surfaces. Exact step count is not assigned. The channel axis, width and step heights are visual estimates within the mapped outline.",
+      "sources": [
+        "https://vilnius.lt/naujienos/atgimsta-viesoji-erdve-prie-operos-ir-baleto-teatro-rekonstruotas-legendinis-fontanas",
+        "https://neakivaizdinisvilnius.lt/en/routes/in-the-splash-of-the-fountains/"
+      ],
+      "render": {
+        "cascade_axis": [
+          [
+            25.2793733,
+            54.689589
+          ],
+          [
+            25.2795407,
+            54.689704
+          ]
+        ],
+        "channel_width_m": 4.2
+      },
+      "camera": {
+        "offset": [
+          24,
+          9,
+          -21
+        ],
+        "target_height_m": 1.4,
+        "min_distance_m": 3
+      }
+    },
+    "node/2479779508": {
+      "name": "Bernardine Garden Musical Fountain",
+      "family": "musical_fountain",
+      "water_pattern": "musical jets",
+      "review_view": true,
+      "position": [
+        25.2973398,
+        54.6837246
+      ],
+      "operation_status": "unverified",
+      "evidence": "The exact mapped node is explicitly named as the garden dancing fountain. Municipal and official tourism sources independently identify a central musical fountain. Other mapped fountain nodes and outlines in the garden remain separate candidates.",
+      "sources": [
+        "https://vilnius.lt/savivaldybe/miesto-pletra/naujai-irengiami-ir-tvarkomi-zeldynai/bernardinu-sodas",
+        "https://www.govilnius.lt/visit-vilnius/places/bernardine-garden",
+        "https://vilnius.lt/naujienos/pradeje-veikti-sostines-fontanai-i-miesta-inesa-gyvybes"
+      ],
+      "render": {
+        "musical": true,
+        "lighted": true
+      },
+      "camera": {
+        "offset": [
+          12,
+          7,
+          17
+        ],
+        "target_height_m": 1.2,
+        "min_distance_m": 3
+      }
+    },
+    "way/1495119551": {
+      "name": "Business Stadium Square Fountain",
+      "family": "arc_jets",
+      "water_pattern": "mapped basin; jet arrangement is estimated",
+      "review_view": true,
+      "position": [
+        25.2901143,
+        54.6938145
+      ],
+      "operation_status": "unverified",
+      "evidence": "The way is the mapped basin at Business Stadium Square. Published references identify multiple fountains or cascades in the quarter; this row describes this one mapped basin only.",
+      "sources": [
+        "https://neakivaizdinisvilnius.lt/en/routes/in-the-splash-of-the-fountains/"
+      ],
+      "camera": {
+        "offset": [
+          19,
+          9,
+          24
+        ],
+        "target_height_m": 1.2,
+        "min_distance_m": 3
+      }
+    },
+    "node/14020257456": {
+      "name": "Fountain in Mapped Pond (Location Unverified)",
+      "family": "water_jet",
+      "water_pattern": "unknown",
+      "position": [
+        25.2776267,
+        54.7473413
+      ],
+      "operation_status": "unverified",
+      "evidence": "Point is inside mapped open-water polygon; nozzle or support and current operation are unverified.",
+      "sources": [
+        "https://www.openstreetmap.org/way/24663038"
+      ]
+    },
+    "node/1801388021": {
+      "name": "Fountain in Mapped Lake (Location Unverified)",
+      "family": "water_jet",
+      "water_pattern": "unknown",
+      "position": [
+        25.3581462,
+        54.6841242
+      ],
+      "operation_status": "unverified",
+      "evidence": "Point is inside mapped open-water polygon; nozzle or support and current operation are unverified.",
+      "sources": [
+        "https://www.openstreetmap.org/relation/6081903"
+      ]
+    }
+  }
+}

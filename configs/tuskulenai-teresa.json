@@ -1,0 +1,30 @@
+{
+  "id": "tuskulenai-teresa",
+  "title": "Tuskulėnai St Teresa Chapel",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.301198,
+    54.696514,
+    25.304198,
+    54.698454
+  ],
+  "landmarks": [
+    {
+      "id": "tuskulenai-teresa",
+      "name": "Tuskulėnai St Teresa Chapel",
+      "lon": 25.302698,
+      "lat": 54.697484,
+      "camera": {
+        "offset": [
+          -12,
+          9,
+          10
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-tuskulenai-teresa-architecture.json"
+}

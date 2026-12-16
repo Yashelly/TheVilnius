@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-678828439": {
+      "color": "#2d3f4f",
+      "finish": "tile",
+      "evidence": "Median of 74 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-pagubes-sodu-27-oji-houses-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-678828440": {
+      "color": "#a1a69f",
+      "finish": "tile",
+      "evidence": "Median of 150 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-pagubes-sodu-27-oji-houses-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-678828441": {
+      "color": "#616f6e",
+      "finish": "tile",
+      "evidence": "Median of 58 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-pagubes-sodu-27-oji-houses-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-678828442": {
+      "color": "#656b72",
+      "finish": "tile",
+      "evidence": "Median of 31 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-pagubes-sodu-27-oji-houses-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-678828444": {
+      "color": "#757c76",
+      "finish": "tile",
+      "evidence": "Median of 140 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference verkiai-pagubes-sodu-27-oji-houses-01. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

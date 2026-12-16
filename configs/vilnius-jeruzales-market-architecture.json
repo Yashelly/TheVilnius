@@ -1,0 +1,82 @@
+[
+  {
+    "recipe": "market_pavilion",
+    "target": "building-osm-way-1528049645",
+    "name": "Jeruzalė Market · West pavilion",
+    "evidence": "The market parcel contains four separately mapped low halls flanking pedestrian aisles. Adapt the pavilion roof, shaded sales bays and continuous fascia on each footprint. Heights and bay spacing are estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openstreetmap.org/way/1528049646"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/51851014"
+      }
+    ]
+  },
+  {
+    "recipe": "striped_market",
+    "target": "building-osm-way-1528049646",
+    "name": "Jeruzalė Market · Central pavilion",
+    "evidence": "The market parcel contains four separately mapped low halls flanking pedestrian aisles. Adapt the pavilion roof, shaded sales bays and continuous fascia on each footprint. Heights and bay spacing are estimates. Three pale and blue roof strips follow the overhead image of the central pavilion.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openstreetmap.org/way/1528049646"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/51851014"
+      }
+    ]
+  },
+  {
+    "recipe": "market_pavilion",
+    "target": "building-osm-way-1528049647",
+    "name": "Jeruzalė Market · South pavilion",
+    "evidence": "The market parcel contains four separately mapped low halls flanking pedestrian aisles. Adapt the pavilion roof, shaded sales bays and continuous fascia on each footprint. Heights and bay spacing are estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openstreetmap.org/way/1528049646"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/51851014"
+      }
+    ]
+  },
+  {
+    "recipe": "market_pavilion",
+    "target": "building-osm-way-1528049648",
+    "name": "Jeruzalė Market · North pavilion",
+    "evidence": "The market parcel contains four separately mapped low halls flanking pedestrian aisles. Adapt the pavilion roof, shaded sales bays and continuous fascia on each footprint. Heights and bay spacing are estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openstreetmap.org/way/1528049646"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/51851014"
+      }
+    ]
+  }
+]

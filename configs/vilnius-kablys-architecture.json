@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-69976649",
+    "name": "Kablys Cultural Centre",
+    "recipe": "kablys",
+    "evidence": "The former railway workers’ palace has a monumental columned entrance, a broad triangular pediment and the sculptural iron hook attached to its centre. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Open House Vilnius architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/kablys-buv-gelezinkelininku-kulturos-rumai/"
+      },
+      {
+        "name": "OSM building outline",
+        "url": "https://www.openstreetmap.org/way/69976649"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "outer_w": [
+        25.2771037,
+        54.6735822
+      ],
+      "outer_e": [
+        25.2776412,
+        54.6736228
+      ],
+      "porch_w": [
+        25.2772603,
+        54.6735943
+      ],
+      "porch_e": [
+        25.277475,
+        54.6736101
+      ],
+      "back_w": [
+        25.2772677,
+        54.673562
+      ],
+      "back_e": [
+        25.2774823,
+        54.6735785
+      ]
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Santaros Clinics Divine Mercy Chapel",
+    "recipe": "santaros_chapel",
+    "target": "building-osm-way-1138104829",
+    "evidence": "The archdiocese identifies the hospital courtyard chapel. The 2009 architectural survey, Figure 12, depicts the folded metal roof, dark horizontal panels and arched bell frame. World Imagery gives the direction of the roof fold. Heights, seam spacing, door position and materials are estimated.",
+    "sources": [
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://vilnensis.lt/baznycios/dievo-gailestingumo-koplycia-vilniaus-universiteto-ligonines-santariskiu-klinikose-2/"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://journals.vilniustech.lt/index.php/MLA/article/download/10759/9112/27979#page=5"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/1138104829"
+      }
+    ],
+    "anchors": {
+      "door_left": [
+        25.2774273,
+        54.7520488
+      ],
+      "door_right": [
+        25.2772263,
+        54.7520614
+      ]
+    }
+  }
+]

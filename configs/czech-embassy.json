@@ -1,0 +1,44 @@
+{
+  "id": "czech-embassy",
+  "title": "Czech Embassy, Žvėrynas",
+  "bbox": [
+    25.246399,
+    54.687191,
+    25.249099,
+    54.688791
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "czech-embassy",
+      "name": "Czech Embassy",
+      "lon": 25.247749,
+      "lat": 54.687991,
+      "camera": {
+        "eye": [
+          25.24843,
+          54.68758
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.247749,
+          54.687991
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-czech-embassy-architecture.json",
+  "building_overrides": {
+    "building-osm-way-105552829": {
+      "name": "Czech Embassy",
+      "height_m": 8.65,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.openhousevilnius.lt/2024/en/atlas/embassy-of-the-czech-republic/"
+    }
+  }
+}

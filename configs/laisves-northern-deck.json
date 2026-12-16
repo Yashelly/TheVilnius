@@ -1,0 +1,76 @@
+{
+  "id": "laisves-northern-deck",
+  "title": "Laisvės Avenue Northern Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2203,
+    54.6973,
+    25.2247,
+    54.7017
+  ],
+  "landmarks": [
+    {
+      "id": "press-palace",
+      "name": "Spaudos rūmai",
+      "lon": 25.221708,
+      "lat": 54.701026,
+      "camera": {
+        "offset": [
+          117,
+          78,
+          101
+        ],
+        "target_height_m": 26,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "laisves-northern-deck",
+      "name": "Laisvės Avenue Northern Crossing",
+      "lon": 25.222283,
+      "lat": 54.699444,
+      "camera": {
+        "eye": [
+          25.22359,
+          54.69898
+        ],
+        "eye_height_m": 59,
+        "look_at": [
+          25.222284,
+          54.69944
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "32296387",
+      "osm_bridge_outline": "1412660693",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 15.4,
+        "axis_width_m": 7.2,
+        "parallel_carriageways": [
+          {
+            "way": "4964323",
+            "width_m": 7.2
+          }
+        ]
+      }
+    }
+  ],
+  "former_education_sites": {
+    "way/28981891": {
+      "name": "Former International School of Law and Business",
+      "date": "2024",
+      "source": "https://skvc.lrv.lt/lt/naujienos/TTVAM/"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-west-estates-architecture.json": [
+      "building-osm-relation-7127692"
+    ]
+  }
+}

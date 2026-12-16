@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-05",
+  "source": {
+    "name": "Esri World Imagery · Kudirka Square roof reference",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=25.2788,54.6858,25.2833,54.6895&bboxSR=4326&imageSR=3857&size=840,1200&format=jpg&f=image",
+    "license": "Visual reference only. Original image belongs to Esri and its suppliers. Acquisition date of imagery unknown."
+  },
+  "buildings": {
+    "building-grpk-6e23b88e-edd4-4a39-874e-abdd2ea1e6c9": {
+      "color": "#585d59",
+      "finish": "felt",
+      "evidence": "The aerial image shows a long glazed atrium, flanking service strips and a pale green roof over the park wing. The street roof follows the restoration reference. Widths, slopes and framing are estimated.",
+      "runs": [
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.28167679,
+              54.68782345
+            ],
+            [
+              25.281275,
+              54.68703381
+            ]
+          ],
+          "width_m": 10.1,
+          "rise_m": 1.35
+        },
+        {
+          "kind": "vault",
+          "axis": [
+            [
+              25.28184821,
+              54.68749211
+            ],
+            [
+              25.28162857,
+              54.68703691
+            ]
+          ],
+          "width_m": 8.2,
+          "rise_m": 1.4
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2816875,
+              54.68747354
+            ],
+            [
+              25.2815,
+              54.68706168
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.64
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28197679,
+              54.68743947
+            ],
+            [
+              25.2818,
+              54.68705239
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.65
+        }
+      ]
+    },
+    "building-grpk-8924ce8e-1f62-44ec-910c-cbd1478afd3d": {
+      "color": "#a15e48",
+      "finish": "tile",
+      "evidence": "The avenue and eastern ranges read as red tile from above. The rear court range is grey. The hipped profile is mapped. Stack heights and details are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.28205714,
+              54.68652596
+            ],
+            [
+              25.28206786,
+              54.68619461
+            ]
+          ],
+          "width_m": 0.84,
+          "rise_m": 0.95
+        }
+      ],
+      "zones": [
+        {
+          "color": "#626b68",
+          "outline": [
+            [
+              25.28166071,
+              54.68650118
+            ],
+            [
+              25.2819875,
+              54.6864888
+            ],
+            [
+              25.28197143,
+              54.68603977
+            ],
+            [
+              25.28146786,
+              54.68606145
+            ]
+          ]
+        }
+      ]
+    },
+    "building-grpk-cf2d6fe1-93ed-4d59-bdbf-db7294c110c3": {
+      "color": "#5d625f",
+      "finish": "felt",
+      "evidence": "The avenue block has a low grey roof with small service elements. Their placement and dimensions are approximate.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28106071,
+              54.68668079
+            ],
+            [
+              25.280975,
+              54.68646093
+            ]
+          ],
+          "width_m": 1.5,
+          "rise_m": 0.5
+        }
+      ]
+    },
+    "building-grpk-8d64b972-3775-4d10-bcff-d7591bd90411": {
+      "color": "#676e6a",
+      "finish": "metal",
+      "evidence": "Grey metal and a short raised strip interpret the avenue range. Individual roof fittings are estimated.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.28136607,
+              54.68666531
+            ],
+            [
+              25.28163929,
+              54.68661576
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.4
+        }
+      ]
+    },
+    "building-grpk-1e0b2460-69f3-4059-805f-039e322aca12": {
+      "color": "#575e5c",
+      "finish": "felt",
+      "evidence": "The mapped flat roof encloses a court. Its dark finish follows the aerial tones.",
+      "runs": []
+    },
+    "building-grpk-958966cd-30f7-4690-923c-05ce379d2bea": {
+      "color": "#575c58",
+      "finish": "felt",
+      "evidence": "The government complex has a dark perimeter roof, rows of panels on two wings and a raised eastern volume. Layout follows aerial imagery. Equipment identity and heights are estimated.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.280225,
+              54.68873074
+            ],
+            [
+              25.280075,
+              54.6884118
+            ]
+          ],
+          "width_m": 5.6,
+          "rise_m": 0.34
+        },
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.28058929,
+              54.68878958
+            ],
+            [
+              25.2810875,
+              54.68871216
+            ]
+          ],
+          "width_m": 2.4,
+          "rise_m": 0.32
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28032679,
+              54.68826317
+            ],
+            [
+              25.28087321,
+              54.68817646
+            ]
+          ],
+          "width_m": 1.7,
+          "rise_m": 0.58
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28114643,
+              54.68860998
+            ],
+            [
+              25.28105536,
+              54.68829103
+            ]
+          ],
+          "width_m": 1.7,
+          "rise_m": 0.58
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.28143036,
+              54.68834058
+            ],
+            [
+              25.28131786,
+              54.68813001
+            ]
+          ],
+          "width_m": 13,
+          "rise_m": 1.25
+        }
+      ]
+    },
+    "building-grpk-ab87dc6a-0e88-4ede-bb0f-15e82701970f": {
+      "color": "#616563",
+      "finish": "metal",
+      "evidence": "Two aligned strips break up the roof along the diagonal street. Rooflight framing and height are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.28109821,
+              54.68927263
+            ],
+            [
+              25.28141429,
+              54.68911471
+            ]
+          ],
+          "width_m": 3.8,
+          "rise_m": 0.56
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.28159643,
+              54.68908684
+            ],
+            [
+              25.28194464,
+              54.68891344
+            ]
+          ],
+          "width_m": 3.8,
+          "rise_m": 0.56
+        }
+      ]
+    },
+    "building-grpk-e07c8eee-ee8b-4776-baf4-ab595a537c77": {
+      "color": "#727d7b",
+      "finish": "metal",
+      "evidence": "The aerial image shows several levels of sheet roofing around the court. Narrow service strips and a low enclosure articulate the west wing.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.27986607,
+              54.68683253
+            ],
+            [
+              25.27978571,
+              54.68632467
+            ]
+          ],
+          "width_m": 4.2,
+          "rise_m": 0.9
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28006964,
+              54.68683872
+            ],
+            [
+              25.27999464,
+              54.68675511
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.6
+        }
+      ]
+    }
+  }
+}

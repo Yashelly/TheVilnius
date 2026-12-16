@@ -1,0 +1,37 @@
+[
+  {
+    "id": "uzupis-angel",
+    "name": "Angel of Užupis",
+    "target": "osm-node-1616746326-memorial-0",
+    "recipe": "uzupis_angel",
+    "reviewed": "2026-12-05",
+    "observed": "Romas Vilčiauskas's winged angel raises a trumpet and stands on a golden globe atop a pale 8.5 metre column. The base is mapped in Angel Square.",
+    "estimated": "The figure, globe and trumpet use a four-metre envelope. Compass orientation, column mouldings, feather geometry and finishes are visual estimates. Sponsor plaques are omitted.",
+    "sources": [
+      {
+        "name": "Go Vilnius · sculpture, column height and photographs",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/the-angel-of-uzupis"
+      },
+      {
+        "name": "Zenonas Šteinys study with sculpture dimensions and artist testimony",
+        "url": "https://talpykla.elaba.lt/elaba-fedora/objects/elaba%3A1868675/datastreams/MAIN/content#page=28"
+      },
+      {
+        "name": "Mapped monument",
+        "url": "https://www.openstreetmap.org/node/1616746326"
+      }
+    ],
+    "column_height_m": 8.5,
+    "figure_height_m": 4,
+    "yaw_deg": 33,
+    "camera": {
+      "eye": [
+        25.295161,
+        54.6804549
+      ],
+      "eye_height_m": 5.0,
+      "target_height_m": 6.4,
+      "min_distance_m": 4
+    }
+  }
+]

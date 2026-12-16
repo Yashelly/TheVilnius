@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-235413731": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-235413730": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1140216108": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671218628": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671218634": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671129954": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-235413729": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671218631": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671218626": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-671129949": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "North garden lane with a pale corner and dark adjoining roofs. Reference galgiai-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

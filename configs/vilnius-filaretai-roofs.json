@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-229425089": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-198691256": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-229425090": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-301032626": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-338650467": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-338650376": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Pale parapets bordering linked dark roof decks. Reference filaretai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-235201882": {
+      "color": "#495467",
+      "finish": "metal",
+      "evidence": "Median of 6234 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    }
+  }
+}

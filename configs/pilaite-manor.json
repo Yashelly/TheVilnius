@@ -1,0 +1,40 @@
+{
+  "id": "pilaite-manor",
+  "title": "Pilaitė Manor Estate",
+  "bbox": [
+    25.189368,
+    54.700086,
+    25.197368,
+    54.704486
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "pilaite-manor",
+      "name": "Pilaitė Manor Estate",
+      "lon": 25.193368,
+      "lat": 54.702286,
+      "camera": {
+        "offset": [
+          3,
+          33,
+          -42
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-pilaite-manor-architecture.json",
+  "building_overrides": {
+    "building-osm-way-105030448": {
+      "name": "Pilaitė Manor Estate",
+      "height_m": 9.4,
+      "height_method": "Estimated roof or cross height from public exterior photographs.",
+      "url": "https://kpc.kpd.lt/dvaras-227/Pilaites/"
+    }
+  }
+}

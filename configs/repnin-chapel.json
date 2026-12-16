@@ -1,0 +1,44 @@
+{
+  "id": "repnin-chapel",
+  "title": "Repnin Chapel",
+  "bbox": [
+    25.245956,
+    54.681056,
+    25.249156,
+    54.684256
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "repnin-chapel",
+      "name": "Repnin Chapel",
+      "lon": 25.247556,
+      "lat": 54.682656,
+      "camera": {
+        "eye": [
+          25.24734,
+          54.682594
+        ],
+        "eye_height_m": 8.3,
+        "look_at": [
+          25.24755,
+          54.682655
+        ],
+        "target_height_m": 2.55,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-repnin-chapel-architecture.json",
+  "building_overrides": {
+    "building-osm-way-513992818": {
+      "name": "Repnin Chapel",
+      "height_m": 6.45,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://vilnius.lt/savivaldybe/miesto-pletra/naujai-irengiami-ir-tvarkomi-zeldynai/vingio-parkas"
+    }
+  }
+}

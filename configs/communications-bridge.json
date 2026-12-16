@@ -1,0 +1,41 @@
+{
+  "id": "communications-bridge",
+  "title": "Communications Bridge",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.224241,
+    54.665275,
+    25.228641,
+    54.667675
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "communications-bridge",
+      "name": "Communications Bridge",
+      "lon": 25.226441,
+      "lat": 54.666475,
+      "camera": {
+        "eye": [
+          25.22581,
+          54.66711
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.22641,
+          54.66648
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "utility_bridge_decks": {
+    "350368212": {
+      "width_m": 3.0
+    }
+  },
+  "architecture_file": "vilnius-communications-bridge-architecture.json"
+}

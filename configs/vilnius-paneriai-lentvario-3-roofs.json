@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1126006931": {
+      "color": "#7d7f86",
+      "finish": "tile",
+      "evidence": "Median of 205 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1126006932": {
+      "color": "#b8c7cd",
+      "finish": "tile",
+      "evidence": "Median of 138 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-117914071": {
+      "color": "#576273",
+      "finish": "tile",
+      "evidence": "Median of 514 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1257330687": {
+      "color": "#d9e0da",
+      "finish": "tile",
+      "evidence": "Median of 55 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1418157062": {
+      "color": "#3b5379",
+      "finish": "tile",
+      "evidence": "Median of 27 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720559": {
+      "color": "#636a77",
+      "finish": "tile",
+      "evidence": "Median of 322 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720560": {
+      "color": "#7d8289",
+      "finish": "tile",
+      "evidence": "Median of 243 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720561": {
+      "color": "#424d5f",
+      "finish": "tile",
+      "evidence": "Median of 369 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720562": {
+      "color": "#6a7581",
+      "finish": "tile",
+      "evidence": "Median of 184 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720563": {
+      "color": "#656f7d",
+      "finish": "tile",
+      "evidence": "Median of 654 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720564": {
+      "color": "#68737e",
+      "finish": "tile",
+      "evidence": "Median of 351 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720567": {
+      "color": "#5a6374",
+      "finish": "felt",
+      "evidence": "Median of 1057 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720569": {
+      "color": "#6e7a89",
+      "finish": "tile",
+      "evidence": "Median of 315 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-210720570": {
+      "color": "#7f8a93",
+      "finish": "felt",
+      "evidence": "Median of 1786 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279303347": {
+      "color": "#8f949a",
+      "finish": "metal",
+      "evidence": "Median of 2039 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279303661": {
+      "color": "#c2c7cc",
+      "finish": "tile",
+      "evidence": "Median of 465 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279303826": {
+      "color": "#909faf",
+      "finish": "tile",
+      "evidence": "Median of 87 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279304550": {
+      "color": "#7d8799",
+      "finish": "tile",
+      "evidence": "Median of 359 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279304648": {
+      "color": "#879199",
+      "finish": "tile",
+      "evidence": "Median of 55 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-4-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279309333": {
+      "color": "#697681",
+      "finish": "tile",
+      "evidence": "Median of 74 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-279309334": {
+      "color": "#75757e",
+      "finish": "tile",
+      "evidence": "Median of 50 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-321273592": {
+      "color": "#626473",
+      "finish": "tile",
+      "evidence": "Median of 359 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-4-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430377": {
+      "color": "#6c7682",
+      "finish": "felt",
+      "evidence": "Median of 3974 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430378": {
+      "color": "#7c8792",
+      "finish": "felt",
+      "evidence": "Median of 2275 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430380": {
+      "color": "#717a87",
+      "finish": "felt",
+      "evidence": "Median of 7115 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430381": {
+      "color": "#788290",
+      "finish": "tile",
+      "evidence": "Median of 267 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430382": {
+      "color": "#a5b4b9",
+      "finish": "felt",
+      "evidence": "Median of 1550 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430383": {
+      "color": "#bdced5",
+      "finish": "felt",
+      "evidence": "Median of 2304 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430385": {
+      "color": "#5b6a7c",
+      "finish": "felt",
+      "evidence": "Median of 1540 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430386": {
+      "color": "#4b6380",
+      "finish": "tile",
+      "evidence": "Median of 301 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-37430387": {
+      "color": "#b8c8d3",
+      "finish": "felt",
+      "evidence": "Median of 2331 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-4-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-399960101": {
+      "color": "#6c7481",
+      "finish": "tile",
+      "evidence": "Median of 47 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-399960110": {
+      "color": "#646d79",
+      "finish": "tile",
+      "evidence": "Median of 194 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-399960111": {
+      "color": "#7e737e",
+      "finish": "tile",
+      "evidence": "Median of 102 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-525148724": {
+      "color": "#cfc9c1",
+      "finish": "tile",
+      "evidence": "Median of 540 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-4-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-577092059": {
+      "color": "#677384",
+      "finish": "felt",
+      "evidence": "Median of 7374 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-58884146": {
+      "color": "#717e8b",
+      "finish": "felt",
+      "evidence": "Median of 816 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-58884149": {
+      "color": "#667281",
+      "finish": "felt",
+      "evidence": "Median of 816 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-58884151": {
+      "color": "#6e7a85",
+      "finish": "felt",
+      "evidence": "Median of 800 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-685778174": {
+      "color": "#7d8790",
+      "finish": "tile",
+      "evidence": "Median of 208 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-724677791": {
+      "color": "#6082a4",
+      "finish": "tile",
+      "evidence": "Median of 32 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-724677793": {
+      "color": "#a08a8c",
+      "finish": "tile",
+      "evidence": "Median of 98 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-738710346": {
+      "color": "#e1e5da",
+      "finish": "tile",
+      "evidence": "Median of 25 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-738710347": {
+      "color": "#9a9fa4",
+      "finish": "tile",
+      "evidence": "Median of 94 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-lentvario-3-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-738710348": {
+      "color": "#e1e5d4",
+      "finish": "tile",
+      "evidence": "Median of 100 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-81555341": {
+      "color": "#7d848e",
+      "finish": "felt",
+      "evidence": "Median of 3210 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-81555366": {
+      "color": "#586374",
+      "finish": "felt",
+      "evidence": "Median of 4635 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-81555380": {
+      "color": "#e5e5d6",
+      "finish": "metal",
+      "evidence": "Median of 2733 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-863898608": {
+      "color": "#bdc9cf",
+      "finish": "tile",
+      "evidence": "Median of 126 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-lentvario-3-21. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

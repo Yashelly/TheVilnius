@@ -1,0 +1,88 @@
+{
+  "id": "vilkpede-centre",
+  "title": "Vilkpėdė · Industrial and Rail Corridor",
+  "bbox": [
+    25.189533,
+    54.63736,
+    25.21282,
+    54.64996
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-vilkpede-centre-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "titnago-elmoris",
+      "name": "Elmoris",
+      "lon": 25.196542,
+      "lat": 54.646068,
+      "camera": {
+        "eye": [
+          25.195642,
+          54.643808
+        ],
+        "eye_height_m": 114,
+        "look_at": [
+          25.196542,
+          54.646068
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 5
+      }
+    },
+    {
+      "id": "old-kaunas-path",
+      "name": "Old Vilnius–Kaunas road",
+      "lon": 25.19178536,
+      "lat": 54.64464872,
+      "camera": {
+        "eye": [
+          25.19128,
+          54.64391
+        ],
+        "eye_height_m": 83,
+        "look_at": [
+          25.19178536,
+          54.64464872
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "station_rail": true,
+  "architecture_file": "vilnius-vilkpede-centre-architecture.json",
+  "building_overrides": {
+    "building-osm-way-1111560293": {
+      "name": "Elmoris",
+      "height_m": 15,
+      "height_method": "Estimated front parapet and warehouse envelope from the two-storey office and loading apron.",
+      "url": "https://www.pst.lt/lt/projektai/elmoris-gamykla"
+    }
+  },
+  "roof_plans_file": "vilnius-vilkpede-centre-roofs.json"
+}

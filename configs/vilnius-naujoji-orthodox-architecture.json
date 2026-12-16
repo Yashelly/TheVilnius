@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Orthodox Church of Saints Peter and Paul",
+    "target": "building-osm-way-211328891",
+    "recipe": "naujoji_orthodox",
+    "anchors": {
+      "entry": [
+        25.3976631,
+        54.69515705
+      ],
+      "altar": [
+        25.397689,
+        54.695363
+      ],
+      "tower": [
+        25.3976655,
+        54.695195
+      ],
+      "nave0": [
+        25.39755,
+        54.695176
+      ],
+      "nave1": [
+        25.39779,
+        54.6951695
+      ],
+      "nave2": [
+        25.397808,
+        54.6953247
+      ],
+      "nave3": [
+        25.397567,
+        54.695332
+      ],
+      "porch0": [
+        25.39759,
+        54.695146
+      ],
+      "porch1": [
+        25.39773,
+        54.695141
+      ],
+      "porch2": [
+        25.397736,
+        54.69517096
+      ],
+      "porch3": [
+        25.397596,
+        54.69517588
+      ]
+    },
+    "evidence": "The site carries the warm horizontal timber siding, green gable roof, shallow entrance porch and faceted green onion cupola seen in photos. Outline from OSM. Roof pitch, cupola dimensions, trim and foundation above grade are visual estimates.",
+    "sources": [
+      {
+        "name": "Lithuanian Orthodox Church parish",
+        "url": "https://www.orthodoxy.lt/khramy/khram-v-chest-pervoverkhovnykh-apostolov-petra-i-pavla"
+      },
+      {
+        "name": "Lithuanian cultural heritage register photograph",
+        "url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetImageThumb/60FD7922-52F2-4752-B6B9-A458DB084402/208"
+      },
+      {
+        "name": "City trail photograph",
+        "url": "https://neakivaizdinisvilnius.lt/marsrutai/naujoji-vilnia/"
+      },
+      {
+        "name": "OpenStreetMap mapped footprint",
+        "url": "https://www.openstreetmap.org/way/211328891"
+      }
+    ]
+  }
+]

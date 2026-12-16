@@ -1,0 +1,74 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-naujoji-vilnia-monuments.json",
+  "id": "naujoji-vilnia",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Naujoji Vilnia Station Memorial",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "station_rail": true,
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.40795,
+    54.6928,
+    25.4113,
+    54.6943
+  ],
+  "memorial_ways": [
+    "230033484"
+  ],
+  "landmarks": [
+    {
+      "id": "deportation-memorial",
+      "name": "Naujoji Vilnia Deportation Memorial Train",
+      "lon": 25.409921,
+      "lat": 54.693451,
+      "camera": {
+        "look_at": [
+          25.40992,
+          54.693452
+        ],
+        "offset": [
+          36,
+          11,
+          18
+        ],
+        "target_height_m": 2.15,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "naujoji-vilnia-station",
+      "name": "Naujoji Vilnia Passenger Station",
+      "lon": 25.4087492,
+      "lat": 54.6936767,
+      "camera": {
+        "eye": [
+          25.40961,
+          54.69404
+        ],
+        "eye_height_m": 18,
+        "look_at": [
+          25.4087492,
+          54.6936767
+        ],
+        "target_height_m": 3.8,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-naujoji-vilnia-architecture.json",
+  "building_overrides": {
+    "building-osm-way-214087011": {
+      "name": "Naujoji Vilnia Passenger Station",
+      "height_m": 7.9,
+      "height_method": "Exterior estimate from mapped footprint and referenced roof or facade.",
+      "url": "https://naujojivilnia.lt/objektas/naujosios-vilnios-gelezinkelio-stotis/"
+    }
+  }
+}

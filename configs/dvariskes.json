@@ -1,0 +1,46 @@
+{
+  "id": "dvariskes",
+  "title": "Dvariškės and the Raudonė woods",
+  "bbox": [
+    25.283,
+    54.773,
+    25.323,
+    54.796
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "dvariskes",
+      "name": "Dvariškės and the Raudonė woods",
+      "lon": 25.304825,
+      "lat": 54.784176,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "woodland_stride": 2,
+  "roof_plans_file": "vilnius-dvariskes-roofs.json"
+}

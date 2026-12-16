@@ -1,0 +1,30 @@
+[
+  {
+    "id": "art-4776651763",
+    "name": "Monument to Basketball",
+    "target": "osm-node-4776651763-memorial-0",
+    "recipe": "basketball",
+    "reviewed": "2026-12-05",
+    "observed": "Five supports hold a polished steel ball.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/4776651763"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://tadasart.eu/skulptura-lietuvos-krepsiniui/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.281228691,
+        54.717002104
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.85,
+      "min_distance_m": 1.2
+    }
+  }
+]

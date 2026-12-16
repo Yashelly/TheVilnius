@@ -1,0 +1,150 @@
+{
+  "sources": {
+    "fieldwork": {
+      "name": "Agnė Gabrėnienė, photographic field study, figures 2–4 (2025)",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "museum": {
+      "name": "Vilnius City Museum, wooden buildings entrusted to the museum (2025)",
+      "url": "https://vilniausmuziejus.lt/en/museum-branch/the-centre-for-wooden-architecture/"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-126553947",
+      "name": "Krokuvos Street 47B",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 102,
+      "depth_m": 4,
+      "display_floors": 1,
+      "body_color": "#887958",
+      "map": "https://www.openstreetmap.org/way/126553947",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#776F55",
+      "roof_color": "#65665D",
+      "eaves_m": 2.95,
+      "roof_rise_m": 2.35,
+      "additional_fronts": [
+        {
+          "facing_deg": 192,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 282,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 12,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "Field study figure 2 shows the long single-storey timber house at this address on the Krokuvos and Kintų corner. The footprint is mapped. Eaves (2.95 m), roof rise (2.35 m), board courses, shutters and finishes are illustrative estimates."
+    },
+    {
+      "target": "building-osm-way-126553955",
+      "name": "Krokuvos Street 49",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 195,
+      "depth_m": 5,
+      "display_floors": 2,
+      "body_color": "#A28B67",
+      "map": "https://www.openstreetmap.org/way/126553955",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#6A7059",
+      "roof_color": "#745F56",
+      "eaves_m": 5.25,
+      "roof_rise_m": 2.7,
+      "additional_fronts": [
+        {
+          "facing_deg": 285,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 15,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 105,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "Field study figure 3c documents the taller urban wooden house at this address. The footprint is mapped. Eaves (5.25 m), roof rise (2.7 m), board courses, shutters and finishes are illustrative estimates."
+    },
+    {
+      "target": "building-osm-way-126553925",
+      "name": "Kintų Street 10",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 95,
+      "depth_m": 5,
+      "display_floors": 1,
+      "body_color": "#A3956C",
+      "map": "https://www.openstreetmap.org/way/126553925",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#79816D",
+      "roof_color": "#777569",
+      "eaves_m": 3.2,
+      "roof_rise_m": 2.25,
+      "additional_fronts": [
+        {
+          "facing_deg": 185,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 275,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 5,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "The municipal museum identifies this building as one of its two wooden houses in Šnipiškės. The footprint is mapped. Eaves (3.2 m), roof rise (2.25 m), board courses, shutters and finishes are illustrative estimates."
+    },
+    {
+      "target": "building-osm-way-1090419202",
+      "name": "S. Fino Street 4A",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 107,
+      "depth_m": 7,
+      "display_floors": 1,
+      "body_color": "#9b7955",
+      "map": "https://www.openstreetmap.org/way/1090419202",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#596352",
+      "roof_color": "#655953",
+      "eaves_m": 3.65,
+      "roof_rise_m": 2.75,
+      "additional_fronts": [
+        {
+          "facing_deg": 197,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 287,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 17,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "Mapped footprint. Timber siding, muted shutters, gable rise, colours and window rhythm estimated from the neighbourhood type. No match to a photograph of this exact address."
+    }
+  ]
+}

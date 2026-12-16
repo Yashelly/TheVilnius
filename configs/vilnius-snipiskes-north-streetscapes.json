@@ -1,0 +1,82 @@
+{
+  "sources": {
+    "fieldwork": {
+      "name": "Agnė Gabrėnienė, photographic field study, figures 2–4 (2025)",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "museum": {
+      "name": "Vilnius City Museum, wooden buildings entrusted to the museum (2025)",
+      "url": "https://vilniausmuziejus.lt/en/museum-branch/the-centre-for-wooden-architecture/"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-way-126391110",
+      "name": "Utenos Street 17",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 173,
+      "depth_m": 7,
+      "display_floors": 1,
+      "body_color": "#b49567",
+      "map": "https://www.openstreetmap.org/way/126391110",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#536458",
+      "roof_color": "#616268",
+      "eaves_m": 3.7,
+      "roof_rise_m": 2.7,
+      "additional_fronts": [
+        {
+          "facing_deg": 263,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 353,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 83,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "Mapped footprint. Timber siding, muted shutters, gable rise, colours and window rhythm estimated from the neighbourhood type. No match to a photograph of this exact address."
+    },
+    {
+      "target": "building-osm-way-126404907",
+      "name": "Širvintų Street 37",
+      "family": "Wooden Šnipiškės houses",
+      "variant": "timber",
+      "facing_deg": 97,
+      "depth_m": 7,
+      "display_floors": 1,
+      "body_color": "#819079",
+      "map": "https://www.openstreetmap.org/way/126404907",
+      "sources": [
+        "fieldwork",
+        "museum"
+      ],
+      "shutter_color": "#d6cfad",
+      "roof_color": "#73574a",
+      "eaves_m": 3.9,
+      "roof_rise_m": 2.5,
+      "additional_fronts": [
+        {
+          "facing_deg": 187,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 277,
+          "depth_m": 7
+        },
+        {
+          "facing_deg": 7,
+          "depth_m": 7
+        }
+      ],
+      "evidence": "Mapped footprint. Timber siding, muted shutters, gable rise, colours and window rhythm estimated from the neighbourhood type. No match to a photograph of this exact address."
+    }
+  ]
+}

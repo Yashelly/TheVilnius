@@ -1,0 +1,22 @@
+{
+  "name": "vilnius-tycoon-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_OPTIONS=--preserve-symlinks vite --configLoader native",
+    "build": "NODE_OPTIONS=--preserve-symlinks vite build --configLoader native",
+    "preview": "vite preview --configLoader native",
+    "test": "node --preserve-symlinks --preserve-symlinks-main --test tests/*.test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "three-mesh-bvh": "0.10.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.65.2",
+    "pngjs": "7.0.0",
+    "vite": "7.3.2"
+  }
+}

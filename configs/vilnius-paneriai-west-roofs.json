@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-81555316": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-390944763": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1469362203": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-390944754": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-675760170": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-390944756": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-675585438": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-390944761": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-675585437": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1446465953": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Compact roof groups on the west Paneriai lanes. Reference paneriai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

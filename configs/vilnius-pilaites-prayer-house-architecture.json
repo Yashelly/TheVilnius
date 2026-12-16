@@ -1,0 +1,26 @@
+[
+  {
+    "target": "building-osm-way-69079365",
+    "name": "Vilnius Evangelical Church and Christian Gymnasium",
+    "recipe": "pilaites_prayer_house",
+    "evidence": "The congregation and Christian gymnasium share the broad, stepped administrative building at Bitėnų 2C. Its intersecting flat-roofed wings establish the silhouette; a separate modular building belongs to a published proposal. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Congregation and meeting address",
+        "url": "https://vilnius.evangelija.lt/"
+      },
+      {
+        "name": "Municipal project file for the school site",
+        "url": "https://vilnius.lt/rest/assets/13bce1f2-f88a-4aa3-b594-5f5535eb0506"
+      },
+      {
+        "name": "OSM building outline",
+        "url": "https://www.openstreetmap.org/way/69079365"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-669298256": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669298255": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669298259": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669298257": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669298254": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669298248": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-669194152": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Narrow summer houses at the edge of the fields. Reference eglines-fields. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

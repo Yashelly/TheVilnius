@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-343506564",
+    "recipe": "euphrosyne",
+    "name": "Church of Saint Euphrosyne of Polotsk",
+    "anchors": {
+      "rotunda": [
+        25.29632,
+        54.664875
+      ],
+      "sanctuary": [
+        25.29645,
+        54.664888
+      ],
+      "bell": [
+        25.296168,
+        54.664849
+      ]
+    },
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.orthodoxy.lt/khramy/khram-vo-imya-prepodobnoi-evfrosinii-polockoi"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/343506564"
+      }
+    ],
+    "evidence": "The Orthodox parish and cemetery share this historic church, identified by its grouped domed volumes and the adjoining belfry. Low adjoining round volumes capped by red-brown domes · Square western belfry and arched openings. Secondary measurements and colours are estimated."
+  }
+]

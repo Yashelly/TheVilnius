@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-275004498": {
+      "color": "#9b9b99",
+      "finish": "felt",
+      "evidence": "Broken rows of pale fittings across the workshop. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26912283,
+              54.6429375
+            ],
+            [
+              25.26974377,
+              54.6429735
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.33
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2691694,
+              54.64300049
+            ],
+            [
+              25.2697593,
+              54.64303469
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.43
+        }
+      ]
+    },
+    "building-osm-way-275004499": {
+      "color": "#946d65",
+      "finish": "felt",
+      "evidence": "Red-brown roof at the southern edge of the service court. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.26993383,
+              54.64265961
+            ],
+            [
+              25.27029088,
+              54.64268661
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 0.87
+        }
+      ]
+    },
+    "building-osm-way-77811031": {
+      "color": "#80828d",
+      "finish": "felt",
+      "evidence": "Broad logistics roof with four rows of pale roof units and a longitudinal break. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26814115,
+              54.64338222
+            ],
+            [
+              25.27006613,
+              54.6434902
+            ]
+          ],
+          "width_m": 1.8,
+          "rise_m": 0.31
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26814115,
+              54.64355319
+            ],
+            [
+              25.27006613,
+              54.64366117
+            ]
+          ],
+          "width_m": 1.8,
+          "rise_m": 0.31
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26814115,
+              54.64375115
+            ],
+            [
+              25.27006613,
+              54.64385913
+            ]
+          ],
+          "width_m": 1.8,
+          "rise_m": 0.31
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26814115,
+              54.64392212
+            ],
+            [
+              25.27006613,
+              54.6440301
+            ]
+          ],
+          "width_m": 1.8,
+          "rise_m": 0.31
+        }
+      ]
+    },
+    "building-osm-way-275004730": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Neighbouring sheds on the service court. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-318841377": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Neighbouring sheds on the service court. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-275004500": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Neighbouring sheds on the service court. Reference burbiskes. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

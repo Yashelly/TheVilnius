@@ -1,0 +1,331 @@
+{
+  "version": 1,
+  "city": "Vilnius",
+  "referenceDate": "2026-12-15",
+  "models": [
+    {
+      "id": "urbino12",
+      "name": "Solaris Urbino 12",
+      "body": "transit",
+      "length": 12,
+      "width": 2.55,
+      "height": 3.15,
+      "trolley": false,
+      "joint": false,
+      "livery": "city-red"
+    },
+    {
+      "id": "urbino18",
+      "name": "Solaris Urbino 18",
+      "body": "transit",
+      "length": 18,
+      "width": 2.55,
+      "height": 3.15,
+      "trolley": false,
+      "joint": true,
+      "livery": "city-red"
+    },
+    {
+      "id": "jest-electric",
+      "name": "Karsan Jest Electric",
+      "body": "transit",
+      "bodyStyle": "minibus",
+      "length": 5.845,
+      "width": 2.055,
+      "height": 2.8,
+      "frontOverhang": 1.2,
+      "rearOverhang": 0.895,
+      "trolley": false,
+      "joint": false,
+      "livery": "city-red",
+      "estimatedRoutes": ["89"],
+      "reference": "https://vilnius.lt/naujienos/ekologiska-viesojo-transporto-revoliucija-vilniuje-pristatyti-pirmieji-lietuvoje-elektriniai-autobusai",
+      "dimensionsReference": "https://www.karsan.com/en/electric-bus/e-jest/e-jest-specs"
+    },
+    {
+      "id": "citibus",
+      "name": "Isuzu Citibus",
+      "body": "transit",
+      "bodyStyle": "midibus",
+      "length": 9.515,
+      "width": 2.409,
+      "height": 3.117,
+      "frontOverhang": 2.135,
+      "rearOverhang": 2.945,
+      "trolley": false,
+      "joint": false,
+      "livery": "city-red",
+      "estimatedRoutes": ["11", "88"],
+      "reference": "https://www.lrt.lt/naujienos/eismas/7/209981/vilniuje-i-gatves-isrieda-nauji-solaris-urbino-autobusai",
+      "dimensionsReference": "https://www.isuzu.com.tr/_docs/catalogs/en/euro%202.pdf#page=10"
+    },
+    {
+      "id": "32tr",
+      "name": "Škoda 32Tr",
+      "body": "transit",
+      "length": 12,
+      "width": 2.55,
+      "height": 3.15,
+      "trolley": true,
+      "joint": false,
+      "livery": "cream-red-low-floor",
+      "reference": "https://www.15min.lt/verslas/naujiena/autorinka/vilniuje-jau-80-nauju-troleibusu-1636-2408634",
+      "noseStyle": "chevron"
+    },
+    {
+      "id": "trollino18",
+      "name": "Solaris Trollino 18",
+      "body": "transit",
+      "length": 18,
+      "width": 2.55,
+      "height": 3.15,
+      "trolley": true,
+      "joint": true,
+      "livery": "cream-red-low-floor"
+    },
+    {
+      "id": "14tr",
+      "name": "Škoda 14Tr · legacy high-floor trolleybus",
+      "body": "transit",
+      "length": 11.34,
+      "width": 2.5,
+      "height": 3.25,
+      "trolley": true,
+      "joint": false,
+      "livery": "cream-red-high-floor",
+      "bodyStyle": "high-floor",
+      "reference": "https://www.15min.lt/naujiena/aktualu/lietuva/buna-ir-taip-sename-troleibuse-keleiviai-pasijuto-it-zuikiai-pazymeti-bilieto-nebuvo-kur-56-2414122",
+      "heritage": true,
+      "eraNote": "Vilnius farewell ride announced for 12 December 2026. Individual December trip assignments unknown."
+    },
+    {
+      "id": "hatchback",
+      "name": "Hatchback",
+      "body": "hatchback",
+      "length": 4.17,
+      "width": 1.77,
+      "height": 1.48
+    },
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "body": "sedan",
+      "length": 4.74,
+      "width": 1.81,
+      "height": 1.48
+    },
+    {
+      "id": "liftback",
+      "name": "Toyota Prius III",
+      "body": "liftback",
+      "length": 4.46,
+      "width": 1.745,
+      "height": 1.49,
+      "shape": "hybrid-wedge",
+      "reference": "https://global.toyota/jp/detail/17912421"
+    },
+    {
+      "id": "estate",
+      "name": "Estate",
+      "body": "estate",
+      "length": 4.69,
+      "width": 1.81,
+      "height": 1.48
+    },
+    {
+      "id": "crossover",
+      "name": "Crossover",
+      "body": "crossover",
+      "length": 4.45,
+      "width": 1.84,
+      "height": 1.68
+    },
+    {
+      "id": "van",
+      "name": "Van",
+      "body": "van",
+      "length": 5.35,
+      "width": 2.02,
+      "height": 2.48
+    },
+    {
+      "id": "truck",
+      "name": "Truck",
+      "body": "truck",
+      "length": 7.4,
+      "width": 2.3,
+      "height": 3.1
+    },
+    {
+      "id": "bolt-ride",
+      "name": "Bolt ride · Toyota Prius III",
+      "body": "liftback",
+      "length": 4.46,
+      "width": 1.745,
+      "height": 1.49,
+      "paint": null,
+      "mark": "Bolt",
+      "decal": "door",
+      "decalColor": "#087853",
+      "shape": "hybrid-wedge",
+      "reference": "https://global.toyota/jp/detail/17912421"
+    },
+    {
+      "id": "bolt-estate",
+      "name": "Bolt ride · estate",
+      "body": "estate",
+      "length": 4.69,
+      "width": 1.81,
+      "height": 1.48,
+      "paint": null,
+      "mark": "Bolt",
+      "decal": "door",
+      "decalColor": "#087853"
+    },
+    {
+      "id": "bolt-drive",
+      "name": "Bolt Drive · rental",
+      "body": "crossover",
+      "length": 4.45,
+      "width": 1.84,
+      "height": 1.68,
+      "paint": "#eeeeeb",
+      "mark": "Bolt Drive",
+      "decalColor": "#087853"
+    },
+    {
+      "id": "police",
+      "name": "Police · VW Transporter",
+      "body": "van",
+      "length": 5.3,
+      "width": 1.99,
+      "height": 2.03,
+      "paint": "#e6edeb",
+      "mark": "POLICIJA",
+      "serviceKit": "patrol",
+      "serviceInk": "#00795e",
+      "unitLabel": "POLICIJA",
+      "reference": "https://vilnius.policija.lrv.lt/media/viesa/saugykla/2026/1/ou5rj_XB10s.jpg"
+    },
+    {
+      "id": "ambulance",
+      "name": "Ambulance · VW Crafter",
+      "body": "van",
+      "length": 6,
+      "width": 2.05,
+      "height": 2.7,
+      "paint": "#f5e522",
+      "mark": "GMP",
+      "serviceKit": "medical",
+      "serviceInk": "#145eb4",
+      "unitLabel": "GREITOJI MEDICINOS PAGALBA",
+      "reference": "https://greitojipagalba.lt/tarnyboje-pirmieji-desimt-naujuju-specializuotu-gmp-automobiliu-siemet/",
+      "secondaryMark": "www.greitojipagalba.lt",
+      "bonnetMark": "AMBULANCE"
+    },
+    {
+      "id": "fire",
+      "name": "Fire engine · Vilnius rescue tanker",
+      "body": "truck",
+      "length": 7.85,
+      "width": 2.48,
+      "height": 3.25,
+      "paint": "#cb302e",
+      "mark": "112",
+      "serviceKit": "pumper",
+      "serviceInk": "#a71e21",
+      "unitLabel": "VILNIUS",
+      "reference": "https://www.tv3.lt/naujiena/lietuva/vilniuje-lokalizuotas-didziulis-gaisras-n1498679",
+      "secondaryMark": "UGNIAGESIAI GELBĖTOJAI"
+    }
+  ],
+  "palette": [
+    {
+      "family": "Grey",
+      "weight": 37,
+      "tones": [
+        "#767a7c",
+        "#abb1b3",
+        "#565e64"
+      ]
+    },
+    {
+      "family": "Black",
+      "weight": 22,
+      "tones": [
+        "#202326",
+        "#34373a"
+      ]
+    },
+    {
+      "family": "Blue",
+      "weight": 12,
+      "tones": [
+        "#315675",
+        "#414f69"
+      ]
+    },
+    {
+      "family": "White",
+      "weight": 11,
+      "tones": [
+        "#e1e2de",
+        "#f0ede3"
+      ]
+    },
+    {
+      "family": "Other",
+      "weight": 18,
+      "tones": [
+        "#8e3030",
+        "#576d53",
+        "#9b826b",
+        "#a86936"
+      ]
+    }
+  ],
+  "evidence": "Vilnius M1 registrations, 2024-07-02. Other hues, dimensions except nominal transit lengths, model assignments and authored liveries are estimates. Operator photographs are visual references only.",
+  "sources": [
+    "https://judu.lt/atviri-duomenys/",
+    "https://bolt.eu/lt-lt/drive/",
+    "https://bolt.eu/en-lt/driver/guide/car-branding-info/",
+    "https://vilnius.lt/naujienos/vilniuje-keleivius-jau-veza-pirmieji-nauji-solaris-trollino-18-troleibusai",
+    "https://www.duomenugalia.lt/duomenys-apie-vilniu/vilniuje-registruotu-lengvuju-automobiliu-analize-2024-m-1-pusmetis",
+    "https://www.solarisbus.com/en/press/record-contract-for-150-solaris-buses-for-vilnius-underway-857",
+    "https://vilnius.policija.lrv.lt/lt/naujienos/atsinaujino-vilniaus-apskrities-policijos-automobiliu-parkas-0hR2/",
+    "https://greitojipagalba.lt/tarnyboje-pirmieji-desimt-naujuju-specializuotu-gmp-automobiliu-siemet/",
+    "https://pagd.lrv.lt/lt/naujienos/vilniaus-kogeneracineje-jegaineje-vyks-pratybos-kuriose-dalyvaus-ugniagesiu-gelbetoju-pajegos-L6q/",
+    "https://madeinvilnius.lt/verslas/vilniaus-rinka/skaitytojai-vilniuje-startuoja-nauja-bolt-paslauga/",
+    "https://www.15min.lt/verslas/naujiena/autorinka/vilniuje-jau-80-nauju-troleibusu-1636-2408634",
+    "https://www.15min.lt/naujiena/aktualu/lietuva/buna-ir-taip-sename-troleibuse-keleiviai-pasijuto-it-zuikiai-pazymeti-bilieto-nebuvo-kur-56-2414122",
+    "https://archyvai.lrt.lt/naujienos/eismas/7/3133240/po-43-metu-vilnius-atsisveikina-su-senaisiais-skoda-14tr-troleibusais"
+  ],
+  "sourceTerms": "JUDU timetable subject to its published open-data terms. Remaining sources are references. Texture artwork is generated locally.",
+  "liveries": {
+    "city-red": {
+      "body": "#c42732",
+      "crown": "#c42732",
+      "skirt": "#a31f28",
+      "glazing": "#262c30",
+      "roof": "#939797",
+      "reference": "https://vilnius.lt/naujienos/naujieji-troleibusai-jau-atvyksta-i-vilniu-pamatykite-pirmojo-kelione"
+    },
+    "cream-red-low-floor": {
+      "body": "#d7cfba",
+      "crown": "#bb2430",
+      "skirt": "#aa202a",
+      "glazing": "#20262b",
+      "roof": "#929798",
+      "reference": "https://vilnius.lt/naujienos/vilniuje-keleivius-jau-veza-pirmieji-nauji-solaris-trollino-18-troleibusai",
+      "sideWordmark": "VILNIUS"
+    },
+    "cream-red-high-floor": {
+      "body": "#e0cba0",
+      "crown": "#aa292d",
+      "skirt": "#ae2c31",
+      "glazing": "#dbc79f",
+      "roof": "#b7b2a1",
+      "reference": "https://www.15min.lt/naujiena/aktualu/lietuva/buna-ir-taip-sename-troleibuse-keleiviai-pasijuto-it-zuikiai-pazymeti-bilieto-nebuvo-kur-56-2414122"
+    }
+  }
+}

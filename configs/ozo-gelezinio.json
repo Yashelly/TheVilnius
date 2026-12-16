@@ -1,0 +1,89 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "ozo-gelezinio",
+  "title": "Ozo Street at Geležinio Vilko",
+  "bbox": [
+    25.267517,
+    54.711262,
+    25.273317,
+    54.714462
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "ozo-gelezinio",
+      "name": "Ozo Street at Geležinio Vilko",
+      "lon": 25.270417,
+      "lat": 54.712862,
+      "camera": {
+        "eye": [
+          25.271096999999997,
+          54.713482
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.270417,
+          54.712862
+        ],
+        "target_height_m": 5
+      },
+      "bridge_centerlines": [
+        "402239717",
+        "402960049",
+        "5957187",
+        "5957237"
+      ],
+      "straight_deck_rise_m": {
+        "402239717": [
+          0,
+          1.7,
+          3.8,
+          5.1,
+          5.5,
+          5.1,
+          3.8,
+          1.7,
+          0
+        ],
+        "402960049": [
+          0,
+          1.7,
+          3.8,
+          5.1,
+          5.5,
+          5.1,
+          3.8,
+          1.7,
+          0
+        ],
+        "5957187": [
+          0,
+          1.7,
+          3.8,
+          5.1,
+          5.5,
+          5.1,
+          3.8,
+          1.7,
+          0
+        ],
+        "5957237": [
+          0,
+          1.7,
+          3.8,
+          5.1,
+          5.5,
+          5.1,
+          3.8,
+          1.7,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above coarse terrain sampled at eighths of each mapped straight span. Layer 1 establishes the crossing order. The middle clearance is unsurveyed."
+    }
+  ]
+}

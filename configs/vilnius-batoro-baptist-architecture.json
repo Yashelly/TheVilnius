@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Vilnius Bible Baptist Church",
+    "target": "building-osm-way-338650425",
+    "recipe": "batoro_hall",
+    "anchors": {
+      "ridge_front": [
+        25.326671,
+        54.687687
+      ],
+      "ridge_back": [
+        25.326519,
+        54.6878
+      ],
+      "wing": [
+        25.3268,
+        54.687691
+      ]
+    },
+    "evidence": "The mapped hall has a pale pitched roof and a short projecting entrance. The roof and modest scale distinguish the church at the roadside. Plan dimensions follow mapped footprints and imagery. Elevations, colours and secondary details are estimates.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vbbb.lt/"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.openstreetmap.org/way/338650425"
+      }
+    ]
+  }
+]

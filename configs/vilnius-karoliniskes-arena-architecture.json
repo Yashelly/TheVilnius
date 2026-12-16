@@ -1,0 +1,18 @@
+[
+  {
+    "recipe": "bfa_arena",
+    "name": "BFA Arena",
+    "target": "building-osm-way-824096947",
+    "evidence": "The rectangular span follows the mapped hall. The operator identifies an air-supported roof above the full-size football pitch. Seams, entrance, and dome height are photographic estimates.",
+    "sources": [
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/824096947"
+      },
+      {
+        "name": "Operator description and photographs",
+        "url": "https://bfavilnius.lt/bfa-arena/"
+      }
+    ]
+  }
+]

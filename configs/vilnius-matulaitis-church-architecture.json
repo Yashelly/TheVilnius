@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-27266973",
+    "name": "Blessed Jurgis Matulaitis Church",
+    "recipe": "matulaitis_church",
+    "anchors": {
+      "north_west": [
+        25.228266,
+        54.711199
+      ],
+      "north_east": [
+        25.228852,
+        54.711156
+      ],
+      "entrance": [
+        25.228239,
+        54.7110027
+      ]
+    },
+    "evidence": "The realized towerless church has two rows of concrete frames on the north folds and ten south windows. The entrance uses the mapped west node. The rooftop cross, frame depths and folds are estimated from photographs and imagery.",
+    "sources": [
+      {
+        "name": "Open House Vilnius architectural atlas",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/church-of-the-blessed-jurgis-matulaitis/"
+      },
+      {
+        "name": "Parish exterior photograph",
+        "url": "https://matulaitis.org/jurgis-matulaitis"
+      },
+      {
+        "name": "City visitor route exterior photograph",
+        "url": "https://neakivaizdinisvilnius.lt/en/routes/maybe-to-virsuliskes/"
+      },
+      {
+        "name": "OpenStreetMap main entry",
+        "url": "https://www.openstreetmap.org/node/9081508582"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/27266973"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "nu-wave",
+  "title": "Nu Wave",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.263353,
+    54.676285,
+    25.266253,
+    54.678285
+  ],
+  "landmarks": [
+    {
+      "id": "nu-wave",
+      "name": "Nu Wave",
+      "lon": 25.264803,
+      "lat": 54.677285,
+      "camera": {
+        "offset": [
+          -30,
+          22,
+          42
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-nu-wave-architecture.json",
+  "building_overrides": {
+    "building-osm-way-37946212": {
+      "name": "Nu Wave",
+      "height_m": 13.5,
+      "height_method": "Estimated from storeys, roof form and exterior imagery.",
+      "url": "https://www.openhousevilnius.lt/atlasas/nu-wave/"
+    }
+  }
+}

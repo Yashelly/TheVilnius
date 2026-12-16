@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Raitelių Footbridge",
+    "recipe": "raiteliu_footbridge",
+    "target": "osm-way-1482362259-bridge-0",
+    "evidence": "The city reports new deck surfacing and repainting of the metal structure in its 2021 renewal between Manufaktūrų Street and Belmontas. The mapped metal shared-use path fixes the axis. The mapped deck outline gives a width of approximately 1.8 m. Railing details and beam depths are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://vilnius.lt/naujienos/atnaujinti-6-vilniaus-tiltai-tapo-patogesni-pestiesiems"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://gs.elaba.lt/object/elaba%3A94861305/94861305.pdf#page=12"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/1482362259"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/55356574"
+      }
+    ]
+  }
+]

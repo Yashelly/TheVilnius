@@ -1,0 +1,83 @@
+{
+  "id": "sauletekis-campus",
+  "title": "Saulėtekis university campus",
+  "bbox": [
+    25.324,
+    54.72,
+    25.3423,
+    54.7296
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-outer-three-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "sauletekis-stadium",
+      "name": "Vilnius University Stadium",
+      "lon": 25.339717,
+      "lat": 54.725707,
+      "camera": {
+        "eye": [
+          25.34098,
+          54.72421
+        ],
+        "eye_height_m": 79,
+        "look_at": [
+          25.339717,
+          54.725707
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "sauletekis-campus",
+      "name": "Saulėtekis university campus",
+      "lon": 25.33315,
+      "lat": 54.7248,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-sauletekis-campus-roofs.json",
+  "architecture_imports": {
+    "vilnius-sauletekis-stadium-architecture.json": [
+      "osm-way-6857603-stadium-0"
+    ]
+  },
+  "architecture_file": "vilnius-sauletekis-campus-architecture.json",
+  "sports_surfaces": [
+    "6857603"
+  ],
+  "graded_sports_surfaces": {
+    "osm-way-6857603-stadium-0": {
+      "level_m": 132,
+      "level_margin_m": 12,
+      "blend_width_m": 28,
+      "evidence": "Estimated grading at the Skadi field-centre level. The campus plan shows a level running oval, and the municipal lidar does not cover the field."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-215719305": {
+      "color": "#d9d6cb",
+      "finish": "felt",
+      "evidence": "Light cross-wing by the ski slope with a darker narrow rear wing. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.30596133,
+              54.65523686
+            ],
+            [
+              25.30596599,
+              54.65538083
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 0.6
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.30576722,
+              54.65512888
+            ],
+            [
+              25.30606226,
+              54.65512708
+            ]
+          ],
+          "width_m": 0.9,
+          "rise_m": 0.36
+        }
+      ]
+    },
+    "building-osm-way-1168437372": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-215719296": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1168437373": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-215719307": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-215719295": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-215719314": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-140194533": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Varied roofs along the slope and its access lane. Reference rasos-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

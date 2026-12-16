@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Pikas Shopping Centre",
+    "recipe": "pikas",
+    "target": "building-osm-way-1382942590",
+    "anchors": {},
+    "evidence": "Red vertical fins wrap the raised shopping and sports hall above a glazed street level. A taller charcoal volume steps back from the edge of the flat roof. OSM gives 20.5 m for the full assembly. The intermediate setback and fin spacing are estimated from the opening photograph.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://pcpikas.lt/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.esvalda.lt/portfolio/paslaugu-prekybos-centras-pikas/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.15min.lt/verslas/naujiena/bendroves/vilniuje-naujas-paslaugu-ir-prekybos-centras-isikure-ir-isskirtine-pramoga-663-2602268"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/1382942590"
+      }
+    ]
+  }
+]

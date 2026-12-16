@@ -1,0 +1,217 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-13",
+  "method": "Mapped shells, yard openings and addresses. Flat-roof estate family. School frontages use historic exterior photographs. Individual windows, fittings and colours are estimated.",
+  "areas": {
+    "pasilaiciai-south": {
+      "default": "estate",
+      "zones": []
+    }
+  },
+  "source": {
+    "name": "Pašilaičiai school exteriors and roof outlines",
+    "url": "https://commons.wikimedia.org/wiki/Category:Pa%C5%A1ilai%C4%8Diai",
+    "license": "See the individual photograph credits in docs/PASILAICIAI.md. OSM outlines © OpenStreetMap contributors, ODbL 1.0."
+  },
+  "sources": {
+    "gabijos": {
+      "name": "Prancuze, 10 September 2013, CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Gabijos_gimnazija.JPG"
+    },
+    "original": {
+      "name": "Tired time, 12 June 2009, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Gabijos_gimnazija.jpg"
+    },
+    "puskinas": {
+      "name": "Tired time, 4 June 2009, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Aleksandro_Puškino_vidurinė_mokykla.jpg"
+    },
+    "medeinos": {
+      "name": "Prancuze, 28 May 2015, CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Medeinos_pradinė_mokykla.JPG"
+    }
+  },
+  "frontages": [
+    {
+      "target": "building-osm-relation-943720",
+      "name": "Vilniaus Gabijos gimnazija",
+      "family": "Pašilaičiai schools",
+      "variant": "interwar",
+      "body_color": "#b9acaf",
+      "display_floors": 2,
+      "facing_deg": 208,
+      "depth_m": 3,
+      "secondary_elevations": true,
+      "sources": [
+        "gabijos",
+        "original"
+      ],
+      "map": "https://www.openstreetmap.org/relation/943720",
+      "evidence": "Two visible classroom rows on the mauve-grey entrance elevation. Low flat parapets around an open octagonal court. Slightly higher back range inferred from the three mapped levels. The masonry pattern approximates classroom glazing. Window counts, finish and placement are illustrative."
+    },
+    {
+      "target": "building-osm-way-5933572",
+      "name": "Aleksandro Puškino gimnazija",
+      "family": "Pašilaičiai schools",
+      "variant": "interwar",
+      "body_color": "#d2cdca",
+      "display_floors": 3,
+      "facing_deg": 179,
+      "depth_m": 4,
+      "secondary_elevations": true,
+      "sources": [
+        "puskinas"
+      ],
+      "map": "https://www.openstreetmap.org/way/5933572",
+      "evidence": "Pale concrete walls, three bands of classroom windows and a projecting stair tower above a flat roof. The stepped ends follow the side projections. The tower side is inferred. The masonry pattern approximates classroom glazing. Window counts, finish and placement are illustrative."
+    },
+    {
+      "target": "building-osm-way-60609329",
+      "name": "Medeinos pradinė mokykla",
+      "family": "Pašilaičiai schools",
+      "variant": "interwar",
+      "body_color": "#e5e1d6",
+      "display_floors": 2,
+      "facing_deg": 185,
+      "depth_m": 3,
+      "secondary_elevations": true,
+      "sources": [
+        "medeinos"
+      ],
+      "map": "https://www.openstreetmap.org/way/60609329",
+      "evidence": "Two white classroom bands, a small peaked cap on the central entrance and two unequal rectangular heads above a flat deck. South side inferred from the central footprint projection. The hip approximates the glazed gable. The masonry pattern approximates classroom glazing. Window counts, finish and placement are illustrative."
+    }
+  ],
+  "buildings": {
+    "building-osm-relation-943720": {
+      "color": "#555c66",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Vilniaus_Gabijos_gimnazija.JPG",
+      "evidence": "Two visible classroom rows on the mauve-grey entrance elevation. Low flat parapets around an open octagonal court. A single higher back range inferred from the three mapped levels. Extents follow the mapped outline. Position, pitch and height of individual features are estimates.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.230296,
+              54.733145
+            ],
+            [
+              25.23112,
+              54.732887
+            ]
+          ],
+          "width_m": 14,
+          "rise_m": 2.3
+        }
+      ]
+    },
+    "building-osm-way-5933572": {
+      "color": "#58616b",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Vilniaus_Aleksandro_Puškino_vidurinė_mokykla.jpg",
+      "evidence": "Pale concrete walls, three bands of classroom windows and a projecting stair tower above a flat roof. The stepped ends follow the side projections. The tower side is inferred. Extents follow the mapped outline. Position, pitch and height of individual features are estimates.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.221573,
+              54.730451
+            ],
+            [
+              25.22169,
+              54.73045
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 2.45
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22144,
+              54.730935
+            ],
+            [
+              25.221868,
+              54.73093
+            ]
+          ],
+          "width_m": 12,
+          "rise_m": 1.15
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.221975,
+              54.730877
+            ],
+            [
+              25.222275,
+              54.730874
+            ]
+          ],
+          "width_m": 10,
+          "rise_m": 0.7
+        }
+      ]
+    },
+    "building-osm-way-60609329": {
+      "color": "#606872",
+      "finish": "felt",
+      "reference": "https://commons.wikimedia.org/wiki/File:Vilniaus_Medeinos_pradinė_mokykla.JPG",
+      "evidence": "Two white classroom bands, a small peaked cap on the central entrance and two unequal rectangular heads above a flat deck. South side inferred from the central footprint projection. The hip approximates the glazed gable. Extents follow the mapped outline. Position, pitch and height of individual features are estimates.",
+      "runs": [
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.22259,
+              54.726033
+            ],
+            [
+              25.222601,
+              54.726102
+            ]
+          ],
+          "width_m": 4.6,
+          "rise_m": 2.9
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.22237,
+              54.726285
+            ],
+            [
+              25.22247,
+              54.72628
+            ]
+          ],
+          "width_m": 5.4,
+          "rise_m": 1.65
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.222751,
+              54.72632
+            ],
+            [
+              25.222867,
+              54.726314
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 0.85
+        }
+      ]
+    }
+  }
+}

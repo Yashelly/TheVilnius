@@ -1,0 +1,38 @@
+[
+  {
+    "target": "osm-way-407539269-bridge-0",
+    "recipe": "lazdynai_bridge",
+    "name": "Lazdynai Bridge",
+    "evidence": "The widened Neris bridge carries three mapped parallel carriageways and two outer paths across one continuous outline. The adapted deck preserves the separate approaches; widths are estimated from four plus two plus two mapped lanes. The widened four-span superstructure follows the construction references. Pier locations and girder sizes are estimates.",
+    "sources": [
+      {
+        "name": "Four-span steel bridge",
+        "url": "https://www.deltanova.lt/naujasis-lazdynu-tiltas-per-neri-vakariniame-vilniaus-m-aplinkkelyje"
+      },
+      {
+        "name": "Contractor reconstruction photographs",
+        "url": "https://www.kaunotiltai.lt/projektas/visi/tiltu-ir-viaduku-statyba/vilniaus-lazdynu-tilto-rekonstrukcija-transeuropinio-tinklo-jungtis-vilniaus-miesto-vakarinio-aplinkkelio-ia-etapas/"
+      },
+      {
+        "name": "Municipal bridge briefing",
+        "url": "https://vilnius.lt/rest/assets/75a74b79-c699-43f9-adc8-03a88c0886d5#page=13"
+      },
+      {
+        "name": "Deck outline",
+        "url": "https://www.openstreetmap.org/way/407539269"
+      },
+      {
+        "name": "Northern roadway",
+        "url": "https://www.openstreetmap.org/way/332753452"
+      },
+      {
+        "name": "Southern roadway",
+        "url": "https://www.openstreetmap.org/way/192923489"
+      },
+      {
+        "name": "Middle roadway",
+        "url": "https://www.openstreetmap.org/way/4926815"
+      }
+    ]
+  }
+]

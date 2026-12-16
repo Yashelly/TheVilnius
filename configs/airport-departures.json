@@ -1,0 +1,31 @@
+{
+  "id": "airport-departures",
+  "title": "Vilnius Airport Departures Terminal",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.27745,
+    54.642245,
+    25.28385,
+    54.646145
+  ],
+  "landmarks": [
+    {
+      "id": "airport-departures",
+      "name": "Vilnius Airport Departures Terminal",
+      "lon": 25.28065,
+      "lat": 54.644195,
+      "camera": {
+        "offset": [
+          -113,
+          51,
+          -105
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-airport-departures-architecture.json"
+}

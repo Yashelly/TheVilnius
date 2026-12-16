@@ -1,0 +1,12 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-06",
+  "method": "Estimated building context zones in WGS84. Mapped roof and facade tags take precedence.",
+  "areas": {
+    "seskine": {
+      "default": "estate",
+      "zones": []
+    }
+  }
+}

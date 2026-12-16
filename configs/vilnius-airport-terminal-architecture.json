@@ -1,0 +1,74 @@
+[
+  {
+    "target": "building-osm-relation-3536263",
+    "name": "Vilnius Airport Historic Arrivals Terminal",
+    "recipe": "airport_arrivals",
+    "anchors": {
+      "south": [
+        25.279714,
+        54.642568
+      ],
+      "north": [
+        25.27971,
+        54.643542
+      ]
+    },
+    "evidence": "The Ministry of Transport dates the protected historic arrivals building to 1954 and documents its role in the international airport’s passenger interchange. The model uses symmetric stone frontage and central pediment with tall arched glazing, lower pitched side wings, columned canopy and rooftop lantern. Opening dimensions, heights and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://sumin.lrv.lt/en/news/as-the-long-term-development-of-vilnius-airport-is-planned-solutions-are-being-sought-for-the-future-of-the-arrival-terminal/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://kpd.lrv.lt/lt/naujienos/vilniaus-oro-uosto-pertvarka-gali-kurti-isskirtinius-architekturinius-sprendimus/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://reference-global.com/download/article/10.2478/aup-2026-0008.pdf#page=5"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/relation/3536263"
+      }
+    ]
+  },
+  {
+    "name": "Vilnius Airport Departures Terminal",
+    "recipe": "airport_departures",
+    "target": "building-osm-way-28667719",
+    "evidence": "The mapped departures hall opened in February 2025. Architect photographs establish the wing-shaped roof, vertical metal fins, glazed panes and the tapered entrance canopy. Orthoimagery shows the photovoltaic fields. Heights, glazing divisions, panel spacing and canopy profile are visual estimates.",
+    "sources": [
+      {
+        "name": "Ministry of Transport opening announcement",
+        "url": "https://sumin.lrv.lt/en/news/new-departure-terminal-at-vilnius-airport-officially-opened/"
+      },
+      {
+        "name": "Architect project and exterior photographs",
+        "url": "https://naapdovanojimai.lt/nominantai/vilniaus-oro-uosto-isvykimo-terminalas/"
+      },
+      {
+        "name": "Architect statement at Lithuanian Airports",
+        "url": "https://vilnius-airport.lt/vilniaus-oro-uosto-naujojo-keleiviu-terminalo-architektas-a-asauskas/"
+      },
+      {
+        "name": "Aerial orientation and photovoltaic fields",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/28667719"
+      }
+    ],
+    "anchors": {
+      "entry_s": [
+        25.2797422,
+        54.6438521
+      ],
+      "entry_n": [
+        25.2795449,
+        54.6445422
+      ]
+    }
+  }
+]

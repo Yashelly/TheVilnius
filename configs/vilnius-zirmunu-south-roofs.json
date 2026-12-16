@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-62040487": {
+      "color": "#7b8691",
+      "finish": "felt",
+      "evidence": "Grey office crown with two plant runs parallel to the street. Reference zirmunu-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2916766,
+              54.7110212
+            ],
+            [
+              25.2918321,
+              54.71119217
+            ]
+          ],
+          "width_m": 2,
+          "rise_m": 0.68
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.29175435,
+              54.7110212
+            ],
+            [
+              25.29181655,
+              54.71109318
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.81
+        }
+      ]
+    },
+    "building-osm-way-107212390": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Grey decks and darker slab ends facing the office forecourt. Reference zirmunu-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-52074572": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Grey decks and darker slab ends facing the office forecourt. Reference zirmunu-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-107212380": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Grey decks and darker slab ends facing the office forecourt. Reference zirmunu-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "recipe": "taxi_park",
+    "name": "Vilnius Auto Museum at the former Taxi Park",
+    "target": "building-osm-way-29497613",
+    "evidence": "The mapped seven-storey and two-storey wings share a footprint. The roof car park and curved southern access are mapped. Glazing, markings, storey spacing and ramp grade are estimates. The internal twin spirals are inside the building.",
+    "sources": [
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/29497613"
+      },
+      {
+        "name": "Operator description and photographs",
+        "url": "https://automuziejus.lt/en/for-visitors/"
+      },
+      {
+        "name": "Roof parking",
+        "url": "https://www.openstreetmap.org/way/336106341"
+      },
+      {
+        "name": "Ramp alignment",
+        "url": "https://www.openstreetmap.org/way/272848112"
+      },
+      {
+        "name": "Garage and enclosed spirals",
+        "url": "https://automuziejus.lt/en/venue/"
+      },
+      {
+        "name": "Roof access aisle",
+        "url": "https://www.openstreetmap.org/way/638660362"
+      },
+      {
+        "name": "Transverse parking aisle",
+        "url": "https://www.openstreetmap.org/way/336106340"
+      }
+    ],
+    "osm_building_parts": {
+      "garage": "1270314191",
+      "offices": "1270314192"
+    },
+    "roof_access": {
+      "feature": "osm-way-272848112-bridge-0",
+      "height_m": 6.4,
+      "aisles": [
+        "osm-way-638660362-road-0",
+        "osm-way-336106340-road-0"
+      ]
+    }
+  }
+]

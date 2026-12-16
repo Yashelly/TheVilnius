@@ -1,0 +1,36 @@
+{
+  "id": "pavilnys-church",
+  "title": "Pavilnys Christ the King Church",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.355308,
+    54.671957,
+    25.359708,
+    54.674357
+  ],
+  "landmarks": [
+    {
+      "id": "pavilnys-church",
+      "name": "Pavilnys Christ the King Church",
+      "lon": 25.357508,
+      "lat": 54.673157,
+      "camera": {
+        "eye": [
+          25.35695,
+          54.67307
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.35742,
+          54.673166
+        ],
+        "target_height_m": 6.9,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-pavilnys-church-architecture.json"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Church of St Casimir in Naujoji Vilnia",
+    "target": "building-osm-way-59075082",
+    "recipe": "casimir",
+    "anchors": {
+      "left": [
+        25.41083,
+        54.69714
+      ],
+      "right": [
+        25.41055,
+        54.69713
+      ]
+    },
+    "evidence": "The local heritage guide identifies the hilltop church as a district landmark. A single high spire rises above the red-brick cross-plan nave and lower transepts. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://naujojivilnia.lt/objektas/naujosios-vilnios-sv-kazimiero-baznycia/"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/naujosios-vilnios-seniunija/"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/59075082"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

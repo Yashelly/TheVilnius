@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1456856022": {
+      "color": "#e3e5d8",
+      "finish": "tile",
+      "evidence": "Median of 101 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-griezliu-2-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-223310709": {
+      "color": "#68636d",
+      "finish": "tile",
+      "evidence": "Median of 131 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-griezliu-2-22. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-223310717": {
+      "color": "#89888b",
+      "finish": "tile",
+      "evidence": "Median of 74 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-griezliu-2-22. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-382708970": {
+      "color": "#667576",
+      "finish": "tile",
+      "evidence": "Median of 149 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-valaku-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-470633570": {
+      "color": "#567485",
+      "finish": "tile",
+      "evidence": "Median of 55 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-griezliu-2-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-470633575": {
+      "color": "#997071",
+      "finish": "tile",
+      "evidence": "Median of 315 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference naujininkai-griezliu-2-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-66892950": {
+      "color": "#6c7d7f",
+      "finish": "tile",
+      "evidence": "Median of 124 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-griezliu-2-02. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-66892953": {
+      "color": "#8b7672",
+      "finish": "tile",
+      "evidence": "Median of 189 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-valaku-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-66892957": {
+      "color": "#9f9f9c",
+      "finish": "tile",
+      "evidence": "Median of 89 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference naujininkai-valaku-20. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "crs": "EPSG:4326",
+  "reviewed": "2026-12-16",
+  "origin": [
+    25.255,
+    54.7
+  ],
+  "source": "https://opencity.idvilnius.lt/server/rest/services/Hosted/Pastatai_3D/SceneServer/layers/0",
+  "terms": "Public scene. Measured spans and approximate positions only. Reuse terms not confirmed.",
+  "stacks": [
+    {
+      "window": "savanoriu-works",
+      "target": "building-osm-way-852503875",
+      "kind": "chimney",
+      "name": "TE-2 · 150 m chimney",
+      "height": 150,
+      "feature": 322916,
+      "survey": {
+        "node": "1005",
+        "height": 148.39,
+        "bounds": [
+          13.848,
+          13.854,
+          101.56,
+          249.95
+        ],
+        "center": [
+          25.23378759,
+          54.66413949
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/way/852503875"
+        },
+        {
+          "name": "City · 22 June 2023",
+          "url": "https://vilnius.lt/naujienos/atnaujinami-vieni-auksciausiu-vilniaus-statiniu-elektrines-kaminai"
+        }
+      ]
+    },
+    {
+      "window": "savanoriu-works",
+      "target": "building-station-stack-203500",
+      "kind": "chimney",
+      "name": "TE-2 · 100 m chimney",
+      "height": 100,
+      "feature": 203500,
+      "survey": {
+        "node": "1005",
+        "height": 101.02,
+        "bounds": [
+          10.75,
+          10.767,
+          100.22,
+          201.239
+        ],
+        "center": [
+          25.23469696,
+          54.66582166
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/node/2335517118"
+        },
+        {
+          "name": "City · 22 June 2023",
+          "url": "https://vilnius.lt/naujienos/atnaujinami-vieni-auksciausiu-vilniaus-statiniu-elektrines-kaminai"
+        }
+      ]
+    },
+    {
+      "window": "jocionys",
+      "target": "building-osm-way-355260941",
+      "kind": "chimney",
+      "name": "TE-3 · 250 m chimney",
+      "height": 250,
+      "feature": 337189,
+      "survey": {
+        "node": "1156",
+        "height": 249.56,
+        "bounds": [
+          23.882,
+          24.413,
+          130.44,
+          380
+        ],
+        "center": [
+          25.15591046,
+          54.66776434
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/way/355260941"
+        },
+        {
+          "name": "Photo references · Vilnius Power Plant-3",
+          "url": "https://commons.wikimedia.org/wiki/Category:Vilnius_Power_Plant-3"
+        }
+      ]
+    },
+    {
+      "window": "jocionys",
+      "target": "building-osm-way-24845558",
+      "kind": "cooling_tower",
+      "name": "TE-3 · West cooling tower",
+      "height": 72,
+      "feature": 300786,
+      "survey": {
+        "node": "1159",
+        "height": 72,
+        "bounds": [
+          63.65,
+          62.423,
+          134.9,
+          206.9
+        ],
+        "center": [
+          25.15920372,
+          54.66565512
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/way/24845558"
+        },
+        {
+          "name": "Photo references · Vilnius Power Plant-3",
+          "url": "https://commons.wikimedia.org/wiki/Category:Vilnius_Power_Plant-3"
+        }
+      ]
+    },
+    {
+      "window": "jocionys",
+      "target": "building-osm-way-24845559",
+      "kind": "cooling_tower",
+      "name": "TE-3 · East cooling tower",
+      "height": 72.43,
+      "feature": 316113,
+      "survey": {
+        "node": "989",
+        "height": 72.43,
+        "bounds": [
+          61.919,
+          62.595,
+          134.77,
+          207.2
+        ],
+        "center": [
+          25.16051594,
+          54.66564312
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/way/24845559"
+        },
+        {
+          "name": "Photo references · Vilnius Power Plant-3",
+          "url": "https://commons.wikimedia.org/wiki/Category:Vilnius_Power_Plant-3"
+        }
+      ]
+    },
+    {
+      "window": "jocionys",
+      "target": "building-osm-way-24701897",
+      "kind": "turbine_hall",
+      "name": "Vilniaus elektrinė-3",
+      "height": 49.85,
+      "feature": 305367,
+      "survey": {
+        "node": "1156",
+        "height": 49.85,
+        "bounds": [
+          121.595,
+          95.447,
+          130.54,
+          180.392
+        ],
+        "center": [
+          25.15644466,
+          54.66691923
+        ]
+      },
+      "sources": [
+        {
+          "name": "Mapped location",
+          "url": "https://www.openstreetmap.org/way/24701897"
+        },
+        {
+          "name": "Photo references · Vilnius Power Plant-3",
+          "url": "https://commons.wikimedia.org/wiki/Category:Vilnius_Power_Plant-3"
+        }
+      ]
+    }
+  ]
+}

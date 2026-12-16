@@ -1,0 +1,359 @@
+{
+  "node/2837707107": {
+    "host": "building-grpk-ff791c04-0e2d-4109-9817-5996655272b0",
+    "reason": "The figure already crowns the modeled Electra tower.",
+    "sources": [
+      {
+        "name": "Exterior identification and history",
+        "url": "https://etm.lt/audio-guide-transcript/"
+      },
+      {
+        "name": "Visitor and exterior reference",
+        "url": "https://neakivaizdinisvilnius.lt/po-paskaitu/energetikos-ir-technikos-muziejus/"
+      },
+      {
+        "name": "Mapped or photographed detail",
+        "url": "https://www.openstreetmap.org/node/2837707107"
+      }
+    ]
+  },
+  "node/9230585115": {
+    "host": "building-grpk-e27cfdf0-e468-4b7a-9a1f-078f3ed6a50a",
+    "reason": "Three masked copper figures lean out over the modeled theatre entrance.",
+    "sources": [
+      {
+        "name": "Theatre history",
+        "url": "https://www.teatras.lt/en/theatre-teatras/history/"
+      },
+      {
+        "name": "Municipal facade photograph",
+        "url": "https://neakivaizdinisvilnius.lt/marsrutai/abipus-gedimino-prospekto/"
+      },
+      {
+        "name": "Mapped entrance line",
+        "url": "https://www.openstreetmap.org/way/112045115"
+      },
+      {
+        "name": "Mapped sculpture",
+        "url": "https://www.openstreetmap.org/node/9230585115"
+      }
+    ]
+  },
+  "ensemble/cathedral-crown": {
+    "host": "building-grpk-dfa25394-3e0c-4a7c-a7ff-895c887cfc0a",
+    "reason": "The three rooftop figures belong to the portico silhouette.",
+    "sources": [
+      {
+        "name": "Cathedral architecture",
+        "url": "https://www.katedra.lt/architektura"
+      },
+      {
+        "name": "West facade photograph",
+        "url": "https://cityofmercy.lt/en_GB/objektai/vilniaus-arkikatedra-bazilika/"
+      }
+    ],
+    "area": "pilot",
+    "name": "Cathedral portico figures"
+  },
+  "way/230033484": {
+    "host": "osm-way-230033484-memorial-0",
+    "reason": "Mapped enclosure perimeter and orientation. The community photograph documents a static locomotive and wooden wagons under dark steel frames and glazing. Frame spacing, rolling-stock profiles and dimensions are estimated.",
+    "sources": [
+      {
+        "name": "Community description",
+        "url": "https://naujojivilnia.lt/objektas/tremtiniu-memorialas/"
+      },
+      {
+        "name": "Community exterior photograph",
+        "url": "https://naujojivilnia.lt/wp-content/uploads/2020/11/4-22-scaled.jpg"
+      },
+      {
+        "name": "Municipal commemoration",
+        "url": "https://vilnius.lt/naujienos/naujosios-vilnios-memoriale-atminimo-valanda-su-tremtiniu-liudijimais"
+      },
+      {
+        "name": "Mapped exhibition enclosure",
+        "url": "https://www.openstreetmap.org/way/230033484"
+      }
+    ]
+  },
+  "node/12918906512": {
+    "reason": "The tourism service places the oversized figure outside Peronas. The mapped point falls inside the scene building; an exterior platform anchor is needed.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://lithuania.travel/en/where-to-visit/major-cities/vilnius/top-10-bars-in-vilnius/peronas-en"
+      }
+    ]
+  },
+  "node/9012262270": {
+    "reason": "The museum documents the memorial complex and columbarium. A reference matching the particular mapped marker in this scene is still needed.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.tuskulenumemorialas.lt/en/visitor-information/"
+      }
+    ]
+  },
+  "node/12424544232": {
+    "reason": "The city identifies this mural. A surveyed facade extent and a reference suitable for reconstructing the painted image are still needed.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://vilnius.lt/naujienos/izraelio-dovana-vilniui-ryskiaspalvis-gatves-meno-kurinys"
+      }
+    ]
+  },
+  "node/2466455275": {
+    "reason": "The library records a five-metre steel and stone sculpture. The relative outline and junction of those elements need a usable view.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-karelijos-gegute/"
+      }
+    ]
+  },
+  "node/3607733194": {
+    "reason": "The point represents several crosses and shrines. Count and arrangement within the memorial site are unresolved.",
+    "sources": []
+  },
+  "node/7973370973": {
+    "reason": "The tower identifies a wider memorial site with several distinct commemorative elements. Which element this point marks is unresolved.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://tvbokstas.lt/apie-mus/ka-pamatysite/"
+      }
+    ]
+  },
+  "node/5799450486": {
+    "reason": "The name also denotes the district. Identify the specific sculpture and its silhouette before assigning a form.",
+    "sources": []
+  },
+  "node/10082251915": {
+    "reason": "The library identifies the artist and location. A profile of the two-storey composition is needed to reconstruct its openings.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-dviaukstis/"
+      }
+    ]
+  },
+  "node/10548307204": {
+    "reason": "The bust is mapped on level 1. Its elevation and attachment to the bank building need confirmation.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://mo.lt/wp-content/uploads/2021/06/Vilniaus-kalbancios-skulpturos_2021_el-versija.pdf"
+      }
+    ]
+  },
+  "node/7944262535": {
+    "reason": "The consular memorial has its own point near the Sugihara monument. A view of this particular stone profile is needed.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/paminklas-janui-zvartendeikui-pamenkalnio-g-12/"
+      }
+    ]
+  },
+  "node/13290229559": {
+    "reason": "The library identifies Fantastic Beast. A reference resolving its animal silhouette and stone base is needed.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-fantastinis-zveris-konstitucijos-pr-14/"
+      }
+    ]
+  },
+  "node/4568623691": {
+    "reason": "The documented statue sits in a niche. The mapped point lies inside the building footprint; the niche opening and floor height must be located.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/kristijono-donelaicio-skulptura"
+      }
+    ]
+  },
+  "node/4992535429": {
+    "reason": "The courtyard portrait needs its elevation and mounting face. A freestanding pedestal would introduce an unverified support.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/personalijos/julijus-slovackis-juliusz-slowacki/"
+      }
+    ]
+  },
+  "node/9205426298": {
+    "reason": "The courtyard group depicts a woman riding a bear. Its approach, mounting and animal proportions need verification against the courtyard geometry.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-medeine-m-antokolskio-g-6/"
+      }
+    ]
+  },
+  "node/3057282633": {
+    "reason": "The city identifies a pink granite courtyard sculpture. The reference does not resolve its silhouette from the mapped approach.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/metrastininko-skulptura"
+      }
+    ]
+  },
+  "node/10167156417": {
+    "reason": "The tourism photograph shows the hat and portrait, but gives too little of the base to reconstruct its street silhouette.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/leonardo-coheno-skulptura"
+      }
+    ]
+  },
+  "node/9209279298": {
+    "reason": "The available municipal source describes a design competition. Match the mapped stone to the installed work before assigning geometry.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://vilnius.lt/naujienos/skelbiami-skulpturiniu-architekturiniu-ideju-konkurso-paminklui-reformatu-parke-rezultatai"
+      }
+    ]
+  },
+  "node/10114729369": {
+    "reason": "The city documents a water-themed ensemble at the Vingriai springs. The individual elements and their waterline need mapped anchors.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://vilnius.lt/naujienos/vilniaus-centre-naujas-siuolaikinio-meno-kurinys-zymintis-gyvybine-sostines-arterija-istorinius-vingriu-saltinius"
+      }
+    ]
+  },
+  "node/10992850383": {
+    "reason": "The sculpture is associated with the church grounds. Verify the supported figure, scale and courtyard sightline.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.govilnius.lt/aplankykite/lankytinos-vietos/sv-kristoforo-skulptura"
+      }
+    ]
+  },
+  "node/11132293959": {
+    "reason": "The biographical record identifies the subject. The monument needs an exterior view showing its pose and platform.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/personalijos/martynas-liuteris-martin-luther/"
+      }
+    ]
+  },
+  "node/11132417148": {
+    "reason": "Confirm the figure and plinth proportions in the school setting before choosing a shared form.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://www.vilnijosvartai.lt/personalijos/salomeja-neris/"
+      }
+    ]
+  },
+  "node/13074782384": {
+    "reason": "One of two mapped dolomite atlantes by Pranciškus Andriolis. Confirm their architectural support and attitude at this address; retain both members.",
+    "sources": []
+  },
+  "node/13074782385": {
+    "reason": "One of two mapped dolomite atlantes by Pranciškus Andriolis. Confirm their architectural support and attitude at this address; retain both members.",
+    "sources": []
+  },
+  "node/6918748569": {
+    "reason": "Mapped wall artwork. The wall orientation, painted bounds and a usable source for the composition are unresolved.",
+    "sources": []
+  },
+  "node/6919141247": {
+    "reason": "Mapped wall artwork. The wall orientation, painted bounds and a usable source for the composition are unresolved.",
+    "sources": []
+  },
+  "node/4463725044": {
+    "reason": "Mapped wall artwork. The wall orientation, painted bounds and a usable source for the composition are unresolved.",
+    "sources": []
+  },
+  "node/10937317640": {
+    "reason": "Mapped wall artwork. The wall orientation, painted bounds and a usable source for the composition are unresolved.",
+    "sources": []
+  },
+  "node/12092076033": {
+    "reason": "The relief represents a castle map. The mapping does not resolve the table, its incline or the extent of the relief.",
+    "sources": []
+  },
+  "node/1432729888": {
+    "reason": "The record names a painter. An exterior object and its installation position have not been established.",
+    "sources": []
+  },
+  "node/11281232539": {
+    "reason": "The inscription refers to the grand duke. Its record is separate from the equestrian group; verify the support and geometry.",
+    "sources": []
+  },
+  "node/14323337031": {
+    "reason": "A named granite sculpture with no reviewed profile of its head, body or base.",
+    "sources": []
+  },
+  "node/7831898585": {
+    "reason": "Verify whether the anniversary artwork is flush with the square or raised above it.",
+    "sources": []
+  },
+  "node/3260619146": {
+    "reason": "The title and steel material do not determine the scale or curve of the wave.",
+    "sources": []
+  },
+  "node/4009514417": {
+    "reason": "Mapped as a granite work. A profile and arrangement of its stone elements are needed.",
+    "sources": []
+  },
+  "node/12066627814": {
+    "reason": "Confirm the figure within the church ensemble and its relationship to the separately mapped Saint Christopher.",
+    "sources": []
+  },
+  "node/10687010620": {
+    "reason": "A bronze figure is mapped near the castle. A reviewed local pose, support and approach are needed.",
+    "sources": []
+  },
+  "node/6110372191": {
+    "reason": "The map documents a statue. The seated pose and plinth still need a consistent reference and courtyard approach.",
+    "sources": []
+  },
+  "node/11757424492": {
+    "reason": "The commemorative metalwork needs a reference that establishes its profile and scale on the pedestrian route.",
+    "sources": []
+  },
+  "node/10114729376": {
+    "reason": "Verify the number and shape of the eel elements and their relationship to the spring channel.",
+    "sources": []
+  },
+  "node/10114729377": {
+    "reason": "The map names a multi-part metal work. Placement of each member has not been established.",
+    "sources": []
+  },
+  "node/10114768168": {
+    "reason": "The map identifies a bronze water carrier. Verify the carrying pose, vessel shape and foot position.",
+    "sources": []
+  },
+  "node/13074782386": {
+    "reason": "Confirm the number of figures in the angel group, their spacing and their orientation.",
+    "sources": []
+  },
+  "node/13290814677": {
+    "reason": "The religious subject is identified. A reference for the setting, pedestal and silhouette is needed.",
+    "sources": []
+  },
+  "node/13261289684": {
+    "reason": "The point identifies a mosaic; verify its wall face and extent before depicting the image.",
+    "sources": []
+  },
+  "node/6916452401": {
+    "reason": "Mapped relief. Its extent and mounting height on the facade remain unverified.",
+    "sources": []
+  },
+  "node/6916525744": {
+    "reason": "The centenary title does not establish the public-facing form or the scale.",
+    "sources": []
+  }
+}

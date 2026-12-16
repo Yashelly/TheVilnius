@@ -1,0 +1,17 @@
+{
+  "water_file": "vilnius-water.json",
+  "fountains_file": "vilnius-fountains.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-neighbor-monuments.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "neighbor",
+  "title": "Vilnius Riverside East",
+  "water_names": {"968968": "Neris"},
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [25.292, 54.6855, 25.2965, 54.689],
+  "landmarks": [],
+  "architecture_file": "vilnius-central-heritage-architecture.json"
+}

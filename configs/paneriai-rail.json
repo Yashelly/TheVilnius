@@ -1,0 +1,51 @@
+{
+  "id": "paneriai-rail",
+  "title": "Paneriai station and neighbouring streets",
+  "bbox": [
+    25.164,
+    54.6235,
+    25.184,
+    54.63365
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-outer-three-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "paneriai-rail",
+      "name": "Paneriai station and neighbouring streets",
+      "lon": 25.174,
+      "lat": 54.628575,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-paneriai-rail-roofs.json",
+  "architecture_imports": {
+    "vilnius-paneriai-station-architecture.json": [
+      "building-osm-way-225924077"
+    ]
+  }
+}

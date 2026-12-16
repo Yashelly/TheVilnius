@@ -1,0 +1,43 @@
+{
+  "id": "parko-stadium",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Parko Stadium",
+  "bbox": [
+    25.420831,
+    54.692421,
+    25.425431,
+    54.695021
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "parko-stadium",
+      "name": "Naujoji Vilnia Park Stadium",
+      "lon": 25.423131,
+      "lat": 54.693721,
+      "camera": {
+        "eye": [
+          25.42423,
+          54.69278
+        ],
+        "eye_height_m": 52,
+        "look_at": [
+          25.423131,
+          54.693721
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "35216773"
+  ],
+  "architecture_file": "vilnius-parko-stadium-architecture.json"
+}

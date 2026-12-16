@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-13",
+  "source": {
+    "name": "Vilnius municipal LiDAR, estimated profiles above local ground from unclassified and non-roof returns",
+    "url": "https://maps.vilnius.lt/lt",
+    "license": "Elevation reference only. Source files remain in the external municipal cache."
+  },
+  "buildings": {
+    "building-osm-way-532202141": {
+      "finish": "metal",
+      "color": "#777a75",
+      "evidence": "Estimated raised observing range along the roof between the two courts. The smaller western roof follows the higher cluster. Small caps over the mapped round bays follow the courtyard view by Algirdas. The frontage catalogue places the separate clock turret above the eastern corner. Roof shapes are schematic.",
+      "runs": [
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.28675546,
+              54.68268187
+            ],
+            [
+              25.28703569,
+              54.68266809
+            ]
+          ],
+          "width_m": 8.3,
+          "rise_m": 5.5
+        },
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.28660657,
+              54.68268739
+            ],
+            [
+              25.28673507,
+              54.68268107
+            ]
+          ],
+          "width_m": 8.6,
+          "rise_m": 7.6
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.28662515,
+              54.68268648
+            ],
+            [
+              25.28672036,
+              54.68268179
+            ]
+          ],
+          "width_m": 7.1,
+          "rise_m": 4.8
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.28676862,
+              54.68268123
+            ],
+            [
+              25.28702253,
+              54.68266873
+            ]
+          ],
+          "width_m": 7.35,
+          "rise_m": 4.15
+        },
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.28676981,
+              54.68256711
+            ],
+            [
+              25.28680697,
+              54.68256528
+            ]
+          ],
+          "width_m": 2.42,
+          "rise_m": 0.82
+        },
+        {
+          "kind": "hip",
+          "axis": [
+            [
+              25.2868932,
+              54.68256312
+            ],
+            [
+              25.28692927,
+              54.68256134
+            ]
+          ],
+          "width_m": 2.3,
+          "rise_m": 0.82
+        }
+      ]
+    },
+    "building-osm-way-55447268": {
+      "finish": "tile",
+      "color": "#90432d",
+      "evidence": "Stepped brick parapet seen above the nave in the front photograph by Julius. Estimated widths and levels. Each short stack run forms one transverse strip of the gable behind the front wall. The four strips represent masonry only.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.2826517,
+              54.6782051
+            ],
+            [
+              25.28266552,
+              54.67821123
+            ]
+          ],
+          "width_m": 15.36,
+          "rise_m": 3.7
+        },
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.28265072,
+              54.67820466
+            ],
+            [
+              25.28266453,
+              54.67821079
+            ]
+          ],
+          "width_m": 11.7,
+          "rise_m": 6.1
+        },
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.28264973,
+              54.67820423
+            ],
+            [
+              25.28266355,
+              54.67821036
+            ]
+          ],
+          "width_m": 7.9,
+          "rise_m": 8.6
+        },
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.28264874,
+              54.67820379
+            ],
+            [
+              25.28266256,
+              54.67820992
+            ]
+          ],
+          "width_m": 3.85,
+          "rise_m": 11.2
+        }
+      ]
+    },
+    "building-osm-relation-15100987": {
+      "color": "#754734",
+      "finish": "tile",
+      "evidence": "Median of 19624 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-relation-15314542": {
+      "color": "#4d342e",
+      "finish": "tile",
+      "evidence": "Median of 29382 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-relation-1577694": {
+      "color": "#9f390c",
+      "finish": "tile",
+      "evidence": "Median of 38964 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; the OSM roof:colour tag, because its reference has too few surface=asphalt pixels. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-relation-571156": {
+      "color": "#8e5543",
+      "finish": "tile",
+      "evidence": "Median of 34140 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-relation-945305": {
+      "color": "#8d6555",
+      "finish": "tile",
+      "evidence": "Median of 33618 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112377891": {
+      "color": "#9f390c",
+      "finish": "tile",
+      "evidence": "Median of 12322 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; the OSM roof:colour tag, because its reference has too few surface=asphalt pixels. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112383668": {
+      "color": "#6e574c",
+      "finish": "metal",
+      "evidence": "Median of 21471 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112399335": {
+      "color": "#463642",
+      "finish": "metal",
+      "evidence": "Median of 14627 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-81434371), brightness held within 60-180 because the two references differ in exposure. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112500543": {
+      "color": "#9f390c",
+      "finish": "tile",
+      "evidence": "Median of 14790 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; the OSM roof:colour tag, because its reference has too few surface=asphalt pixels. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112500546": {
+      "color": "#8b7d7b",
+      "finish": "metal",
+      "evidence": "Median of 18360 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; the OSM roof:colour tag, because its reference has too few surface=asphalt pixels. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112958867": {
+      "color": "#575f66",
+      "finish": "metal",
+      "evidence": "Median of 23553 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-112982696": {
+      "color": "#cdcfd1",
+      "finish": "metal",
+      "evidence": "Median of 5641 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed in its own reference, which has too few surface=asphalt pixels, and balanced with the gain of the nearest reference with confirmed asphalt (building-osm-way-61980371), brightness held within 60-180 because the two references differ in exposure; the roof is near white in the reference, so it is kept a neutral light grey. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-24570269": {
+      "color": "#4e5d6b",
+      "finish": "metal",
+      "evidence": "Median of 41454 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-55447081": {
+      "color": "#d28f96",
+      "finish": "tile",
+      "evidence": "Median of 20261 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-60783713": {
+      "color": "#ae7957",
+      "finish": "tile",
+      "evidence": "Median of 20661 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-61980371": {
+      "color": "#cdcfd1",
+      "finish": "metal",
+      "evidence": "Median of 19537 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference; the roof is near white in the reference, so it is kept a neutral light grey. Colour derived; material estimated from the colour.",
+      "runs": []
+    },
+    "building-osm-way-81308965": {
+      "color": "#e1dbd2",
+      "finish": "metal",
+      "evidence": "Median of 19410 ORT10LT pixels inside the footprint shrunk by 1 m, shade and canopy pixels removed; haze removed (1st-percentile airlight) and white-balanced on confirmed asphalt (surface=asphalt) in its own reference. Colour derived; material estimated from the colour.",
+      "runs": []
+    }
+  }
+}

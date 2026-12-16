@@ -1,0 +1,46 @@
+{
+  "id": "mandarinas",
+  "title": "Mandarinas Shopping Quarter",
+  "bbox": [
+    25.24345,
+    54.73078,
+    25.24705,
+    54.733
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "mandarinas",
+      "name": "Mandarinas Shopping Centre",
+      "lon": 25.245391,
+      "lat": 54.731859,
+      "camera": {
+        "eye": [
+          25.24679,
+          54.73083
+        ],
+        "eye_height_m": 40,
+        "look_at": [
+          25.245391,
+          54.731859
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-mandarinas-architecture.json",
+  "building_overrides": {
+    "building-osm-way-60634048": {
+      "name": "Mandarinas Shopping Centre",
+      "height_m": 12,
+      "height_method": "Exterior estimate from mapped footprint and referenced roof or facade.",
+      "url": "https://www.mandarinas.lt/prekybos-centro-planas/"
+    }
+  }
+}

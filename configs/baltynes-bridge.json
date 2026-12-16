@@ -1,0 +1,41 @@
+{
+  "id": "baltynes-bridge",
+  "title": "Baltynės Street Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.202881,
+    54.694158,
+    25.207281,
+    54.696558
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "baltynes-bridge",
+      "name": "Baltynės Street Crossing",
+      "lon": 25.205081,
+      "lat": 54.695358,
+      "camera": {
+        "eye": [
+          25.206081,
+          54.694558
+        ],
+        "eye_height_m": 30,
+        "look_at": [
+          25.205081,
+          54.695358
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      },
+      "osm_bridge_outline": "1027118440",
+      "osm_bridge_way": "243864509",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 6.7
+      }
+    }
+  ]
+}

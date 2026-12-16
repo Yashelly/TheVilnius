@@ -1,0 +1,85 @@
+{
+  "id": "naujininkai-airport",
+  "title": "Naujininkai · West of the Airport",
+  "bbox": [
+    25.25584,
+    54.62942,
+    25.27916,
+    54.641528
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-naujininkai-airport-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "eisiskiu-clock",
+      "name": "Eišiškių pl. 34",
+      "lon": 25.26135,
+      "lat": 54.6396,
+      "camera": {
+        "eye": [
+          25.2601,
+          54.63913
+        ],
+        "eye_height_m": 38,
+        "look_at": [
+          25.26135,
+          54.6396
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 5
+      }
+    },
+    {
+      "id": "cargo-sidings",
+      "name": "Airport freight sidings",
+      "lon": 25.272698,
+      "lat": 54.639032,
+      "camera": {
+        "eye": [
+          25.274798,
+          54.638312
+        ],
+        "eye_height_m": 107,
+        "look_at": [
+          25.272698,
+          54.639032
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "station_rail": true,
+  "architecture_file": "vilnius-naujininkai-airport-architecture.json",
+  "building_overrides": {
+    "building-osm-way-225592879": {
+      "name": "Eišiškių pl. 34"
+    }
+  },
+  "roof_plans_file": "vilnius-naujininkai-airport-roofs.json"
+}

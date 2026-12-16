@@ -1,0 +1,76 @@
+[
+  {
+    "target": "building-osm-way-29496969",
+    "name": "Žirmūnai Culture and Sports Palace",
+    "recipe": "zirmunai_palace",
+    "anchors": {
+      "theatre_nw": [
+        25.30042535,
+        54.6968957
+      ],
+      "theatre_ne": [
+        25.30099935,
+        54.69671899
+      ],
+      "theatre_se": [
+        25.30082769,
+        54.69653609
+      ],
+      "theatre_sw": [
+        25.30025369,
+        54.69671279
+      ],
+      "fly_nw": [
+        25.30067748,
+        54.696812
+      ],
+      "fly_ne": [
+        25.30098862,
+        54.69671899
+      ],
+      "fly_se": [
+        25.30082769,
+        54.69656089
+      ],
+      "fly_sw": [
+        25.30052191,
+        54.69665699
+      ],
+      "gym_nw": [
+        25.30111736,
+        54.69743201
+      ],
+      "gym_ne": [
+        25.30160016,
+        54.69727391
+      ],
+      "gym_se": [
+        25.30146605,
+        54.69713441
+      ],
+      "gym_sw": [
+        25.30098862,
+        54.69729251
+      ]
+    },
+    "evidence": "The 1980 palace has separate performance and sports blocks connected across the sloping site. The glazed base, stacked concrete auditorium and tall stage volume mark the approach to Žirmūnai. Secondary dimensions, glazing divisions, materials and roof heights are estimated.",
+    "sources": [
+      {
+        "name": "Architectural reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-kulturos-pramogu-ir-sporto-rumai/"
+      },
+      {
+        "name": "Site and exterior",
+        "url": "https://www.archfondas.lt/wp-content/uploads/2022/12/AEF_Sovietmecio_modernizmas_Vilnius-1.pdf"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/29496969"
+      }
+    ]
+  }
+]

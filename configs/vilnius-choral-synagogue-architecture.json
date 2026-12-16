@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-29503299",
+    "name": "Vilnius Choral Synagogue",
+    "recipe": "choral_synagogue",
+    "anchors": {
+      "front_nw": [
+        25.2814275,
+        54.6762044
+      ],
+      "front_se": [
+        25.2817034,
+        54.6760551
+      ],
+      "fence_nw": [
+        25.2815075,
+        54.6762276
+      ],
+      "fence_se": [
+        25.2817699,
+        54.6760883
+      ]
+    },
+    "evidence": "The Lithuanian Jewish Community identifies the 1903 congregation at Pylimo Street as the city’s surviving active synagogue and a visible centre of Jewish religious life. The model uses pale Neo-Moorish portal with triple arcade, twin rose windows and tablets, recessed blue-grey ribbed cupola above a pitched hall roof. Opening dimensions, heights and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.lzb.lt/en/2018/12/17/choral-synagogue-in-vilnius-celebrates-115th-anniversary/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-choral-synagogue/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/A18625A7-F5DC-489D-A6E9-19B06B202CEE#page=2"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/29503299"
+      },
+      {
+        "name": "Mapped Pylimo Street forecourt fence",
+        "url": "https://www.openstreetmap.org/way/616643408"
+      }
+    ]
+  }
+]

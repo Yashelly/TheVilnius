@@ -1,0 +1,68 @@
+[
+  {
+    "target": "building-osm-relation-10546998",
+    "name": "Paupys Market courtyard glass roof",
+    "recipe": "paupys_market",
+    "evidence": "The official market pin lies within the inner courtyard ring of mapped building relation 10546998. Its inner ring measures about 570 m², close to the installer-reported 600 m² glass structure. The model preserves the mapped perimeter shell and adds a sloped glass-and-steel canopy inside that courtyard. Wall bands, glazing colours, roof slope and supports are estimates; exact structural members and interior furnishings are not modeled.",
+    "sources": [
+      {
+        "name": "Go Vilnius · Paupys Market address and place description",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/paupys-market"
+      },
+      {
+        "name": "Mapped Paupys Market building relation and courtyard",
+        "url": "https://www.openstreetmap.org/relation/10546998"
+      },
+      {
+        "name": "Mapped market location",
+        "url": "https://www.openstreetmap.org/node/7765734696"
+      },
+      {
+        "name": "Paupio Market architectural project · Ambrasas Architects",
+        "url": "https://www.ambrasas.lt/works/skaiteks-1/info?show=selected"
+      },
+      {
+        "name": "Paupio Market glass roof installer · Structum, September 2020, p. 44",
+        "url": "https://structum.lt/wp-content/uploads/2022/09/Structum_2020_rugsejis_WEB.pdf#page=44"
+      },
+      {
+        "name": "Paupio Turgus project photographs · Ieva Saudargaitė",
+        "url": "https://www.isaudargaite.com/paupys-lithuania"
+      }
+    ]
+  },
+  {
+    "target": "building-osm-way-761015591",
+    "name": "Paupys business quarter at Aukštaičių 7",
+    "recipe": "factory_cross_wing",
+    "evidence": "A long former industrial bar with repeated tall glazing and a raised rust-coloured perpendicular wing beside the market. The roof strips, equipment and fin counts are synthetic. The host retains its existing estimated storey height. The glass market is a separate relation. Reviewed 2026-12-13. Plan and axes from OSM in EPSG:4326. Heights, spacing and colours estimated from exterior photographs. No imagery is embedded.",
+    "anchors": {
+      "east": [
+        25.303949,
+        54.6785626
+      ],
+      "west": [
+        25.3036835,
+        54.6785652
+      ]
+    },
+    "sources": [
+      {
+        "name": "Mapped outline · OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/761015591"
+      },
+      {
+        "name": "Oblique view · Evaldas Stakėnas / Made in Vilnius",
+        "url": "https://madeinvilnius.lt/wp-content/uploads/2022/02/PAUPYS_Foto-Evaldas-Stakenas_79.jpg"
+      },
+      {
+        "name": "Aukštaičių Street frontage · Aruodas",
+        "url": "https://aruodas-img.dgn.lt/object_61_129666216/vilnius-paupys-aukstaiciu-g.jpg"
+      },
+      {
+        "name": "Former Skaiteks site · Ambrasas Architects",
+        "url": "https://www.ambrasas.lt/works/skaiteks/info"
+      }
+    ]
+  }
+]

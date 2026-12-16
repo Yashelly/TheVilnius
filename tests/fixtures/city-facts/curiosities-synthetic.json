@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "note": "SYNTHETIC test fixture for tests/test_city_facts.py only. Not a real place; never shipped.",
+  "sources": {},
+  "features": [
+    {"id": "synthetic-curiosity-1", "kind": "curiosity", "anchor": [25.2601, 54.6982],
+     "facts": {"name": {"value": "Synthetic curiosity", "status": "Synthetic", "source": "synthetic-source", "reviewed": "2026-12-10"}}}
+  ]
+}

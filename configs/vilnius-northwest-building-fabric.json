@@ -1,0 +1,25 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-06",
+  "method": "Estimated building context zones in WGS84. Mapped roof and facade tags take precedence.",
+  "areas": {
+    "zverynas-blocks": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.2455, 54.6845, 25.2588, 54.6963], "context": "timber"},
+        {"bbox": [25.2525, 54.6963, 25.266, 54.7025], "context": "office"},
+        {"bbox": [25.262, 54.6845, 25.27, 54.6907], "context": "avenue"}
+      ]
+    },
+    "snipiskes-north": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.2745, 54.6983, 25.2826, 54.7069], "context": "timber"},
+        {"bbox": [25.26, 54.6975, 25.2745, 54.703], "context": "office"},
+        {"bbox": [25.26, 54.7088, 25.2767, 54.7156], "context": "office"},
+        {"bbox": [25.2826, 54.7055, 25.2885, 54.7144], "context": "estate"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "naujininkai-market",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Naujininkai Market",
+  "bbox": [
+    25.2743,
+    54.66065,
+    25.27627,
+    54.66218
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "naujininkai-market",
+      "name": "Naujininkai Market Canopy",
+      "lon": 25.2753858,
+      "lat": 54.66142015,
+      "camera": {
+        "eye": [
+          25.27521,
+          54.66119
+        ],
+        "eye_height_m": 10,
+        "look_at": [
+          25.2753858,
+          54.66142015
+        ],
+        "target_height_m": 1.4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-1125335827": {
+      "name": "Naujininkai Market Canopy",
+      "height_m": 3.0,
+      "height_method": "Exterior estimate from mapped footprint and referenced roof or facade.",
+      "url": "https://www.openstreetmap.org/way/62782435"
+    },
+    "building-osm-way-1125335824": {
+      "height_m": 2.8,
+      "height_method": "Single-storey kiosk estimate from the mapped footprint and aerial view.",
+      "url": "https://www.openstreetmap.org/way/1125335824"
+    },
+    "building-osm-way-1125335825": {
+      "height_m": 2.8,
+      "height_method": "Single-storey kiosk estimate from the mapped footprint and aerial view.",
+      "url": "https://www.openstreetmap.org/way/1125335825"
+    },
+    "building-osm-way-1125335826": {
+      "height_m": 2.8,
+      "height_method": "Single-storey kiosk estimate from the mapped footprint and aerial view.",
+      "url": "https://www.openstreetmap.org/way/1125335826"
+    }
+  },
+  "architecture_file": "vilnius-naujininkai-market-architecture.json"
+}

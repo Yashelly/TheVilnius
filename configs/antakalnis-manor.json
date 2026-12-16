@@ -1,0 +1,40 @@
+{
+  "id": "antakalnis-manor",
+  "title": "Antakalnis Manor",
+  "bbox": [
+    25.3046,
+    54.69506,
+    25.30815,
+    54.69722
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "antakalnis-manor",
+      "name": "Antakalnis Manor",
+      "lon": 25.30636,
+      "lat": 54.69614,
+      "camera": {
+        "offset": [
+          27,
+          25,
+          11
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-antakalnis-manor-architecture.json",
+  "building_overrides": {
+    "building-osm-way-61189002": {
+      "name": "Antakalnis Manor",
+      "height_m": 9.2,
+      "height_method": "Height estimated from the mapped footprint and exterior photograph.",
+      "url": "https://www.antakalnieciai.lt/medinis-antakalnio-paveldas/"
+    }
+  },
+  "roof_plans_file": "vilnius-antakalnis-manor-roofs.json"
+}

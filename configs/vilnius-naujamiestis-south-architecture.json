@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-38907737",
+    "name": "Former Lelija sewing factory",
+    "recipe": "perimeter_bays",
+    "params": {
+      "wall": "#c69860",
+      "roof": "#787775",
+      "trim": "#e1d3bb",
+      "bay_m": 4.4,
+      "glass": "#45505a",
+      "lights": 3,
+      "mullion": "#84695b",
+      "skirt_m": 2
+    },
+    "evidence": "Mapped three-storey footprint and height tag. Ochre finish and tall divided windows observed in historic courtyard photographs. The finish is extrapolated to all wings. Low roof simplified to a single plane. Current conversion phase unverified.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/38907737"
+      },
+      {
+        "name": "Vilnius municipality, factory redevelopment",
+        "url": "https://vilnius.lt/naujienos/buve-vilniaus-fabrikai-virsta-biurais-ruosiamasi-lelijos-rekonstrukcijai"
+      },
+      {
+        "name": "Cultural Heritage Department, courtyard photograph, reference only",
+        "url": "https://kpd.lrv.lt/media/miniatiuros/viesa/saugykla/2023/6/NvBrrhLof10.jpg__2280x1520_q85_ALIAS-newshudge_crop-smart_subsampling-2_upscale.jpg"
+      }
+    ]
+  }
+]

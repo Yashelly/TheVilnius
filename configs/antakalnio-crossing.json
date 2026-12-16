@@ -1,0 +1,45 @@
+{
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "id": "antakalnio-crossing",
+  "title": "Antakalnio Street Northern Crossing",
+  "bbox": [
+    25.313184,
+    54.726845,
+    25.317384,
+    54.729245
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "antakalnio-crossing",
+      "name": "Antakalnio Street Northern Crossing",
+      "lon": 25.315284,
+      "lat": 54.728045,
+      "camera": {
+        "eye": [
+          25.31606,
+          54.72861
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.315284,
+          54.728045
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "5368875",
+        "747122926",
+        "868005872"
+      ],
+      "join_approaches": true
+    }
+  ]
+}

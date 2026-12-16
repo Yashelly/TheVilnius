@@ -1,0 +1,273 @@
+{
+  "id": "virsuliskes-blocks",
+  "title": "Viršuliškės Residential Estates",
+  "bbox": [
+    25.209,
+    54.6988,
+    25.241,
+    54.715
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-west-estates-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "continue_street_gaps": [
+      108856572
+    ]
+  },
+  "street_views": [
+    {
+      "id": "virsuliskes-pilaites-laisves",
+      "name": "Pilaitės Avenue and Laisvės Avenue junction",
+      "lon": 25.22256,
+      "lat": 54.69955,
+      "camera": {
+        "offset": [
+          -164,
+          129,
+          -150
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "virsuliskes-matulaitis-link",
+      "name": "Matulaitis Square towards Šeškinė",
+      "lon": 25.23095,
+      "lat": 54.71367,
+      "camera": {
+        "offset": [
+          -119,
+          99,
+          124
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "virsuliskes-tuju-arena-link",
+      "name": "Viršuliškių Street and the arena approaches",
+      "lon": 25.23368,
+      "lat": 54.70525,
+      "camera": {
+        "offset": [
+          -126,
+          100,
+          148
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "virsuliskes-west-courts",
+      "name": "Western Viršuliškių Street apartment roofs",
+      "lon": 25.21942,
+      "lat": 54.7097,
+      "camera": {
+        "offset": [
+          -114,
+          114,
+          155
+        ],
+        "target_height_m": 11,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "virsuliskes-east-courts",
+      "name": "Eastern Viršuliškių Street apartment roofs",
+      "lon": 25.22804,
+      "lat": 54.70542,
+      "camera": {
+        "offset": [
+          149,
+          140,
+          110
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "virsuliskes-twin-towers",
+      "name": "Twin residential towers by Pilaitės Avenue",
+      "lon": 25.21674,
+      "lat": 54.70146,
+      "camera": {
+        "offset": [
+          -125,
+          115,
+          153
+        ],
+        "target_height_m": 35,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "mada",
+      "name": "Mada Shopping Centre Reconstruction",
+      "lon": 25.228199,
+      "lat": 54.708574,
+      "camera": {
+        "eye": [
+          25.22613,
+          54.7094
+        ],
+        "eye_height_m": 35,
+        "look_at": [
+          25.22816,
+          54.70849
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "virsuliskiu-maxima",
+      "name": "Viršuliškės Maxima XX",
+      "lon": 25.222229,
+      "lat": 54.709535,
+      "camera": {
+        "eye": [
+          25.22166,
+          54.709
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.22218,
+          54.70954
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "press-palace",
+      "name": "Spaudos rūmai",
+      "lon": 25.221708,
+      "lat": 54.701026,
+      "camera": {
+        "offset": [
+          117,
+          78,
+          101
+        ],
+        "target_height_m": 26,
+        "min_distance_m": 5
+      }
+    },
+    {
+      "id": "builders-stadium",
+      "name": "Construction Training Centre Stadium",
+      "lon": 25.229871683984612,
+      "lat": 54.713037558039616,
+      "camera": {
+        "eye": [
+          25.22911,
+          54.7123
+        ],
+        "eye_height_m": 54,
+        "look_at": [
+          25.229872,
+          54.713038
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-virsuliskes-blocks-roofs.json",
+  "former_education_sites": {
+    "way/28981891": {
+      "name": "Former International School of Law and Business",
+      "date": "2024",
+      "source": "https://skvc.lrv.lt/lt/naujienos/TTVAM/"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-sportima-architecture.json": [
+      "building-osm-way-5974324",
+      "building-osm-way-297892394"
+    ],
+    "vilnius-mada-architecture.json": [
+      "building-osm-way-228422738",
+      "building-osm-way-77103757"
+    ],
+    "vilnius-virsuliskiu-maxima-architecture.json": [
+      "building-osm-way-60494716"
+    ],
+    "vilnius-west-estates-architecture.json": [
+      "building-osm-relation-7127692"
+    ],
+    "vilnius-builders-stadium-architecture.json": [
+      "osm-way-387607953-court-0"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-60495042",
+      "building-osm-way-96855057"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-5974324": {
+      "name": "Sportima Arena",
+      "height_m": 25,
+      "height_method": "Estimated vault crown from the architectural exterior photograph and mapped hall width",
+      "url": "https://www.sportima.lt/"
+    },
+    "building-osm-way-297892394": {
+      "name": "Sportima Arena North Wings",
+      "height_m": 6.7,
+      "height_method": "Estimated from the north wing facade and its height against the hall in exterior photography",
+      "url": "https://commons.wikimedia.org/wiki/File:Sportima_by_Augustas_Didzgalvis.jpg"
+    },
+    "building-osm-way-228422738": {
+      "name": "Mada Construction · South Block",
+      "height_m": 13.5,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+    },
+    "building-osm-way-60494716": {
+      "name": "Viršuliškės Maxima XX",
+      "height_m": 8.3,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.maxima.lt/naujienos/virsuliskiu-maxima-atsinaujino-pokycius-pajus-kiekvienas-pirkejas"
+    },
+    "building-osm-way-77103757": {
+      "name": "Mada Shopping Centre Reconstruction",
+      "height_m": 9.3,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+    },
+    "building-osm-way-60495042": {
+      "height_m": 4.8,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 4.8 m, body 4.8 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/60495042"
+    },
+    "building-osm-way-96855057": {
+      "height_m": 7.6,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.6 m, body 4.8 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/96855057"
+    }
+  },
+  "sports_surfaces": [
+    "387607953"
+  ]
+}

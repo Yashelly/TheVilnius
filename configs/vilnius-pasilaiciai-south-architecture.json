@@ -1,0 +1,118 @@
+[
+  {
+    "target": "building-osm-way-38169160",
+    "name": "BIG Vilnius Shopping Centre",
+    "recipe": "big_vilnius",
+    "evidence": "The low shopping centre folds around an open car park. Orange shopfront bands, a rounded glazed corner entrance and a flat roof with distinct raised service boxes identify the hall. Heights, colours and opening spacing are estimated from visual sources.",
+    "sources": [
+      {
+        "name": "Centre operator and address",
+        "url": "https://www.big-vilnius.lt/kontaktai/"
+      },
+      {
+        "name": "Parking-side facade photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:Prekybos_centro_Big_Vilnius_fasadas.jpg"
+      },
+      {
+        "name": "OSM building outline",
+        "url": "https://www.openstreetmap.org/way/38169160"
+      },
+      {
+        "name": "Roof layout in Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "forecourt_n": [
+        25.228568,
+        54.7401634
+      ],
+      "forecourt_w": [
+        25.2278297,
+        54.7398188
+      ],
+      "forecourt_e": [
+        25.2290519,
+        54.7398318
+      ],
+      "roof_n": [
+        25.2287085,
+        54.7410294
+      ],
+      "roof_e": [
+        25.2298578,
+        54.7402226
+      ],
+      "street_end": [
+        25.2272376,
+        54.7402317
+      ]
+    }
+  },
+  {
+    "name": "Domus Pro Shopping Centre",
+    "recipe": "domus_retail",
+    "target": "building-osm-way-96581345",
+    "anchors": {
+      "road_north": [
+        25.2244365,
+        54.7407689
+      ],
+      "entry": [
+        25.225506,
+        54.7400543
+      ],
+      "court": [
+        25.2248985,
+        54.7397508
+      ],
+      "office": [
+        25.2256199,
+        54.7392599
+      ]
+    },
+    "evidence": "Mapped L-shaped retail hall and attached two-storey fitness wing. The architects and operator show red screen bays, a raised entrance sign frame, two roof steps and photovoltaic arrays. Heights, glazing and panel counts are interpreted from photographs.",
+    "sources": [
+      {
+        "name": "UNITECTUS architects and construction phases",
+        "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+      },
+      {
+        "name": "Operator’s aerial photograph, 2022 publication path",
+        "url": "https://domus-pro.lt/file/2022/12/05/B_DJI_0021_2.jpg"
+      },
+      {
+        "name": "Mapped shopping and fitness centre",
+        "url": "https://www.openstreetmap.org/way/96581345"
+      },
+      {
+        "name": "Mapped adjoining six-floor office",
+        "url": "https://www.openstreetmap.org/way/348013604"
+      }
+    ]
+  },
+  {
+    "name": "Domus Pro Business Centre",
+    "recipe": "domus_office",
+    "target": "building-osm-way-348013604",
+    "evidence": "The architects and OSM identify the adjoining six-floor office. The operator’s aerial photograph shows narrow vertical fins, an open approach below the facade and a flat roof with mechanical enclosures. Heights, finish and spacing are estimates.",
+    "sources": [
+      {
+        "name": "UNITECTUS architects and construction phases",
+        "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+      },
+      {
+        "name": "Operator’s aerial photograph, 2022 publication path",
+        "url": "https://domus-pro.lt/file/2022/12/05/B_DJI_0021_2.jpg"
+      },
+      {
+        "name": "Mapped shopping and fitness centre",
+        "url": "https://www.openstreetmap.org/way/96581345"
+      },
+      {
+        "name": "Mapped adjoining six-floor office",
+        "url": "https://www.openstreetmap.org/way/348013604"
+      }
+    ]
+  }
+]

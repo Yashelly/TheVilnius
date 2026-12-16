@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "method": "Illustrative WGS84 zones for detailed neighbourhood scene footprints; boundaries approximate changes in observed urban fabric.",
+  "areas": {
+    "uzupis": {
+      "default": "historic",
+      "zones": [
+        {
+          "bbox": [
+            25.292,
+            54.6745,
+            25.299,
+            54.6791
+          ],
+          "context": "market"
+        },
+        {
+          "bbox": [
+            25.299,
+            54.6745,
+            25.309,
+            54.6791
+          ],
+          "context": "office"
+        },
+        {
+          "bbox": [
+            25.292,
+            54.6791,
+            25.298,
+            54.685
+          ],
+          "context": "historic"
+        },
+        {
+          "bbox": [
+            25.298,
+            54.6791,
+            25.309,
+            54.685
+          ],
+          "context": "mixed"
+        }
+      ]
+    },
+    "paupys": {
+      "default": "office",
+      "zones": [
+        {
+          "bbox": [
+            25.292,
+            54.6745,
+            25.299,
+            54.6791
+          ],
+          "context": "market"
+        },
+        {
+          "bbox": [
+            25.292,
+            54.6791,
+            25.298,
+            54.685
+          ],
+          "context": "historic"
+        },
+        {
+          "bbox": [
+            25.298,
+            54.6791,
+            25.309,
+            54.685
+          ],
+          "context": "mixed"
+        }
+      ]
+    }
+  },
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json"
+}

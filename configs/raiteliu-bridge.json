@@ -1,0 +1,42 @@
+{
+  "id": "raiteliu-bridge",
+  "title": "Raitelių Footbridge",
+  "bbox": [
+    25.320161,
+    54.676185,
+    25.324761,
+    54.678785
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "raiteliu-bridge",
+      "name": "Raitelių Footbridge",
+      "lon": 25.322461,
+      "lat": 54.677485,
+      "camera": {
+        "offset": [
+          29,
+          12,
+          23
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "55356574",
+      "osm_bridge_outline": "1482362259",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 1.8,
+        "surface": "metal",
+        "deck_lift_m": 1.45
+      },
+      "profile_method": "Mapped metal shared-use path and outline. Width is scaled from the outline. Clearance above the simplified local water and terrain is estimated."
+    }
+  ],
+  "architecture_file": "vilnius-raiteliu-bridge-architecture.json"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "justiniskes-east",
+  "title": "Justiniškės East · Market and Sietuva Courts",
+  "bbox": [
+    25.2219,
+    54.7145,
+    25.233251,
+    54.72495
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-justiniskes-east-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "landmarks": [
+    {
+      "id": "justiniskes-east-market",
+      "name": "Justiniškės Market roof rows",
+      "lon": 25.223702,
+      "lat": 54.71737,
+      "camera": {
+        "eye": [
+          25.22478,
+          54.71674
+        ],
+        "eye_height_m": 56,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-east-tower",
+      "name": "Seventeen-storey tower and the western courts",
+      "lon": 25.223317,
+      "lat": 54.718682,
+      "camera": {
+        "eye": [
+          25.22499,
+          54.71745
+        ],
+        "eye_height_m": 119,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-east-sietuva",
+      "name": "Sietuva school and playing field",
+      "lon": 25.226956,
+      "lat": 54.721387,
+      "camera": {
+        "eye": [
+          25.22531,
+          54.71999
+        ],
+        "eye_height_m": 115,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-east-south",
+      "name": "Southern shopping and fuel access",
+      "lon": 25.228706,
+      "lat": 54.71563,
+      "camera": {
+        "eye": [
+          25.23052,
+          54.71476
+        ],
+        "eye_height_m": 88,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "justiniskes-east-north",
+      "name": "Northern housing and EMSI approach",
+      "lon": 25.23254,
+      "lat": 54.72323,
+      "camera": {
+        "eye": [
+          25.23048,
+          54.72225
+        ],
+        "eye_height_m": 91,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "sietuva-stadium",
+      "name": "Sietuva School Stadium",
+      "lon": 25.226231108023647,
+      "lat": 54.72173722471945,
+      "camera": {
+        "eye": [
+          25.226981108023647,
+          54.72104722471945
+        ],
+        "eye_height_m": 43,
+        "look_at": [
+          25.226231108023647,
+          54.72173722471945
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "architecture_file": "vilnius-justiniskes-architecture.json",
+  "building_overrides": {
+    "building-osm-way-28666571": {
+      "name": "Justiniškės Market",
+      "height_m": 4.8,
+      "height_method": "Estimated single-storey canopy ridge above the trading floor",
+      "url": "https://www.justiniskiuturgaviete.lt/apie-mus/"
+    },
+    "building-osm-relation-8444750": {
+      "name": "Sietuvos progimnazija"
+    },
+    "building-osm-way-28621187": {
+      "height_m": 5.3,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 5.3 m, body 5.3 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/314627775"
+    },
+    "building-osm-way-319563882": {
+      "height_m": 6.7,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.7 m, body 6.7 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/319563882"
+    }
+  },
+  "sports_surfaces": [
+    "607470396"
+  ],
+  "roof_plans_file": "vilnius-justiniskes-east-building-fabric.json",
+  "streetscapes_file": "vilnius-justiniskes-east-building-fabric.json",
+  "architecture_imports": {
+    "vilnius-sietuva-stadium-architecture.json": [
+      "osm-way-607470396-court-0"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-28621187",
+      "building-osm-way-319563882"
+    ]
+  }
+}

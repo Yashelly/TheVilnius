@@ -1,0 +1,108 @@
+[
+  {
+    "recipe": "school_oval",
+    "target": "osm-way-56160040-stadium-0",
+    "name": "Lietuvių Namai School Stadium",
+    "evidence": "The municipal school survey and overhead imagery show a grass sports ground in an earth-surfaced oval at the mapped school. Adapt the oval to its surveyed outline, excluding the narrow access spur. Track width, surfacing tones and elevation are estimated.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://aplinka.vilnius.lt/wp-content/uploads/2023/10/vilniaus-dirvozemio-monitroringas-2023.pdf#page=99"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://www.openstreetmap.org/way/56160040"
+      }
+    ],
+    "anchors": {
+      "p2": [
+        25.2867473,
+        54.6625769
+      ],
+      "p3": [
+        25.2866835,
+        54.6626064
+      ],
+      "p4": [
+        25.2866036,
+        54.6626311
+      ],
+      "p5": [
+        25.2865224,
+        54.662644
+      ],
+      "p6": [
+        25.2864264,
+        54.6626484
+      ],
+      "p7": [
+        25.2863264,
+        54.6626347
+      ],
+      "p8": [
+        25.2862228,
+        54.6625986
+      ],
+      "p9": [
+        25.2861592,
+        54.6625474
+      ],
+      "p10": [
+        25.2861217,
+        54.6624917
+      ],
+      "p11": [
+        25.2861029,
+        54.6624317
+      ],
+      "p12": [
+        25.2861997,
+        54.6619668
+      ],
+      "p13": [
+        25.2862298,
+        54.661906
+      ],
+      "p14": [
+        25.286274,
+        54.6618626
+      ],
+      "p15": [
+        25.2863422,
+        54.6618206
+      ],
+      "p16": [
+        25.2864288,
+        54.661799
+      ],
+      "p17": [
+        25.2865404,
+        54.6617931
+      ],
+      "p18": [
+        25.2866393,
+        54.6617982
+      ],
+      "p19": [
+        25.2867122,
+        54.6618142
+      ],
+      "p20": [
+        25.2867947,
+        54.6618389
+      ],
+      "p21": [
+        25.2868654,
+        54.6618912
+      ],
+      "p22": [
+        25.28692,
+        54.6619537
+      ],
+      "p23": [
+        25.2869348,
+        54.6620086
+      ]
+    }
+  }
+]

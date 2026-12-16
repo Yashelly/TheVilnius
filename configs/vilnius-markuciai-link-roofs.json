@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-736600865": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Narrow grey gables beside a long warehouse roof. Reference markuciai-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-147532932": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Narrow grey gables beside a long warehouse roof. Reference markuciai-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265635325": {
+      "color": "#a7a5a3",
+      "finish": "tile",
+      "evidence": "Narrow grey gables beside a long warehouse roof. Reference markuciai-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-388820969": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Narrow grey gables beside a long warehouse roof. Reference markuciai-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

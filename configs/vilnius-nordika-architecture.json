@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-371850727",
+    "name": "Nordika Shopping Valley",
+    "recipe": "nordika",
+    "anchors": {
+      "south": [
+        25.277251,
+        54.651452
+      ],
+      "north": [
+        25.277845,
+        54.654058
+      ],
+      "plant1": [
+        25.27705,
+        54.65185
+      ],
+      "plant2": [
+        25.27682,
+        54.65213
+      ],
+      "plant3": [
+        25.27726,
+        54.65307
+      ]
+    },
+    "evidence": "An elongated flat-roof hall bends around the car park. Repeated black and sand-coloured entrance frames rise above strips of glazing on the long eastern wall. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.unitectus.lt/en/project/nordica-prekybos-centras-vilnius.html"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.incorpus.lt/en/nordika-shopping-valley"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/371850727"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-125693777": {
+      "color": "#a09b91",
+      "finish": "felt",
+      "evidence": "Shop roof with several small service units. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28340027,
+              54.76076913
+            ],
+            [
+              25.28368051,
+              54.76076913
+            ]
+          ],
+          "width_m": 1.05,
+          "rise_m": 0.48
+        }
+      ]
+    },
+    "building-osm-way-125692848": {
+      "color": "#666973",
+      "finish": "felt",
+      "evidence": "Long apartment wing with repeated roof fittings. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.28309706,
+              54.76097131
+            ],
+            [
+              25.28310485,
+              54.76122327
+            ]
+          ],
+          "width_m": 1.12,
+          "rise_m": 0.54
+        }
+      ]
+    },
+    "building-osm-way-125693771": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Adjoining apartment wings and detached homes. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-125824425": {
+      "color": "#795b56",
+      "finish": "felt",
+      "evidence": "Adjoining apartment wings and detached homes. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-125693765": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Adjoining apartment wings and detached homes. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-125824453": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Adjoining apartment wings and detached homes. Reference gulbineliai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

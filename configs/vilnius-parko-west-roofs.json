@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-35216732": {
+      "color": "#676976",
+      "finish": "felt",
+      "evidence": "Stepped school wings remain open beside the playing courts. Approximate colour and dimensions from the p-school view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-59203440": {
+      "color": "#6b6d74",
+      "finish": "felt",
+      "evidence": "Grey roof bar running south from the courtyard. Approximate colour and dimensions from the p-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.41970113,
+              54.68695644
+            ],
+            [
+              25.41972917,
+              54.68742636
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    },
+    "building-osm-way-146943736": {
+      "color": "#6e6970",
+      "finish": "felt",
+      "evidence": "East to west grey roof with reddish patches. Approximate colour and dimensions from the p-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.41975288,
+              54.68775771
+            ],
+            [
+              25.41894086,
+              54.68777555
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    }
+  }
+}

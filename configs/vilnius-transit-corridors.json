@@ -1,0 +1,673 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-14",
+  "source": "Derived from the cached OpenStreetMap ways (ODbL 1.0, 2026-12-03) and JUDU timetable. Coordinates in EPSG:4326. A negative way ID means reverse traversal. No changes to access tags or stop times.",
+  "evidence": "docs/evidence/codex-six-and-east-2026-12-13/REPORT.md",
+  "match_sha256": "41c63e52017011501b94ab4596fa2bf6331bb76f4b7552f6675bf1783993fdaf",
+  "service_sha256": "8ac3481ed2ecce28fd620e529b96c4b4b295964944f2b371e28cedfd7eb6c129",
+  "origin": [
+    25.255,
+    54.7
+  ],
+  "corridors": [
+    {
+      "name": "Pilaitės",
+      "shapes": [
+        "vilnius_bus_118_b-a"
+      ],
+      "ways": [
+        1290767633,
+        1148779187
+      ],
+      "start": [
+        25.1699178,
+        54.710456
+      ],
+      "end": [
+        25.1748003,
+        54.7102638
+      ],
+      "reason": "Use the mapped eastbound carriageway between the merging lanes and Pajautos."
+    },
+    {
+      "name": "Erfurto",
+      "shapes": [
+        "vilnius_bus_20_b-d",
+        "vilnius_bus_22_a-b",
+        "vilnius_bus_54_a-b",
+        "vilnius_bus_62_b-d"
+      ],
+      "ways": [
+        29392445,
+        50325199
+      ],
+      "start": [
+        25.1964679,
+        54.6712376
+      ],
+      "end": [
+        25.1962619,
+        54.6708015
+      ],
+      "reason": "Keep the through movement to Šiltnamių away from the adjacent link ramp."
+    },
+    {
+      "name": "Tūkstantmečio",
+      "shapes": [
+        "vilnius_bus_123_d-c",
+        "vilnius_bus_20_d-a",
+        "vilnius_bus_20_d-b",
+        "vilnius_bus_28_d-a",
+        "vilnius_bus_51_d-a",
+        "vilnius_bus_62_d-a",
+        "vilnius_bus_62_d-b"
+      ],
+      "ways": [
+        35929393,
+        205818312
+      ],
+      "start": [
+        25.2599924,
+        54.6612299
+      ],
+      "end": [
+        25.2547703,
+        54.6646217
+      ],
+      "reason": "Stay on the westbound trunk through the interchange at Iešmininkų."
+    },
+    {
+      "name": "Tiekimo",
+      "shapes": [
+        "vilnius_bus_7_d1-a",
+        "vilnius_bus_7_d1-a_67",
+        "vilnius_bus_43_d1-a",
+        "vilnius_bus_55_d1-a",
+        "vilnius_bus_55_d1-b"
+      ],
+      "ways": [
+        -320403721,
+        -1355145764,
+        1355145767,
+        1355145766,
+        1355145768,
+        -1312948496,
+        1312948495,
+        -274825379,
+        -4992862
+      ],
+      "start": [
+        25.273174,
+        54.6327062
+      ],
+      "end": [
+        25.273174,
+        54.6327062
+      ],
+      "rejoin_m": 2.1,
+      "reason": "Trace the mapped depot loop before the outbound run. The feed rejoins within 2.1 m of the entry vertex. Operational access remains an estimate."
+    },
+    {
+      "name": "Vikingų slėnis",
+      "shapes": [
+        "vilnius_bus_2_a-b"
+      ],
+      "ways": [
+        233642996,
+        1291075032,
+        277550652,
+        456379758,
+        768967018,
+        460310417,
+        1130613494,
+        1130613493
+      ],
+      "start": [
+        25.2797265,
+        54.6530805
+      ],
+      "end": [
+        25.2819264,
+        54.65027
+      ],
+      "reason": "Follow the mapped exit from the Nordika loop to the southbound carriageway of Vikingų. The feed runs across the parking path and along the verge. Keep both stops and all calls. The lane within the carriageway is estimated.",
+      "evidence": "docs/evidence/codex-outlet-city-2026-12-13/REPORT.md"
+    },
+    {
+      "name": "Tūkstantmečio south approach",
+      "shapes": [
+        "vilnius_bus_123_d-a"
+      ],
+      "ways": [
+        35929393
+      ],
+      "start": [
+        25.2599924,
+        54.6612299
+      ],
+      "end": [
+        25.2550033,
+        54.6643601
+      ],
+      "rejoin_m": 8.4,
+      "reason": "Continue on the same one-way main road as the other westbound 123 variant. The nearest feed vertex is within 8.4 m of the mapped junction.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Ukmergės by Šeškinė",
+      "shapes": [
+        "vilnius_bus_57_a-d",
+        "vilnius_bus_57_a1-d"
+      ],
+      "ways": [
+        80328323,
+        955827367
+      ],
+      "start": [
+        25.2492878,
+        54.7122822
+      ],
+      "end": [
+        25.2500486,
+        54.7113593
+      ],
+      "reason": "Keep the southbound service on the mapped one-way carriageway. The published Ukmergės stop marker is approximately 27 m from this centre line. The precise bay location remains uncertain.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Žadeikos westbound",
+      "shapes": [
+        "vilnius_bus_52_d-a",
+        "vilnius_bus_52_d-a_67",
+        "vilnius_bus_52_d1-a"
+      ],
+      "ways": [
+        334070909,
+        1138626956
+      ],
+      "start": [
+        25.2386946,
+        54.7308598
+      ],
+      "end": [
+        25.2375584,
+        54.7311837
+      ],
+      "reason": "Use the mapped westbound link to the merge instead of crossing the median.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Goštauto bend",
+      "shapes": [
+        "vilnius_bus_123_b-a_12345",
+        "vilnius_bus_123_b-c_12345",
+        "vilnius_bus_123_b-c"
+      ],
+      "ways": [
+        4925920
+      ],
+      "start": [
+        25.2591174,
+        54.6863351
+      ],
+      "end": [
+        25.2579133,
+        54.6849755
+      ],
+      "reason": "Follow the JUDU shape after Verslo trikampis on the mapped southbound bend. The previous match circled the same service drive several times with no scheduled call.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Ukmergės through road",
+      "shapes": [
+        "vilnius_bus_125_a-d",
+        "vilnius_bus_40_a1-b1",
+        "vilnius_bus_118_b-d",
+        "vilnius_bus_24_a-b",
+        "vilnius_bus_5_a-b",
+        "vilnius_bus_43_a-b",
+        "vilnius_bus_56_a1-b1",
+        "vilnius_expressbus_3G_a-b",
+        "vilnius_expressbus_3G-A_a-b",
+        "vilnius_nightbus_N6_b-a"
+      ],
+      "ways": [
+        353851254,
+        25096750
+      ],
+      "start": [
+        25.2500486,
+        54.7113593
+      ],
+      "end": [
+        25.2508871,
+        54.7104372
+      ],
+      "reason": "Follow the mapped southeast main line across the junction.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Airport terminal exit",
+      "shapes": [
+        "vilnius_bus_1_a-b"
+      ],
+      "ways": [
+        876090373,
+        1531503115,
+        1531503117,
+        1305714468,
+        1315559731,
+        1313450893,
+        1313450894
+      ],
+      "start": [
+        25.2781529,
+        54.6429793
+      ],
+      "end": [
+        25.2790045,
+        54.6445373
+      ],
+      "reason": "Follow the one-way loop from the terminal stop to the westbound exit.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Geležinio Vilko northbound underpass",
+      "shapes": [
+        "vilnius_bus_24_b-a",
+        "vilnius_bus_25_a4-d",
+        "vilnius_bus_29_a-d",
+        "vilnius_bus_29_b-d",
+        "vilnius_bus_8_a3-d",
+        "vilnius_nightbus_N9_b-d",
+        "vilnius_nightbus_N9_c-d"
+      ],
+      "ways": [
+        4871038,
+        339618523,
+        4946804
+      ],
+      "start": [
+        25.2628416,
+        54.6903272
+      ],
+      "end": [
+        25.264029,
+        54.6934189
+      ],
+      "reason": "Keep through services on the mapped northbound carriageway through the underpass, avoiding a detour around the surface service drive.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Žadeikos eastbound",
+      "shapes": [
+        "vilnius_bus_125_d-a"
+      ],
+      "ways": [
+        27285357,
+        1138626957,
+        27244496
+      ],
+      "start": [
+        25.2386027,
+        54.7301071
+      ],
+      "end": [
+        25.2387108,
+        54.7307455
+      ],
+      "reason": "Follow the mapped eastbound turn into Žadeikos rather than the diagonal through the junction.",
+      "evidence": "docs/evidence/codex-river-west-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Grigiškių žiedas",
+      "shapes": [
+        "vilnius_bus_28_a2-b2"
+      ],
+      "ways": [
+        793010665,
+        793010666,
+        58113250
+      ],
+      "start": [
+        25.0815075,
+        54.6738887
+      ],
+      "end": [
+        25.0815075,
+        54.6738887
+      ],
+      "reason": "Follow the mapped bus loop around the apron off Lentvario.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Prekybos bazė",
+      "shapes": [
+        "vilnius_bus_28_a3-b3",
+        "vilnius_bus_28_a2-b2"
+      ],
+      "ways": [
+        70768763,
+        461364799,
+        83042692,
+        210798759,
+        210798760,
+        210798766,
+        353889341,
+        353889343,
+        -210798759,
+        -83042692,
+        -461364799,
+        353889319
+      ],
+      "start": [
+        25.1418378,
+        54.6566155
+      ],
+      "end": [
+        25.1421071,
+        54.6571625
+      ],
+      "reason": "Serve the scheduled call via the one-way frontage and the parallel parking aisle. Both variants call here between Kauno plentas and Neravų.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md",
+      "after": {
+        "vilnius_bus_28_a2-b2": "Grigiškių žiedas"
+      }
+    },
+    {
+      "name": "Chemijos",
+      "shapes": [
+        "vilnius_bus_8_a-b",
+        "vilnius_bus_8_d-b"
+      ],
+      "ways": [
+        326972024,
+        257134515,
+        8591884
+      ],
+      "start": [
+        25.1501375,
+        54.6267627
+      ],
+      "end": [
+        25.1528002,
+        54.6249505
+      ],
+      "reason": "Exit the roundabout to Kirtimų at the mapped junction instead of cutting through the slip island.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Minsko plentas",
+      "shapes": [
+        "vilnius_bus_58_b-a"
+      ],
+      "ways": [
+        1564636693,
+        277546684,
+        1564636694
+      ],
+      "start": [
+        25.3157972,
+        54.650394
+      ],
+      "end": [
+        25.3095375,
+        54.6520764
+      ],
+      "reason": "Stay on the westbound trunk past the parallel parking aisle. No intervening stop.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Santariškės",
+      "shapes": [
+        "vilnius_nightbus_N3_b-d",
+        "vilnius_nightbus_N3_b-a",
+        "vilnius_expressbus_1G_b-d",
+        "vilnius_expressbus_1G_b-a"
+      ],
+      "ways": [
+        348713731,
+        1274036968,
+        1274036967,
+        516499260
+      ],
+      "start": [
+        25.2821958,
+        54.7633002
+      ],
+      "end": [
+        25.2821848,
+        54.7634134
+      ],
+      "reason": "Use the directed bus loop and its return lane.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md",
+      "entry": 1
+    },
+    {
+      "name": "Fabriko",
+      "shapes": [
+        "vilnius_bus_51_a1-b1",
+        "vilnius_bus_51_b1-a1",
+        "vilnius_bus_51_b1-a1_67"
+      ],
+      "ways": [
+        -1338602526,
+        1338602527,
+        -1338602525,
+        -1338602528,
+        1338602530,
+        1338602528,
+        1338602525,
+        -1338602527,
+        1338602526
+      ],
+      "start": [
+        25.0636337,
+        54.625731
+      ],
+      "end": [
+        25.0636337,
+        54.625731
+      ],
+      "reason": "Follow the shared yard drive and its one-way turning circle. Fabriko is on the return to Jogėliškių.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md"
+    },
+    {
+      "name": "Edinburgo",
+      "shapes": [
+        "vilnius_bus_87_a-b"
+      ],
+      "ways": [
+        1552462532,
+        1552462541,
+        1552462536,
+        1553426454,
+        1553426455,
+        1552462539,
+        1553426453,
+        1552462535,
+        -1552462541,
+        1552462531,
+        354528137
+      ],
+      "start": [
+        25.2122384,
+        54.7520738
+      ],
+      "end": [
+        25.2135117,
+        54.7509275
+      ],
+      "reason": "Use both mapped slip roads and the roundabout serving Edinburgo. The junction layout postdates the aerial view.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md",
+      "detail": "tarande-east"
+    },
+    {
+      "name": "Taugotiškių turn",
+      "shapes": [
+        "vilnius_bus_122_a-b",
+        "vilnius_bus_122_b-a"
+      ],
+      "ways": [
+        1214828075
+      ],
+      "start": [
+        25.3742324,
+        54.6754067
+      ],
+      "end": [
+        25.3742324,
+        54.6754067
+      ],
+      "reason": "Estimated compact return at the paved widening on Taugotiškių, retaining both passes and the scheduled stop.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md",
+      "turn": [
+        [
+          25.374219,
+          54.676044
+        ],
+        [
+          25.374198,
+          54.676078
+        ],
+        [
+          25.374156,
+          54.6761
+        ],
+        [
+          25.374086,
+          54.676106
+        ],
+        [
+          25.374026,
+          54.67609
+        ],
+        [
+          25.373999,
+          54.676066
+        ],
+        [
+          25.374006,
+          54.676031
+        ],
+        [
+          25.374091,
+          54.675957
+        ],
+        [
+          25.374139,
+          54.67589
+        ]
+      ]
+    },
+    {
+      "name": "Taugotiškių turn",
+      "shapes": [
+        "vilnius_bus_122_a1-b1"
+      ],
+      "ways": [
+        1214828075
+      ],
+      "start": [
+        25.37421,
+        54.67548
+      ],
+      "end": [
+        25.37417,
+        54.67563
+      ],
+      "reason": "Estimated compact return at the paved widening on Taugotiškių, retaining both passes and the scheduled stop.",
+      "evidence": "docs/evidence/codex-green-ring-2026-12-14/REPORT.md",
+      "turn": [
+        [
+          25.374219,
+          54.676044
+        ],
+        [
+          25.374198,
+          54.676078
+        ],
+        [
+          25.374156,
+          54.6761
+        ],
+        [
+          25.374086,
+          54.676106
+        ],
+        [
+          25.374026,
+          54.67609
+        ],
+        [
+          25.373999,
+          54.676066
+        ],
+        [
+          25.374006,
+          54.676031
+        ],
+        [
+          25.374091,
+          54.675957
+        ],
+        [
+          25.374139,
+          54.67589
+        ]
+      ]
+    }
+  ],
+  "call_hints": {
+    "vilnius_bus_8_a-b": [
+      [
+        3,
+        "Vilijos st.",
+        3248
+      ]
+    ],
+    "vilnius_bus_51_a1-b1": [
+      [
+        3,
+        "Vilijos st.",
+        3031
+      ],
+      [
+        10,
+        "Fabriko st.",
+        12540
+      ]
+    ],
+    "vilnius_bus_51_b1-a1": [
+      [
+        1,
+        "Fabriko st.",
+        1615
+      ],
+      [
+        7,
+        "Vilijos st.",
+        9912
+      ]
+    ],
+    "vilnius_bus_87_a-b": [
+      [
+        28,
+        "Edinburgo st.",
+        19843
+      ]
+    ],
+    "vilnius_bus_122_b-a": [
+      [
+        11,
+        "Versmių st.",
+        6737
+      ],
+      [
+        12,
+        "Įtraukties centras",
+        7736
+      ]
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1200482306": {
+      "color": "#79889e",
+      "finish": "tile",
+      "evidence": "Median of 157 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference pilaite-juciu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1200482307": {
+      "color": "#7889a1",
+      "finish": "tile",
+      "evidence": "Median of 163 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference pilaite-juciu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1457072458": {
+      "color": "#a2aec1",
+      "finish": "tile",
+      "evidence": "Median of 89 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference pilaite-juciu-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-238221163": {
+      "color": "#5b7579",
+      "finish": "tile",
+      "evidence": "Median of 113 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference pilaite-juciu-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-238221172": {
+      "color": "#907c79",
+      "finish": "tile",
+      "evidence": "Median of 80 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference pilaite-juciu-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-330400203": {
+      "color": "#99a0a4",
+      "finish": "tile",
+      "evidence": "Median of 29 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference pilaite-juciu-11. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

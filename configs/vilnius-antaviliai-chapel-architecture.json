@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Radziševski family chapel in Antaviliai",
+    "target": "building-osm-way-698915410",
+    "recipe": "antaviliai_chapel",
+    "anchors": {
+      "entry": [
+        25.4005038,
+        54.7976205
+      ]
+    },
+    "evidence": "Commons front, side and rear photographs show weathered ochre plaster, brick patches, corner pilasters, a pointed door and paired side facades with lancets. The historical account describes a pyramidal cap. Tree cover hides it from above. Height, slope, entrance direction and decay pattern are estimated.",
+    "sources": [
+      {
+        "name": "Mapped building footprint and OSM tags",
+        "url": "https://www.openstreetmap.org/way/698915410"
+      },
+      {
+        "name": "Exterior photographs, Wikimedia Commons category; check each file's license before reuse",
+        "url": "https://commons.wikimedia.org/wiki/Category:Radziszewski_family_chapel,_Antaviliai"
+      },
+      {
+        "name": "Parish history: cemetery and Radziševski mausoleum chapel",
+        "url": "https://ref.lt/vilniaus-parapija/865-kapiniu-svente-antaviliuose"
+      },
+      {
+        "name": "Local chapel reference and description",
+        "url": "https://www.ltvirtove.lt/baznycios.php?lt=antaviliu_radzisevskiu_koplycia"
+      },
+      {
+        "name": "Pyramidal roof reference in a local historical account",
+        "url": "https://gs.elaba.lt/object/elaba:132309797/132309797.pdf"
+      },
+      {
+        "name": "ORT10LT 2024–2026. Visual reference accessed 2026-12-14.",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/ORT10LT_2024_2026/MapServer",
+    "license": "Visual reference. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-60494703": {
+      "color": "#656b76",
+      "finish": "felt",
+      "evidence": "Flat roof over the northwest angled section at Viršuliškių 37, continuing the open court outline.",
+      "runs": []
+    },
+    "building-osm-way-60494706": {
+      "color": "#575d69",
+      "finish": "felt",
+      "evidence": "Darker flat roof on the southwest corner section at Viršuliškių 39.",
+      "runs": []
+    },
+    "building-osm-way-60494726": {
+      "color": "#636976",
+      "finish": "felt",
+      "evidence": "Medium gray flat roof at Viršuliškių 35. A second angled section closes the top of the court.",
+      "runs": []
+    },
+    "building-osm-way-60494347": {
+      "color": "#646975",
+      "finish": "felt",
+      "evidence": "Flat silvery-gray roof above the western angled row at Viršuliškių 77.",
+      "runs": []
+    },
+    "building-osm-way-60494341": {
+      "color": "#585e68",
+      "finish": "felt",
+      "evidence": "Flat gray surface above the southern bend at Viršuliškių 91.",
+      "runs": []
+    },
+    "building-osm-way-60494353": {
+      "color": "#646a74",
+      "finish": "felt",
+      "evidence": "Flat gray cap to the eastern apartment row at Viršuliškių 85.",
+      "runs": []
+    },
+    "building-osm-way-60494354": {
+      "color": "#696f78",
+      "finish": "felt",
+      "evidence": "Flat gray cap to the north-facing apartment row at Viršuliškių 83.",
+      "runs": []
+    },
+    "building-osm-way-86323301": {
+      "color": "#687077",
+      "finish": "felt",
+      "evidence": "Contemporary flat cap to the northern twin at Viršilų 11.",
+      "runs": []
+    },
+    "building-osm-way-86323302": {
+      "color": "#687077",
+      "finish": "felt",
+      "evidence": "Contemporary flat cap to the southern twin at Viršilų 13.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "purpose": "Phase 2.2 of docs/PERFORMANCE.md: properties each game generator reads, inspector-only properties, properties nobody reads, and the street atlas grid check. Source of truth for the harness render allow-list.",
+  "measured": "2026-12-05",
+  "scene": "generated/pilot/scene.json (version 1, 19,152,625 bytes on disk = 18.3 MiB)",
+  "method": "Manual read of every generator in game/src plus greps for destructuring, optional chaining and string-keyed lookups; byte counts are compact JSON (separators ',' ':') of the pilot scene measured with Python.",
+  "generators": {
+    "geometry.js": {
+      "scene_sections": ["bbox", "terrain", "architecture", "land_cover", "geography", "vegetation", "buildings"],
+      "feature_props": {
+        "scene": ["bbox (origin = bbox centre, equirectangular project/unproject, ground size)"],
+        "terrain": ["bbox", "rows", "columns", "elevations (datum = first finite elevation, subtracted)"],
+        "geography": ["id (architecture lookup, roadDecks key)", "geometry (Point/LineString/MultiLineString/Polygon/MultiPolygon)", "kind", "name (bridge only: deck-outline <-> centerline match)", "structure ('deck-outline', 'centerline', 'station-surface')", "tunnel", "indoor", "location ('underground')", "deck_axis", "deck_outline_id", "deck_stair.target", "deck_stair.top_at_start", "deck_stair.steps", "roof_access.target", "roof_access.descending", "roof_access.origin", "roof_access.height_m", "roof_access.level", "width (roof ramps, deck stairs)", "width_m", "sport (court)", "pavingFinish (passed to plaza-material.js)", "gauge_mm (rail)", "highway (deck ways: footway/path/cycleway/steps -> path)"],
+        "buildings": ["id (architecture lookup, roofAccessByBuilding key)", "geometry (Polygon/MultiPolygon)", "height_m", "height_status", "roof_shape (modeledRoof + frontageMaterial)", "fabric (presence -> ordinaryBuilding)", "roof_plan.runs (addRoofRuns)", "roof_plan (passed to frontageMaterial)", "finish (passed to frontageMaterial)"],
+        "architecture": ["target", "origin", "parts (via architecture.js)", "overlay", "ground_anchor.location", "ground_anchor.offset_m", "massing_height_m", "body_color"]
+      },
+      "cross_feature_queries": [
+        {"name": "elevation(x, z)", "reads": "terrain grid, triangle-split bilinear on ~9.9 m spacing (pilot 163x150)", "radius_m": "one grid cell around every vertex of every emitted mesh; covers the full extent of unclipped ways/footprints, not just the tile square"},
+        {"name": "roadDecks (bridgeElevation of deck_axis)", "reads": "geography feature with deck_axis, keyed by its id; consumed by deck_outline_id, deck_stair.target, start/end_deck_join.target, landmark view 'deck'", "radius_m": "reference by id, no radius"},
+        {"name": "namedDecks (bridge centerline by name)", "reads": "kind=bridge structure=centerline LineString whose name equals a structure=deck-outline feature's name; bridge polygons with the same name drape on it", "radius_m": "reference by name, no radius"},
+        {"name": "roof_access ramp -> building", "reads": "roof_access.target building id; if architecture spec exists the ramp is merged into the landmark mesh of addBuildings", "radius_m": "reference by id, no radius"},
+        {"name": "architecture spec -> feature", "reads": "spec.target equals building or geography feature id", "radius_m": "reference by id, no radius"},
+        {"name": "deck ways rebuild", "reads": "all geography features with deck_outline_id === deck id, re-run through buildStreetSpace on the deck height", "radius_m": "reference by id, no radius"}
+      ]
+    },
+    "street-space.js": {
+      "scene_sections": ["geography"],
+      "feature_props": {
+        "geography": ["geometry (LineString for road/path/platform; Polygon platform; Point platform/crossing/signal/sign)", "kind (road, path, platform, crossing, signal, sign)", "tunnel", "indoor", "location", "architecture_target", "roof_access (presence)", "deck_outline_id", "deck_stair.target", "layer", "width", "width_m", "lanes", "highway (cycleway, track, steps)", "footway (crossing)", "bicycle", "segregated", "foot", "cycleSurface", "footSurface", "surface", "cycleway.left", "cycleway.right", "cycleway.both", "plazaPavingSpans", "laneFinish", "transitLanes", "sidewalk.left", "sidewalk.right", "sidewalkSurface.left", "sidewalkSurface.right", "trolleyWire", "start_deck_join.target", "start_deck_join.width_m", "end_deck_join.target", "end_deck_join.width_m", "bearing", "purpose (signal head height and lens count)", "plateIndex", "code (sign face texture)", "roadBearing", "shelter", "roadWidth", "markings", "crossing"]
+      },
+      "cross_feature_queries": [
+        {"name": "segment nodes (junction wedge fill, lane-marking gaps)", "reads": "every road LineString vertex keyed by x,z rounded to 0.01 m plus layer; degree and max widthOf/2", "radius_m": 0, "note": "exact shared vertex, but needs every road that touches any vertex of the tile's roads, wherever its first vertex lies"},
+        {"name": "mappedPath (suppress modeled sidewalk where a mapped path runs)", "reads": "path segments (kind, footway, highway, layer) in 24 m grid; test point at road half-width + 1.25 m, tolerance 3.7 m", "radius_m": 14.6, "note": "half width + 1.25 + 3.7; pilot max road width 19.2 m"},
+        {"name": "platform orientation (no roadBearing)", "reads": "nearest road segment in the 24 m segment grid (41 pilot platforms lack roadBearing)", "radius_m": 24},
+        {"name": "deck join blend", "reads": "start_deck_join/end_deck_join.target -> roadDecks; blends over the last min(20 m, way length)", "radius_m": "reference by id, no radius"},
+        {"name": "pavingAt (exported as group.userData.pavingAt)", "reads": "pavement/stone strips of paths and modeled sidewalks, indexed with their half width in a 24 m grid", "radius_m": 12.1, "note": "sidewalk outer edge = road half width + 2.5 m; a point qualifies inside radius - 0.15"},
+        {"name": "elevation(x, z) / deck(x, z)", "reads": "terrain grid or deck function", "radius_m": "per vertex"}
+      ]
+    },
+    "vegetation.js": {
+      "scene_sections": ["vegetation (falls back to geography only when vegetation is absent)"],
+      "feature_props": {
+        "vegetation": ["id (hash seed: rotation, missing height, width jitter, colour)", "geometry (Point)", "kind ('tree')", "tunnel", "indoor", "location", "form", "leaf_type (only when form is missing/unknown)", "height_m", "crown_diameter_m", "trunk_diameter_m"]
+      },
+      "cross_feature_queries": [
+        {"name": "pavingAt(x, z)", "reads": "street-space paving strips (pit height offset, pit orientation from strip from/to, size from radius)", "radius_m": 12.1},
+        {"name": "elevation(x, z)", "reads": "terrain at tree and at +/-0.5 m for pit normal", "radius_m": 0.5},
+        {"name": "LOD cells", "reads": "320 m cells in scene metres (internal, no data)", "radius_m": 70}
+      ]
+    },
+    "building-fabric.js": {
+      "scene_sections": ["buildings"],
+      "feature_props": {
+        "buildings": ["id (seedFor: roof palette, roof finish choice, wall palette)", "fabric.family", "fabric.roof", "height_m", "floors", "finish.roof_material", "finish.roof_color", "finish.wall_color", "roof_plan.finish", "roof_plan.color", "roof_plan.runs[].rise_m"]
+      },
+      "cross_feature_queries": [{"name": "elevation(x, z)", "reads": "terrain under every footprint vertex and entrance", "radius_m": "per vertex"}]
+    },
+    "fabric-roofs.js": {
+      "scene_sections": [],
+      "feature_props": {"buildings": ["(fabric.roof name and height_m passed in from building-fabric.js; footprint shape)"]},
+      "cross_feature_queries": []
+    },
+    "roofs.js": {
+      "scene_sections": [],
+      "feature_props": {"buildings": ["(roof_shape and height passed in from geometry.js: gabled, hipped, pyramidal, dome, shed)"]},
+      "cross_feature_queries": [{"name": "elevation(x, z)", "reads": "terrain along the footprint boundary", "radius_m": "per vertex"}]
+    },
+    "roof-plans.js": {
+      "scene_sections": [],
+      "feature_props": {"buildings": ["roof_shape", "finish.roof_color", "roof_plan.color", "roof_plan.finish", "roof_plan.runs[].kind", "roof_plan.runs[].axis", "roof_plan.runs[].width_m", "roof_plan.runs[].rise_m"]},
+      "cross_feature_queries": []
+    },
+    "architecture.js": {
+      "scene_sections": ["architecture (spec passed in)"],
+      "feature_props": {"architecture": ["origin", "parts[].kind (mesh, beam, box, cylinder, sphere)", "parts[].color", "parts[].vertices", "parts[].faces", "parts[].start", "parts[].end", "parts[].radius", "parts[].sides", "parts[].size", "parts[].top", "parts[].bottom", "parts[].height", "parts[].yaw", "parts[].center"]},
+      "cross_feature_queries": [{"name": "baseAt(x, z)", "reads": "constant base, deck or terrain supplied by geometry.js", "radius_m": "per vertex"}]
+    },
+    "land-cover.js": {
+      "scene_sections": ["land_cover", "bbox"],
+      "feature_props": {"land_cover": ["geometry (Polygon/MultiPolygon, all rings)", "cover"]},
+      "cross_feature_queries": [{"name": "parcel raster", "reads": "every polygon that intersects the raster extent (scene bbox today, tile bbox in v3)", "radius_m": "polygon intersection, not first vertex"}]
+    },
+    "fabric-materials.js": {"scene_sections": [], "feature_props": {"buildings": ["(fabric.family, finish.wall_color and roof finish passed in; familyNames is used by the inspector)"]}, "cross_feature_queries": []},
+    "terrain-palette.js": {"scene_sections": [], "feature_props": {}, "cross_feature_queries": []},
+    "plaza-material.js": {"scene_sections": [], "feature_props": {"geography": ["pavingFinish.slab_m", "pavingFinish.bands[].material", "pavingFinish.bands[].width_m", "pavingFinish.bands[].lines"]}, "cross_feature_queries": []},
+    "main.js": {
+      "scene_sections": ["version", "kind", "bbox", "title", "sources", "landmarks", "street_views", "road_views", "terrain.datum", "architecture (length only)", "geography (any kind water/bridge -> credits note)", "buildings.features (presence check, legend counts)"],
+      "feature_props": {
+        "views": ["id", "name", "lon", "lat", "deck (roadDecks id)", "comparison", "camera.look_at", "camera.offset", "camera.eye", "camera.eye_height_m", "camera.target_height_m", "camera.min_distance_m", "approach.look_at", "approach.eye", "approach.eye_height_m", "approach.target_height_m", "approach.offset"],
+        "buildings": ["height_status (legend counts, assumption filter)"]
+      },
+      "cross_feature_queries": [{"name": "view deck elevation", "reads": "model.roadDecks.get(view.deck)", "radius_m": "reference by id; the deck's tile must be loaded before the camera is placed (no pilot view sets deck today)"}]
+    },
+    "street-atlas.js": {
+      "scene_sections": ["v2 street-atlas manifest tiles[].bbox, tiles[].file"],
+      "feature_props": {"geography": ["kind", "osmId", "tunnel", "indoor", "deck_outline_id", "highway", "width", "geometry"]},
+      "cross_feature_queries": [{"name": "tile load", "reads": "atlas tiles whose bbox intersects the view box; indices not used by the client", "radius_m": "bbox intersection"}],
+      "note": "v2 atlas path; builds a v1 scene and then uses the same generators, so the allow-lists above also apply to it."
+    }
+  },
+  "render_allowlist": {
+    "outdoor_advertising": {"top": ["id", "geometry"], "properties": ["kind", "mount", "renderable", "rotation_deg", "width_m", "height_m", "base_height_m", "total_height_m", "cap", "faces", "support_count", "lighting", "creativeId"]},
+    "street_lighting": {"top": ["id", "geometry"], "properties": ["style", "heads", "height", "material", "streetBearing", "bridgeOutline"]},
+    "buildings": {"top": ["id", "geometry"], "properties": ["height_m", "height_status", "buildingLight", "floors", "roof_shape", "fabric.family", "fabric.roof", "finish.roof_material", "finish.roof_color", "finish.wall_color", "roof_plan.finish", "roof_plan.color", "roof_plan.runs", "roof_plan.zones (paintFrontage colour zones)", "vacant_treatment", "wall_art"]},
+    "geography": {"top": ["id", "geometry"], "properties": ["kind", "hydroSurface", "name (bridge, deck-outline, platform and road only)", "osmId (road only)", "structure", "tunnel", "tunnel_type", "indoor", "location", "layer", "architecture_target", "deck_axis", "bank_samples", "deck_outline_id", "deck_stair", "start_deck_join", "end_deck_join", "roof_access", "width", "width_m", "lanes", "highway", "footway", "bicycle", "segregated", "foot", "surface", "cycleSurface", "footSurface", "sidewalk", "sidewalkSurface", "cycleway", "transitLanes", "laneFinish", "plazaPavingSpans", "trolleyWire", "motorDirections", "maxspeed", "maxspeed:forward", "maxspeed:backward", "gauge_mm", "sport", "pavingFinish.slab_m", "pavingFinish.bands", "bearing", "purpose", "plateIndex", "code", "roadBearing", "roadWidth", "shelter", "markings", "crossing", "platformVersion", "shelterOutlines", "equipment", "adPanels", "shelterFamily", "roofProfile", "bridge", "deck_lift_m", "standalone_deck", "deck_profile", "gtfsXY", "platformCode", "trolleyWireDirections", "supportId", "mount", "stackIndex", "armEnd", "armLength_m", "height_m", "wireHeight_m", "anchors", "colour", "turnRadius_m", "innerRadius_m", "outerRadius_m", "turnCentre", "turnAngle_deg", "sweptWidth_m"], "drop_features": ["kind=tree when a vegetation section exists", "kind=regulated (no geometry in v1)"]},
+    "vegetation": {"top": ["id", "geometry"], "properties": ["kind", "form", "leaf_type", "height_m", "crown_diameter_m", "trunk_diameter_m", "tunnel", "indoor", "location"]},
+    "land_cover": {"top": ["geometry"], "properties": ["cover"]},
+    "architecture": ["target", "origin", "parts", "overlay", "ground_anchor", "massing_height_m", "body_color", "monument_deck"],
+    "terrain": ["bbox", "rows", "columns", "elevations", "datum (manifest)"],
+    "manifest": ["version", "kind", "origin", "tile_size_m", "bbox", "title", "sources", "landmarks", "street_views", "road_views", "metrics", "terrain.datum", "has_architecture", "has_water_or_bridge"]
+  },
+  "inspector_only": {
+    "buildings": ["name", "height_method", "floors_source", "roof_source", "footprint_source", "height_source", "finish.wall_material", "finish.source", "roof_plan.evidence", "roof_plan.source"],
+    "geography": ["widthStatus", "direction", "directionBasis", "evidence", "position", "appearance", "inventory", "access", "maxspeed", "source", "name (non-bridge features: inspector heading)"],
+    "vegetation": ["species", "genus", "evidence.species", "evidence.position", "evidence.height", "evidence.crown", "evidence.trunk", "dimensionSources", "surveyDate", "flaggedInventoryHeightM", "inventoryId", "sourceUrl", "osmId"],
+    "architecture": ["name", "family", "evidence", "sources"],
+    "land_cover": [],
+    "note": "The inspector also reads render properties (kind, highway, surface, width, lanes, transitLanes, trolleyWire, markings, shelter, code, purpose, bearing, form, height_m, crown_diameter_m, trunk_diameter_m, height_status, floors, roof_shape, fabric.family, fabric.roof, finish.roof_color, finish.wall_color, finish.roof_material) and feature.id; the properties file must merge with the render feature, not replace it. Pilot inspector-only bytes: buildings 313,754; geography 205,822; vegetation 4,090,307; architecture 22,033; total 4,631,916."
+  },
+  "unused_in_data": {
+    "buildings": {"props": ["footprint_area_m2", "osm_attribute_reference", "building_type", "fabric.context"], "bytes": 80438},
+    "geography": {"props": ["attribution", "sourceTimestamp", "sourceUrl", "osmType", "osmId", "support", "oneway", "installed", "roadId", "trolleybus", "bus", "mappedSidePaths", "waterType", "connection", "carriageway_width_m", "height", "leaf_type", "all properties of kind=tree (2,916 features, 2,470 duplicate vegetation ids) and kind=regulated (134)"], "bytes": 1021123, "whole_features": {"tree": 1018054, "regulated": 47520}, "note": "1,021,123 counts unused keys on all features, including every key of tree/regulated features; dropping those features whole removes 1,065,574 bytes including geometry."},
+    "vegetation": {"props": ["speciesLabel", "inventorySpeciesCode", "conditionCode", "osmTimestamp", "speciesSource", "leafType", "coverId"], "bytes": 1122841},
+    "land_cover": {"props": ["sourceUrl", "inventoryId", "status", "mowingType", "zone", "sourceTimestamp", "sourceTag", "materialStatus", "geometryStatus", "leafType", "id"], "bytes": 468923},
+    "architecture": {"props": ["variant"], "bytes": 571},
+    "terrain": {"props": ["coverage", "source"], "bytes": 97},
+    "metrics": {"props": ["whole section (game never reads it)"], "bytes": 39614},
+    "note": "Unused by the game, but sourceUrl/attribution/sourceTimestamp/osmId/status fields are provenance required by AGENTS.md: keep them in the properties file or in a per-tile source table, not in the render file."
+  },
+  "size_estimate_pilot": {
+    "v1_scene_bytes": 19152625,
+    "sections_v1_bytes": {"vegetation": 8224203, "architecture": 4318753, "geography": 3380092, "land_cover": 1903895, "buildings": 1177135, "terrain": 158693, "metrics": 38770, "other_manifest": 13700},
+    "render_bytes_by_section": {"vegetation": 2740411, "architecture": 4296554, "geography": 1117709, "land_cover": 1397141, "buildings": 736657, "terrain": 158574},
+    "render_total_bytes": 10447046,
+    "render_total_bytes_coordinates_rounded": 9462537,
+    "rounding_used": "lon/lat 7 decimals (~1 cm), other floats 3 decimals (architecture vertices mm)",
+    "properties_file_inspector_only_bytes": 4631916,
+    "note": "Render data is 54.5 % of the v1 file (10.4 MB vs 19.2 MB; 9.5 MB with rounding). Architecture parts (mesh vertices 2.69 MB + faces 1.01 MB) are 41 % of the render data and are not reducible by the allow-list; binary tiles (2.7) or quantised vertices are the next lever. Per-tile render size in the pilot (500 m city grid, 16 tiles): max 1.30 MB, then 1.16, 1.06, 1.00 MB."
+  },
+  "context_radius": {
+    "radius_queries_m": {"platform_orientation": 24, "sidewalk_vs_mapped_path": 14.6, "paving_at_tree": 12.1, "junction_nodes": 0, "tree_pit_normal": 0.5},
+    "recommended_m": 30,
+    "measured_from": "the tile's content bounds (union of its features' geometry), not the 500 m square: with first-vertex assignment pilot ways reach up to 1,380 m outside their tile (p99 62.5 m), buildings up to 66.8 m (p99 32.6 m), land cover up to 405 m",
+    "reference_joins_not_radius": ["deck_axis <- deck_outline_id, deck_stair.target, start_deck_join.target, end_deck_join.target, view.deck", "bridge centerline <-> deck-outline/bridge polygon by name", "roof_access.target -> building and its architecture spec", "architecture.target -> building or geography feature (assign spec with its target, not by spec origin)", "junction nodes: every road sharing a rounded vertex with any of the tile's roads"]
+  },
+  "atlas_grid": {
+    "source": "harness/street_atlas.py Atlas.add",
+    "origin": "config bbox south-west corner (west=25.02, south=54.56) in degrees",
+    "tile_size": "0.014 deg lon x 0.009 deg lat = 900.6 m x 1000.2 m at the city centre latitude 54.70 (not square, not a multiple of 500 m)",
+    "indexing": "column = floor((x - west)/0.014), row = floor((y - south)/0.009) of shapely representative_point; row grows northward; file name streets-<column>-<row>-<hash>.json; tile bbox = actual extent of its features",
+    "tiles_built": 525,
+    "city_frame": "configs/vilnius.json has no 'origin' key yet; bbox [25.02, 54.56, 25.49, 54.84]; centre (25.255, 54.70), metresLon 64,327 m/deg; extent 30.23 km x 31.12 km -> 61 x 63 tiles of 500 m",
+    "can_share_indices": false,
+    "finding": "The current atlas grid cannot share indices with a 500 m metric grid: different units (degrees), different origin (SW corner vs city-frame origin), row direction opposite to game z, and 900.6/500 and 1000.2/500 are not integers. The client (street-atlas.js) selects tiles only by tiles[].bbox intersection and never by column/row, so switching Atlas.add to floor(x/500), floor(z/500) in the city frame is a local harness change (key + file name) with no client change. Recommendation: add origin [25.255, 54.70] (bbox centre, same formula as geometryFor) to configs/vilnius.json, index both scene and atlas tiles as column = floor(x/500), row = floor(z/500) with z positive southward (negative indices allowed, or offset by the NW corner -31/-32), and regenerate the atlas (about 4x more, smaller street tiles)."
+  },
+  "notes": [
+    "Update 2026-12-05: road-flow.js builds traffic junction keys from road name || osmId, so kind=road features keep name and osmId in render files (decision by the lead); every other kind keeps osmId in the properties file and name only for bridge, deck-outline and platform.",
+    "Update 2026-12-05 (harness/scene_tiles.py): added render inputs found later: architecture.monument_deck (geometry.js monumentDecks); geography hydroSurface, bank_samples, deck_lift_m, standalone_deck (geometry.js decks/water), bridge (transport-stops.js curbFrame), platformVersion (street-space.js), shelterOutlines, equipment, adPanels, shelterFamily, roofProfile and platform name (transport-stops.js), gtfsXY and platformCode (fleet-demo.js); pavingFinish narrowed to slab_m and bands (plaza-material.js) so its sourceUrl stays in the properties file. transport-stops.js curbFrame searches roads within 38 m of a platform, so platforms use a 40 m context radius. tests/test_scene_tiles.py greps the generators for property reads and fails on any key outside this list or its ignore list.",
+    "feature.id is a render input, not only an inspector key: vegetation.js and building-fabric.js hash it for seeds, and geometry.js uses it for architecture/roadDecks/roof-access joins. Land cover ids are not read.",
+    "vegetation.js reads leaf_type but the vegetation section stores leafType (2,483 trees). No pilot effect because every tree has a valid form; the exporter should not rename silently.",
+    "Geography carries 2,916 kind=tree features (1.02 MB); whenever a vegetation section exists they are never rendered or pickable, including 446 not present in vegetation. Drop from render file; flag the 446 as a pre-existing gap, not a v3 regression.",
+    "Terrain: a one-sample shared border is not enough. Unclipped buildings and ways sample elevation() far outside their tile (up to 1.38 km for the Neris polygon and long paths). Each tile's terrain grid must cover its content bounds plus one sample, or long area features (water) should be clipped; elevation is the same global grid so overlaps agree exactly.",
+    "Land cover is rasterised per tile, so polygons must go to every tile they intersect (135 of 2,223 pilot polygons span tiles), not by first vertex.",
+    "Splitting long ways at tile borders would change output: lane dashes (9 m), cycle stencils (38 m) and sidewalk 4 m steps are phased from the way start, and split ends lose the mitred normal. Keep ways whole as the plan says.",
+    "Architecture specs follow their target (29 buildings, 4 geography features), not their origin tile; the spec and the target can fall into different 500 m tiles.",
+    "Bridge deck surfaces drape on namedDecks matched by name, a cross-feature join the plan does not list; keep same-name bridge centerline, deck-outline and bridge polygons in the deck tile.",
+    "Street-space junction fill and lane-marking gaps depend on the degree of shared vertices across all roads; context roads must take part in node degree but emit no geometry.",
+    "Inspector reads both render and inspector-only fields (see inspector_only.note); the selected feature shown must be the merge of render feature and props-file record."
+  ]
+}

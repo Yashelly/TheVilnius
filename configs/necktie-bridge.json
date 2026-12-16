@@ -1,0 +1,56 @@
+{
+  "id": "necktie-bridge",
+  "title": "Necktie Bridge",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.19866,
+    54.689252,
+    25.20246,
+    54.691452
+  ],
+  "landmarks": [
+    {
+      "id": "necktie-bridge",
+      "name": "Necktie Bridge",
+      "lon": 25.20056,
+      "lat": 54.690352,
+      "camera": {
+        "eye": [
+          25.20072,
+          54.68998
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.20056,
+          54.690352
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.200178,
+          54.690477
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.20074,
+          54.690298
+        ],
+        "target_height_m": 2.2,
+        "min_distance_m": 1
+      }
+    }
+  ],
+  "footbridge_decks": {
+    "226261187": {
+      "name": "Necktie Bridge",
+      "width_m": 3.3,
+      "width_method": "Visual estimate from the artist’s installation photographs.",
+      "deck_lift_m": 0.5
+    }
+  },
+  "architecture_file": "vilnius-necktie-bridge-architecture.json"
+}

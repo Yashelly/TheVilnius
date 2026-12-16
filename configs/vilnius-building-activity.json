@@ -1,0 +1,128 @@
+{
+  "registry_municipality": 13,
+  "clock": {
+    "timeZone": "Europe/Vilnius",
+    "date": "2026-12-04",
+    "latitude": 54.7,
+    "longitude": 25.255
+  },
+  "facades": {
+    "building-grpk-b95feca9-eb69-43a4-8414-5a7df1c3276b": {
+      "style": "cool-tower",
+      "description": "Cool exterior wash and warm light through upper openings",
+      "source": "https://thinklight.lt/galerija/vilniaus-katedros-varpine/",
+      "reviewed": "2026-12-05",
+      "surfaces": {
+        "cool wash": [
+          "#ccc4ac",
+          "#e8e1d1",
+          "#f6f1e4",
+          "#aaa18e"
+        ],
+        "warm aperture": [
+          "#302e2a"
+        ]
+      },
+      "name": "Cathedral belfry",
+      "status": "documented"
+    },
+    "building-osm-way-387669997": {
+      "style": "brick-front",
+      "description": "Architectural illumination documented by the operator. Warm brickwork and intensity are estimated.",
+      "source": "https://www.vilniausapsvietimas.lt/naujienos/sviesos-galia-architekturinis-skyrius-apsviecia-vilniu-ir-jo-istorija/",
+      "reviewed": "2026-12-05",
+      "surfaces": {
+        "warm wash": [
+          "#ab513a",
+          "#ce7853"
+        ]
+      },
+      "name": "St Anne's Church",
+      "status": "documented"
+    }
+  },
+  "frontage_glazing": [
+    "#56676c",
+    "#3c555b",
+    "#4f5958",
+    "#354a52",
+    "#43565a",
+    "#53828a",
+    "#638d95",
+    "#4e717e",
+    "#637574"
+  ],
+  "glazing": {
+    "building-grpk-d1866950-e94c-43c7-8d05-b9f6d9d5fe51": [
+      "#4e677e",
+      "#647e96",
+      "#8196ab",
+      "#a0b1bd",
+      "#bdccd2"
+    ]
+  },
+  "registered_uses": {
+    "residential": [110, 120, 140, 150, 160, 170, 291],
+    "office": [
+      210
+    ],
+    "hotel": [
+      202
+    ],
+    "retail": [212, 214, 216],
+    "industrial": [222, 224, 298],
+    "public": [225, 226, 228, 230, 232, 234, 292],
+    "service": [220, 240, 270, 296]
+  },
+  "window_profiles": {
+    "status": "Estimated",
+    "method": "Share of upper-floor windows lit per local hour (index 0 = 00:00), weekday Mo-Fr and weekend Sa-Su, interpolated linearly between hours. Hand-set from typical occupancy: housing bright in the evening and sparse after midnight, offices nearly dark at night with a few lit floors, hotels and retail in between. No measured brightness or occupancy data.",
+    "reviewed": "2026-12-10",
+    "used_by": "?night=2 (docs/evidence/night-look/REPORT.md)",
+    "profiles": {
+      "residential": {
+        "weekday": [0.12, 0.07, 0.05, 0.04, 0.04, 0.06, 0.18, 0.3, 0.2, 0.08, 0.06, 0.06, 0.06, 0.06, 0.07, 0.12, 0.26, 0.38, 0.46, 0.5, 0.5, 0.45, 0.34, 0.2],
+        "weekend": [0.16, 0.1, 0.06, 0.05, 0.04, 0.04, 0.06, 0.12, 0.2, 0.2, 0.12, 0.08, 0.07, 0.07, 0.08, 0.14, 0.28, 0.4, 0.46, 0.5, 0.5, 0.47, 0.38, 0.26]
+      },
+      "office": {
+        "weekday": [0.03, 0.02, 0.02, 0.02, 0.02, 0.03, 0.08, 0.3, 0.6, 0.72, 0.75, 0.75, 0.72, 0.74, 0.74, 0.72, 0.66, 0.52, 0.32, 0.18, 0.1, 0.06, 0.04, 0.03],
+        "weekend": [0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.02, 0.03, 0.06, 0.1, 0.12, 0.12, 0.12, 0.12, 0.12, 0.1, 0.08, 0.06, 0.05, 0.04, 0.03, 0.03, 0.02, 0.02],
+        "lit_by_floor": true
+      },
+      "retail": {
+        "weekday": [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.04, 0.1, 0.4, 0.66, 0.76, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.78, 0.74, 0.62, 0.4, 0.12, 0.05],
+        "weekend": [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.06, 0.2, 0.5, 0.72, 0.76, 0.76, 0.76, 0.76, 0.76, 0.76, 0.76, 0.72, 0.66, 0.52, 0.3, 0.1, 0.04]
+      },
+      "hotel": {
+        "weekday": [0.2, 0.14, 0.11, 0.1, 0.1, 0.12, 0.22, 0.3, 0.24, 0.15, 0.12, 0.12, 0.12, 0.12, 0.13, 0.16, 0.24, 0.32, 0.38, 0.42, 0.44, 0.44, 0.38, 0.28],
+        "weekend": [0.24, 0.16, 0.12, 0.1, 0.1, 0.1, 0.14, 0.22, 0.26, 0.2, 0.14, 0.12, 0.12, 0.12, 0.13, 0.16, 0.24, 0.32, 0.38, 0.42, 0.44, 0.44, 0.4, 0.32]
+      },
+      "public": {
+        "weekday": [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.06, 0.24, 0.56, 0.64, 0.66, 0.66, 0.64, 0.64, 0.62, 0.56, 0.44, 0.28, 0.16, 0.09, 0.06, 0.05, 0.04, 0.03],
+        "weekend": [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.04, 0.06, 0.1, 0.12, 0.12, 0.12, 0.12, 0.12, 0.1, 0.08, 0.06, 0.05, 0.04, 0.03, 0.03, 0.03, 0.03],
+        "lit_by_floor": true
+      },
+      "industrial": {
+        "weekday": [0.06, 0.06, 0.06, 0.06, 0.06, 0.08, 0.2, 0.44, 0.6, 0.62, 0.62, 0.62, 0.62, 0.62, 0.6, 0.56, 0.44, 0.28, 0.16, 0.1, 0.08, 0.07, 0.06, 0.06],
+        "weekend": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.06, 0.08, 0.12, 0.14, 0.14, 0.14, 0.14, 0.14, 0.14, 0.12, 0.1, 0.08, 0.07, 0.06, 0.06, 0.05, 0.05, 0.05],
+        "lit_by_floor": true
+      },
+      "continuous": {
+        "weekday": [0.42, 0.4, 0.38, 0.38, 0.38, 0.4, 0.46, 0.54, 0.6, 0.62, 0.62, 0.62, 0.62, 0.62, 0.62, 0.62, 0.6, 0.58, 0.56, 0.54, 0.52, 0.5, 0.48, 0.45],
+        "weekend": [0.42, 0.4, 0.38, 0.38, 0.38, 0.4, 0.44, 0.5, 0.56, 0.58, 0.58, 0.58, 0.58, 0.58, 0.58, 0.58, 0.56, 0.55, 0.54, 0.52, 0.5, 0.48, 0.46, 0.44]
+      },
+      "unknown": {
+        "weekday": [0.06, 0.04, 0.03, 0.03, 0.03, 0.04, 0.08, 0.14, 0.16, 0.14, 0.12, 0.12, 0.12, 0.12, 0.12, 0.14, 0.18, 0.22, 0.24, 0.24, 0.22, 0.18, 0.12, 0.08],
+        "weekend": [0.07, 0.05, 0.04, 0.03, 0.03, 0.03, 0.05, 0.08, 0.12, 0.14, 0.14, 0.14, 0.14, 0.14, 0.14, 0.14, 0.18, 0.22, 0.24, 0.24, 0.22, 0.19, 0.14, 0.09]
+      }
+    },
+    "hours_open": 0.7,
+    "hours_closed": 0.025,
+    "tall_building": {
+      "from_m": 60,
+      "factor": 0.65,
+      "note": "Estimated: residential and mixed towers above 60 m have smaller flats per window bay and more vacant units; their lit share is scaled by this factor."
+    }
+  },
+  "night_lighting": "Lit buildings and structures under ?night=2 come from the night lighting inventory (vilnius-night-lighting-profile.json, docs/NIGHT-LIGHTING.md). The facades above are the authored landmark lights of the default look."
+}

@@ -1,0 +1,52 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "id": "domus-pro",
+  "title": "Domus Pro Shopping Centre",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "bbox": [
+    25.2227,
+    54.73865,
+    25.22655,
+    54.74142
+  ],
+  "landmarks": [
+    {
+      "id": "domus-pro",
+      "name": "Domus Pro Shopping Centre",
+      "lon": 25.224518,
+      "lat": 54.739868,
+      "camera": {
+        "eye": [
+          25.2276,
+          54.73918
+        ],
+        "eye_height_m": 73,
+        "look_at": [
+          25.22495,
+          54.73968
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 6
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-96581345": {
+      "name": "Domus Pro Shopping Centre",
+      "height_m": 9,
+      "height_method": "Estimated retail parapet from the project photographs.",
+      "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+    },
+    "building-osm-way-348013604": {
+      "name": "Domus Pro Business Centre",
+      "height_m": 24,
+      "height_method": "Six mapped office levels and the architects’ construction history. The storey heights are estimated.",
+      "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+    }
+  },
+  "architecture_file": "vilnius-domus-pro-architecture.json"
+}

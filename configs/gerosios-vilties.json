@@ -1,0 +1,103 @@
+{
+  "id": "gerosios-vilties",
+  "title": "Gerosios Vilties Roundabout",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2328,
+    54.66708,
+    25.24408,
+    54.670964
+  ],
+  "landmarks": [
+    {
+      "id": "velga",
+      "name": "Velga",
+      "lon": 25.238895,
+      "lat": 54.67026,
+      "camera": {
+        "offset": [
+          -68,
+          46,
+          71
+        ],
+        "target_height_m": 17,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "road_views": [
+    {
+      "id": "gerosios-vilties",
+      "name": "Gerosios Vilties Roundabout",
+      "lon": 25.237868,
+      "lat": 54.669664,
+      "camera": {
+        "offset": [
+          49,
+          26,
+          61
+        ],
+        "target_height_m": 4
+      },
+      "osm_bridge_way": "28721041",
+      "osm_bridge_outline": "1026836041",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 10.5,
+        "parallel_carriageways": [],
+        "deck_lift_m": 4.2,
+        "surface": "asphalt"
+      }
+    },
+    {
+      "id": "tukstantmecio-flyover",
+      "name": "Tūkstantmečio Street Flyover",
+      "lon": 25.23789,
+      "lat": 54.66909,
+      "camera": {
+        "offset": [
+          136,
+          91,
+          139
+        ],
+        "target_height_m": 5
+      },
+      "osm_bridge_way": "332753454",
+      "osm_bridge_outline": "463640798",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 18,
+        "axis_width_m": 9,
+        "parallel_carriageways": [
+          {
+            "way": "330857723",
+            "width_m": 9
+          }
+        ],
+        "deck_lift_m": 4.8,
+        "surface": "asphalt"
+      }
+    }
+  ],
+  "context_bridges": [
+    {
+      "id": "inner-footbridge",
+      "name": "Roundabout Footbridge",
+      "bridge_centerlines": [
+        "129859971"
+      ],
+      "straight_deck_rise_m": {
+        "129859971": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      "join_approaches": true
+    }
+  ],
+  "architecture_file": "vilnius-gerosios-vilties-architecture.json"
+}

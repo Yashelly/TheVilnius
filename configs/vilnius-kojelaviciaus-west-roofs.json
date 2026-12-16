@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1216704528": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Dark paired houses and an orange hipped roof on the bend. Reference kojelaviciaus-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1216704520": {
+      "color": "#b37b61",
+      "finish": "tile",
+      "evidence": "Dark paired houses and an orange hipped roof on the bend. Reference kojelaviciaus-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-59201800": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Dark paired houses and an orange hipped roof on the bend. Reference kojelaviciaus-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1216704524": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Dark paired houses and an orange hipped roof on the bend. Reference kojelaviciaus-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1216704525": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Dark paired houses and an orange hipped roof on the bend. Reference kojelaviciaus-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

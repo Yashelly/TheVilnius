@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-24571052",
+    "name": "Vilnius Old Theatre",
+    "recipe": "old_theatre",
+    "anchors": {
+      "east": [
+        25.2736483,
+        54.6809184
+      ],
+      "west": [
+        25.2732362,
+        54.6807765
+      ]
+    },
+    "evidence": "The theatre opened in 1913 and has housed several national companies. Open House and the Theatre Information Centre both document its architecture. The model uses broken red roof rising to a tall stage tower, triple entrance arcade below a balcony and curved central pediment. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/the-old-theatre-of-vilnius/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/3-rusu-dramos-teatras/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/24571052"
+      }
+    ]
+  }
+]

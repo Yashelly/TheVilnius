@@ -1,0 +1,61 @@
+[
+  {
+    "id": "lithuanian-hounds",
+    "name": "Lithuanian Hounds",
+    "target": "osm-node-3914381874-memorial-0",
+    "recipe": "hound_group",
+    "reviewed": "2026-12-05",
+    "observed": "Two adult hounds and a pup stand on one low rectangular stone slab. Their long muzzles point the same way, with hanging ears and space between the figures.",
+    "estimated": "Dimensions, pose, spacing, compass orientation, patina and camera height are visual estimates from the city photograph.",
+    "sources": [
+      {
+        "name": "Go Vilnius · photograph and sculptor credits",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/lithuanian-hounds"
+      },
+      {
+        "name": "Mapped sculpture",
+        "url": "https://www.openstreetmap.org/node/3914381874"
+      }
+    ],
+    "plinth_m": [
+      3.1,
+      0.16,
+      1.5
+    ],
+    "members": [
+      {
+        "offset_m": [
+          0.57,
+          -0.34
+        ],
+        "scale": 1.12,
+        "yaw_deg": 3
+      },
+      {
+        "offset_m": [
+          0.04,
+          0.21
+        ],
+        "scale": 0.93,
+        "yaw_deg": 5
+      },
+      {
+        "offset_m": [
+          -1.0,
+          0.35
+        ],
+        "scale": 0.61,
+        "yaw_deg": -4
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.29360224,
+        54.68603429
+      ],
+      "eye_height_m": 1.65,
+      "target_height_m": 0.62,
+      "min_distance_m": 1.5
+    }
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-347458861": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226044893": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-151239950": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226050148": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-347458859": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226044889": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226044894": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Individual contrasting roofs along the slope. Reference kojelaviciaus-bend. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

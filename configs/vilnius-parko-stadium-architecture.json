@@ -1,0 +1,22 @@
+[
+  {
+    "target": "osm-way-35216773-stadium-0",
+    "name": "Naujoji Vilnia Park Stadium",
+    "recipe": "parko_stadium",
+    "evidence": "The municipal environmental survey identifies this neighbourhood sports ground. The rounded grass oval and worn centre remain visible within the surrounding park trees. The map records football use. Heights, secondary details and colours are estimated.",
+    "sources": [
+      {
+        "name": "Exterior and significance reference",
+        "url": "https://aplinka.vilnius.lt/wp-content/uploads/2023/10/vilniaus-dirvozemio-monitroringas-2023.pdf#page=92"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/35216773"
+      }
+    ]
+  }
+]

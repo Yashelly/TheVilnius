@@ -1,0 +1,82 @@
+{
+  "id": "seb-arena",
+  "title": "SEB Arena",
+  "bbox": [
+    25.2308,
+    54.7057,
+    25.2369,
+    54.7097
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "seb-arena",
+      "name": "SEB Arena",
+      "lon": 25.23396,
+      "lat": 54.70729,
+      "camera": {
+        "eye": [
+          25.23573,
+          54.70649
+        ],
+        "eye_height_m": 48,
+        "look_at": [
+          25.23416,
+          54.7075
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.23544,
+          54.70677
+        ],
+        "eye_height_m": 4,
+        "look_at": [
+          25.23491,
+          54.706944
+        ],
+        "target_height_m": 7.0
+      }
+    },
+    {
+      "id": "sportima-arena",
+      "name": "Sportima Arena",
+      "lon": 25.23625,
+      "lat": 54.70811,
+      "camera": {
+        "offset": [
+          158,
+          64,
+          -76
+        ],
+        "target_height_m": 9
+      }
+    }
+  ],
+  "architecture_file": "vilnius-seb-arena-architecture.json",
+  "architecture_imports": {
+    "vilnius-sportima-architecture.json": [
+      "building-osm-way-297892394",
+      "building-osm-way-5974324"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-297892394": {
+      "name": "Sportima Arena North Wings",
+      "height_m": 6.7,
+      "height_method": "Estimated from the north wing facade and its height against the hall in exterior photography",
+      "url": "https://commons.wikimedia.org/wiki/File:Sportima_by_Augustas_Didzgalvis.jpg"
+    },
+    "building-osm-way-5974324": {
+      "name": "Sportima Arena",
+      "height_m": 25,
+      "height_method": "Estimated vault crown from the architectural exterior photograph and mapped hall width",
+      "url": "https://www.sportima.lt/"
+    }
+  }
+}

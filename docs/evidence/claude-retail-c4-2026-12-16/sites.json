@@ -1,0 +1,636 @@
+[
+ {
+  "premise": "node/44583604",
+  "chain": "iki",
+  "name": "Iki",
+  "host": "building-osm-way-24713965",
+  "window": "staneviciaus",
+  "address": "Fabijoniškių g. 2A",
+  "entrance": [
+   25.2448291,
+   54.7217623
+  ],
+  "entrance_osm": "node/3724716288",
+  "height_m": 5.7
+ },
+ {
+  "premise": "node/308815274",
+  "chain": "iki",
+  "name": "Iki Neris",
+  "host": "building-osm-way-226085428",
+  "window": "neris-riverfront",
+  "address": "Antakalnio g. 42",
+  "entrance": [
+   25.309668,
+   54.7032661
+  ],
+  "entrance_osm": "node/14072213291",
+  "hold": "multi-storey host (body 7.2 m, top 19.3 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "node/515621067",
+  "chain": "iki",
+  "name": "IKI Express Užupis",
+  "host": "building-osm-way-107473207",
+  "window": "uzupis",
+  "address": "Užupio g. 7",
+  "height_m": 11.6,
+  "hold": "an Express street shop: its frontage needs a verified exterior"
+ },
+ {
+  "premise": "node/621117353",
+  "chain": "iki",
+  "name": "IKI Senukai",
+  "host": "building-osm-way-251159467",
+  "window": "banginis",
+  "address": "P. Lukšio g. 34",
+  "entrance": [
+   25.3025022,
+   54.7105888
+  ],
+  "entrance_osm": "node/3306248879",
+  "height_m": 8.8
+ },
+ {
+  "premise": "node/661430990",
+  "chain": "iki",
+  "name": "IKI Jeruzalė",
+  "host": "building-osm-way-51850642",
+  "window": "jeruzales-market",
+  "address": "Jeruzalės g. 17",
+  "height_m": 6.5
+ },
+ {
+  "premise": "node/724279485",
+  "chain": "iki",
+  "name": "IKI Express Šopeno",
+  "host": "building-osm-way-58422527",
+  "window": "stotis",
+  "address": "Kauno g. 1A",
+  "entrance": [
+   25.2791463,
+   54.6727564
+  ],
+  "entrance_osm": "node/6174584420",
+  "hold": "multi-storey host (body 18.4 m, top 18.4 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "node/930414122",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-1238285616",
+  "window": "verkiai-gelezinio-vilko",
+  "address": "Ateities g. 10",
+  "hold": "multi-storey host (body 22.1 m, top 25.8 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "node/1659066907",
+  "chain": "iki",
+  "name": "Iki Pavilnys",
+  "host": "building-osm-way-181594869",
+  "window": "pavilnys-west",
+  "address": "Juodasis kel. 35",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "node/1836944729",
+  "chain": "iki",
+  "name": "Iki Žemyna",
+  "host": "building-osm-way-63106944",
+  "window": "pasilaiciai-south",
+  "address": "Žemynos g. 2",
+  "height_m": 5.5
+ },
+ {
+  "premise": "node/2190977498",
+  "chain": "iki",
+  "name": "IKI Cento Parko",
+  "host": "building-osm-way-1569924480",
+  "window": "parko-west",
+  "address": "Parko g. 14A",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "node/2744784434",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-149172345",
+  "window": "vanagine-gardens",
+  "address": "Molėtų pl. 47B",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "node/3957698066",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-403656307",
+  "window": "ateities-gardens",
+  "address": "Mokyklos g. 2C",
+  "hold": "not in the chain's locator (possibly closed or renamed)"
+ },
+ {
+  "premise": "node/4776577017",
+  "chain": "iki",
+  "name": "Iki Kapsai",
+  "host": "building-osm-way-78029382",
+  "window": "naujininkai-centre",
+  "address": "Kapsų g. 22",
+  "height_m": 6.3
+ },
+ {
+  "premise": "node/10213667971",
+  "chain": "iki",
+  "name": "Iki Express",
+  "host": "building-grpk-82d1bc71-b1c1-45e9-9bb8-fc4f37816aa2",
+  "window": "pilot",
+  "address": "None None",
+  "height_m": 14.0,
+  "hold": "an Express street shop: its frontage needs a verified exterior"
+ },
+ {
+  "premise": "node/12077703969",
+  "chain": "iki",
+  "name": "IKI Express",
+  "host": "building-osm-way-4871081",
+  "window": "stotis",
+  "address": "Geležinkelio g. 16",
+  "entrance": [
+   25.2849018,
+   54.6703949
+  ],
+  "entrance_osm": "node/3241139377",
+  "hold": "multi-storey host (body 10.5 m, top 19.0 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "node/13393272851",
+  "chain": "iki",
+  "name": "Iki",
+  "host": "building-osm-way-28137474",
+  "window": "antakalnis-centre",
+  "address": "Antakalnio g. 71",
+  "entrance": [
+   25.3160705,
+   54.7142492
+  ],
+  "entrance_osm": "node/14232902659",
+  "height_m": 7.3
+ },
+ {
+  "premise": "way/19782617",
+  "chain": "iki",
+  "name": "IKI Papartis",
+  "host": "building-osm-way-19782617",
+  "window": "lazdynai-estate",
+  "address": "Architektų g. 43",
+  "height_m": 7.7
+ },
+ {
+  "premise": "way/26729408",
+  "chain": "iki",
+  "name": "IKI Žvėryno Žiedas",
+  "host": "building-osm-way-26729408",
+  "window": "zverynas-blocks",
+  "address": "Žalioji g. 2",
+  "entrance": [
+   25.2477415,
+   54.6983246
+  ],
+  "entrance_osm": "node/3262547921",
+  "height_m": 4.6
+ },
+ {
+  "premise": "way/27266936",
+  "chain": "norfa",
+  "name": "Norfa XXL „Kometa“",
+  "host": "building-osm-way-27266936",
+  "window": "karoliniskes-blocks",
+  "address": "L. Asanavičiūtės g. 29",
+  "height_m": 7.2
+ },
+ {
+  "premise": "way/29285078",
+  "chain": "iki",
+  "name": "Iki",
+  "host": "building-osm-way-29285078",
+  "window": "staneviciaus",
+  "address": "S. Stanevičiaus g. 23",
+  "height_m": 8.9
+ },
+ {
+  "premise": "way/40010479",
+  "chain": "iki",
+  "name": "IKI Šaltinėlis",
+  "host": "building-osm-way-40010479",
+  "window": "zirmunai-zirmunu-2",
+  "address": "Žirmūnų g. 106E",
+  "entrance": [
+   25.2984304,
+   54.7258645
+  ],
+  "entrance_osm": "node/2598238746",
+  "height_m": 9.8
+ },
+ {
+  "premise": "way/51520418",
+  "chain": "iki",
+  "name": "Iki",
+  "host": "building-osm-way-51520418",
+  "window": "grigiskes-centre",
+  "address": "Kovo 11-osios g. 30",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/63416594",
+  "chain": "rimi",
+  "name": "Rimi Pašilaičiai",
+  "host": "building-osm-way-63416594",
+  "window": "pasilaiciai-south",
+  "address": "Medeinos g. 8",
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 57% of the footprint, lowest level 4.1 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/69909062",
+  "chain": "iki",
+  "name": "IKI Naujoji Vilnia",
+  "host": "building-osm-way-69909062",
+  "window": "linksmoji-estate",
+  "address": "Parko g. 34A",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/77461801",
+  "chain": "iki",
+  "name": "IKI Pavasaris",
+  "host": "building-osm-way-77461801",
+  "window": "lazdynai-estate",
+  "address": "Jonažolių g. 1",
+  "height_m": 7.2
+ },
+ {
+  "premise": "way/79865344",
+  "chain": "rimi",
+  "name": "Rimi Hyper",
+  "host": "building-osm-way-79865344",
+  "window": "zirmunai-north",
+  "address": "Kareivių g. 11A",
+  "entrance": [
+   25.2999801,
+   54.7180434
+  ],
+  "entrance_osm": "node/3358440471",
+  "height_m": 7.1,
+  "hold": "window not rebuildable on 2026-12-16: the municipal mowing service answered 400 and its source is not cached; entry kept in deferred-sites.json"
+ },
+ {
+  "premise": "way/96855057",
+  "chain": "iki",
+  "name": "IKI Buivydiškės",
+  "host": "building-osm-way-96855057",
+  "window": "virsuliskes-blocks",
+  "address": "Buivydiškių g. 17",
+  "entrance": [
+   25.2386152,
+   54.713592
+  ],
+  "entrance_osm": "node/3922618255",
+  "height_m": 7.6
+ },
+ {
+  "premise": "way/96867878",
+  "chain": "norfa",
+  "name": "Norfa",
+  "host": "building-osm-way-96867878",
+  "window": "zirmunai-north",
+  "address": "Kalvarijų g. 151",
+  "height_m": 9.9,
+  "hold": "window not rebuildable on 2026-12-16: the municipal mowing service answered 400 and its source is not cached; entry kept in deferred-sites.json"
+ },
+ {
+  "premise": "way/103703237",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-103703237",
+  "window": "casimir-north",
+  "address": "Šiaurės g. 37",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/104028057",
+  "chain": "iki",
+  "name": "IKI Cento Ąžuolas",
+  "host": "building-osm-way-104028057",
+  "window": "west",
+  "address": "Architektų g. 214",
+  "entrance": [
+   25.2175947,
+   54.6793895
+  ],
+  "entrance_osm": "node/3312604460",
+  "height_m": 7.8
+ },
+ {
+  "premise": "way/107218600",
+  "chain": "iki",
+  "name": "IKI Žirmūnai",
+  "host": "building-osm-way-107218600",
+  "window": "zirmunai-north",
+  "address": "Žirmūnų g. 145",
+  "entrance": [
+   25.2978591,
+   54.7225286
+  ],
+  "entrance_osm": "node/2598238695",
+  "height_m": 3.9,
+  "hold": "window not rebuildable on 2026-12-16: the municipal mowing service answered 400 and its source is not cached; entry kept in deferred-sites.json"
+ },
+ {
+  "premise": "way/126176918",
+  "chain": "iki",
+  "name": "IKI Rygos",
+  "host": "building-osm-way-126176918",
+  "window": "justiniskes-estate",
+  "address": "Rygos g. 41",
+  "entrance": [
+   25.2160543,
+   54.7188544
+  ],
+  "entrance_osm": "node/4965727769",
+  "height_m": 6.2
+ },
+ {
+  "premise": "way/149141472",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-149141472",
+  "window": "karoliniskes-blocks",
+  "address": "A. P. Kavoliuko g. 6",
+  "height_m": 6.3
+ },
+ {
+  "premise": "way/184198104",
+  "chain": "iki",
+  "name": "IKI Galgiai",
+  "host": "building-osm-way-184198104",
+  "window": "dvarcionys-centre",
+  "address": "Centrinė g. 62",
+  "hold": "not in the chain's locator (possibly closed or renamed)"
+ },
+ {
+  "premise": "way/196001969",
+  "chain": "norfa",
+  "name": "Norfa XXL",
+  "host": "building-osm-way-196001969",
+  "window": "pasilaiciai-south",
+  "address": "Ukmergės g. 298",
+  "height_m": 7.2
+ },
+ {
+  "premise": "way/233220893",
+  "chain": "rimi",
+  "name": "Rimi Express",
+  "host": "building-osm-way-233220893",
+  "window": "filaretai",
+  "address": "Zarasų g. 5A",
+  "height_m": 7.9,
+  "hold": "an Express street shop: its frontage needs a verified exterior"
+ },
+ {
+  "premise": "way/319563882",
+  "chain": "rimi",
+  "name": "Rimi Hypermarket",
+  "host": "building-osm-way-319563882",
+  "window": "justiniskes-east",
+  "address": "Rygos g. 8",
+  "height_m": 6.7
+ },
+ {
+  "premise": "way/333374696",
+  "chain": "iki",
+  "name": "IKI Geležinio Vilko",
+  "host": "building-osm-way-333374696",
+  "window": "skroblu-link",
+  "address": "Geležinio Vilko g. 9A",
+  "height_m": 5.1,
+  "hold": "window not rebuildable on 2026-12-16: the municipal mowing service answered 400 and its source is not cached; entry kept in deferred-sites.json"
+ },
+ {
+  "premise": "way/383033002",
+  "chain": "rimi",
+  "name": "Rimi Hyper",
+  "host": "building-osm-way-383033002",
+  "window": "snipiskes-north",
+  "address": "Linkmenų g. 22",
+  "entrance": [
+   25.2679238,
+   54.7056584
+  ],
+  "entrance_osm": "node/13567851179",
+  "height_m": 7.7
+ },
+ {
+  "premise": "way/400469305",
+  "chain": "iki",
+  "name": "IKI Antakalnis",
+  "host": "building-osm-way-400469305",
+  "window": "antakalnis-nemencines",
+  "address": "Nemenčinės pl. 2",
+  "entrance": [
+   25.3199512,
+   54.7241389
+  ],
+  "entrance_osm": "node/13565049659",
+  "height_m": 7.2
+ },
+ {
+  "premise": "way/426111386",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-426111386",
+  "window": "pakalnuciu-bank",
+  "address": "Parodų g. 1B",
+  "hold": "not in the chain's locator (possibly closed or renamed)"
+ },
+ {
+  "premise": "way/472527586",
+  "chain": "norfa",
+  "name": "Norfa",
+  "host": "building-osm-way-472527586",
+  "window": "parko-centre",
+  "address": "Genių g. 10A",
+  "entrance": [
+   25.4220511,
+   54.6881823
+  ],
+  "entrance_osm": "node/10002009840",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/485705160",
+  "chain": "norfa",
+  "name": "Norfa XXL",
+  "host": "building-osm-way-485705160",
+  "window": "liepkalnis-south",
+  "address": "Minsko pl. 3",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/559531116",
+  "chain": "iki",
+  "name": "Iki",
+  "host": "building-osm-way-559531116",
+  "window": "pasilaiciai-south",
+  "address": "Gabijos g. 36",
+  "height_m": 6.4
+ },
+ {
+  "premise": "way/698821887",
+  "chain": "iki",
+  "name": "IKI Visoriai",
+  "host": "building-osm-way-698821887",
+  "window": "visoriai",
+  "address": "Bajorų kel. 4",
+  "height_m": 8.8,
+  "hold": "window not rebuildable on 2026-12-16: the municipal mowing service answered 400 and its source is not cached; entry kept in deferred-sites.json"
+ },
+ {
+  "premise": "way/776587534",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-776587534",
+  "window": "zubiskes",
+  "address": "Fabriko g. 155",
+  "entrance": [
+   25.0647198,
+   54.6209822
+  ],
+  "entrance_osm": "node/8401811686",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/779857019",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-779857019",
+  "window": "justiniskes-estate",
+  "address": "Rygos g. 49",
+  "height_m": 6.1
+ },
+ {
+  "premise": "way/840887815",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-840887815",
+  "window": "pasilaiciai-south",
+  "address": "Pavilnionių g. 22",
+  "entrance": [
+   25.2177526,
+   54.7352011
+  ],
+  "entrance_osm": "node/8456913093",
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 19% of the footprint, lowest level 2.8 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/871707199",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-871707199",
+  "window": "pilaite-north",
+  "address": "Zujūnų g. 1",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/925925389",
+  "chain": "rimi",
+  "name": "Rimi Tarandė",
+  "host": "building-osm-way-925925389",
+  "window": "pasilaiciai-west",
+  "address": "Vaivadiškių g. 2",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/974697320",
+  "chain": "norfa",
+  "name": "Norfa XL",
+  "host": "building-osm-way-974697320",
+  "window": "grigiskes-east",
+  "address": "Kovo 11-osios g. 71",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1085857198",
+  "chain": "iki",
+  "name": "IKI Karaliaučius",
+  "host": "building-osm-way-1085857198",
+  "window": "pilaite-centre",
+  "address": "Karaliaučiaus g. 9D",
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 4% of the footprint, lowest level 2.6 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/1087564960",
+  "chain": "norfa",
+  "name": "Norfa - Salininkai",
+  "host": "building-osm-way-1087564960",
+  "window": "salininkai-centre",
+  "address": "Salininkų g. 129A",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1101535916",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-1101535916",
+  "window": "liudvinavas",
+  "address": "Lentvario g. 61A",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1103553021",
+  "chain": "iki",
+  "name": "IKI",
+  "host": "building-osm-way-1103553021",
+  "window": "vilkpede-centre",
+  "address": "Vaduvos g. 4A",
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 28% of the footprint, lowest level 4.4 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/1112017318",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-1112017318",
+  "window": "bucio-hills",
+  "address": "Džiaugsmo g. 116",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1113573720",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-1113573720",
+  "window": "pilaite-north",
+  "address": "Pilaitės pr. 65",
+  "entrance": [
+   25.1692741,
+   54.7108154
+  ],
+  "entrance_osm": "node/11204115654",
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 6% of the footprint, lowest level 2.6 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/1116194307",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-1116194307",
+  "window": "dvarcionys-centre",
+  "address": "Žvaigždikių g. 2",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1227191525",
+  "chain": "rimi",
+  "name": "Rimi",
+  "host": "building-osm-way-1227191525",
+  "window": "linksmoji-estate",
+  "address": "Linksmoji g. 66A",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ }
+]

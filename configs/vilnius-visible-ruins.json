@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "recent_abandoned_since": "2024-01-01",
+  "recent_ruin_since": "2026-01-01",
+  "mapped_ruin": {
+    "treatment": "mapped_ruin",
+    "evidence": "OpenStreetMap explicitly maps a ruin. The feature version date is not a survey date. Partial perimeter masonry, its material, height and gaps are a synthetic visual proxy. The mapped footprint is unchanged.",
+    "bay_m": 5.2,
+    "heights_m": [
+      0.83,
+      1.47,
+      0.62,
+      1.08,
+      0.96,
+      1.66,
+      0.53
+    ],
+    "width_m": 0.48,
+    "wall": "#81776a",
+    "cap": "#9d9281"
+  },
+  "sites": {
+    "building-osm-way-324554690": {
+      "treatment": "roof_damage",
+      "condition": "abandoned",
+      "name": "Lazdynų pilis",
+      "eave_m": 7.4,
+      "rise_m": 3.8,
+      "storeys": 2,
+      "roof_open_x_fraction": [
+        0.35,
+        0.65
+      ],
+      "wall": "#885346",
+      "trim": "#976253",
+      "base": "#7f7a6e",
+      "roof": "#7d4d40",
+      "opening": "#3e342b",
+      "frame": "#49423a",
+      "towers": [
+        [
+          0.1,
+          0.53,
+          1.5,
+          10.1
+        ],
+        [
+          0.88,
+          0.52,
+          1.35,
+          9.4
+        ]
+      ],
+      "evidence": "The uncompleted restaurant has red brick, fortress-like turrets and a pitched tiled roof. The 2025 fires destroyed a turret roof and approximately 250 square metres of roof. The remaining roof surfaces and exposed framing are an estimated post-fire interpretation based on the 2025 account and April 2026 mapped footprint. Exact loss position, standing turret dimensions, elevations and openings are estimated.",
+      "sources": [
+        {
+          "name": "Delfi, exterior and fire damage, 7 July 2025, updated 30 June 2026",
+          "url": "https://www.delfi.lt/news/daily/crime/gaisras-vilniuje-dega-lazdynu-pilis-120124154"
+        },
+        {
+          "name": "Lietuvos rytas, the January and July fires, 15 July 2025",
+          "url": "https://www.lrytas.lt/bustas/nekilnojamasis-turtas/2025/07/15/news/liepsnojanti-sostines-geda-lazdynu-pilis-negriaunama-net-po-teismo-sprendimo-38614579"
+        },
+        {
+          "name": "Diena, pre-fire brick turrets and slit windows, 2007",
+          "url": "https://kauno.diena.lt/naujienos/vilnius/miesto-pulsas/lazdynu-pilis-vis-dar-be-gyvybes-519886"
+        }
+      ]
+    },
+    "building-osm-way-124840882": {
+      "treatment": "roof_damage",
+      "condition": "abandoned",
+      "name": "Birutės g. 16C",
+      "eave_m": 6.2,
+      "rise_m": 3.4,
+      "storeys": 2,
+      "roof_open_x_fraction": [
+        0.025,
+        0.975
+      ],
+      "wall": "#827667",
+      "trim": "#655c50",
+      "base": "#7a7567",
+      "roof": "#696c67",
+      "opening": "#3d382f",
+      "frame": "#463d33",
+      "timber": true,
+      "evidence": "A two-storey timber apartment building. Fire crews reported that around 370 square metres of roof and attic burned in December 2023. The 20 August 2026 account describes the building as still uninhabitable. The conservation team records temporary sheet-metal repairs. The retained walls, short roof remnants and exposed rafters communicate the documented loss. Exact surviving sheets, rafters and finish colors are estimated.",
+      "sources": [
+        {
+          "name": "15min and BNS, exterior and fire service report, 20 August 2026",
+          "url": "https://www.15min.lt/naujiena/aktualu/lietuva/keleri-metai-ir-jokiu-pokyciu-taip-atrodo-deges-zveryno-medinis-daugiabutis-56-2745276"
+        },
+        {
+          "name": "Fixus Mobilis, conservation work and temporary sheeting",
+          "url": "https://www.fixusmobilis.lt/aplankyti-objektai/"
+        },
+        {
+          "name": "Vilnius municipality, historic timber building and gabled roof, planning context 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-226320960": {
+      "treatment": "reviewed_ruin",
+      "condition": "ruined",
+      "name": "Mūrinė Vokė paper and cardboard mill ruins",
+      "bay_m": 10.0,
+      "heights_m": [
+        4.6,
+        6.9,
+        6.9,
+        3.8,
+        1.8,
+        4.7,
+        5.8,
+        2.4
+      ],
+      "width_m": 0.75,
+      "wall": "#82776b",
+      "cap": "#a39483",
+      "evidence": "The former mill and paperworks is distinct from the neighboring hydroelectric installation. Historical photographs document standing masonry, upper rooms, collapsed later additions and extensive openings. OpenStreetMap maps the factory as ruins. Estimated roofless masonry is used as a model of its degraded outline. The current wall-by-wall condition and remaining roof fragments are unverified.",
+      "sources": [
+        {
+          "name": "Nieko Naujo, dated exterior and interior photographs, 13 January 2011",
+          "url": "https://www.niekonaujo.lt/20110113/murine-voke-kartono-fabrikas"
+        },
+        {
+          "name": "Ona Stasiukaitienė, earlier account of the factory ruins",
+          "url": "https://www.energosfera.lt/uploads/Apsaugos-nuo-zaibo-koncepcija.pdf#page=36"
+        }
+      ]
+    },
+    "building-osm-way-226086276": {
+      "treatment": "hold",
+      "evidence": "Mapped ruin and 2017 identified exterior exist. Resolve the barn's remaining roof geometry against recent imagery before replacing it.",
+      "sources": [
+        {
+          "name": "Šarūnas Šimkus, identified photograph, 16 March 2017, public domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Antavili%C5%B3_dvaro_klojimas_(II).JPG"
+        },
+        {
+          "name": "Lithuanian Cultural Heritage Centre, Antaviliai estate inventory",
+          "url": "https://kpc.kpd.lt/dvaras-227/Antaviliu/"
+        }
+      ]
+    },
+    "building-osm-way-148810250": {
+      "treatment": "hold",
+      "evidence": "Recent demolition and construction records at Balžio g. 43A require updated aerial confirmation.",
+      "sources": [
+        {
+          "name": "Infostatyba index via NT istorija, 28 October 2026",
+          "url": "https://ntistorija.lt/statybos/vilniaus-miesto/gatves/balzio-g/"
+        }
+      ]
+    },
+    "building-osm-way-456413217": {
+      "treatment": "hold",
+      "evidence": "Recent demolition and construction records at Balžio g. 41C require updated aerial confirmation.",
+      "sources": [
+        {
+          "name": "Infostatyba index via NT istorija, 28 October 2026",
+          "url": "https://ntistorija.lt/statybos/vilniaus-miesto/gatves/balzio-g/"
+        }
+      ]
+    },
+    "building-osm-way-80180020": {
+      "treatment": "dormant",
+      "evidence": "The standing former fuel-equipment factory has a documented redevelopment agreement. The June 2026 exterior photograph and planning documents support keeping its massing. The tint is a game treatment for mapped abandonment without evidence of physical damage.",
+      "sources": [
+        {
+          "name": "Vilnius municipality, Pulko g. 1 planning notice, 23 June 2026",
+          "url": "https://vilnius.lt/savivaldybe/miesto-pletra/teritoriju-planavimo-viesumas/informuojame-apie-pradedama-rengti-apie-137-ha-teritorijos-prie-kalvariju-ir-kareiviu-gatviu-detaliojo-plano-registro-nr-t00059175-sprendiniu-koregavima-sklype-pulko-g-1-kadastro-nr-0101001886-inicijavimo-sutarties-pagrindu"
+        },
+        {
+          "name": "Verslo žinios, Pulko g. 1 photograph and former factory, 21 June 2026",
+          "url": "https://www.vz.lt/statyba-ir-nt/2026/06/14/buvusioje-kuro-aparaturos-gamyklos-vietoje-vilniuje-eika-rengiasi-isvystyti-i-450-butu-585944"
+        }
+      ],
+      "condition": "abandoned"
+    },
+    "building-osm-way-102223264": {
+      "treatment": "hold",
+      "evidence": "Overlapping abandoned and ruin tags, plus a recent redevelopment proposal, require a current view of the remaining fabric.",
+      "sources": [
+        {
+          "name": "Citify, 6 October 2026 public project extract",
+          "url": "https://citify.eu/lt/projects/84835/s-zukausko-g-9/"
+        }
+      ]
+    },
+    "building-osm-way-56000293": {
+      "treatment": "hold",
+      "evidence": "A current parcel locker is advertised at this address. An address match alone does not certify which part of the mixed complex is used.",
+      "sources": [
+        {
+          "name": "Alsendo, current locker map",
+          "url": "https://www.alsendo.lt/terms_couriers_pages/pastomatu-zemelapis"
+        }
+      ]
+    },
+    "building-osm-way-89594170": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-89594119": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-55451509": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-1247720129": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-1247720130": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-1247720131": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "The mapped footprint is within the former infectious hospital complex, sold for redevelopment in 2026. Preserve its roof and use a subdued façade. Current surface damage is unverified.",
+      "sources": [
+        {
+          "name": "Citify, former infectious hospital reuse and sale, 10 April 2026",
+          "url": "https://citify.eu/lt/projects/73978/birutes-g-1/"
+        },
+        {
+          "name": "Vilnius municipality, cadastral context and individual hospital buildings, 2026",
+          "url": "https://vilnius.lt/rest/assets/191b42e5-0124-420e-b352-4aeb92eeb2c2?download=#page=15"
+        }
+      ]
+    },
+    "building-osm-way-111763726": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "Kirdėjai Palace restoration contractor selected on 14 December 2026. The current exterior stays intact pending works.",
+      "sources": [
+        {
+          "name": "Vilnius municipality, contractor selection, 14 December 2026",
+          "url": "https://vilnius.lt/naujienos/kirdieju-rumu-atgimimas-jau-netrukus-isrinktas-rangovas-istorinio-sostines-komplekso-atnaujinimui"
+        }
+      ]
+    },
+    "building-osm-way-111763731": {
+      "treatment": "dormant",
+      "condition": "abandoned",
+      "evidence": "Kirdėjai Palace auxiliary footprint within the documented unused complex. The standing volume and roof remain while restoration is pending.",
+      "sources": [
+        {
+          "name": "Vilnius Development Company, project and unused ancillary premises",
+          "url": "https://www.vilniausvystymas.lt/projektas/vilnius/kirdieju-rumai-barboro-radvilaite-g-4-ir-6/"
+        }
+      ]
+    },
+    "building-osm-way-211963692": {
+      "treatment": "hold",
+      "condition": "abandoned",
+      "evidence": "Medical-purpose buildings in the Pušyno kelias cluster. Directory listings still tie hospital care or business activity to the address. Individual occupancy and condition need stronger evidence.",
+      "sources": [
+        {
+          "name": "Sveikata123, provider services and Pušyno kel. 25 address",
+          "url": "https://sveikata123.lt/gydymo-istaigos/istaiga/respublikine-vilniaus-universitetine-ligonine"
+        }
+      ]
+    },
+    "building-osm-way-211963680": {
+      "treatment": "hold",
+      "condition": "abandoned",
+      "evidence": "Medical-purpose buildings in the Pušyno kelias cluster. Directory listings still tie hospital care or business activity to the address. Individual occupancy and condition need stronger evidence.",
+      "sources": [
+        {
+          "name": "Sveikata123, provider services and Pušyno kel. 25 address",
+          "url": "https://sveikata123.lt/gydymo-istaigos/istaiga/respublikine-vilniaus-universitetine-ligonine"
+        }
+      ]
+    },
+    "building-osm-way-211963699": {
+      "treatment": "hold",
+      "condition": "abandoned",
+      "evidence": "Medical-purpose buildings in the Pušyno kelias cluster. Directory listings still tie hospital care or business activity to the address. Individual occupancy and condition need stronger evidence.",
+      "sources": [
+        {
+          "name": "Sveikata123, provider services and Pušyno kel. 25 address",
+          "url": "https://sveikata123.lt/gydymo-istaigos/istaiga/respublikine-vilniaus-universitetine-ligonine"
+        }
+      ]
+    },
+    "building-osm-way-1145635111": {
+      "treatment": "hold",
+      "condition": "abandoned",
+      "evidence": "The footprint has a residential register purpose and recent land-use project. No physical damage is inferred.",
+      "sources": [
+        {
+          "name": "Vilnius municipality, planning for Panerių g. 9 and 11, 2026",
+          "url": "https://vilnius.lt/rest/assets/7d7e802c-16cb-4971-91e2-bd9f66a747d4?download=#page=1"
+        }
+      ]
+    },
+    "building-grpk-eeb0de2c-f11b-473e-af0f-b1a981e34a23": {
+      "treatment": "hold",
+      "condition": "abandoned",
+      "evidence": "Žygimantų g. 3 has several cadastral structures and a recent planning amendment. The disuse reports do not establish conditions on this particular warehouse polygon.",
+      "sources": [
+        {
+          "name": "Vilnius municipality, 18 May 2026 planning amendment",
+          "url": "https://vilnius.lt/savivaldybe/miesto-pletra/teritoriju-planavimo-viesumas/priimtas-vilniaus-miesto-savivaldybes-administracijos-direktoriaus-2026-05-18-isakymas-nr-30-123626-del-administracijos-direktoriaus-2025-07-28-isakymo-nr-30-193925-del-leidimo-koreguoti-teritorijos-tarp-zygimantu-radvilu-ir-tilto-gatviu-detaliojo-plano-sklypo-nr-1-sprendinius-zemes-sklype-zygimantu-g-3-kadastro-nr-0101004115-inicijavimo-pagrindu-pakeitimo"
+        }
+      ]
+    }
+  }
+}

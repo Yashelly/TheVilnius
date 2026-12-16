@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Pilaitė Manor Estate",
+    "recipe": "pilaite_manor",
+    "target": "building-osm-way-105030448",
+    "evidence": "The Cultural Heritage Department identifies the manor precinct and the Cultural Heritage Centre photographs the main house from north-west and south. Pale brick walls, pronounced eave dentils, a raised end pavilion and the rear veranda inform the exterior. Heights, weathering, window spacing and the roof partitions are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpc.kpd.lt/dvaras-227/Pilaites/"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpc.kpd.lt/uploads/Dvarai/dvaras_119/Pilaites_a_viln_pilait_075.JPG"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpc.kpd.lt/uploads/Dvarai/dvaras_119/Pilaites_a_viln_pilait_077.JPG"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://kpd.lrv.lt/lt/veiklos-sritys/kulturos-paveldo-apskaita/nekilnojamojo-kulturos-paveldo-vertinimo-tarybos/informacija-objektu-savininkams-ir-valdytojams/vilniaus-apskritis/vilniaus-m-sav/"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/105030448"
+      }
+    ],
+    "anchors": {
+      "northwest": [
+        25.1930578,
+        54.7023973
+      ],
+      "northeast": [
+        25.1936521,
+        54.7023399
+      ],
+      "veranda_sw": [
+        25.1932855,
+        54.7021888
+      ],
+      "veranda_se": [
+        25.1934136,
+        54.7021764
+      ],
+      "veranda_ne": [
+        25.1934245,
+        54.7022142
+      ],
+      "veranda_nw": [
+        25.1932968,
+        54.702228
+      ]
+    }
+  }
+]

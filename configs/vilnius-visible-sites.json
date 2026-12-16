@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-16",
+  "inventory": "docs/evidence/claude-construction-2026-12-15/site-inventory.json",
+  "coordinates": "EPSG:4326",
+  "sites": [
+    {
+      "site": 1,
+      "name": "Oškinio Street Commercial Works",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1528775201",
+        "building-osm-way-1528775203",
+        "building-osm-way-1528775204",
+        "building-osm-way-1528775211"
+      ],
+      "evidence": "Heavy equipment and ground works at the Oškinio commercial development by the Liepkalnio roundabout were reported on 2026-04-01. The four mapped commercial construction outlines were added on 2026-06-12. Later project planning leaves the structural stage unresolved. The model uses temporary boundary cues inside the mapped outlines and keeps mapped routes clear. Fence positions are schematic.",
+      "sources": [
+        {
+          "name": "1 April 2026 site observations",
+          "url": "https://madeinvilnius.lt/verslas/statybos-vilniuje/oro-uosto-pasoneje-kils-naujas-prekybinis-miestelis/"
+        },
+        {
+          "name": "Municipal parcels and development proposal",
+          "url": "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/komerciniu-pastatu-paskirties-grupes-prekybos-paskirties-pastatu-broniaus-oskinio-g-1-ir-broniaus-oskinio-g-5-vilniuje-statybos-projekto-projektiniu-pasiulymu-pristatymas"
+        }
+      ],
+      "params": {
+        "stage": "worksite_perimeter"
+      }
+    },
+    {
+      "site": 2,
+      "name": "National Stadium Complex · Arena Works",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1493050408"
+      ],
+      "evidence": "The separate indoor arena in the National Stadium complex was receiving poured foundations on 2026-05-11. The October city update confirms work on the separate complex. The site uses the mapped outline southeast of the stadium and shows a generic construction boundary. The latest above-ground stage and exact barriers are unresolved.",
+      "sources": [
+        {
+          "name": "11 May 2026 arena foundation works",
+          "url": "https://www.lrt.lt/naujienos/verslas/4/2925102/benkunskas-apie-nacionalinio-stadiono-statybas-projekto-brangimo-nebus"
+        },
+        {
+          "name": "15 October 2026 city inspection",
+          "url": "https://vilnius.lt/naujienos/ministras-pirmininkas-ir-vilniaus-meras-ivertino-bendru-projektu-statybas-sutarta-del-bendro-matymo"
+        },
+        {
+          "name": "Mapped separate construction outline",
+          "url": "https://www.openstreetmap.org/way/1493050408"
+        }
+      ],
+      "params": {
+        "stage": "worksite_perimeter"
+      }
+    },
+    {
+      "site": 3,
+      "name": "National Stadium",
+      "disposition": "model",
+      "targets": [
+        "building-osm-relation-21493267"
+      ],
+      "evidence": "As reported on 2026-12-13, the concrete stands and steel roof trusses are installed and roofing is under way. The outer envelope and open bowl follow the mapped relation. Decking extent, aisle-free tiers and roof elevations are schematic. The municipal design caps the complex at 25 m. No crane is placed.",
+      "sources": [
+        {
+          "name": "13 December 2026 contractor progress, reported by Made in Vilnius",
+          "url": "https://madeinvilnius.lt/verslas/vilniaus-rinka/statybininkai-parode-kaip-per-metus-pasikeite-nacionalinis-stadionas-video/"
+        },
+        {
+          "name": "3 December 2026 steel installation and roof progress",
+          "url": "https://archyvai.lrt.lt/naujienos/verslas/4/3133129/benkunskas-iki-kaledu-planuojama-uzdengti-60-proc-nacionalinio-stadiono-stogo-ploto"
+        },
+        {
+          "name": "Municipal project documentation, Ozo g. 27",
+          "url": "https://vilnius.lt/rest/assets/9142128f-bee8-4caf-bf0e-09abafee8d6e?download=#page=57"
+        },
+        {
+          "name": "Mapped outer and inner rings",
+          "url": "https://www.openstreetmap.org/relation/21493267"
+        }
+      ],
+      "params": {
+        "stage": "stadium_roof",
+        "clear_tree_inventory_inside": true,
+        "rim_m": 13.0,
+        "roof_m": 24.0,
+        "tiers": 8,
+        "tier_width_m": 1.15,
+        "roof_setback_m": 2.2,
+        "roof_cover_fraction": 0.48
+      }
+    },
+    {
+      "site": 4,
+      "name": "Mada Shopping Centre Reconstruction",
+      "disposition": "existing",
+      "targets": [
+        "building-osm-way-228422738"
+      ],
+      "evidence": "The detailed two-block Mada model in vilnius-mada-architecture.json represents the observed October 2026 topping-out phase.",
+      "sources": [
+        {
+          "name": "19 October 2026 structural topping out",
+          "url": "https://www.yit.lt/apie-mus/naujienos/2026/virs-rekonstruojamo-prekybos-centro-mada-iskeltas-vainikas"
+        }
+      ]
+    },
+    {
+      "site": 5,
+      "name": "Business Garden Vilnius · C and D Works",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1563706178"
+      ],
+      "evidence": "Vastint confirmed on 2026-11-19 that office blocks C and D are under construction on Laisvės pr., with fit-out planned from early 2028 and an extended underground garage. The single September mapped work outline lacks separate verified wings, so the model gives it road-clear temporary boundary cues. Fence positions are schematic.",
+      "sources": [
+        {
+          "name": "19 November 2026 developer update",
+          "url": "https://www.businessgarden.eu/vilnius/nauji-c-ir-d-korpusai-planuokite-savo-biura-del-nuomos-info-lithuaniavastint-eu/"
+        },
+        {
+          "name": "Mapped work outline",
+          "url": "https://www.openstreetmap.org/way/1563706178"
+        }
+      ],
+      "params": {
+        "stage": "worksite_perimeter"
+      }
+    },
+    {
+      "site": 8,
+      "name": "Remarco Business Centre",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1563770984"
+      ],
+      "evidence": "The 2026-09-22 contractor update states that foundations were installed and below-grade structures were being completed. The 2026-11-26 leasing update confirms work is active. The model depicts the dated foundation phase and uses a schematic slab and footing layout. The projected finished five-storey office and future residential phase are outside the geometry.",
+      "sources": [
+        {
+          "name": "22 September 2026 Conres update",
+          "url": "https://ziniu.lt/2026/09/conres-remarco-projekte-kuriama-nauja-buvusios-pramonines-teritorijos-ateitis/"
+        },
+        {
+          "name": "26 November 2026 operating and construction update",
+          "url": "https://madeinvilnius.lt/verslas/vilniaus-rinka/buvusios-audejo-gamyklos-teritorijoje-isikurs-didele-maxima-parduotuve/"
+        },
+        {
+          "name": "Project location, Drujos g. 2",
+          "url": "https://remarco.lt/"
+        },
+        {
+          "name": "Mapped outline",
+          "url": "https://www.openstreetmap.org/way/1563770984"
+        }
+      ],
+      "params": {
+        "stage": "foundation"
+      }
+    },
+    {
+      "site": 9,
+      "name": "Pavilnys Progymnasium",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1585832436"
+      ],
+      "evidence": "At S. Lozoraičio g. 95 the capsule ceremony on 2026-10-06 was held at the foundations. A late-November map edit marks the three-wing outline as construction. The model uses the latest specifically documented foundation phase. Footing layout and depth are illustrative.",
+      "sources": [
+        {
+          "name": "6 October 2026 foundation ceremony",
+          "url": "https://lsdpvilnius.lt/vilniaus-naujienos/pavilnyje-kyla-moderni-nauja-progimnazija/"
+        },
+        {
+          "name": "6 October 2026 construction start and building programme",
+          "url": "https://www.lrt.lt/naujienos/verslas/4/3074253/gilesta-pradejo-naujos-progimnazijos-statybas-sostines-pavilnyje"
+        },
+        {
+          "name": "Mapped school outline",
+          "url": "https://www.openstreetmap.org/way/1585832436"
+        }
+      ],
+      "params": {
+        "stage": "foundation"
+      }
+    },
+    {
+      "site": 10,
+      "name": "Sėkmės g. 19",
+      "disposition": "existing",
+      "targets": [
+        "building-osm-way-1460420963",
+        "building-osm-way-1460420964",
+        "building-osm-way-1460420965",
+        "building-osm-way-1460420967",
+        "building-osm-way-1460420968",
+        "building-osm-way-1460420969",
+        "building-osm-way-1460420966",
+        "building-osm-way-1460420970",
+        "building-osm-way-1460420971",
+        "building-osm-way-1460420972",
+        "building-osm-way-1460420973"
+      ],
+      "evidence": "Retained pilot foundation model as observed on 2025-06-15. Current stage unresolved.",
+      "sources": []
+    },
+    {
+      "site": 11,
+      "name": "Maxima XX · Gedvydžių g. 13",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1563718603"
+      ],
+      "evidence": "Maxima opened the rebuilt Gedvydžių g. 13 store on 2026-12-05.",
+      "sources": [
+        {
+          "name": "5 December 2026 retailer opening announcement",
+          "url": "https://www.elta.lt/lt/pranesimai-spaudai/fabijoniskese-atidaryta-nauja-dvieju-x-maximos-parduotuve-270740"
+        }
+      ],
+      "condition": "in use",
+      "date": "2026-12-05",
+      "properties": {
+        "name": "Maxima XX",
+        "building_type": "retail"
+      }
+    },
+    {
+      "site": 12,
+      "name": "Sodų g. / Seinų g.",
+      "disposition": "existing",
+      "targets": [
+        "building-osm-way-1376379035",
+        "building-osm-way-1376379036",
+        "building-osm-way-1376379037",
+        "building-osm-way-1376379038",
+        "building-osm-way-1376379039",
+        "building-osm-way-1376379040",
+        "building-osm-way-1376379041",
+        "building-osm-way-1376379042",
+        "building-osm-way-1376379044",
+        "building-osm-way-1376379045"
+      ],
+      "evidence": "Retained pilot frame and crane arrangement observed on 2025-06-15. Frame height, crane sizes and orientation are estimates. Current position of the cranes remains unresolved.",
+      "sources": []
+    },
+    {
+      "site": 14,
+      "name": "Šiaurės Licėjus · Didžioji Riešė",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1460418500"
+      ],
+      "evidence": "Mapped school footprint matches the Šiaurės Licėjus campus beside Vanaginės g. 51A, which opened in February 2026. A November sale announcement independently confirms completion in February.",
+      "sources": [
+        {
+          "name": "13 February 2026 inauguration",
+          "url": "https://vilniauskrastas.lt/didziojoje-rieseje-duris-atvere-privati-siaures-licejaus-mokykla-ir-darzelis/"
+        },
+        {
+          "name": "CityNow project map location",
+          "url": "https://www.citynow.org/project/rieses-siaures-licejus"
+        },
+        {
+          "name": "4 November 2026 completed campus sale",
+          "url": "https://madeinvilnius.lt/verslas/vilniaus-rinka/vilniaus-rajone-parduotas-siaures-licejaus-pastatas-keiciasi-jo-savininkas/"
+        }
+      ],
+      "condition": "in use",
+      "properties": {
+        "name": "Šiaurės Licėjus",
+        "building_type": "school"
+      }
+    },
+    {
+      "site": 15,
+      "name": "Vilnelės Skverai · Stage IV Works",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1389360450",
+        "building-osm-way-1456768899",
+        "building-osm-way-1456768900",
+        "building-osm-way-1563770981",
+        "building-osm-way-1563770983"
+      ],
+      "evidence": "Merko documents the six-building last phase around Manufaktūrų g. 7 and CityNow documents work in this part of the site on 2026-11-10. Five outlines in the 2026 inventory remain marked as construction. Their stage-by-wing is unresolved. The scene uses temporary boundary cues within these mapped outlines, with no assumed floor count or crane.",
+      "sources": [
+        {
+          "name": "Merko Stage IV project",
+          "url": "https://group.merko.ee/en/project/residential-building-vilneles-skverai-stage-iv/"
+        },
+        {
+          "name": "10 November 2026 construction progress, project D",
+          "url": "https://www.citynow.org/project/-vilneles-skverai-iv--d"
+        }
+      ],
+      "params": {
+        "stage": "worksite_perimeter"
+      }
+    },
+    {
+      "site": 17,
+      "name": "Naujamiesčio Vingis · Naugarduko g. 97 Works",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1563761252",
+        "building-osm-way-1563761254",
+        "building-osm-way-1563761253"
+      ],
+      "evidence": "Hanner publishes works in progress and phased delivery through 2027 Q2 at Naugarduko g. 97. The August 2026 Citify entry and the September 2026 mapped tags agree that the second phase is under construction. Temporary boundary cues use the mapped work outlines. Source dates do not fix structural progress on each wing.",
+      "sources": [
+        {
+          "name": "Hanner site and construction timeline",
+          "url": "https://naujamiesciovingis.lt/"
+        },
+        {
+          "name": "26 August 2026 second phase construction record",
+          "url": "https://citify.eu/lt/projects/247553/naujamiescio-vingis-2-etapas/"
+        }
+      ],
+      "params": {
+        "stage": "worksite_perimeter"
+      }
+    },
+    {
+      "site": 18,
+      "name": "Naujasis Skansenas VI",
+      "disposition": "existing",
+      "targets": [
+        "building-osm-way-126448284"
+      ],
+      "evidence": "Retained pilot enclosed model. Partial-finish listings describe delivery condition and provide insufficient evidence of ongoing exterior work in December. The subcontractor forecast completion during 2026 Q1.",
+      "sources": [
+        {
+          "name": "Electrical subcontractor project record",
+          "url": "https://www.engineer.lt/lt/projects/naujasis-skansenas-new-skansen-6th-phase"
+        }
+      ]
+    },
+    {
+      "site": 19,
+      "name": "VU Chemistry and Geosciences Faculty",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1457767025"
+      ],
+      "evidence": "Vilnius University reported on 2026-10-19 that work had stopped in September and the general contractor agreement was terminated. No verified current physical stage is available.",
+      "sources": [
+        {
+          "name": "Vilnius University, 19 October 2026",
+          "url": "https://www.vu.lt/visos-naujienos/vilniaus-universitetas-nutrauke-chemijos-ir-geomokslu-fakulteto-pastato-sauletekyje-statybos-rangos-sutarti-1"
+        }
+      ],
+      "condition": "construction suspended",
+      "date": "2026-10-19"
+    },
+    {
+      "site": 23,
+      "name": "Miesto Vilos",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1313453172"
+      ],
+      "evidence": "Completion of the central residential project was announced on 2026-10-16.",
+      "sources": [
+        {
+          "name": "16 October 2026 completion report",
+          "url": "https://sa.lt/vilniaus-centre-uzbaige-projekta-miesto-vilos/"
+        }
+      ],
+      "condition": "complete",
+      "date": "2026-10-16",
+      "properties": {
+        "building_type": "apartments"
+      }
+    },
+    {
+      "site": 24,
+      "name": "Pajautos g. 7 Kindergarten",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1569830891"
+      ],
+      "evidence": "The development company reported the completed main structure and roof at the July 2026 topping out on Pajautos g. 7. Two storeys come from the mapped footprint. The roofed shell is a depiction of the dated milestone. Window spacing, height and unlit surfaces are model estimates.",
+      "sources": [
+        {
+          "name": "5 July 2026 topping-out report",
+          "url": "https://madeinvilnius.lt/verslas/nekilnojamas-turtas/sparciu-tempu-kylantis-naujas-darzelis-pilaiteje-pasieke-svarbu-etapa-iskeltas-vainikas/"
+        },
+        {
+          "name": "Municipal site and project scope",
+          "url": "https://vilnius.lt/naujienos/gyventojai-kvieciami-i-naujo-darzelio-pilaiteje-statybos-darbu-pristatyma"
+        },
+        {
+          "name": "Mapped building and level count",
+          "url": "https://www.openstreetmap.org/way/1569830891"
+        }
+      ],
+      "params": {
+        "stage": "structural_shell",
+        "levels": 2,
+        "floor_m": 3.45
+      }
+    },
+    {
+      "site": 27,
+      "name": "Mūnai · Kareivių g. 5E",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1348938503"
+      ],
+      "evidence": "By 2026-12-10 a fitted apartment with photographs, commissioned building services and an accessible lift was offered for rent at 5E. Another agent separately advertised a move-in-ready apartment at the same address. This is completion evidence for 5E only.",
+      "sources": [
+        {
+          "name": "26 November listing updated 10 December 2026",
+          "url": "https://m.aruodas.lt/4-1514688"
+        },
+        {
+          "name": "Independent fitted apartment listing at 5E",
+          "url": "https://www.capital.lt/lt/parduodamas-butas-kareiviu-g-5e-zirmunuose-vilniuje-3861-kvm-ploto-2-kambariai-p357914"
+        }
+      ],
+      "condition": "complete",
+      "properties": {
+        "building_type": "apartments"
+      }
+    },
+    {
+      "site": 28,
+      "name": "Swecon Centre · Molėtų pl. 79",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1460418499"
+      ],
+      "evidence": "Citify records the automotive service centre as complete in 2026 Q1, and Swecon publicly lists this address in its company profile.",
+      "sources": [
+        {
+          "name": "October 2026 project completion record",
+          "url": "https://citify.eu/en/projects/9952/moletu-pl-79/"
+        },
+        {
+          "name": "Swecon company profile",
+          "url": "https://lt.linkedin.com/company/swecon-lithuania"
+        }
+      ],
+      "condition": "complete",
+      "properties": {
+        "building_type": "commercial",
+        "name": "Swecon Centre",
+        "height_m": 12.95,
+        "height_status": "Estimated",
+        "height_source": "https://citify.eu/lt/projects/9952/moletu-pl-79/",
+        "height_method": "Published two-storey service centre design height. Completed in 2026 Q1. Actual as-built height has not been surveyed."
+      }
+    },
+    {
+      "site": 50,
+      "name": "EMSI · Mozūriškių g. 71",
+      "disposition": "status",
+      "targets": [
+        "building-osm-way-1527433123"
+      ],
+      "evidence": "CityNow records construction completion on 2026-08-08 at this specific filling station. EMSI still advertises this station as coming soon, so operational status is unresolved.",
+      "sources": [
+        {
+          "name": "8 August 2026 construction completion record",
+          "url": "https://www.citynow.org/project/emsi-mozuriskiu-71-"
+        },
+        {
+          "name": "EMSI station directory",
+          "url": "https://emsi.lt/degalines/"
+        }
+      ],
+      "condition": "complete",
+      "properties": {
+        "building_type": "commercial"
+      }
+    },
+    {
+      "site": 64,
+      "name": "Miesto Akordai · Trimitų g. 11",
+      "disposition": "model",
+      "targets": [
+        "building-osm-way-1446664275"
+      ],
+      "evidence": "The July 2026 construction record and current project listing describe a seven-storey housing project in facade and engineering works. The scene depicts a roofed unlit shell, with schematic window spacing and height. The model uses only the mapped building host and does not occupy the neighbouring public square.",
+      "sources": [
+        {
+          "name": "26 July 2026 progress and seven-storey project",
+          "url": "https://www.citynow.org/project/trimitu-11"
+        },
+        {
+          "name": "Project listing, facade and engineering works",
+          "url": "https://cleanwhale.lt/pastatai/vilnius/nauja-statyba/miesto-akordai"
+        }
+      ],
+      "params": {
+        "stage": "structural_shell",
+        "levels": 7,
+        "floor_m": 3.15
+      }
+    }
+  ]
+}

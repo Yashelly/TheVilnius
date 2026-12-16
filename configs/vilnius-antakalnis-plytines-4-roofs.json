@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1491278329": {
+      "color": "#d2d8cf",
+      "finish": "tile",
+      "evidence": "Median of 212 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-keramiku-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-164297703": {
+      "color": "#667287",
+      "finish": "tile",
+      "evidence": "Median of 100 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-keramiku-01. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-680339247": {
+      "color": "#b7b9b7",
+      "finish": "tile",
+      "evidence": "Median of 92 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference antakalnis-keramiku-01. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

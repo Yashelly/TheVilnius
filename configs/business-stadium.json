@@ -1,0 +1,92 @@
+{
+  "fountains_file": "vilnius-fountains.json",
+  "id": "business-stadium",
+  "title": "Business Stadium Quarter",
+  "bbox": [
+    25.28686,
+    54.69147,
+    25.29406,
+    54.69607
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "business-stadium",
+      "name": "Business Stadium Quarter",
+      "lon": 25.29017,
+      "lat": 54.69402,
+      "camera": {
+        "eye": [
+          25.29206,
+          54.69247
+        ],
+        "eye_height_m": 72,
+        "look_at": [
+          25.29017,
+          54.69402
+        ],
+        "target_height_m": 12,
+        "min_distance_m": 3
+      },
+      "approach": {
+        "eye": [
+          25.2902,
+          54.69359
+        ],
+        "eye_height_m": 2.1,
+        "look_at": [
+          25.2902,
+          54.69405
+        ],
+        "target_height_m": 12,
+        "min_distance_m": 3
+      }
+    },
+    {
+      "id": "stadium-square",
+      "name": "Business Stadium Square",
+      "lon": 25.2902,
+      "lat": 54.6941,
+      "camera": {
+        "eye": [
+          25.29076,
+          54.69336
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.29028,
+          54.69386
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 3
+      }
+    },
+    {
+      "id": "stadium-terraces",
+      "name": "Central Terraces and Skybridge",
+      "lon": 25.29018,
+      "lat": 54.69424,
+      "camera": {
+        "eye": [
+          25.29048,
+          54.69358
+        ],
+        "eye_height_m": 17,
+        "look_at": [
+          25.29018,
+          54.69424
+        ],
+        "target_height_m": 18,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "fountain_basins": {
+    "1495119551": "Business Stadium Square Fountain"
+  },
+  "architecture_file": "vilnius-business-stadium-architecture.json"
+}

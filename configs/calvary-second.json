@@ -1,0 +1,36 @@
+{
+  "id": "calvary-second",
+  "title": "Second Chapel of the Vilnius Calvary",
+  "bbox": [
+    25.292034,
+    54.727079,
+    25.296634,
+    54.729679
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "calvary-second",
+      "name": "Second Chapel of the Vilnius Calvary",
+      "lon": 25.294334,
+      "lat": 54.728379,
+      "camera": {
+        "eye": [
+          25.294378,
+          54.728479099999994
+        ],
+        "eye_height_m": 9.68,
+        "look_at": [
+          25.294334,
+          54.728379
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 2
+      }
+    }
+  ],
+  "architecture_file": "vilnius-calvary-second-architecture.json"
+}

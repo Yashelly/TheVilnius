@@ -1,0 +1,65 @@
+[
+  {"name": "Holy Spirit Church in Grigiškės", "target": "building-osm-way-776205211", "recipe": "holy_spirit", "anchors": {}, "evidence": "The new parish church anchors the Grigiškės parish grounds, beside the older chapel. The polygonal pale nave is articulated by vertical stained-glass slots. A dark faceted roof converges on a copper-coloured lantern and cross. Roof and wall heights, materials and secondary openings are estimated from published exteriors and overhead imagery.", "sources": [{"name": "Architectural and site reference", "url": "https://kaminta.lt/statyba/visuomenine-statyba/grigiskiu-sventosios-dvasios-parapijos-baznycia/"}, {"name": "Additional site reference", "url": "https://pilotas.lt/2020/08/31/architektura/astuoniakampe-sventove-pasventinta-grigiskiu-sventosios-dvasios-baznycia/"}, {"name": "Mapped site", "url": "https://www.openstreetmap.org/way/776205211"}, {"name": "Aerial roof reference", "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"}]},
+  {
+    "target": "building-osm-way-116758993",
+    "name": "Holy Spirit Parish Chapel",
+    "recipe": "parish_chapel",
+    "anchors": {
+      "lefta": [
+        25.095646,
+        54.670063
+      ],
+      "righta": [
+        25.095847,
+        54.670038
+      ],
+      "reara": [
+        25.095878,
+        54.670339
+      ],
+      "leftb": [
+        25.096463,
+        54.670402
+      ],
+      "rightb": [
+        25.096456,
+        54.670478
+      ],
+      "rearb": [
+        25.09597,
+        54.6703
+      ],
+      "left": [
+        25.096,
+        54.670268
+      ],
+      "right": [
+        25.09609,
+        54.670295
+      ],
+      "back": [
+        25.09595,
+        54.670324
+      ]
+    },
+    "evidence": "Two low ochre wings with silver pitched roofs meet at a taller glazed gable, marked by a small cross. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://vilnensis.lt/sestadieni-grigiskese-bus-pasventinta-baznycia/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://commons.wikimedia.org/wiki/File:Grigi%C5%A1ki%C5%B3_koply%C4%8Dia.JPG"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/way/116758993"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Old Rasos Cemetery Chapel",
+    "target": "building-osm-way-231600652",
+    "recipe": "rasos_chapel",
+    "anchors": {
+      "spire": [
+        25.30315,
+        54.66925
+      ]
+    },
+    "evidence": "The neo-Gothic chapel rises above the older cemetery path. Pointed windows, a dark spire and warm brick distinguish the chapel among the small burial plots. Heights, materials and secondary details are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior and significance",
+        "url": "https://vilnius.lt/naujienos/vilniaus-senosios-rasu-kapines"
+      },
+      {
+        "name": "Aerial roof reference, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/231600652"
+      }
+    ]
+  }
+]

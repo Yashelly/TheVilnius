@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "intersections": [
+    {
+      "id": "green-bridge-south",
+      "bbox": [25.27957, 54.69062, 25.2802, 54.69094],
+      "turnNode": [25.2798834, 54.690826],
+      "atGradeWays": [4872022, 4914201, 4925914, 75381724],
+      "evidence": "Vilnius scene traffic network, 2026-12-13. The at-grade Goštauto, Vilniaus and Žygimantų street approaches meet at OSM node 31453226. The envelope ends south of the layer 1 bridge deck on OSM way 168255991. Timetable crossing positions are derived, not observed traffic control. Coordinates are WGS 84 longitude and latitude."
+    }
+  ]
+}

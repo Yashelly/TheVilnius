@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-211336333": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211336425": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211336048": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-481436718": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211336522": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211336080": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Grey sheds and brown roofs by Palydovo. Reference casimir-north. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

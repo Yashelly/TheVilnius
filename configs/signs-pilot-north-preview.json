@@ -1,0 +1,110 @@
+{
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-pilot-north-preview",
+  "title": "Business signs pilot, pilot bbox (sample form)",
+  "bbox": [
+    25.269,
+    54.6835,
+    25.292,
+    54.698
+  ],
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "names": false,
+    "inventory": "vilnius-inventory.json",
+    "form": "sample",
+    "streets": [
+      "Gedimino pr.",
+      "Vilniaus g.",
+      "Pylimo g."
+    ],
+    "note": "Pilot on Gedimino pr., Vilniaus g. and Pylimo g. (Viktoryia, 2026-12-12). The pilot area's bbox, so its cached sources serve (municipal footprints and LiDAR terrain, as the pilot district). Own sample scene; not part of the city bundle."
+  },
+  "street_views": [
+    {
+      "id": "signs-gedimino-maxima",
+      "name": "Gedimino pr. at Maxima X (about 60 m)",
+      "lon": 25.279262,
+      "lat": 54.687075,
+      "camera": {
+        "offset": [
+          15.0,
+          26,
+          -52.9
+        ],
+        "target_height_m": 10
+      }
+    },
+    {
+      "id": "signs-gedimino-maxima-far",
+      "name": "Gedimino pr. at Maxima X (about 150 m)",
+      "lon": 25.279262,
+      "lat": 54.687075,
+      "camera": {
+        "offset": [
+          32.6,
+          90,
+          -115.5
+        ],
+        "target_height_m": 10
+      }
+    },
+    {
+      "id": "signs-gedimino-iki",
+      "name": "Gedimino pr. at IKI Express (about 60 m)",
+      "lon": 25.275326,
+      "lat": 54.687783,
+      "camera": {
+        "offset": [
+          15.1,
+          26,
+          -52.9
+        ],
+        "target_height_m": 3.5
+      }
+    },
+    {
+      "id": "signs-gedimino-iki-far",
+      "name": "Gedimino pr. at IKI Express (about 150 m)",
+      "lon": 25.275326,
+      "lat": 54.687783,
+      "camera": {
+        "offset": [
+          32.9,
+          90,
+          -115.4
+        ],
+        "target_height_m": 3.5
+      }
+    },
+    {
+      "id": "signs-vilniaus-congress",
+      "name": "Vilniaus g. at the Congress hotel (about 60 m)",
+      "lon": 25.280203,
+      "lat": 54.690526,
+      "camera": {
+        "offset": [
+          -54.9,
+          26,
+          -2.9
+        ],
+        "target_height_m": 9.2
+      }
+    },
+    {
+      "id": "signs-vilniaus-congress-far",
+      "name": "Vilniaus g. at the Congress hotel (about 150 m)",
+      "lon": 25.280203,
+      "lat": 54.690526,
+      "camera": {
+        "offset": [
+          -119.8,
+          90,
+          -6.3
+        ],
+        "target_height_m": 9.2
+      }
+    }
+  ]
+}

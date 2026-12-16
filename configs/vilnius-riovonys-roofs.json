@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-242914477": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Contrast between narrow pale workshop bays and larger blue-grey roofs. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-738020987": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Contrast between narrow pale workshop bays and larger blue-grey roofs. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-77740806": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Contrast between narrow pale workshop bays and larger blue-grey roofs. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1187327446": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Contrast between narrow pale workshop bays and larger blue-grey roofs. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-738020986": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Contrast between narrow pale workshop bays and larger blue-grey roofs. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-224094912": {
+      "color": "#858993",
+      "finish": "felt",
+      "evidence": "Oblique factory hall and a thin service strip. Reference riovonys. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.22915894,
+              54.6529383
+            ],
+            [
+              25.22956266,
+              54.65317225
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.55
+        }
+      ]
+    }
+  }
+}

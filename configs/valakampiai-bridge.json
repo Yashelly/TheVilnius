@@ -1,0 +1,49 @@
+{
+  "id": "valakampiai-bridge",
+  "title": "Valakampiai Bridge",
+  "bbox": [
+    25.3079,
+    54.7236,
+    25.315,
+    54.7288
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "road_views": [
+    {
+      "id": "valakampiai-bridge",
+      "name": "Valakampiai Bridge",
+      "lon": 25.311374,
+      "lat": 54.725934,
+      "camera": {
+        "eye": [
+          25.31258,
+          54.72414
+        ],
+        "eye_height_m": 65,
+        "look_at": [
+          25.311374,
+          54.725934
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "5011306",
+      "osm_bridge_outline": "505835773",
+      "road_deck": {
+        "additional_ways": [
+          "824495224"
+        ],
+        "walkways": [
+          "354661719",
+          "868005864"
+        ],
+        "carriageway_width_m": 13.0,
+        "deck_lift_m": 5.1,
+        "surface": "asphalt"
+      }
+    }
+  ]
+}

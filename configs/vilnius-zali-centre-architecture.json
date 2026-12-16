@@ -1,0 +1,56 @@
+[
+  {
+    "target": "building-osm-way-632439399",
+    "name": "Žali Shopping Centre",
+    "recipe": "zali_centre",
+    "anchors": {
+      "vent_0": [
+        25.34151,
+        54.778042
+      ],
+      "vent_1": [
+        25.34179,
+        54.778042
+      ],
+      "vent_2": [
+        25.34211,
+        54.778042
+      ],
+      "vent_3": [
+        25.34231,
+        54.778042
+      ],
+      "vent_4": [
+        25.34141,
+        54.777879
+      ],
+      "vent_5": [
+        25.34182,
+        54.77788
+      ],
+      "vent_6": [
+        25.34222,
+        54.77788
+      ]
+    },
+    "evidence": "The shopping hall has an extensive planted roof, a clipped western end and long timber-screened glazing facing the car park. Plan and orientation use the OSM footprint. Heights, spacing and colours are estimated from exterior and aerial references.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://neakivaizdinisvilnius.lt/studijos/balsiai/"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://eikagroup.lt/en/uab-eika-construction-built-the-greenest-shopping-center-in-balsiai-and-is-moving-forward/"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/632439399"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

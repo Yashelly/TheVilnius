@@ -1,0 +1,37 @@
+{
+  "id": "lietuviu-namai",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Lietuvių Namai School Stadium",
+  "bbox": [
+    25.285067,
+    54.66127,
+    25.287967,
+    54.66317
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "lietuviu-namai",
+      "name": "Lietuvių Namai School Stadium",
+      "lon": 25.286517,
+      "lat": 54.66222,
+      "camera": {
+        "offset": [
+          45,
+          61,
+          97
+        ],
+        "target_height_m": 0
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "56160040"
+  ],
+  "architecture_file": "vilnius-lietuviu-namai-architecture.json"
+}

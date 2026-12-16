@@ -1,0 +1,54 @@
+{
+  "id": "paneriai-memorial",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Paneriai Memorial Museum",
+  "bbox": [
+    25.1596,
+    54.6255,
+    25.1626,
+    54.6273
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "paneriai-museum",
+      "name": "Paneriai Memorial Museum",
+      "lon": 25.161035,
+      "lat": 54.626335,
+      "camera": {
+        "eye": [
+          25.16127,
+          54.62622
+        ],
+        "eye_height_m": 5.5,
+        "look_at": [
+          25.161035,
+          54.626335
+        ],
+        "target_height_m": 3.7,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.16147673,
+          54.62617043
+        ],
+        "eye_height_m": 8,
+        "look_at": [
+          25.161035,
+          54.626335
+        ],
+        "target_height_m": 3.5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-paneriai-memorial-architecture.json"
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Ozas Shopping Centre",
+    "target": "building-osm-way-32674905",
+    "recipe": "ozas_centre",
+    "anchors": {
+      "skylight_sw": [
+        25.27273256,
+        54.71351833
+      ],
+      "skylight_ne": [
+        25.27595536,
+        54.71487172
+      ],
+      "lot0": [
+        25.27189375,
+        54.71489726
+      ],
+      "lot1": [
+        25.27257804,
+        54.71517177
+      ],
+      "lot2": [
+        25.27395767,
+        54.71513346
+      ],
+      "lot3": [
+        25.27445433,
+        54.7147632
+      ],
+      "lot4": [
+        25.27339478,
+        54.71432909
+      ],
+      "pv0": [
+        25.27616506,
+        54.71526753
+      ],
+      "pv1": [
+        25.27649617,
+        54.71543351
+      ],
+      "pv2": [
+        25.27681624,
+        54.71517177
+      ],
+      "pv3": [
+        25.27646306,
+        54.71501855
+      ],
+      "circle": [
+        25.27358241,
+        54.71497387
+      ],
+      "glass_corner": [
+        25.276851,
+        54.714751
+      ]
+    },
+    "evidence": "The long diagonal glazed gallery swells into rounded ends above the broad pale roof. An open northern parking deck and a curving glass frontage distinguish the mall. Plan dimensions follow mapped footprints and imagery. Elevations, colours and secondary details are estimates. Aerial photography shows multiple photovoltaic fields. Additional modules on the eastern shoulder are illustrative. No capacity is inferred.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://unitectus.lt/en/project/prekybos-centras-ozas-vilnius.html"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.ozas.lt/en"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.openstreetmap.org/way/32674905"
+      },
+      {
+        "name": "Architects’ photograph of the eastern entrance",
+        "url": "https://unitectus.lt/multimedia/project_img/29/photo_110.jpg"
+      },
+      {
+        "name": "Exterior reference, reviewed 13 December 2026",
+        "url": "https://www.statybunaujienos.lt/naujiena/Vilniaus-prekybos-centre-Ozas-ant-stogo-isirengta-saules-jegaine/22784"
+      }
+    ]
+  }
+]

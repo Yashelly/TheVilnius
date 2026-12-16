@@ -1,0 +1,23 @@
+[
+  {
+    "target": "building-osm-way-56150795",
+    "name": "Old Believers’ Church of the Intercession",
+    "recipe": "intercession",
+    "anchors": {},
+    "evidence": "Pale pitched nave with a larger western bell tower and a smaller eastern cupola. Plan based on the OSM footprint. Heights, surface colours and secondary details estimated.",
+    "sources": [
+      {
+        "name": "Architectural description",
+        "url": "https://www.vsaa.lt/wp-content/uploads/2025/10/Vilniaus-sventoves-lankstinukas-2025.pdf#page=7"
+      },
+      {
+        "name": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/56150795"
+      },
+      {
+        "name": "ORT10LT 2024–2026, visual reference, 2026-12-14",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2815134.48%2C7297170.65%2C2815644.48%2C7297680.65&bboxSR=3857&imageSR=3857&size=640%2C640&format=jpg&f=image"
+      }
+    ]
+  }
+]

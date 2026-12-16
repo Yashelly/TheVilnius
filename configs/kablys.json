@@ -1,0 +1,44 @@
+{
+  "id": "kablys",
+  "title": "Kablys Cultural Centre",
+  "bbox": [
+    25.275986,
+    54.672585,
+    25.278886,
+    54.674065
+  ],
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "kablys",
+      "name": "Kablys Cultural Centre",
+      "lon": 25.277436,
+      "lat": 54.673325,
+      "camera": {
+        "eye": [
+          25.27716,
+          54.67371
+        ],
+        "eye_height_m": 6,
+        "look_at": [
+          25.27738,
+          54.67358
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-kablys-architecture.json",
+  "building_overrides": {
+    "building-osm-way-69976649": {
+      "name": "Kablys Cultural Centre",
+      "height_m": 13,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://www.openhousevilnius.lt/atlasas/kablys-buv-gelezinkelininku-kulturos-rumai/"
+    }
+  }
+}

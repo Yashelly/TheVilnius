@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Pašilaičiai Shopping Centre",
+    "target": "building-osm-way-1092409758",
+    "recipe": "pasilaiciai",
+    "anchors": {
+      "east": [
+        25.21182,
+        54.73616
+      ],
+      "west": [
+        25.21018,
+        54.73617
+      ]
+    },
+    "evidence": "The district retail destination has a broad parking frontage, a projecting western wing and extensive dark solar panel strips across its pale flat roof. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://pasilaiciaipc.lt/"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/1092409758"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

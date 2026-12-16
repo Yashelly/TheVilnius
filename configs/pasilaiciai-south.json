@@ -1,0 +1,200 @@
+{
+  "id": "pasilaiciai-south",
+  "title": "Pašilaičiai South · Gabijos Courts and Ukmergės Halls",
+  "bbox": [
+    25.211276,
+    54.72495,
+    25.232114,
+    54.74366
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-pasilaiciai-south-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "pasilaiciai-south-big-vilnius",
+      "name": "BIG Vilnius Shopping Centre",
+      "lon": 25.228514,
+      "lat": 54.740482,
+      "camera": {
+        "eye": [
+          25.22775,
+          54.7392
+        ],
+        "eye_height_m": 48,
+        "look_at": [
+          25.2284,
+          54.74025
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "pasilaiciai-south-domus-pro",
+      "name": "Domus Pro Shopping Centre",
+      "lon": 25.224518,
+      "lat": 54.739868,
+      "camera": {
+        "eye": [
+          25.2276,
+          54.73918
+        ],
+        "eye_height_m": 73,
+        "look_at": [
+          25.22495,
+          54.73968
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 6
+      }
+    },
+    {
+      "id": "pasilaiciai-south-gabijos",
+      "name": "Gabijos school court",
+      "lon": 25.2304658,
+      "lat": 54.7327458,
+      "camera": {
+        "eye": [
+          25.2291158,
+          54.7317258
+        ],
+        "eye_height_m": 116,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "pasilaiciai-south-medeinos",
+      "name": "Medeinos school and housing",
+      "lon": 25.2226128,
+      "lat": 54.7262135,
+      "camera": {
+        "eye": [
+          25.2212628,
+          54.7251935
+        ],
+        "eye_height_m": 116,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "pasilaiciai-south-puskinas",
+      "name": "Aleksandro Puškino school",
+      "lon": 25.2219055,
+      "lat": 54.7306884,
+      "camera": {
+        "eye": [
+          25.2205555,
+          54.7296684
+        ],
+        "eye_height_m": 116,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "pasilaiciai-south-gabijos-north",
+      "name": "Gabijos northern school",
+      "lon": 25.230073,
+      "lat": 54.735372,
+      "camera": {
+        "eye": [
+          25.228723,
+          54.734352
+        ],
+        "eye_height_m": 116,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-38169160": {
+      "name": "BIG Vilnius Shopping Centre",
+      "height_m": 10,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://www.big-vilnius.lt/kontaktai/"
+    },
+    "building-osm-way-96581345": {
+      "name": "Domus Pro Shopping Centre",
+      "height_m": 9,
+      "height_method": "Estimated retail parapet from the project photographs.",
+      "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+    },
+    "building-osm-way-348013604": {
+      "name": "Domus Pro Business Centre",
+      "height_m": 24,
+      "height_method": "Six mapped office levels and the architects’ construction history. The storey heights are estimated.",
+      "url": "https://unitectus.lt/lt/project/prekybos-centras-domus-pro-vilnius.html"
+    },
+    "building-osm-relation-943720": {
+      "name": "Vilniaus Gabijos gimnazija",
+      "height_m": 7.4,
+      "height_method": "Two visible classroom rows on the mauve-grey entrance elevation. Low flat parapets around an open octagonal court. Slightly higher back range inferred from the three mapped levels. Height inferred from the photographed street elevation. Mapped levels may refer to a taller part.",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Gabijos_gimnazija.JPG"
+    },
+    "building-osm-way-60609329": {
+      "name": "Medeinos pradinė mokykla",
+      "height_m": 6.9,
+      "height_method": "Two white classroom bands, a small peaked cap on the central entrance and two unequal rectangular heads above a flat deck. South side inferred from the central footprint projection. The hip approximates the glazed gable. Height inferred from the photographed street elevation. Mapped levels may refer to a taller part.",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Medeinos_pradinė_mokykla.JPG"
+    },
+    "building-osm-way-5933572": {
+      "name": "Aleksandro Puškino gimnazija",
+      "height_m": 10.2,
+      "height_method": "Pale concrete walls, three bands of classroom windows and a projecting stair tower above a flat roof. The stepped ends follow the side projections. The tower side is inferred. Height inferred from the photographed street elevation. Mapped levels may refer to a taller part.",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilniaus_Aleksandro_Puškino_vidurinė_mokykla.jpg"
+    },
+    "building-osm-way-443056773": {
+      "height_m": 7.54,
+      "height_status": "Observed",
+      "height_method": "Roof highest corner 7.54 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/443056773"
+    },
+    "building-osm-way-63106944": {
+      "height_m": 5.5,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 5.5 m, body 5.5 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/1836944729"
+    },
+    "building-osm-way-196001969": {
+      "height_m": 7.2,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.2 m, body 7.2 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/196001969"
+    },
+    "building-osm-way-559531116": {
+      "height_m": 6.4,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.4 m, body 6.4 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/559531116"
+    }
+  },
+  "architecture_file": "vilnius-pasilaiciai-south-architecture.json",
+  "roof_plans_file": "vilnius-pasilaiciai-south-building-fabric.json",
+  "streetscapes_file": "vilnius-pasilaiciai-south-building-fabric.json",
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-443056773",
+      "building-osm-way-63106944",
+      "building-osm-way-196001969",
+      "building-osm-way-559531116"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "trinapolis-church",
+  "title": "Holy Trinity Church at Trinapolis",
+  "bbox": [
+    25.2892,
+    54.73015,
+    25.2932,
+    54.7322
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "trinapolis-church",
+      "name": "Holy Trinity Church at Trinapolis",
+      "lon": 25.29111,
+      "lat": 54.73109,
+      "camera": {
+        "offset": [
+          52,
+          14,
+          -13
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-trinapolis-church-architecture.json",
+  "building_overrides": {
+    "building-osm-way-24663110": {
+      "name": "Holy Trinity Church at Trinapolis",
+      "height_m": 22.2,
+      "height_method": "Height estimated from the mapped footprint and exterior photograph.",
+      "url": "https://neakivaizdinisvilnius.lt/marsrutai/verkiai/"
+    }
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "status": "2026-12-12: nine chains reviewed against an exterior (reviewer's list, Viktoryia's choice): colours read from the photographs are Observed per field (colour_status), the rest Estimated; the other chains Estimated; kind palette Synthetic. No images are stored; each record gives the reference and the values read.",
+  "kinds": {
+    "shop": {
+      "band": "#2e4a6b",
+      "text": "#f2f2ee"
+    },
+    "amenity": {
+      "band": "#5b2d2a",
+      "text": "#f4ead8"
+    },
+    "tourism": {
+      "band": "#1f2f46",
+      "text": "#f2f2ee"
+    },
+    "office": {
+      "band": "#444b52",
+      "text": "#e9ecef"
+    },
+    "craft": {
+      "band": "#4d4436",
+      "text": "#f2ead6"
+    },
+    "default": {
+      "band": "#3d4247",
+      "text": "#eeeeee"
+    }
+  },
+  "chains": {
+    "Q115548758": {
+      "name": "Caffeine",
+      "band": "#24221f",
+      "text": "#f3efe6"
+    },
+    "Q1653981": {
+      "name": "IKI",
+      "band": "#3d6138",
+      "text": "#eee54f",
+      "letters": "#6e9a50",
+      "plate": true,
+      "plate_colour": "#eee54f",
+      "colour_status": {
+        "band": "Observed",
+        "text": "Observed",
+        "letters": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Iki_Express,_Vilnius,_Jogailos_g._12,_2026.jpg",
+        "author": "Bdx",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "taken": "2026-10-02",
+        "retrieved": "2026-12-12",
+        "place": "IKI Express, Jogailos g. 12 (54.685172 N 25.278308 E)",
+        "read": {
+          "sign": "the IKI mark is a plate: a yellow-lime rhombus with green 'iki' letters and a white outline, hung over the entrance; shopfront frames dark green, door frame yellow",
+          "plate": "#eee54f",
+          "letters": "#6e9a50",
+          "frames": "#3d6138"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed",
+        "note": "The estimate before this review was red (#e30613); the 2026 exterior is green and yellow. Older reference: https://commons.wikimedia.org/wiki/File:IKI_Express_Gedimino,_Vilnius.JPG (Bearas, CC BY-SA 3.0, 2013), the same green mark."
+      }
+    },
+    "Q1881222": {
+      "name": "Maxima",
+      "band": "#ebebe7",
+      "text": "#4861b3",
+      "letters": "#4861b3",
+      "accent": "#d73b44",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed",
+        "text": "Observed",
+        "letters": "Observed",
+        "accent": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Maxima_in_Vilnius_old_town.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-01-06",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius old town",
+        "read": {
+          "sign": "individual blue letters MAXIMA with a white edge, the X red, standing on the plastered wall above the entrance; no plate",
+          "letters": "#4861b3",
+          "accent": "#d73b44",
+          "wall": "white"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed",
+        "note": "Second reference: https://commons.wikimedia.org/wiki/File:Maxima_X_in_Naujamiestis.JPG (Bearas, CC BY-SA 3.0, 2012-07-26): the same letters at the parapet of a white single-storey store (#384876 in shade, wall #ebebe7) and a red X cube on the roof."
+      }
+    },
+    "Q15857801": {
+      "name": "Gintarinė vaistinė",
+      "band": "#f6f0f1",
+      "text": "#ffffff",
+      "letters": "#ffffff",
+      "plate": true,
+      "plate_colour": "#a96745",
+      "colour_status": {
+        "band": "Observed",
+        "text": "Observed",
+        "letters": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Gintarin%C4%97_vaistin%C4%97_senamiestyje._Vilnius.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2013-02-02",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius old town",
+        "read": {
+          "sign": "white letters GINTARINĖ VAISTINĖ on a rounded orange-brown plate set in a light band over the shopfront, the round mark at its end; orange stripes on the windows; a blade sign with the mark",
+          "plate": "#a96745",
+          "band": "#f6f0f1"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed"
+      }
+    },
+    "Q267205": {
+      "name": "Eurovaistinė",
+      "band": "#98474d",
+      "text": "#ffffff",
+      "letters": "#ffffff",
+      "plate": true,
+      "plate_colour": "#98474d",
+      "colour_status": {
+        "band": "Observed",
+        "text": "Estimated",
+        "letters": "Estimated",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Maxima_X_in_Naujamiestis.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-07-26",
+        "retrieved": "2026-12-12",
+        "place": "a Eurovaistinė beside the Maxima in Naujamiestis",
+        "read": {
+          "sign": "a red band plate EURO VAISTINĖ with white letters and the green cross mark, over the shopfront",
+          "plate": "#98474d"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed",
+        "note": "The estimate before this review was green (#00843d); the photographed plate is red. A 2012 photograph: a current Vilnius exterior is still wanted."
+      }
+    },
+    "Q15867413": {
+      "name": "Camelia",
+      "band": "#dfc23b",
+      "text": "#b3323b",
+      "letters": "#b3323b",
+      "plate": true,
+      "accent": "#ffffff",
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Camelia_Savanoriuose.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-01-25",
+        "retrieved": "2026-12-12",
+        "place": "Savanorių, Vilnius",
+        "read": {
+          "sign": "Small red and white badge on long yellow fascia under residential floors."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Older treatment. Verify modern identity before use.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      }
+    },
+    "Q6514414": {
+      "name": "Narvesen",
+      "band": "#e30613",
+      "text": "#ffffff"
+    },
+    "Q616376": {
+      "name": "Neste",
+      "band": "#27529a",
+      "text": "#ffffff",
+      "letters": "#ffffff",
+      "accent": "#8ddf4e",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed",
+        "text": "Observed",
+        "letters": "Observed",
+        "accent": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Neste_Oil_in_Lithuania.jpg",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "September (year on the file page)",
+        "retrieved": "2026-12-12",
+        "place": "a Neste station in Lithuania (place not stated)",
+        "read": {
+          "sign": "white letters on a blue canopy fascia, green canopy columns",
+          "fascia": "#27529a",
+          "columns": "#8ddf4e"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed",
+        "note": "Not a Vilnius branch and an older Neste Oil identity; the fuel-station profile keeps its own Neste palette."
+      }
+    },
+    "Q3741108": {
+      "name": "Rimi",
+      "band": "#e2001a",
+      "text": "#ffffff",
+      "letters": "#fdfdfd",
+      "plate": false,
+      "colour_status": {
+        "band": "Estimated (hue Observed: red; the reference is a night photograph)",
+        "text": "Observed",
+        "letters": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:RIMI_VILNIUS.jpg",
+        "author": "7elteven",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "taken": "November (year on the file page)",
+        "retrieved": "2026-12-12",
+        "place": "Rimi Hyper, Vilnius (54.73982 N 25.27504 E)",
+        "read": {
+          "sign": "white letters 'Rimi' and 'HYPER' standing on a facade of red vertical fins, with the cyan and white mark; no plate",
+          "letters": "#fdfdfd",
+          "mark": "#27f2fc",
+          "facade_red_at_night": "#701615"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed"
+      }
+    },
+    "Q151954": {
+      "name": "Lidl",
+      "band": "#0050aa",
+      "text": "#fff000",
+      "plate": true,
+      "plate_colour": "#0050aa",
+      "colour_status": {
+        "band": "Estimated (brand blue; the logo is too small in the reference to read a value)",
+        "text": "Estimated (brand yellow)",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Lidl_on_Ras%C5%B3_Street_in_Vilnius,_May_2026.jpg",
+        "author": "Bdx",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "taken": "2026-05-31",
+        "retrieved": "2026-12-12",
+        "place": "Lidl, Rasų g. (54.673092 N 25.296114 E)",
+        "read": {
+          "sign": "the Lidl logo as a square plate (blue square, yellow circle, red and blue letters) on a pylon at the street and a small plate at one end of the facade; no letters on the facade",
+          "facade": "grey cladding #83807c, single storey"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed"
+      }
+    },
+    "Q3268010": {
+      "name": "Circle K",
+      "band": "#e62e32",
+      "text": "#ed8d2a",
+      "letters": "#ffffff",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed",
+        "text": "Observed (the orange stripe)",
+        "letters": "Observed",
+        "plate": "Observed"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Circlek_virsuliskes.JPG",
+        "author": "VoxelVexel (Lithuanian Wikipedia)",
+        "license": "GFDL",
+        "license_url": "http://www.gnu.org/copyleft/fdl.html",
+        "taken": "2018-08-05",
+        "retrieved": "2026-12-12",
+        "place": "Circle K, Viršuliškės, Vilnius",
+        "read": {
+          "sign": "white letters CIRCLE K on the red canopy fascia with an orange stripe below; the fuel-station profile already draws this",
+          "fascia": "#e62e32",
+          "stripe": "#ed8d2a"
+        },
+        "method": "median of the sign's pixels in the 960 px rendition; values are as photographed (light and camera), hue and arrangement Observed"
+      }
+    },
+    "Q1022952": {
+      "name": "Aibė",
+      "band": "#d52b1e",
+      "text": "#ffffff"
+    },
+    "Q62562792": {
+      "name": "Benu",
+      "band": "#ffffff",
+      "text": "#223451",
+      "letters": "#223451",
+      "plate": true,
+      "accent": "#309447",
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_iela_6,_Salacgr%C4%ABva.jpg",
+        "author": "Андрей Романенко",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "taken": "2024-03-16",
+        "retrieved": "2026-12-12",
+        "place": "Salacgrīva, Latvia",
+        "read": {
+          "sign": "Dark blue capitals beneath green cross on tall white end-wall panel. Window marks repeat it."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Baltic analogue only. No Vilnius mounting evidence.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      }
+    },
+    "Q1276832": {
+      "name": "Hesburger",
+      "band": "#ded9cc",
+      "text": "#bd3c3a",
+      "letters": "#bd3c3a",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Hesburger._Vilnius._GV.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-08-12",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius",
+        "read": {
+          "sign": "Raised red name above glazing on the pale parapet, with a red edge and separate pylon."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Different location. Recheck local placement before promotion.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      }
+    },
+    "Q115548638": {
+      "name": "Lietuvos spauda",
+      "band": "#c42436",
+      "text": "#ffffff",
+      "letters": "#ffffff",
+      "plate": true,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:News_kiosk,_Vilnius,_Lithuania,_14_Sept._2008.jpg",
+        "author": "Phillip Capper",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "taken": "2008-09-14",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius",
+        "read": {
+          "sign": "White capitals on a red rectangular header directly over a kiosk window."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Historic kiosk treatment.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      }
+    },
+    "Q12663942": {
+      "name": "Viada",
+      "band": "#003a70",
+      "text": "#ffd100"
+    },
+    "Q38076": {
+      "name": "McDonald's",
+      "band": "#da291c",
+      "text": "#ffc72c"
+    },
+    "Q1636581": {
+      "name": "Humana",
+      "band": "#c8102e",
+      "text": "#ffffff"
+    },
+    "Q920166": {
+      "name": "Ibis",
+      "band": "#cb3e41",
+      "text": "#ffffff",
+      "plate": true,
+      "colour_status": {
+        "band": "Derived (brand standard)",
+        "plate": "Derived (brand standard)",
+        "letters": "Derived (brand standard)",
+        "text": "Derived (brand standard)"
+      },
+      "exterior": {
+        "status": "no Vilnius photograph found; the sign follows the brand standard (brand_standard)",
+        "retrieved": "2026-12-12",
+        "searched": [
+          "Wikimedia Commons: 'Ibis Vilnius', 'ibis hotel Vilnius', 'Rinktinės gatvė'",
+          "https://all.accor.com/hotel/A1J1/index.en.shtml (generic photos, no description)",
+          "https://www.inyourpocket.com/vilnius/hotel-ibis-centre_156144v (no description)"
+        ],
+        "facade_evidence": {
+          "osm": "way/624813769: building:colour=lightgrey, building:levels=7, roof:shape=flat; no building:material (Observed, OSM)",
+          "game": "drawn as fabric family 'brick' with a light wall; Viktoryia remarked the building colour is wrong",
+          "open": "the real facade (colour, material, sign) is not established from an open source; Rinktinės g. photographs on Commons (File:Vilnius,_Rinktinės_gatvė.jpg, CC BY 4.0, 2023; File:Rinktines_g_by_Augustas_Didzgalvis.jpg, CC BY-SA 4.0, 2021) show green-clad buildings on the street but do not identify the Ibis. For the facade stage: a street-level exterior or her own description is needed."
+        }
+      },
+      "plate_colour": "#cb3e41",
+      "letters": "#ffffff",
+      "brand_standard": {
+        "reasoning": "Ibis is an international Accor chain whose exterior sign is the same everywhere (Viktoryia, 2026-12-12: 'Ибис — это сеть, международная'); the sign is taken from the brand standard as seen on branches elsewhere, not from a Vilnius photograph. The building itself is not brand-standard: its facade stays the host's own evidence (facade_evidence way/624813769).",
+        "references": [
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:Ibis_beauvais.jpg",
+            "author": "Panek",
+            "license": "CC BY-SA 3.0",
+            "taken": "2014-02-23",
+            "retrieved": "2026-12-12",
+            "read": "a square red plate (#cb3e41 as photographed) with white lowercase 'ibis', on the upper wall of a two-storey hotel"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%BE%B7%E8%BC%94%E9%81%93%E8%A5%BF_Des_Voeux_Road_%E5%AE%9C%E5%BF%85%E6%80%9D%E4%B8%96%E7%B4%80%E8%BB%92_IBIS_Hotel_name_sign_Sept_2018_IX2_01.jpg",
+            "author": "BoadaiOL",
+            "license": "CC BY-SA 4.0",
+            "taken": "2018-09-27",
+            "retrieved": "2026-12-12",
+            "read": "the variant without a plate: red lowercase 'ibis' and 'HOTEL' letters on a white band"
+          }
+        ],
+        "limits": "The game's fascia letters are capitals only, so the lowercase 'ibis' is drawn as IBIS; the plate is a band around the letters, not the brand's square."
+      }
+    },
+    "Q1462586": {
+      "name": "Novotel",
+      "band": "#00395c",
+      "text": "#ffffff"
+    },
+    "Q1998983": {
+      "name": "Norfa XL",
+      "band": "#266f4c",
+      "text": "#168858",
+      "letters": "#168858",
+      "plate": false,
+      "accent": "#ce493d",
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:XL_size_Norfa_in_Druskininkai.jpg",
+        "author": "Radom1967",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "taken": "2023-11-03",
+        "retrieved": "2026-12-12",
+        "place": "Druskininkai",
+        "read": {
+          "sign": "Individual green, white-edged letters and red circular XL high on grey cladding over entrance canopy."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Local check in Umnik 2009 shows a green skyline word near the market. The small N alone appears on another Vilnius branch.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      }
+    },
+    "Q282457": {
+      "name": "Omniva",
+      "band": "#e73013",
+      "text": "#ffffff",
+      "letters": "#ffffff",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Omniva_and_Lithuanian_Postal_Service_parcel_lockers_in_Vilnius,_May_2026.jpg",
+        "author": "Bdx",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "taken": "2026-05-31",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius",
+        "read": {
+          "sign": "Small white wordmark high on the red-orange locker face."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Fixture only. Never assign to a host wall.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      },
+      "no_fascia": true,
+      "note": "Parcel-locker fixture: recorded, never a fascia on a host wall."
+    },
+    "Q975655": {
+      "name": "SEB",
+      "band": "#536365",
+      "text": "#e0ded3",
+      "letters": "#e0ded3",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:SEB_Basanavi%C4%8Diaus_gatv%C4%97je.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-01-25",
+        "retrieved": "2026-12-12",
+        "place": "Basanavičiaus, Vilnius",
+        "read": {
+          "sign": "Pale freestanding letters on glass above street-level glazing."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Bank branch, weak contrast. Local points are ATMs only.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      },
+      "note": "Bank: colours from a branch facade; an ATM point gets no sign of its own (premise kinds atm are not premises here)."
+    },
+    "Q1145493": {
+      "name": "Swedbank",
+      "band": "#594941",
+      "text": "#e66b39",
+      "letters": "#e66b39",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Swedbank_Naujamiestyje.JPG",
+        "author": "Bearas",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "taken": "2012-07-26",
+        "retrieved": "2026-12-12",
+        "place": "Naujamiestis, Vilnius",
+        "read": {
+          "sign": "Orange wordmark with circular emblem over the tall entry on a dark pier."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Branch. Local point is an ATM only.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      },
+      "note": "Bank: colours from a branch facade; an ATM point gets no sign of its own (premise kinds atm are not premises here)."
+    },
+    "Q28966957": {
+      "name": "Luminor Bank",
+      "band": "#504541",
+      "text": "#f4e3bf",
+      "letters": "#f4e3bf",
+      "plate": false,
+      "colour_status": {
+        "band": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "text": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "letters": "Observed (hue and arrangement on the recorded exterior; value read by eye; Codex proposal 2026-12-12)",
+        "plate": "Observed (on the recorded exterior)"
+      },
+      "exterior": {
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Luminor_by_Augustas_Didzgalvis.jpg",
+        "author": "BigHead",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "taken": "2021-06-20",
+        "retrieved": "2026-12-12",
+        "place": "Vilnius",
+        "read": {
+          "sign": "Light individual letters high across the horizontal office facade."
+        },
+        "method": "Observed arrangement and hues. Estimated sRGB values by eye. Derived transfer across branches.",
+        "note": "Warm sunlight affects tone. Local point is an ATM only.",
+        "lifted_from": "docs/evidence/codex-justiniskes-detail-2026-12-12/business-signs-proposal.json (codex/justiniskes-detail d9d953f)",
+        "license_checked": "2026-12-12, Wikimedia Commons API"
+      },
+      "note": "Bank: colours from a branch facade; an ATM point gets no sign of its own (premise kinds atm are not premises here)."
+    }
+  },
+  "small_format_markers": [
+    "Express",
+    "Mini",
+    "Go",
+    "Minimarket"
+  ],
+  "small_format_note": "A chain branch whose name carries one of these words is small-format: ground-floor band only, no parapet sign. Estimated, 2026-12-12.",
+  "plate_note": "plate: the chain's own building sign is a backing plate (Ibis red), Estimated from the brand's public signage, not reviewed against the exterior; other tier-1 signs are letters only.",
+  "fields_note": "band, text: the ground-floor band and its stripe; letters: tier-1 letters standing on the wall; plate, plate_colour: the chain's building sign is a backing plate; accent: a second mark colour (recorded, not drawn).",
+  "facade_evidence": {
+    "way/624813769": {
+      "name": "Ibis Vilnius Centre",
+      "address": "Rinktinės g. 18",
+      "status": "Observed (OSM tags)",
+      "source": "Geofabrik Lithuania extract, replication timestamp 2026-12-03T23:00:51Z (https://download.geofabrik.de/europe/lithuania-latest.osm.pbf), © OpenStreetMap contributors, ODbL 1.0",
+      "element": {
+        "version": 10,
+        "timestamp": "2026-03-29T15:30:43Z"
+      },
+      "tags": {
+        "building": "hotel",
+        "building:colour": "lightgrey",
+        "building:levels": "7",
+        "roof:shape": "flat",
+        "roof:levels": "0"
+      },
+      "material": "not mapped",
+      "photo": null,
+      "photo_search": "Wikimedia Commons searched 2026-12-12 ('Ibis Vilnius', 'ibis hotel Vilnius', 'Rinktinės gatvė'): no usable reference; Accor and In Your Pocket pages carry no exterior description",
+      "note": "Viktoryia remarked the building's colour in the game is wrong; the reviewer will ask her for her own description. Evidence for the facade stage, not changed here."
+    },
+    "way/488934056": {
+      "name": "Courtyard by Marriott",
+      "address": "Rinktinės g. 3",
+      "status": "Observed (OSM tags)",
+      "source": "Geofabrik Lithuania extract, replication timestamp 2026-12-03T23:00:51Z (https://download.geofabrik.de/europe/lithuania-latest.osm.pbf), © OpenStreetMap contributors, ODbL 1.0",
+      "element": {
+        "version": 18,
+        "timestamp": "2026-06-06T06:40:51Z"
+      },
+      "tags": {
+        "building": "hotel",
+        "building:colour": "black",
+        "building:material": "glass",
+        "building:levels": "7",
+        "roof:shape": "flat",
+        "roof:levels": "0"
+      },
+      "photo": null,
+      "photo_search": "Wikimedia Commons searched 2026-12-12 ('Courtyard Marriott Vilnius', 'Courtyard Vilnius', 'Hotel Rinktinės Vilnius'): no usable reference",
+      "note": "The game draws it as the 'office' (glazed) family, which agrees with the tags."
+    }
+  },
+  "weak_references": {
+    "Q267205": "Eurovaistinė: a 2012 photograph; a current Vilnius exterior is wanted",
+    "Q616376": "Neste: a station outside Vilnius in the older Neste Oil identity"
+  },
+  "observed_signs": {
+    "node/1891732255": {
+      "name": "Novotel Vilnius Centre",
+      "address": "Gedimino pr. 16",
+      "tier": 1,
+      "letters": "#6781a4",
+      "plate": false,
+      "status": "Observed",
+      "read": "individual blue letters NOVOTEL standing on the roof above the top storey (the real sign is on the roof; the model draws it on the top wall strip); blue 'NOVOTEL Accor hotels' and 'VIEŠBUTIS' plates lower on the Vilniaus g. side; cream facade with glazed upper floors",
+      "references": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Novotel_in_Vilnius,_Lithuania.JPG",
+          "author": "Bearas",
+          "license": "CC BY-SA 3.0",
+          "taken": "2012-01-06",
+          "retrieved": "2026-12-12"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Novotel_Vilnius_Centre,_Vilnius,_April_2015.JPG",
+          "author": "Ardfern",
+          "license": "CC BY-SA 3.0",
+          "taken": "2015-04-23",
+          "retrieved": "2026-12-12"
+        }
+      ],
+      "note": "Returned to tier 1 by evidence, not by rule (reviewer, 2026-12-12): the OSM hotel is a point in a host tagged retail, so the main-use rule alone drops it."
+    }
+  },
+  "open_questions": {
+    "node/1674365651": "Alexa Old Town Hotel, Pylimo g. 53: no open exterior photograph found (Commons searched 2026-12-12); tier 2 by the main-use rule until Viktoryia or a photo says the building carries its name"
+  },
+  "references_only": {
+    "Q105343094": {
+      "name": "Topsport",
+      "url": "https://m.kauno.diena.lt/naujienos/verslas/imoniu-pulsas/top-sport-apgaudineja-klientus-872972",
+      "author": "Tomas Ragina",
+      "license": "Copyright retained. Reference only.",
+      "published": "2018-07-18",
+      "retrieved": "2026-12-12",
+      "note": "A news photograph under copyright: a reference link only, no colour status lifted (Codex proposal 2026-12-12)."
+    }
+  }
+}

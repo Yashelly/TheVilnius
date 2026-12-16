@@ -1,0 +1,49 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "id": "grigiskes-bridge",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Grigiškės Vokė Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.0888,
+    54.6669,
+    25.0921,
+    54.6687
+  ],
+  "landmarks": [
+    {
+      "id": "grigiskes-footbridge",
+      "name": "Grigiškės Suspension Footbridge",
+      "lon": 25.090267,
+      "lat": 54.667789,
+      "camera": {
+        "eye": [
+          25.09042252,
+          54.66792397
+        ],
+        "eye_height_m": 12,
+        "look_at": [
+          25.090267,
+          54.667789
+        ],
+        "target_height_m": 2.9,
+        "min_distance_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-grigiskes-bridge-architecture.json",
+  "terrain_source": "skadi",
+  "footbridge_decks": {
+    "54892206": {
+      "name": "Grigiškės Suspension Footbridge",
+      "width_m": 1.6,
+      "width_method": "Estimated from the trip.lt exterior photographs. The OSM way supplies the centreline.",
+      "deck_lift_m": 1.45
+    }
+  }
+}

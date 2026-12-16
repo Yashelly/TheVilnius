@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-35462843": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Industrial roofs on either side of the factory approach. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-309547499": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Industrial roofs on either side of the factory approach. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-35462847": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Industrial roofs on either side of the factory approach. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1383634685": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Industrial roofs on either side of the factory approach. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-59721102": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Industrial roofs on either side of the factory approach. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-35462838": {
+      "color": "#85858a",
+      "finish": "felt",
+      "evidence": "Long production hall with a broken strip of pale roof fittings. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.37549905,
+              54.72858571
+            ],
+            [
+              25.37638577,
+              54.72837874
+            ]
+          ],
+          "width_m": 1.25,
+          "rise_m": 0.62
+        }
+      ]
+    },
+    "building-osm-way-59721143": {
+      "color": "#d7d9d8",
+      "finish": "felt",
+      "evidence": "Light roof and slim longitudinal fittings on the western frontage. Reference dvarcionys-village. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.37441983,
+              54.72863995
+            ],
+            [
+              25.37454428,
+              54.7289009
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.38
+        }
+      ]
+    }
+  }
+}

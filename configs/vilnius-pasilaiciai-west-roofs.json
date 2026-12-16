@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-925925389": {
+      "color": "#dddcd8",
+      "finish": "felt",
+      "evidence": "Angular pale store deck with returned vent runs above the west wall. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.20328621,
+              54.74822166
+            ],
+            [
+              25.20325509,
+              54.74807768
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.7
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.20327065,
+              54.74808668
+            ],
+            [
+              25.20378426,
+              54.7479697
+            ]
+          ],
+          "width_m": 0.95,
+          "rise_m": 0.49
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.20331734,
+              54.7479787
+            ],
+            [
+              25.20339516,
+              54.74796071
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.72
+        }
+      ]
+    },
+    "building-osm-way-1110543395": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110543394": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110543397": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1306193353": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110543393": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-629576832": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Row of mixed grey roofs facing the store. Reference pasilaiciai-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

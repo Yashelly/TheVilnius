@@ -1,0 +1,195 @@
+{
+  "id": "karoliniskes-blocks",
+  "title": "Karoliniškės Residential Estates",
+  "bbox": [
+    25.2005,
+    54.6845,
+    25.2235,
+    54.701
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-west-estates-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "continue_street_gaps": [
+      95559496
+    ],
+    "replace_geography": [
+      "osm-way-1412662838-bridge-0",
+      "osm-way-243897869-bridge-0",
+      "osm-way-460133557-bridge-0"
+    ]
+  },
+  "street_views": [
+    {
+      "id": "karoliniskes-sausio-laisves",
+      "name": "Sausio 13-osios Street and Laisvės Avenue",
+      "lon": 25.2092,
+      "lat": 54.68779,
+      "camera": {
+        "offset": [
+          -166,
+          130,
+          148
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "karoliniskes-kavoliuko-approach",
+      "name": "A. P. Kavoliuko Street to the football centre",
+      "lon": 25.2107,
+      "lat": 54.69611,
+      "camera": {
+        "offset": [
+          128,
+          97,
+          145
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "karoliniskes-kavoliuko-roofs",
+      "name": "A. P. Kavoliuko Street apartment roofs",
+      "lon": 25.21426,
+      "lat": 54.69494,
+      "camera": {
+        "offset": [
+          -151,
+          110,
+          -115
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "karoliniskes-loretos-roofs",
+      "name": "L. Asanavičiūtės Street apartment rooftops",
+      "lon": 25.20698,
+      "lat": 54.68929,
+      "camera": {
+        "offset": [
+          110,
+          90,
+          90
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "karoliniskiu-market",
+      "name": "Karoliniškės Market",
+      "lon": 25.21389,
+      "lat": 54.691664,
+      "camera": {
+        "offset": [
+          -31,
+          32,
+          55
+        ],
+        "target_height_m": 2
+      }
+    },
+    {
+      "id": "karoliniskiu-clinic",
+      "name": "Karoliniškių poliklinika",
+      "lon": 25.215029,
+      "lat": 54.69233,
+      "camera": {
+        "offset": [
+          -83,
+          61,
+          73
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-karoliniskes-blocks-roofs.json",
+  "former_education_sites": {
+    "way/28981891": {
+      "name": "Former International School of Law and Business",
+      "date": "2024",
+      "source": "https://skvc.lrv.lt/lt/naujienos/TTVAM/"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-karoliniskiu-market-architecture.json": [
+      "building-osm-way-124485610"
+    ],
+    "vilnius-west-estates-architecture.json": [
+      "building-osm-relation-16006847"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-303102878",
+      "building-osm-way-28982070",
+      "building-osm-way-517727277",
+      "building-osm-way-27266936",
+      "building-osm-way-149141472",
+      "building-osm-way-874676100"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-way-124485610": {
+      "name": "Karoliniškės Market",
+      "height_m": 3.54,
+      "height_method": "Estimated pavilion ridge from market photographs and the low roof visible in overhead imagery.",
+      "url": "https://karoliniskiu-turgus.mozello.lt/paslaugos/"
+    },
+    "building-osm-way-303102878": {
+      "height_m": 11.64,
+      "height_status": "Observed",
+      "height_method": "Roof highest corner 11.64 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/303102878"
+    },
+    "building-osm-way-28982070": {
+      "height_m": 15.9,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 15.9 m, body 10.8 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/273153591"
+    },
+    "building-osm-way-517727277": {
+      "height_m": 8.1,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 8.1 m, body 8.1 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/517727277"
+    },
+    "building-osm-way-27266936": {
+      "height_m": 7.2,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.2 m, body 4.7 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/27266936"
+    },
+    "building-osm-way-149141472": {
+      "height_m": 6.3,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 6.3 m, body 6.3 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/149141472"
+    },
+    "building-osm-way-874676100": {
+      "height_m": 4.8,
+      "height_status": "Estimated",
+      "height_method": "Estimated 4.8 m, the McDonald's family (no LAS roof); docs/evidence/claude-mcdonalds-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/874676100"
+    }
+  }
+}

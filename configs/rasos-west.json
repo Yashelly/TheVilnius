@@ -1,0 +1,73 @@
+{
+  "id": "rasos-west",
+  "title": "Dzūkų and Naujininkų streets",
+  "bbox": [
+    25.285067,
+    54.66317,
+    25.295,
+    54.6725
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-central-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "intercession",
+      "name": "Old Believers’ Church of the Intercession",
+      "lon": 25.291074,
+      "lat": 54.666593,
+      "camera": {
+        "offset": [
+          -48,
+          38,
+          53
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "rasos-west",
+      "name": "Dzūkų and Naujininkų streets",
+      "lon": 25.291074,
+      "lat": 54.666593,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-rasos-west-roofs.json",
+  "architecture_file": "vilnius-rasos-west-architecture.json",
+  "building_overrides": {
+    "building-osm-way-56150795": {
+      "name": "Old Believers’ Church of the Intercession",
+      "height_m": 12.1,
+      "height_method": "Body roof height estimated from the mapped plan and exterior proportions.",
+      "url": "https://www.vsaa.lt/wp-content/uploads/2025/10/Vilniaus-sventoves-lankstinukas-2025.pdf#page=7",
+      "top_height_m": 25.6
+    }
+  }
+}

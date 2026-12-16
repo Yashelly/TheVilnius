@@ -1,0 +1,48 @@
+{
+  "id": "lazdynai-pool",
+  "title": "Lazdynai Olympic Pool",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.207145,
+    54.676807,
+    25.211545,
+    54.679207
+  ],
+  "tree_clearance": {
+    "osm-way-324212806-road-0": [
+      "vilnius-tree-3783513", "vilnius-tree-3894289", "vilnius-tree-4973500",
+      "vilnius-tree-5001588", "vilnius-tree-786976"
+    ],
+    "osm-way-1334158312-path-0": ["vilnius-tree-2543696", "vilnius-tree-6186281"],
+    "osm-way-324210442-path-0": ["vilnius-tree-164061", "vilnius-tree-5027253"],
+    "osm-way-519041414-path-0": ["vilnius-tree-1489763", "vilnius-tree-4492970"]
+  },
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "landmarks": [
+    {
+      "id": "lazdynai-pool",
+      "name": "Lazdynai Olympic Pool",
+      "lon": 25.209345,
+      "lat": 54.678007,
+      "camera": {
+        "eye": [
+          25.210445,
+          54.677147
+        ],
+        "eye_height_m": 47,
+        "look_at": [
+          25.209345,
+          54.678007
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-lazdynai-pool-architecture.json"
+}

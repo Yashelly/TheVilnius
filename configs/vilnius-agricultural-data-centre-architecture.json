@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Agricultural Data Centre",
+    "recipe": "agricultural_data_centre",
+    "target": "building-osm-way-105345050",
+    "anchors": {
+      "roof_step": [
+        25.2661,
+        54.6859
+      ],
+      "entry_s": [
+        25.2663844,
+        54.6860099
+      ],
+      "entry_n": [
+        25.2666565,
+        54.6860253
+      ]
+    },
+    "evidence": "The Open House atlas describes the L-shaped volumes, repeated exterior planes and a nine-metre difference across the site. Façade and roof geometry follows the mapped perimeter with estimated elevations. Model dimensions and materials are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/zemes-ukio-duomenu-centras/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openhousevilnius.lt/2023/programa/registru-centras-zemes-ukio-duomenu-centras/"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/105345050"
+      }
+    ]
+  }
+]

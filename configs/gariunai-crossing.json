@@ -1,0 +1,46 @@
+{
+  "id": "gariunai-crossing",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Gariūnai Bridge",
+  "bbox": [
+    25.179503,
+    54.667804,
+    25.186403,
+    54.672204
+  ],
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gariunai-crossing",
+      "name": "Gariūnai Bridge",
+      "lon": 25.182953,
+      "lat": 54.670004,
+      "camera": {
+        "eye": [
+          25.1837,
+          54.66906
+        ],
+        "eye_height_m": 49,
+        "look_at": [
+          25.18299,
+          54.66998
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "26244536",
+        "4926807",
+        "385090099",
+        "407539272"
+      ]
+    }
+  ]
+}

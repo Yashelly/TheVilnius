@@ -1,0 +1,215 @@
+[
+  {"name":"Novotel Vilnius Centre","location":[25.279945,54.6868],"expected_source_id":"e07c8eee-ee8b-4776-baf4-ab595a537c77","height_m":35,"height_status":"Estimated","height_method":"Representative roof level from municipal LAS, June 2019, relative to nearby ground. Excludes signs and plant. See the hotel height study.","url":"https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0250.las"},
+  {"name":"Neringa Hotel","location":[25.27594,54.68794],"expected_source_id":"107fb65d-8c04-41ad-8821-1a9f697c1673","height_m":20.4,"height_status":"Estimated","height_method":"Representative roof level from municipal LAS, June 2019, relative to nearby ground. Excludes signs and plant. See the hotel height study.","url":"https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0229.las"},
+  {"name":"Hotel Congress","location":[25.280322,54.69062],"expected_source_id":"ec9c70ef-f3f0-4fdf-8bc2-6a375225681c","height_m":21.5,"height_status":"Estimated","height_method":"Representative roof level from municipal LAS, June 2019, relative to nearby ground. Excludes signs and plant. See the hotel height study.","url":"https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0211.las"},
+  {"name": "Artery", "location": [25.27636, 54.69511], "expected_source_id": "dca5d090-0f08-457c-82fc-bc29a995327c", "height_m": 84, "height_status": "Observed", "height_method": "Published overall building height.", "url": "https://libeskind.com/work/downtown-tower/"},
+  {"name": "de Choiseul (de Reuss) Palace", "location": [25.286427, 54.684098], "expected_source_id": "a25d1b6b-cc70-4293-9358-d42e8f7ac53d", "height_m": 11, "height_status": "Estimated", "height_method": "Estimated from the documented two-storey elevation and mansard roof.", "url": "https://www.vsaa.lt/naujas/wp-content/uploads/2015/12/S.-Daukanto-g.-2.pdf"},
+  {"name": "Lithuanian Cooperative Union Headquarters", "location": [25.275344637739963, 54.6875382047372], "expected_source_id": "1df450bd-69fc-4cf8-bffc-9a34e455de61", "height_m": 30, "height_status": "Estimated", "height_method": "Estimated total exterior height from the referenced elevations and roof profile.", "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-kooperatyvu-sajungos-administracinis-pastatas/"},
+  {"name": "Łopaciński–Sulistrowski Palace", "location": [25.286810966427403, 54.68415196248202], "expected_source_id": "0909f4a4-f8bc-4ed8-b973-7e8770119010", "height_m": 10.6, "height_status": "Estimated", "height_method": "Estimated total exterior height from the referenced elevations and roof profile.", "url": "https://vsaa.lt/sena/klasicizmas.html"},
+  {"name": "Tyszkiewicz Palace · Wroblewski Library", "location": [25.287394542248745, 54.68805749872992], "expected_source_id": "fdd2ed87-b2cb-4297-a446-6519e73e0b5a", "height_m": 14.1, "height_status": "Estimated", "height_method": "Estimated total exterior height from the referenced elevations and roof profile.", "url": "https://www.mab.lt/Biblioteka100/istorija.html"},
+
+  {"name": "National Museum of Lithuania · New Arsenal", "location": [25.289155, 54.68735], "expected_source_id": "bed5d665-d4a6-4050-a5db-72632874fabb", "url": "https://lnm.lt/en/museums/new-arsenal/"},
+  {"name": "Lithuanian National Drama Theatre", "location": [25.28398, 54.686135], "expected_source_id": "e27cfdf0-e468-4b7a-9a1f-078f3ed6a50a", "height_m": 10.1, "height_status": "Estimated", "height_method": "Estimated cornice of the avenue wing from three facade tiers in the municipal exterior photograph. The registry floor count describes its cadastral record.", "url": "https://neakivaizdinisvilnius.lt/marsrutai/abipus-gedimino-prospekto/"},
+  {"name": "Europa Square Apartments", "location": [25.27598, 54.69647], "expected_source_id": "ebdf9c9d-d242-4661-94db-96f2238ea5dc", "height_m": 94.6, "floors": 27, "height_status": "Observed", "wall_material": "glass", "height_method": "Published height and storey count of the residential tower of the Europa complex; glazed like Europa Tower.", "url": "https://www.skyscrapercenter.com/building/europa-square-apartments/5329"},
+  {"name": "3 Burės podium with Didžioji and Mažoji burė", "location": [25.2795137, 54.6965797], "expected_source_id": "626b7fe6-8be4-48a7-9e97-37f30e622f66", "height_m": 86.8, "floors": 24, "height_status": "Estimated", "height_method": "Top of Didžioji burė from the municipal LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified); 24 storeys published by the owner. Podium and towers are modelled separately.", "url": "https://www.eastnine.com/en/properties/3bures-12"},
+  {"name": "3 Burės · Trečioji burė", "location": [25.2786518, 54.6974599], "expected_source_id": "e84c1b47-8144-4248-a592-ce0b3e5dc0ab", "height_m": 80.4, "floors": 23, "height_status": "Estimated", "height_method": "Top of the sail from the municipal LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified); 23 registry storeys.", "url": "https://www.openstreetmap.org/way/434901446"},
+  {"name": "Lvivo g. 25 lower body", "location": [25.2788592, 54.6969199], "expected_source_id": "ac6ee626-76f0-4864-b502-7a3c6be6e5ee", "height_m": 27.6, "height_status": "Estimated", "height_method": "Highest measured roof level from the municipal LAS (LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified); lower levels are modelled separately.", "url": "https://www.vilnius.lt/"},
+  {"name": "Vilnius City Municipality", "location": [25.279106, 54.695803], "expected_source_id": "1b4839cc-2ec3-4aef-bbf4-960a9ae317d4", "height_m": 77, "floors": 20, "height_status": "Observed", "height_method": "Published height and storey count of the municipal tower; the cadastral footprint covers the tower slab.", "url": "https://en.wikipedia.org/wiki/Vilnius_City_Municipality_Building"},
+  {
+    "name": "Europa Tower",
+    "location": [25.2779161, 54.6964274],
+    "expected_source_id": "d1866950-e94c-43c7-8d05-b9f6d9d5fe51",
+    "height_m": 129,
+    "floors": 33,
+    "height_method": "CTBUH published height to architectural top",
+    "url": "https://www.skyscrapercenter.com/building/europa-tower/4604"
+  },
+  {
+    "name": "Vilnius Cathedral",
+    "location": [25.2877759045, 54.6858864727],
+    "expected_source_id": "dfa25394-3e0c-4a7c-a7ff-895c887cfc0a",
+    "roof_shape": "gabled",
+    "url": "https://www.katedra.lt/architektura",
+    "roof_url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/644c0fcc-ac05-4657-913e-019bb188f403#page=30",
+    "heritage_code": "642"
+  },
+  {
+    "name": "Vilnius Cathedral Bell Tower",
+    "location": [25.2866932237, 54.6857004387],
+    "expected_source_id": "b95feca9-eb69-43a4-8414-5a7df1c3276b",
+    "height_m": 57,
+    "height_method": "Go Vilnius published height including the cross",
+    "roof_shape": "dome",
+    "url": "https://www.govilnius.lt/visit-vilnius/places/the-cathedral-basilica-of-st-stanislaus-and-st-ladislaus",
+    "roof_url": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetDocument/644c0fcc-ac05-4657-913e-019bb188f403#page=41",
+    "heritage_code": "642"
+  },
+  {
+    "name": "Gediminas Castle Tower",
+    "location": [25.2906765, 54.6867536],
+    "expected_source_id": "5f630807-1418-432b-a2dd-06f2c399b242",
+    "url": "https://lnm.lt/en/museums/gediminas-castle-tower/",
+    "heritage_code": "141"
+  },
+  {
+    "name": "Hotel Lietuva",
+    "location": [25.27497,54.69501],
+    "expected_source_id": "43e7ce5c-7795-47e1-bf1e-0e0eee26a491",
+    "height_m": 85.3,
+    "floors": 23,
+    "height_method": "CTBUH published architectural height of the original tower above its adjoining podium",
+    "url": "https://www.skyscrapercenter.com/building/reval-hotel-lietuva/5339"
+  },
+  {
+    "name": "Hotel Lietuva Annex",
+    "location": [25.27554,54.69568],
+    "expected_source_id": "cdd9c873-35e9-4c8f-9739-9b03f42cb1fa",
+    "url": "https://group.merko.ee/en/project/radisson-blu-hotel-lietuva-extension-in-vilnius/"
+  },
+  {
+    "name": "National Opera and Ballet Theatre",
+    "location": [25.27833,54.68934],
+    "expected_source_id": "8148b54f-de64-4aa9-89f9-8b054b0d3d7e",
+    "url": "https://www.openhousevilnius.lt/2024/en/atlas/lithuanian-national-opera-and-ballet-theatre/",
+    "heritage_code": "46236"
+  },
+  {
+    "name": "Castellan's House",
+    "location": [
+      25.289996,
+      54.687294
+    ],
+    "expected_source_id": "c4460e2c-2111-499c-93bc-104be190d7f4",
+    "url": "https://lnm.lt/en/museums/castellans-house/"
+  },
+  {
+    "name":"National Gallery of Art",
+    "location":[25.27066,54.697019],
+    "expected_source_id":"4fc66f69-0ffa-4e31-886f-35436cc8528b",
+    "url":"https://www.lndm.lt/en/ndg/building/"
+  },
+  {"name": "Energy and Technology Museum", "location": [25.287663, 54.690338], "expected_source_id": "befc71ed-cafc-407e-a801-24b9e37517b9", "url": "https://etm.lt/audio-guide-transcript/"},
+  {"name": "Former Power Station Administrative Wing", "location": [25.287448, 54.690218], "expected_source_id": "bcc1e92e-f0da-4efa-a8c3-37607cf405bd", "url": "https://etm.lt/audio-guide-transcript/"},
+  {"name": "Former Power Station Electra Tower", "location": [25.287759, 54.690012], "expected_source_id": "ff791c04-0e2d-4109-9817-5996655272b0", "url": "https://etm.lt/audio-guide-transcript/"},
+  {"name": "Green House Holocaust Exhibition", "location": [25.274544, 54.684996], "expected_source_id": "6b52a32f-f774-4327-816b-a4c0a25cace7", "url": "https://cja.huji.ac.il/browser.php?id=46041&mode=set"},
+  {"name": "Museum of Culture and Identity of Lithuanian Jews", "location": [25.277406, 54.683698], "expected_source_id": "8e1e149c-7c31-407b-94d3-d29aae28773d", "url": "https://www.jmuseum.lt/museum-of-lithuanian-jewish-culture-and-identity/"},
+  {"name": "Museum of Occupations and Freedom Fights", "location": [25.270689, 54.688023], "expected_source_id": "882b379a-60ee-4750-9df5-147bae3c5fa3", "url": "https://www.govilnius.lt/visit-vilnius/places/inscriptions-honouring-the-victims-of-soviet-occupation"},
+  {"name": "Museum of the Radvilas Palace", "location": [25.280108, 54.683873], "expected_source_id": "b3a9e089-ccea-49a6-8d09-5d6f88571e06", "url": "https://www.lndm.lt/radvilu-rumu-dailes-muziejus/apie-radvilu-rumu-dailes-muzieju/"},
+  {"name": "Palace of the Grand Dukes of Lithuania", "location": [25.289587, 54.686406], "expected_source_id": "20758473-25e7-443a-88cc-ff5026c4e18e", "url": "https://www.valdovurumai.lt/en/open-expositions/i/8447/grand-courtyard-of-the-palace-of-the-grand-dukes-of-lithuania/"},
+  {"name": "Pamėnkalnis Villa", "location": [25.273485, 54.686142], "expected_source_id": "a95176c5-77a2-428d-bab3-d7cc5c71736b", "url": "https://www.openhousevilnius.lt/2017/pastatai/43-venclovu-namai-muziejus/"},
+  {"name": "Professors' House", "location": [25.271977, 54.686031], "expected_source_id": "3ff18206-3c0a-47a9-bb5a-83a9a67f5f1e", "url": "https://nzidinys.lt/wp-content/uploads/2023/03/NZ-A-2022-Nr-3-PRENUMERATA-2.pdf#page=57"},
+  {"name": "State Small Theatre of Vilnius", "location": [25.27703, 54.687376], "expected_source_id": "d87fe376-6594-4089-ad3b-d75c78dd1c74", "height_m": 16.9, "height_status": "Estimated", "height_method": "The four-storey shared Bristol building follows the GRPK footprint. The north elevation photograph shows a passage below three arched windows and four columns. Heights, arch width, simplified capitals, roof and rear openings are estimated.", "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/9-vilniaus-mazasis-teatras/"},
+  {"name": "Old Arsenal", "location": [25.29059, 54.68786], "expected_source_id": "96e90cd4-3ea6-494c-9db6-5b43c29fdc79", "height_m": 12.4, "height_status": "Estimated", "height_method": "The long west wing faces the castle courtyard. Two storeys, an arched doorway and skylights in the steep hipped roof follow the Go Vilnius courtyard photograph. Ridge and eave heights, window spacing and chimneys are estimated.", "url": "https://lnm.lt/en/museums/old-arsenal/"},
+  {"name": "Old Arsenal North Wing", "location": [25.2912, 54.688072], "expected_source_id": "173a24d8-d49a-44e8-b34b-43dd3b848949", "height_m": 9.8, "height_status": "Estimated", "height_method": "The long northern courtyard wall follows the cadastral footprint and its exterior buttresses. Small openings, pale plaster and the red hipped roof follow municipal photographs. Heights, opening rhythm and masonry finish are estimated.", "url": "https://lnm.lt/en/museums/old-arsenal/"},
+  {"name": "Bristol Hotel East Wing", "location": [25.27753, 54.68726], "expected_source_id": "58b08559-0339-4aaf-ac1d-3865f2f13164", "height_m": 16.9, "height_status": "Estimated", "height_method": "The former Bristol Hotel's eastern street wing follows the adjoining GRPK footprint. The shared cornice, balcony and pale metal roof correspond to the theatre exterior and Esri aerial image. Opening spacing, rear elevations and heights are estimated.", "url": "https://teatraspastatas.lithuaniantheatre.com/en/pastatai/9-vilniaus-mazasis-teatras/"},
+  {"name": "Europa Shopping Centre", "location": [25.27708266438156, 54.69622438477133], "expected_source_id": "1f5610bd-bf0b-4cbe-b013-c1c2cc63ac37", "height_m": 20, "height_status": "Observed", "height_method": "The mapped three-storey retail building is 20 m high. The architect’s plan locates the curved glazed passage. The aerial image supplies the variable passage width, grouped plant and dark flat roof. Glazing, cladding, rib pitch and relative roof levels are estimated.", "url": "https://www.ambrasas.lt/works/europa"},
+  {"name": "Europa Shopping Centre Parking Wing", "location": [25.276834669720607, 54.69673596253415], "expected_source_id": "e2cc4f90-e12f-4527-bece-94ed1264948c", "height_m": 20, "height_status": "Observed", "height_method": "The registry footprint includes the car park and rear retail wing. OSM gives five levels and 20 m for parking. The northern parking deck, access cores and parking rows follow aerial and architect references. Markings, wall openings and the southern retail roof level are estimated.", "url": "https://www.openstreetmap.org/way/229566279"},
+  {"name": "Vaidila Theatre Building", "location": [25.276248479789174, 54.689650211771905], "expected_source_id": "1ccc4457-20c0-4c1c-a4a5-46652285561f", "height_m": 15.5, "height_status": "Estimated", "height_method": "The angled corner at the courtyard entrance, corbelled balcony, arched window tiers and pointed metal cap follow the heritage-route and owner photographs. The cadastral footprint matches the mapped Jakšto 9 building. Storey heights, turret shaft, window spacings and blacksmith details are approximate.", "url": "https://en.kleta.lt/portfolio-item/a-jaksto-str-9-vilnius/"},
+  {"name": "Vytautas Kasiulis Museum of Art", "location": [25.278283746895724, 54.69018196332672], "expected_source_id": "426c8738-2b97-44a4-8f2b-d12ac7c21d43", "height_m": 12.5, "height_status": "Estimated", "height_method": "The museum photograph records the freestanding two-storey block, shallow portico, four pale columns and pediment. The aerial view establishes the hipped roof and cross-ridge over the portico. Column dimensions, heights and window spacing are estimated.", "url": "https://www.lndm.lt/vytauto-kasiulio-dailes-muziejus/apie-vytauto-kasiulio-dailes-muzieju/"},
+  {"name": "Hilary Raduszkiewicz Palace", "location": [25.281495, 54.692317], "expected_source_id": "8754f31c-6fb0-4cc3-9985-846b581e6f13", "height_m": 18, "height_method": "Approximate peak of the crenellated tower in the published heritage photographs", "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/hilarijaus-raduskeviciaus-rumai/"},
+  {
+    "name": "Church of Saints Philip and James",
+    "location": [
+      25.272036,
+      54.690675
+    ],
+    "expected_source_id": "6bcb4424-3280-413b-b9e7-cf0e7eafefd2",
+    "url": "https://www.govilnius.lt/visit-vilnius/places/church-of-st-philip-and-st-jacob"
+  },
+  {
+    "name": "Church of St Raphael the Archangel",
+    "location": [
+      25.27877,
+      54.692752
+    ],
+    "expected_source_id": "9d3e77bc-b9ac-4f36-840f-66e134cfe304",
+    "url": "https://kulturosic.lrv.lt/lt/naujienos/netiketi-radiniai-ant-vilniaus-sv-arkangelo-rapolo-baznycios-stogo/"
+  },
+  {"name": "Bank of Lithuania Palace", "location": [25.2835, 54.686097], "expected_source_id": "35ab31bc-b262-480a-bb78-42995c878422", "height_m": 16.05, "height_status": "Estimated", "height_method": "Ridge or parapet height estimated from the published building elevation and visible storey count.", "url": "https://www.lb.lt/en/cultural-heritage-buildings"},
+  {"name": "Constitutional Court of Lithuania", "location": [25.273273, 54.687911], "expected_source_id": "23074dc5-f832-481f-b340-c62b394ec77c", "height_m": 13.05, "height_status": "Estimated", "height_method": "Ridge or parapet height estimated from the published building elevation and visible storey count.", "url": "https://www.openhousevilnius.lt/2019/pastatai/lr-konstitucinis-teismas/"},
+  {"name": "Court of Appeal of Lithuania", "location": [25.271306, 54.688313], "expected_source_id": "3eee24a6-1ee8-46ee-ac3f-cc906fb94459", "height_m": 19.1, "height_status": "Estimated", "height_method": "Ridge or parapet height estimated from the published building elevation and visible storey count.", "url": "https://www.openhousevilnius.lt/2024/en/programme/court-of-appeal-of-lithuania/"},
+  {
+    "name": "State Data Agency",
+    "location": [
+      25.273462,
+      54.688425
+    ],
+    "expected_source_id": "c51d98ed-57bf-4647-b0f9-1c0c8e375a81",
+    "url": "https://www.openhousevilnius.lt/atlasas/valstybes-duomenu-agentura/"
+  },
+  {
+    "name": "Church of St George",
+    "location": [
+      25.282466,
+      54.68765
+    ],
+    "expected_source_id": "27542b7b-10f3-441d-93ef-f7d4c6949304",
+    "height_m": 22.9,
+    "height_status": "Estimated",
+    "height_method": "Estimate from the mapped plan and published exterior.",
+    "url": "https://lithuania.travel/other_files/leidiniai/downloads/UNESCO%20EN.pdf#page=19"
+  },
+  {
+    "name": "Church of the Holy Cross",
+    "location": [
+      25.284961,
+      54.683933
+    ],
+    "expected_source_id": "b6f47ecf-6d13-4c38-9fbd-ebf44f31f5a8",
+    "height_m": 21.6,
+    "height_status": "Estimated",
+    "height_method": "Estimate from the mapped plan and published exterior.",
+    "url": "https://kulturosic.lrv.lt/lt/naujienos/atnaujinta-vilniaus-bonifratru-sv-kryziaus-baznycia-sutvarkytas-stogas-bokstu-salmai-ir-grazintos-istorines-detales-gsK/"
+  },
+  {
+    "name": "St Vardan Armenian Church",
+    "location": [
+      25.285523,
+      54.691526
+    ],
+    "expected_source_id": "1de86068-a2c1-44f1-ac87-848cbbec1cb3",
+    "height_m": 5.4,
+    "height_status": "Estimated",
+    "height_method": "Estimate from the mapped plan and published exterior.",
+    "url": "https://www.govilnius.lt/aplankykite/marsrutai/pasivaiksiojimas-po-snipiskes/sv-rapolo-kapines"
+  },
+  {
+    "name": "CUP Department Store",
+    "location": [
+      25.276325,
+      54.693882
+    ],
+    "expected_source_id": "be7ab76d-981a-4f5a-b84d-0761ac7dc6be",
+    "url": "https://cup.lt/index.php/en/press-releases/donalda-meizelyte-who-attended-the-oprning-of-the-exhibition"
+  },
+  {
+    "name": "Lithuanian Medical Library",
+    "location": [
+      25.274473,
+      54.689085
+    ],
+    "expected_source_id": "cfcab444-5bd4-454d-bb8c-354cbff0eda3",
+    "url": "https://www.openhousevilnius.lt/atlasas/lietuvos-medicinos-biblioteka/"
+  },
+  {
+    "name": "Vilnius Palace of Concerts and Sports",
+    "location": [
+      25.290956,
+      54.691359
+    ],
+    "expected_source_id": "763b3f98-e223-45b0-9d8b-c273b2589e48",
+    "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-koncertu-ir-sporto-rumai/"
+  },
+  {
+    "name": "Lithuanian Academy of Music and Theatre",
+    "location": [
+      25.26961896,
+      54.688655
+    ],
+    "expected_source_id": "99c962c6-a3b1-4187-bd85-7524e2e6db83",
+    "height_m": 21.4,
+    "height_status": "Estimated",
+    "height_method": "Estimated central ridge from municipal point-cloud returns relative to nearby ground. The wings are lower. Three levels from exterior images.",
+    "url": "https://commons.wikimedia.org/wiki/File:LMTA_by_Augustas_Didzgalvis.jpg"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "target": "building-osm-way-105628125",
+    "name": "Composers’ House",
+    "recipe": "composers_house",
+    "sources": [
+      {
+        "name": "Open House architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/kompozitoriu-sajungos-pastatas-su-gyvenamuju-namu-kvartalu/"
+      },
+      {
+        "name": "Composers’ Union and exterior photograph",
+        "url": "https://www.lks.lt/en/services/the-composers-house/"
+      },
+      {
+        "name": "Architectural history",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/composers-union-building-with-a-residential-block/"
+      },
+      {
+        "name": "OpenStreetMap clubhouse footprint",
+        "url": "https://www.openstreetmap.org/way/105628125"
+      },
+      {
+        "name": "Aerial roof orientation",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "south_west": [
+        25.2489769,
+        54.689917
+      ],
+      "south_east": [
+        25.2491812,
+        54.6899374
+      ],
+      "north_west": [
+        25.2489121,
+        54.6901337
+      ],
+      "north_east": [
+        25.2491164,
+        54.6901541
+      ]
+    },
+    "evidence": "OSM supplies the clubhouse outline. The architectural atlas and Composers’ Union identify the folded ferro-cement roof and the photograph documents the projecting glazed end above the recessed entrance. The two slope angles, eave and valley heights, secondary windows and finishes are estimated."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Lojoteka Educational Media Centre",
+    "recipe": "lojoteka",
+    "target": "building-osm-way-1092785625",
+    "evidence": "Open House and the Jesuits describe the design as a modern interpretation of the former coach house. Courtyard photography documents the glazed two-level frontage and glazed roof facing the church. Heights and spacing are estimates.",
+    "sources": [
+      {
+        "name": "Open House building overview and courtyard photograph",
+        "url": "https://www.openhousevilnius.lt/en/programme/lojoteka-educational-media-centre/"
+      },
+      {
+        "name": "Jesuit operator and construction history",
+        "url": "https://www.jezuitai.lt/naujienos/lojoteka-bendradarbiavimo-ir-partnerystes-kurimo-vieta"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/1092785625"
+      }
+    ],
+    "anchors": {
+      "court_w": [
+        25.2893346,
+        54.6777685
+      ],
+      "court_e": [
+        25.2897233,
+        54.6778198
+      ]
+    }
+  }
+]

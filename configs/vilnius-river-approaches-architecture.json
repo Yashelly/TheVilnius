@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Tuskulėnai White Mansion",
+    "recipe": "white_mansion",
+    "target": "building-osm-way-107079414",
+    "evidence": "Mapped one-storey outline with a short cross range. Cream gable, standing seam roof, dormer, chimneys and porch canopy observed in the memorial photograph. Roof intersection, dormer placement, openings and colours estimated.",
+    "sources": [
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/107079414"
+      },
+      {
+        "name": "Reference exterior, reviewed 13 December 2026",
+        "url": "https://tuskulenumemorialas.lt/apie-mus/pastatai/baltasis-dvarelis-ir-sv-tereses-koplytele/"
+      }
+    ]
+  },
+  {
+    "name": "Vilnius District Municipality",
+    "recipe": "district_offices",
+    "target": "building-osm-relation-5117451",
+    "evidence": "Mapped courtyard and wings. Rinktinės 50 photograph shows four pale finned window rows above a recessed ground floor. The district photograph shows the entrance canopy. Bay spacing, west wing finish, parapet and floor heights estimated.",
+    "sources": [
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/relation/5117451"
+      },
+      {
+        "name": "Reference exterior, reviewed 13 December 2026",
+        "url": "https://vilnius21.lt/rinktines50-n5309.html"
+      },
+      {
+        "name": "District office entrance",
+        "url": "https://vrsa.lt/gyventojams/naujienos/40/vilniaus-rajono-savivaldybe-didina-parama-naujagimio-susilaukusioms-seimoms%3A4707"
+      }
+    ]
+  }
+]

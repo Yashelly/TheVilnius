@@ -1,0 +1,72 @@
+{
+  "id": "antakalnis-centre",
+  "title": "Central Antakalnis · Antakalnio Street",
+  "bbox": [
+    25.31,
+    54.709998,
+    25.33332,
+    54.72
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-antakalnis-centre-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "antakalnio-polyclinic",
+      "name": "Antakalnio poliklinika",
+      "lon": 25.31614,
+      "lat": 54.711015,
+      "camera": {
+        "eye": [
+          25.31414,
+          54.711645
+        ],
+        "eye_height_m": 58,
+        "look_at": [
+          25.31614,
+          54.711015
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 5
+      }
+    }
+  ],
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json",
+  "architecture_file": "vilnius-antakalnis-centre-architecture.json",
+  "building_overrides": {
+    "building-osm-way-28137474": {
+      "height_m": 7.3,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.3 m, body 3.6 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/13393272851"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-28137474"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "target": "building-osm-way-510732616",
+    "name": "Fabijoniškės Swimming Pool",
+    "recipe": "fabijoniskes_pool",
+    "anchors": {
+      "roof_seam": [
+        25.23464,
+        54.73687
+      ],
+      "plant_north": [
+        25.23489,
+        54.7369
+      ],
+      "plant_south": [
+        25.23481,
+        54.73682
+      ]
+    },
+    "evidence": "The pool has an austere concrete and glass envelope facing the paved forecourt. A broad uninterrupted western roof covers the swimming hall, while the eastern roof carries the plant. Secondary dimensions, glazing divisions, materials and roof heights are estimated.",
+    "sources": [
+      {
+        "name": "Architectural reference",
+        "url": "https://sportas.vilnius.lt/vandens-sportas-sporto-bazes/"
+      },
+      {
+        "name": "Site and exterior",
+        "url": "https://vb.vgtu.lt/object/elaba%3A97153917/97153917.pdf#page=41"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/510732616"
+      }
+    ]
+  }
+]

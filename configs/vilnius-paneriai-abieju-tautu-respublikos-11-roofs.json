@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1181456191": {
+      "color": "#49495a",
+      "finish": "tile",
+      "evidence": "Median of 31 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-abieju-tautu-respublikos-11-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-272843680": {
+      "color": "#62707a",
+      "finish": "tile",
+      "evidence": "Median of 37 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-abieju-tautu-respublikos-11-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-485296189": {
+      "color": "#bec9cc",
+      "finish": "tile",
+      "evidence": "Median of 230 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-abieju-tautu-respublikos-11-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-726925023": {
+      "color": "#2e4851",
+      "finish": "tile",
+      "evidence": "Median of 33 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on mean gain of the references balanced on confirmed asphalt, reference paneriai-abieju-tautu-respublikos-11-12. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ateities-chapel",
+  "title": "Vilnius Latter-day Saints Meetinghouse",
+  "bbox": [
+    25.247405,
+    54.73143,
+    25.250305,
+    54.73333
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "ateities-chapel",
+      "name": "Vilnius Latter-day Saints Meetinghouse",
+      "lon": 25.248855,
+      "lat": 54.73238,
+      "camera": {
+        "offset": [
+          -36,
+          23,
+          41
+        ],
+        "target_height_m": 3
+      }
+    }
+  ],
+  "architecture_file": "vilnius-ateities-chapel-architecture.json",
+  "building_overrides": {
+    "building-osm-way-32923983": {
+      "name": "Vilnius Latter-day Saints Meetinghouse",
+      "height_m": 7.7,
+      "height_method": "Estimated ridge of the one-storey gabled meetinghouse.",
+      "url": "https://local.churchofjesuschrist.org/en/lt/vilnius/ateities-g.-83"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "vilnius-outlet",
+  "title": "Vilnius Outlet",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2019,
+    54.7003,
+    25.21105,
+    54.7067
+  ],
+  "landmarks": [
+    {
+      "id": "vilnius-outlet",
+      "name": "Vilnius Outlet",
+      "lon": 25.206471,
+      "lat": 54.703524,
+      "camera": {
+        "eye": [
+          25.21105,
+          54.70412
+        ],
+        "eye_height_m": 172,
+        "look_at": [
+          25.20654,
+          54.70349
+        ],
+        "target_height_m": 10,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.20986,
+          54.70262
+        ],
+        "eye_height_m": 54,
+        "look_at": [
+          25.20661,
+          54.7033
+        ],
+        "target_height_m": 13
+      }
+    }
+  ],
+  "architecture_file": "vilnius-outlet-architecture.json",
+  "building_overrides": {
+    "building-osm-way-122570868": {"name": "Grand Office", "height_m": 81.2, "height_status": "Estimated", "height_method": "Tower roof from the municipal LAS (municipal-lidar-75_32-0112.las, municipal-lidar-75_32-0113.las; LAS file headers dated 2019-06-10; vertical datum and redistribution terms unverified); CTBUH publishes 82.4 m to the architectural top. The podium and tower are modelled separately.", "url": "https://www.skyscrapercenter.com/building/grand-office/5350"},
+    "building-osm-way-943478631": {
+      "name": "Vilnius Outlet",
+      "height_m": 33,
+      "height_method": "Project engineer reports the building maximum height of 33 metres.",
+      "url": "https://www.poliprojektas.lt/en/projektai/vilnius-outlet/"
+    },
+    "building-osm-way-943478633": {
+      "name": "Vilnius Outlet Parking Deck",
+      "height_m": 6.6,
+      "height_method": "Two mapped storeys and rooftop parking parapet estimated from project photographs.",
+      "url": "https://www.laskaunas.lt/paroda2022/prekybos-centras-vilnius-outlet/"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-cbd-towers-architecture.json": [
+      "building-osm-way-122570868"
+    ]
+  }
+}

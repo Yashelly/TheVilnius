@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Antakalnis Gymnasium",
+    "recipe": "antakalnis_school",
+    "target": "building-osm-way-226085421",
+    "anchors": {
+      "cupola": [
+        25.310886,
+        54.701047
+      ],
+      "north_w": [
+        25.3107524,
+        54.7011373
+      ],
+      "north_e": [
+        25.3110827,
+        54.7010765
+      ],
+      "west_nw": [
+        25.310576,
+        54.7011798
+      ],
+      "west_ne": [
+        25.310755,
+        54.701146
+      ],
+      "west_se": [
+        25.3105824,
+        54.7007274
+      ],
+      "west_sw": [
+        25.3102965,
+        54.70078
+      ],
+      "east_nw": [
+        25.311081,
+        54.701082
+      ],
+      "east_ne": [
+        25.3112649,
+        54.7010527
+      ],
+      "east_se": [
+        25.3110926,
+        54.7006323
+      ],
+      "east_sw": [
+        25.3108089,
+        54.7006844
+      ]
+    },
+    "evidence": "The atlas identifies the interwar building within a larger school campus. The three-storey footprint wraps a courtyard beneath hipped roofs. A cupola and an arched portal mark the historic block. The Open House photograph places two taller wings around the lower, arched central section. The roof pitches, cupola and facade divisions are visual estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/vilnius-antakalnis-gymnasium/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.openhousevilnius.lt/2018-en/buildings/56-vilnius-antakalnis-gymnasium/"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/226085421"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/624007093"
+      }
+    ]
+  }
+]

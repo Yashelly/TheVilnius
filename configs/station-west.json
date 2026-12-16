@@ -1,0 +1,85 @@
+{
+  "id": "station-west",
+  "title": "Panerių and Šv. Stepono streets",
+  "bbox": [
+    25.271217,
+    54.666709,
+    25.2792,
+    54.6725
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-central-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "whole_bridge_ways": [
+      "1108926402",
+      "30408028",
+      "952786288",
+      "984224820"
+    ],
+    "replace_geography": [
+      "osm-way-1108926402-bridge-0",
+      "osm-way-30408028-bridge-0",
+      "osm-way-952786288-bridge-0",
+      "osm-way-984224820-bridge-0"
+    ]
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "st-stephen",
+      "name": "Church of St Stephen",
+      "lon": 25.276217,
+      "lat": 54.669334,
+      "camera": {
+        "offset": [
+          -48,
+          38,
+          53
+        ],
+        "target_height_m": 9,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "station-west",
+      "name": "Panerių and Šv. Stepono streets",
+      "lon": 25.276217,
+      "lat": 54.669334,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-station-west-roofs.json",
+  "architecture_file": "vilnius-station-west-architecture.json",
+  "building_overrides": {
+    "building-osm-way-66508079": {
+      "name": "Church of St Stephen",
+      "height_m": 14.6,
+      "height_method": "Body roof height estimated from the mapped plan and exterior proportions.",
+      "url": "https://vilnius.lt/rest/assets/9fb8430e-8a2b-43e0-8689-5556869ebbcd#page=7",
+      "top_height_m": 16.15
+    }
+  }
+}

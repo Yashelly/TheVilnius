@@ -1,0 +1,49 @@
+{
+  "id": "banginis",
+  "title": "Banginis Retail Park",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.297103,
+    54.708697,
+    25.3037,
+    54.7118
+  ],
+  "landmarks": [
+    {
+      "id": "banginis",
+      "name": "Banginis Retail Park",
+      "lon": 25.299303,
+      "lat": 54.709897,
+      "camera": {
+        "eye": [
+          25.30129,
+          54.71096
+        ],
+        "eye_height_m": 52,
+        "look_at": [
+          25.29946,
+          54.70972
+        ],
+        "target_height_m": 5.4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-banginis-architecture.json",
+  "building_overrides": {
+    "building-osm-way-251159467": {
+      "height_m": 8.8,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 8.8 m, body 6.8 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/node/621117353"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-251159467"
+    ]
+  }
+}

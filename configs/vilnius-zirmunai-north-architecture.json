@@ -1,0 +1,84 @@
+[
+  {
+    "target": "building-osm-way-1171053914",
+    "name": "Vilma",
+    "recipe": "ribbon_block",
+    "evidence": "The exterior has a four-row south wing, a white projecting stair, a long three-row glazed frontage and a cross wing with a red end. Estimated heights, break point, colours, service boxes and window rhythm. Rear glazing inferred. Retain the mapped T, approximating the small inset at the joint.",
+    "sources": [
+      {
+        "name": "Augustas Didžgalvis, Vilma, 13 August 2023, CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Vilma_2023_by_Augustas_Didzgalvis.jpg"
+      },
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/1171053914"
+      }
+    ],
+    "anchors": {
+      "south": [
+        25.3034348,
+        54.71555135
+      ],
+      "joint": [
+        25.3042334,
+        54.71713105
+      ],
+      "east": [
+        25.30487385,
+        54.7171063
+      ],
+      "west": [
+        25.30350315,
+        54.71734015
+      ]
+    },
+    "params": {
+      "wall": "#f1f0ea",
+      "glass": "#40515b",
+      "roof": "#898780",
+      "wings": [
+        {
+          "start": "south",
+          "end": "joint",
+          "width_m": 17.65,
+          "sections": [
+            {
+              "until": 0.34,
+              "height_m": 14.8,
+              "rows": 4,
+              "bay_m": 5.8,
+              "stair_m": 5.1
+            },
+            {
+              "until": 1,
+              "height_m": 11.4,
+              "rows": 3,
+              "bay_m": 11,
+              "plant": [
+                0.27,
+                0.79
+              ]
+            }
+          ]
+        },
+        {
+          "start": "east",
+          "end": "west",
+          "width_m": 17.7,
+          "sections": [
+            {
+              "until": 1,
+              "height_m": 11.4,
+              "rows": 3,
+              "bay_m": 5.8,
+              "plant": [
+                0.65
+              ],
+              "end_wall": "#b94551"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

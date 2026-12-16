@@ -1,0 +1,75 @@
+{
+  "id": "balsiai-centre",
+  "title": "Balsiai community field and residential streets",
+  "bbox": [
+    25.344776,
+    54.77,
+    25.358,
+    54.7815
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-outer-three-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "balsiai-football",
+      "name": "Balsiai Community Football Ground",
+      "lon": 25.351968,
+      "lat": 54.777799,
+      "camera": {
+        "eye": [
+          25.35138,
+          54.77809
+        ],
+        "eye_height_m": 24,
+        "look_at": [
+          25.351968,
+          54.777799
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "balsiai-centre",
+      "name": "Balsiai community field and residential streets",
+      "lon": 25.351388,
+      "lat": 54.77575,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "roof_plans_file": "vilnius-balsiai-centre-roofs.json",
+  "architecture_imports": {
+    "vilnius-balsiai-football-architecture.json": [
+      "osm-way-1120163732-stadium-0"
+    ]
+  },
+  "sports_surfaces": [
+    "1120163732"
+  ],
+  "traffic_controls_file": "vilnius.json"
+}

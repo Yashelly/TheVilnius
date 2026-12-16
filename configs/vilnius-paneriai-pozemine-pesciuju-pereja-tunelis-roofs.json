@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1165464515": {
+      "color": "#ccdfde",
+      "finish": "tile",
+      "evidence": "Median of 265 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1318788311": {
+      "color": "#30425c",
+      "finish": "tile",
+      "evidence": "Median of 136 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-272843680": {
+      "color": "#62707a",
+      "finish": "tile",
+      "evidence": "Median of 37 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-abieju-tautu-respublikos-11-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314788": {
+      "color": "#526070",
+      "finish": "tile",
+      "evidence": "Median of 170 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314789": {
+      "color": "#a4bcc8",
+      "finish": "tile",
+      "evidence": "Median of 186 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314791": {
+      "color": "#515f69",
+      "finish": "tile",
+      "evidence": "Median of 141 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pasto-houses-20. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314792": {
+      "color": "#533748",
+      "finish": "tile",
+      "evidence": "Median of 195 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-00. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314794": {
+      "color": "#414f63",
+      "finish": "tile",
+      "evidence": "Median of 178 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314799": {
+      "color": "#364458",
+      "finish": "tile",
+      "evidence": "Median of 182 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314803": {
+      "color": "#5d6c75",
+      "finish": "tile",
+      "evidence": "Median of 129 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393314808": {
+      "color": "#2f3b51",
+      "finish": "tile",
+      "evidence": "Median of 84 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-393565402": {
+      "color": "#364257",
+      "finish": "tile",
+      "evidence": "Median of 140 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-44976113": {
+      "color": "#c6dee2",
+      "finish": "felt",
+      "evidence": "Median of 1321 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-44976134": {
+      "color": "#a0aeb8",
+      "finish": "felt",
+      "evidence": "Median of 3251 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-11. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-44976162": {
+      "color": "#909394",
+      "finish": "metal",
+      "evidence": "Median of 5493 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-44976163": {
+      "color": "#5d6875",
+      "finish": "felt",
+      "evidence": "Median of 1091 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-681373121": {
+      "color": "#798790",
+      "finish": "tile",
+      "evidence": "Median of 36 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-681373122": {
+      "color": "#7c8088",
+      "finish": "tile",
+      "evidence": "Median of 76 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-681373124": {
+      "color": "#555f6c",
+      "finish": "tile",
+      "evidence": "Median of 54 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-681373126": {
+      "color": "#928685",
+      "finish": "tile",
+      "evidence": "Median of 286 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-12. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-685568109": {
+      "color": "#363f55",
+      "finish": "tile",
+      "evidence": "Median of 149 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-685568111": {
+      "color": "#303c4e",
+      "finish": "tile",
+      "evidence": "Median of 79 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-685568114": {
+      "color": "#5b707b",
+      "finish": "tile",
+      "evidence": "Median of 98 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-685568119": {
+      "color": "#3f4b51",
+      "finish": "tile",
+      "evidence": "Median of 81 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-724677811": {
+      "color": "#1f334b",
+      "finish": "tile",
+      "evidence": "Median of 146 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt plus untagged streets assumed asphalt, reference paneriai-pozemine-pesciuju-pereja-tunelis-10. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

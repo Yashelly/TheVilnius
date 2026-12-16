@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-81555296": {
+      "color": "#d6d7d2",
+      "finish": "felt",
+      "evidence": "Long distribution warehouse with two rows of translucent lights. Reference hall. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.13763294,
+              54.63320638
+            ],
+            [
+              25.13735357,
+              54.63527599
+            ]
+          ],
+          "width_m": 3,
+          "rise_m": 0.58
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.13800543,
+              54.63320638
+            ],
+            [
+              25.13772606,
+              54.63527599
+            ]
+          ],
+          "width_m": 3,
+          "rise_m": 0.58
+        }
+      ]
+    },
+    "building-osm-way-81555401": {
+      "color": "#595f6a",
+      "finish": "felt",
+      "evidence": "Two rows of skylights along the main span and a cross wing. Reference factory. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.13718967,
+              54.64020313
+            ],
+            [
+              25.13703444,
+              54.64131892
+            ]
+          ],
+          "width_m": 5.2,
+          "rise_m": 0.65
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.13753117,
+              54.64020313
+            ],
+            [
+              25.13737595,
+              54.64131892
+            ]
+          ],
+          "width_m": 5.2,
+          "rise_m": 0.65
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.13655324,
+              54.63989718
+            ],
+            [
+              25.13881956,
+              54.64000516
+            ]
+          ],
+          "width_m": 5,
+          "rise_m": 0.6
+        }
+      ]
+    }
+  }
+}

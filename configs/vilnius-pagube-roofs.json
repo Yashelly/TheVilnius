@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-265667869": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265667873": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265667870": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265667875": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-675385070": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265667866": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265801675": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265801671": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-265667864": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1228292059": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Northern allotments, mixed cottage ridges along the main lane. Reference pagube. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

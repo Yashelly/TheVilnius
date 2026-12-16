@@ -1,0 +1,264 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-14",
+  "method": "Estimated per-block contexts in EPSG:4326. Mapped use and roof attributes take precedence. Terrain from the existing Skadi cache.",
+  "areas": {
+    "verkiai-j-puzino": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-j-puzino-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-mokslininku": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-skersines": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-didlaukio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-gelezinio-vilko": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-noragiskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-j-kairiukscio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-skersines-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-vanagines-sodu-1-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-ateities": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-jeruzales": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-santariskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-moletu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-moletu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-kryziaus-kelias": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-pusyno": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-verkiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-santariskiu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-prasiskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-santariskiu-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-padvares": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-padvares-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-misko-basin": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-smelio": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-tuju": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-didziuju-gulbinu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-misko-meadows": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-pactines": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-3": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-4": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-gulbinu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-pagubes-sodu-27-oji-houses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-sidabrazoliu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-verkiu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-5": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-6": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-gulbinu-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-pagubes-sodu-5-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-a-b-klongeviciaus": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-j-kunceviciaus-houses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-sakaliskiu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-7": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-8": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-krakiskiu-sodu-13-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-a-b-klongeviciaus-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-bireliu": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-bireliu-sodu-12-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-verkiu-rieses": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-zaliuju-ezeru-9": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-balsiu-sodu-11-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-krakiskiu-sodu-16-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-europos-parko": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-europos-parko-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-ozkiniu-sodu-2-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-ozkiniu-sodu-2-oji-2": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-bubilo": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-j-gruso": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-vindaubos": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-ozkiniu-sodu-13-oji": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-nemencines": {
+      "default": "mixed",
+      "zones": []
+    },
+    "verkiai-vilkynes": {
+      "default": "mixed",
+      "zones": []
+    }
+  }
+}

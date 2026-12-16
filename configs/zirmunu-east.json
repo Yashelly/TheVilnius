@@ -1,0 +1,71 @@
+{
+  "id": "zirmunu-east",
+  "title": "Žirmūnų and Lakūnų streets",
+  "bbox": [
+    25.298,
+    54.708,
+    25.31,
+    54.7156
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-inner-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "water_surface": {
+      "id": "neris-zirmunai",
+      "name": "Neris",
+      "source_ids": [
+        "osm-relation-968968",
+        "osm-relation-3678462"
+      ],
+      "level": {
+        "origin": [
+          25.274750069117907,
+          54.6920297
+        ],
+        "elevation": 86.846,
+        "east": 0.00033,
+        "north": 0.00014,
+        "evidence": "Estimated from the Pilot and Tuskulėnai lidar water profiles. Vertical datum unverified."
+      },
+      "bbox": [
+        25.2875,
+        54.688,
+        25.317,
+        54.7288
+      ]
+    }
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "zirmunu-east",
+      "name": "Žirmūnų and Lakūnų streets",
+      "lon": 25.302204,
+      "lat": 54.712633,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-zirmunu-east-roofs.json"
+}

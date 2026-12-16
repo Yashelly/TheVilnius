@@ -1,0 +1,44 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "ukmerges-viaduct",
+  "title": "Ukmergės Street Crossing",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.236508,
+    54.728656,
+    25.240908,
+    54.731056
+  ],
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "ukmerges-viaduct",
+      "name": "Ukmergės Street Crossing",
+      "lon": 25.238708,
+      "lat": 54.729856,
+      "camera": {
+        "eye": [
+          25.239658,
+          54.729156
+        ],
+        "eye_height_m": 35,
+        "look_at": [
+          25.238708,
+          54.729856
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "1416955326",
+        "1416955327",
+        "27285342",
+        "27285355",
+        "354369715",
+        "463856728"
+      ]
+    }
+  ]
+}

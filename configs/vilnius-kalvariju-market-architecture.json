@@ -1,0 +1,907 @@
+[
+ {
+  "recipe": "kalvariju_hall",
+  "target": "building-osm-way-106493225",
+  "name": "Kalvarijų Market · Main hall",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "eave_m": 5.2,
+   "ridge_m": 8.2
+  },
+  "evidence": "The OSM outline fixes the module. Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/106493225"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_hall",
+  "target": "building-osm-way-106493228",
+  "name": "Kalvarijų Market · North hall",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "eave_m": 4.6,
+   "ridge_m": 7.2
+  },
+  "evidence": "The OSM outline fixes the module. Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/106493228"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_hall",
+  "target": "building-osm-way-106493241",
+  "name": "Kalvarijų Market · East hall",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 6.0,
+   "ridge_m": 8.6
+  },
+  "evidence": "The OSM outline fixes the module. Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/106493241"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103531177",
+  "name": "Kalvarijų Market · Pyramid canopy",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "cols": 2,
+   "rows": 2,
+   "eave_m": 4.2,
+   "rise_m": 3.4
+  },
+  "evidence": "The OSM outline fixes the module. Four square pyramid roofs over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103531177"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-323871859",
+  "name": "Kalvarijų Market · Pyramid pavilion 1",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/323871859"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103364898",
+  "name": "Kalvarijų Market · Pyramid pavilion 2",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364898"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103364899",
+  "name": "Kalvarijų Market · Pyramid pavilion 3",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364899"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103364900",
+  "name": "Kalvarijų Market · Pyramid pavilion 4",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364900"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103364901",
+  "name": "Kalvarijų Market · Pyramid pavilion 5",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364901"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_pyramids",
+  "target": "building-osm-way-1103364902",
+  "name": "Kalvarijų Market · Pyramid pavilion 6",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.0,
+   "rise_m": 3.0
+  },
+  "evidence": "The OSM outline fixes the module. Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364902"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364910",
+  "name": "Kalvarijų Market · Glazed aisle hall 1",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364910"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364909",
+  "name": "Kalvarijų Market · Glazed aisle hall 2",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364909"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364908",
+  "name": "Kalvarijų Market · Glazed aisle hall 3",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364908"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364897",
+  "name": "Kalvarijų Market · Glazed aisle hall 4",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364897"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-106493245",
+  "name": "Kalvarijų Market · Glazed aisle hall 5",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/106493245"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364884",
+  "name": "Kalvarijų Market · Glazed aisle hall 6",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364884"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364885",
+  "name": "Kalvarijų Market · Glazed aisle hall 7",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364885"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-428249611",
+  "name": "Kalvarijų Market · Glazed aisle hall 8",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/428249611"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1090940713",
+  "name": "Kalvarijų Market · Glazed aisle hall 9",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1090940713"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1090940714",
+  "name": "Kalvarijų Market · Glazed aisle hall 10",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1090940714"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1090419201",
+  "name": "Kalvarijų Market · Glazed aisle hall 11",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1090419201"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364886",
+  "name": "Kalvarijų Market · Glazed aisle hall 12",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364886"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364887",
+  "name": "Kalvarijų Market · Glazed aisle hall 13",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364887"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_glazed_hall",
+  "target": "building-osm-way-1103364888",
+  "name": "Kalvarijų Market · Glazed aisle hall 14",
+  "areas": [
+   "neris-west-link"
+  ],
+  "params": {
+   "eave_m": 4.2,
+   "ridge_m": 5.4
+  },
+  "evidence": "The OSM outline fixes the module. Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364888"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364929",
+  "name": "Kalvarijų Market · Kiosk row 1",
+  "areas": [
+   "snipiskes"
+  ],
+  "params": {
+   "roof": "#e2c67e",
+   "colours": [
+    "#d9a43c",
+    "#c97a3a",
+    "#e0c46a",
+    "#b8533d"
+   ]
+  },
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364929"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1065458500",
+  "name": "Kalvarijų Market · Kiosk row 2",
+  "areas": [
+   "snipiskes"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1065458500"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364915",
+  "name": "Kalvarijų Market · Kiosk row 3",
+  "areas": [
+   "snipiskes"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364915"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364932",
+  "name": "Kalvarijų Market · Kiosk row 4",
+  "areas": [
+   "snipiskes"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364932"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364933",
+  "name": "Kalvarijų Market · Kiosk row 5",
+  "areas": [
+   "snipiskes"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364933"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364934",
+  "name": "Kalvarijų Market · Kiosk row 6",
+  "areas": [
+   "snipiskes"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364934"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364896",
+  "name": "Kalvarijų Market · Kiosk row 7",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364896"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364917",
+  "name": "Kalvarijų Market · Kiosk row 8",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364917"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364918",
+  "name": "Kalvarijų Market · Kiosk row 9",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364918"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364919",
+  "name": "Kalvarijų Market · Kiosk row 10",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364919"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364920",
+  "name": "Kalvarijų Market · Kiosk row 11",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364920"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364921",
+  "name": "Kalvarijų Market · Kiosk row 12",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364921"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364892",
+  "name": "Kalvarijų Market · Kiosk row 13",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364892"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364893",
+  "name": "Kalvarijų Market · Kiosk row 14",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364893"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364894",
+  "name": "Kalvarijų Market · Kiosk row 15",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364894"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364895",
+  "name": "Kalvarijų Market · Kiosk row 16",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364895"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364889",
+  "name": "Kalvarijų Market · Kiosk row 17",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364889"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ },
+ {
+  "recipe": "kalvariju_kiosks",
+  "target": "building-osm-way-1103364930",
+  "name": "Kalvarijų Market · Kiosk row 18",
+  "areas": [
+   "neris-west-link"
+  ],
+  "evidence": "The OSM outline fixes the module. Single-storey kiosk row; height estimated from the orthophoto shadow. Bay spacing, stall colours and panel rhythm are illustrative.",
+  "sources": [
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1103364930"
+   },
+   {
+    "name": "ORT10LT 2024-2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   }
+  ]
+ }
+]

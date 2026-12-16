@@ -1,0 +1,59 @@
+{
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "republic-savanoriu-crossing",
+  "title": "Abiejų Tautų Respublikos Viaduct at Savanorių Avenue",
+  "bbox": [
+    25.178698,
+    54.639732,
+    25.185098,
+    54.643332
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "republic-savanoriu-crossing",
+      "name": "Abiejų Tautų Respublikos Viaduct at Savanorių Avenue",
+      "lon": 25.181898,
+      "lat": 54.641532,
+      "camera": {
+        "eye": [
+          25.18252,
+          54.64184
+        ],
+        "eye_height_m": 37,
+        "look_at": [
+          25.181898,
+          54.641532
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "4946745"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "4946745": [
+          0,
+          2.4,
+          4.6,
+          4.8,
+          4.0,
+          2.2,
+          0
+        ]
+      },
+      "profile_method": "Mapped trunk-link alignment over the divided Savanorių Avenue. Two lanes and 6.8 m of carriageway are estimated from bidirectional motor access and the trunk approach. Deck elevation and clearance are estimated from the terrain sample.",
+      "estimated_lanes": {
+        "4946745": 2
+      }
+    }
+  ]
+}

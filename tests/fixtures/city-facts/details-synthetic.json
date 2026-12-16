@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "note": "SYNTHETIC test fixture for tests/test_city_facts.py only. Not a fact about Vilnius; never shipped. building-osm-way-2 stands for a twin removed in favour of building-osm-way-1.",
+  "sources": {
+    "synthetic-source": {
+      "name": "Synthetic test source",
+      "licence": "test fixture"
+    }
+  },
+  "things": {
+    "building-osm-way-1": {
+      "anchor": [
+        25.256,
+        54.6995
+      ],
+      "state": {
+        "value": "abandoned",
+        "status": "Synthetic",
+        "source": "synthetic-source",
+        "reviewed": "2026-12-10"
+      },
+      "story": {
+        "value": {
+          "text": "A synthetic story used only to test the merge and the length check.",
+          "written": "2026-12-10"
+        },
+        "status": "Synthetic",
+        "source": [
+          "synthetic-source"
+        ],
+        "reviewed": "2026-12-10"
+      }
+    },
+    "building-osm-way-2": {
+      "anchor": [
+        25.256,
+        54.6995
+      ],
+      "inception": {
+        "value": {
+          "year": 1901,
+          "precision": "year"
+        },
+        "status": "Synthetic",
+        "source": "synthetic-source",
+        "reviewed": "2026-12-10"
+      }
+    }
+  }
+}

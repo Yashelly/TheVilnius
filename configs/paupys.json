@@ -1,0 +1,133 @@
+{
+  "id": "paupys",
+  "title": "Paupys · Vilnelė industrial quarter renewed",
+  "bbox": [
+    25.292,
+    54.6745,
+    25.309,
+    54.6791
+  ],
+  "building_source": "osm",
+  "traffic_controls_file": "vilnius.json",
+  "building_fabric_file": "vilnius-neighbourhood-building-fabric.json",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "water_file": "vilnius-water.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "landmarks": [
+    {
+      "id": "paupys-market",
+      "name": "Paupys Market",
+      "lon": 25.30290842,
+      "lat": 54.67860756,
+      "camera": {
+        "eye": [
+          25.3024,
+          54.6782
+        ],
+        "eye_height_m": 25,
+        "look_at": [
+          25.30290842,
+          54.67860756
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "paupys-market-street",
+      "name": "Aukštaičių Street market frontage",
+      "lon": 25.30375,
+      "lat": 54.6788,
+      "camera": {
+        "eye": [
+          25.30405,
+          54.67852
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.30375,
+          54.6788
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "paupys-market-roof",
+      "name": "Paupys Market roof and public square",
+      "lon": 25.30290842,
+      "lat": 54.67860756,
+      "camera": {
+        "offset": [
+          86,
+          67,
+          81
+        ],
+        "target_height_m": 8
+      }
+    },
+    {
+      "id": "paupys-residential-fabric",
+      "name": "Paupys courtyards and new residential blocks",
+      "lon": 25.30397,
+      "lat": 54.67806,
+      "camera": {
+        "offset": [
+          48,
+          42,
+          52
+        ],
+        "target_height_m": 8
+      }
+    },
+    {
+      "id": "paupys-vilnele",
+      "name": "Vilnelė river corridor",
+      "lon": 25.3029,
+      "lat": 54.67895,
+      "camera": {
+        "offset": [
+          56,
+          37,
+          -61
+        ],
+        "target_height_m": 4
+      }
+    },
+    {
+      "id": "paupys-industrial-edge",
+      "name": "Industrial heritage and new district edge",
+      "lon": 25.30326,
+      "lat": 54.67735,
+      "camera": {
+        "offset": [
+          -52,
+          44,
+          74
+        ],
+        "target_height_m": 7
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-paupys-architecture.json",
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-26282675",
+      "building-osm-way-81437593"
+    ]
+  },
+  "roof_plans_file": "vilnius-paupys-roofs.json",
+  "building_overrides": {
+    "building-osm-way-69687246": {
+      "height_m": 12.3,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0336.las, 76_32-0337.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0336.las"
+    }
+  }
+}

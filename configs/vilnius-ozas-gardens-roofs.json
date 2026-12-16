@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-392446185": {
+      "color": "#697489",
+      "finish": "felt",
+      "evidence": "Long deck along an angular courtyard with scattered roof hardware. Reference ozas-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27865289,
+              54.71925952
+            ],
+            [
+              25.27841959,
+              54.71966444
+            ]
+          ],
+          "width_m": 1.65,
+          "rise_m": 0.6
+        }
+      ]
+    },
+    "building-osm-way-392446195": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Slate grey apartment roofs around the lawn. Reference ozas-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392446193": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Slate grey apartment roofs around the lawn. Reference ozas-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392446188": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Slate grey apartment roofs around the lawn. Reference ozas-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

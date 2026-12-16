@@ -1,0 +1,67 @@
+{
+  "id": "zirmunai-north",
+  "title": "Žirmūnai North · Žirmūnų Street and the Valakampiai Approach",
+  "bbox": [
+    25.28627,
+    54.7156,
+    25.30959,
+    54.724
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-zirmunai-north-building-fabric.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "zirmunai-north-vilma",
+      "name": "Vilma",
+      "lon": 25.303957,
+      "lat": 54.71664,
+      "camera": {
+        "eye": [
+          25.306,
+          54.71583
+        ],
+        "eye_height_m": 50,
+        "look_at": [
+          25.303957,
+          54.71664
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-zirmunai-north-architecture.json",
+  "building_overrides": {
+    "building-osm-way-1171053914": {
+      "name": "Vilma",
+      "height_m": 14.8,
+      "height_method": "Estimated four-storey south parapet. The long three-storey wing steps down to 11.4 m.",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilma_2023_by_Augustas_Didzgalvis.jpg"
+    }
+  },
+  "live_transit_inventory": "vilnius-inventory.json",
+  "trolley_wires": {
+    "gate": "report",
+    "spans_file": "vilnius.json",
+    "loose_m": 0
+  },
+  "transit_match_city": "vilnius.json",
+  "transit_sweep": {},
+  "live_transit_fleet": "vilnius-vehicle-fleet.json",
+  "traffic_controls_file": "vilnius.json"
+}

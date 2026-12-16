@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Church of Divine Providence",
+    "recipe": "divine_providence",
+    "target": "building-osm-way-51680727",
+    "anchors": {
+      "front_w": [
+        25.244377,
+        54.6695966
+      ],
+      "front_e": [
+        25.2445091,
+        54.6696673
+      ],
+      "porch_w": [
+        25.2443699,
+        54.6696372
+      ],
+      "porch_e": [
+        25.2444459,
+        54.6696778
+      ]
+    },
+    "evidence": "A small cream single nave with a steep red roof, pointed windows, buttresses and a short cross-tipped turret gives the historic parish its silhouette. Secondary heights, facade divisions, colours and small reliefs are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.gerojiviltis.lt/architekt%C5%ABra"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://neakivaizdinisvilnius.lt/en/studies/vilkpede/"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/51680727"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-422943077",
+    "name": "Naujanerių (Viljanovos) manor house",
+    "recipe": "kryziokai_manor",
+    "anchors": {
+      "show_front": [
+        25.343609,
+        54.80654
+      ]
+    },
+    "evidence": "The mapped building outline fixes the plan. A 2016 heritage-history study identifies a manor house reported by local residents as built in 1934 after the earlier wooden residence burned. It describes a two-storey brick building with a basement, steep tiled roof, projecting front bay, balcony, triangular gable and an arched attic window; it also records a broad corner stair and a secondary entrance beneath a balcony on the opposite elevation. The study could not locate the building plans or architect. The heritage-map record for the manor-house fragment gives coordinates 54.806472, 25.34357, which match this mapped footprint. Dimensions, colours, window rhythm, facade direction and details are simplified estimates. The north-northeast front anchor is a provisional orientation cue from the supplied ortho, not a surveyed entrance location.",
+    "sources": [
+      {
+        "name": "Racevičienė and Vileikienė, Naujanerių (Viljanovos) buvusios dvaro sodybos istorinės raidos analizė (2016), pp. 19–27",
+        "url": "https://www.restauratoriusajunga.org/images/Konkursai/geriausi-darbai/2017/Viljanovos-dvaras-1.pdf"
+      },
+      {
+        "name": "Naujanerių (Viljanovos) manor-house heritage-map entry (record 41704; coordinates from Lithuanian cultural-heritage open-data map)",
+        "url": "https://www.vietoves.lt/kult%C5%ABros_paveldas/Naujaneri%C5%B3_Viljanovos_dvaro_sodybos_fragment%C5%B3_r%C5%ABmai/Vilniaus_miesto_savivaldyb%C4%97"
+      },
+      {
+        "name": "OpenStreetMap way 422943077; community-mapped geometry, ODbL",
+        "url": "https://www.openstreetmap.org/way/422943077"
+      },
+      {
+        "name": "ORT10LT 2024–2026. Visual reference accessed 2026-12-14.",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "peter-paul",
+  "title": "Antakalnis Church Precinct",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.30485,
+    54.69325,
+    25.30754,
+    54.69494
+  ],
+  "landmarks": [
+    {
+      "id": "peter-paul-church",
+      "name": "St. Peter and St. Paul's Church",
+      "lon": 25.306207,
+      "lat": 54.694119,
+      "camera": {
+        "eye": [
+          25.30525847,
+          54.69382205
+        ],
+        "eye_height_m": 28,
+        "look_at": [
+          25.30616,
+          54.69411
+        ],
+        "target_height_m": 12,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "architecture_file": "vilnius-peter-paul-architecture.json"
+}

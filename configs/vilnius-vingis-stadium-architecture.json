@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Vingis Athletics Stadium",
+    "target": "osm-way-382173317-court-0",
+    "recipe": "vingis_track",
+    "anchors": {
+      "north": [
+        25.229976,
+        54.686166
+      ],
+      "south": [
+        25.230144,
+        54.685402
+      ],
+      "mast_nw": [
+        25.22920012,
+        54.68629361
+      ],
+      "mast_sw": [
+        25.22945736,
+        54.68511985
+      ],
+      "mast_se": [
+        25.23093909,
+        54.68523286
+      ],
+      "mast_ne": [
+        25.23060639,
+        54.68642248
+      ]
+    },
+    "evidence": "The orange athletics oval wraps the green infield in a forest clearing. A long narrow roof covers the east-side grandstand. Plan dimensions follow mapped footprints and imagery. Elevations, colours and secondary details are estimates. Four freestanding floodlight banks flank the ends of the stands. Footings inferred from the aerial view and shadows, with the northeast base estimated from the end of the canopy. Pole height, fixture count, direction and night operation are illustrative.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://vilnius.lt/naujienos/v-benkunskas-daugiafunkcis-kompleksas-kodel-sostinei-reikalinga-visa-ji-sudaranti-infrastruktura"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.openstreetmap.org/way/396423191"
+      },
+      {
+        "name": "ORT10LT 2024–2026, National Land Service, reviewed 2026-12-14",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2808387.16%2C7300911.62%2C2808807.16%2C7301331.62&bboxSR=3857&imageSR=3857&size=1200%2C1200&format=jpg&f=image"
+      }
+    ]
+  },
+  {
+    "name": "Vingis East Grandstand",
+    "target": "building-osm-way-1341202462",
+    "recipe": "vingis_stand",
+    "anchors": {},
+    "evidence": "The orange athletics oval wraps the green infield in a forest clearing. A long narrow roof covers the east-side grandstand. Plan dimensions follow mapped footprints and imagery. Elevations, colours and secondary details are estimates.",
+    "sources": [
+      {
+        "name": "Site reference",
+        "url": "https://vilnius.lt/naujienos/v-benkunskas-daugiafunkcis-kompleksas-kodel-sostinei-reikalinga-visa-ji-sudaranti-infrastruktura"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Site reference",
+        "url": "https://www.openstreetmap.org/way/396423191"
+      },
+      {
+        "name": "Mapped building outline",
+        "url": "https://www.openstreetmap.org/way/1341202462"
+      }
+    ]
+  }
+]

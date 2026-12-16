@@ -1,0 +1,35 @@
+{
+  "id": "don-bosco",
+  "title": "Church of St John Bosco",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.20873,
+    54.677654,
+    25.21313,
+    54.680254
+  ],
+  "landmarks": [
+    {
+      "id": "don-bosco",
+      "name": "Church of St John Bosco",
+      "lon": 25.21093,
+      "lat": 54.678954,
+      "camera": {
+        "eye": [
+          25.21161,
+          54.67849
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.21093,
+          54.678954
+        ],
+        "target_height_m": 9
+      }
+    }
+  ],
+  "architecture_file": "vilnius-don-bosco-architecture.json"
+}

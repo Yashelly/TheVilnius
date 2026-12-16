@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Pavilnys Christ the King Church",
+    "recipe": "pavilnys_church",
+    "target": "building-osm-way-81294955",
+    "anchors": {
+      "front_s": [
+        25.357314,
+        54.673133
+      ],
+      "front_n": [
+        25.35735,
+        54.67321
+      ]
+    },
+    "evidence": "The church records describe an interwar Zakopane-style timber basilica on a fieldstone plinth. The front belfry and shorter roof turret mark the silhouette. Model dimensions and materials are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://vilnensis.lt/parapijos/vilniaus-pavilnio-kristaus-karaliaus-ir-sv-kudikelio-jezaus-tereses-parapija/"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://istorijoslobynas.lt/vietos/kristaus-karaliaus-ir-sv-kudikelio-jezaus-tereses-baznycia/"
+      },
+      {
+        "name": "Mapped footprint",
+        "url": "https://www.openstreetmap.org/way/81294955"
+      }
+    ]
+  }
+]

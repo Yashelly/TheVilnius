@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-62199884": {
+      "color": "#616674",
+      "finish": "felt",
+      "evidence": "Stepped tower roof with raised service core. Approximate colour and dimensions from the b-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.27867754,
+              54.72949163
+            ],
+            [
+              25.27877088,
+              54.72949163
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 1.55
+        }
+      ]
+    },
+    "building-osm-way-69360100": {
+      "color": "#575e6a",
+      "finish": "felt",
+      "evidence": "Dark membrane with a short return at the end of the main wing. Approximate colour and dimensions from the campus view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-93394096": {
+      "color": "#62666b",
+      "finish": "felt",
+      "evidence": "Dark membrane with a short return at the end of the main wing. Approximate colour and dimensions from the campus view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-93394108": {
+      "color": "#565b64",
+      "finish": "felt",
+      "evidence": "Dark membrane with a short return at the end of the main wing. Approximate colour and dimensions from the campus view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-93394132": {
+      "color": "#686968",
+      "finish": "felt",
+      "evidence": "Dark membrane with a short return at the end of the main wing. Approximate colour and dimensions from the campus view. Materials are estimated.",
+      "runs": []
+    }
+  }
+}

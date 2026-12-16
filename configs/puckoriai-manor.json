@@ -1,0 +1,40 @@
+{
+  "id": "puckoriai-manor",
+  "title": "Pūčkoriai Manor",
+  "bbox": [
+    25.35584,
+    54.686535,
+    25.36324,
+    54.690735
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "puckoriai-manor",
+      "name": "Pūčkoriai Manor",
+      "lon": 25.35954,
+      "lat": 54.688635,
+      "camera": {
+        "offset": [
+          -30,
+          15,
+          -26
+        ],
+        "target_height_m": 2,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-puckoriai-manor-architecture.json",
+  "building_overrides": {
+    "building-osm-way-114548266": {
+      "name": "Pūčkoriai Manor",
+      "height_m": 6.6,
+      "height_method": "Estimated roof or cross height from public exterior photographs.",
+      "url": "https://kpc.kpd.lt/dvaras-227/Puckoriu/"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-763095709": {
+      "color": "#474855",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-763095708": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-763095710": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-763095711": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211154431": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211154420": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Parallel dark roofs in two short rows. Reference silingo. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

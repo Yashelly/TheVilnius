@@ -1,0 +1,45 @@
+{
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "terrain_seam_blend_m": 90,
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-pilot-south-0",
+  "title": "Business signs pilot, central-blocks bbox (no signs, for comparison)",
+  "bbox": [
+    25.2745,
+    54.6725,
+    25.293,
+    54.6845
+  ],
+  "street_views": [
+    {
+      "id": "signs-pylimo-rudininku",
+      "name": "Pylimo g. at the Rūdininkų vartai hotel (about 60 m)",
+      "lon": 25.283065,
+      "lat": 54.675661,
+      "camera": {
+        "offset": [
+          -38.0,
+          26,
+          39.7
+        ],
+        "target_height_m": 4.4
+      }
+    },
+    {
+      "id": "signs-pylimo-rudininku-far",
+      "name": "Pylimo g. at the Rūdininkų vartai hotel (about 150 m)",
+      "lon": 25.283065,
+      "lat": 54.675661,
+      "camera": {
+        "offset": [
+          -83.0,
+          90,
+          86.7
+        ],
+        "target_height_m": 4.4
+      }
+    }
+  ]
+}

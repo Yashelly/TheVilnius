@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-29285168": {
+      "color": "#959296",
+      "finish": "felt",
+      "evidence": "Low retail frontage under a broad roof with edge fittings. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.25259105,
+              54.72350941
+            ],
+            [
+              25.25330656,
+              54.72350401
+            ]
+          ],
+          "width_m": 1.38,
+          "rise_m": 0.66
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.25290214,
+              54.72344642
+            ],
+            [
+              25.25307324,
+              54.72344462
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.87
+        }
+      ]
+    },
+    "building-osm-way-69287334": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Flat grey apartment roofs arranged around open courtyards. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-134893002": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Flat grey apartment roofs arranged around open courtyards. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-29341941": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Flat grey apartment roofs arranged around open courtyards. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-32721433": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Flat grey apartment roofs arranged around open courtyards. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-32591375": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Flat grey apartment roofs arranged around open courtyards. Reference staneviciaus. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

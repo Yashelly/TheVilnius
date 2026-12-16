@@ -1,0 +1,36 @@
+[
+  {
+    "target": "building-osm-way-28138545",
+    "name": "Antakalnio poliklinika",
+    "recipe": "perimeter_bays",
+    "params": {
+      "wall": "#d9cdb5",
+      "roof": "#787775",
+      "trim": "#ebe3d2",
+      "bay_m": 3.5,
+      "glass": "#45505a",
+      "lights": 2,
+      "mullion": "#84695b",
+      "skirt_m": 3.8,
+      "rows": 4,
+      "infill": "#d39978"
+    },
+    "evidence": "Mapped entrance and continuous footprint. Warm entrance panel, recessed lobby and piers observed in a 2012 photograph. Four rows, wing heights, roof and openings estimated. The actual change in height between wings is unresolved.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/28138545"
+      },
+      {
+        "name": "Bearas, 2012, CC BY-SA 3.0, reference only",
+        "url": "https://commons.wikimedia.org/wiki/File:Antakalnio_poliklinika.JPG"
+      }
+    ],
+    "anchors": {
+      "entrance": [
+        25.3158306,
+        54.7111797
+      ]
+    }
+  }
+]

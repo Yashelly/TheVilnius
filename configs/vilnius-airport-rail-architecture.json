@@ -1,0 +1,52 @@
+[
+  {
+    "target": "building-osm-way-325963870",
+    "name": "Vilnius Airport Railway Stop",
+    "recipe": "airport_lift",
+    "anchors": {
+      "south": [
+        25.276565,
+        54.64255
+      ],
+      "north": [
+        25.276585,
+        54.642657
+      ],
+      "lift": [
+        25.27661,
+        54.642636
+      ],
+      "terminal": [
+        25.276771,
+        54.642628
+      ],
+      "track_south": [
+        25.276445,
+        54.642451
+      ],
+      "track_north": [
+        25.2765392,
+        54.6429554
+      ]
+    },
+    "evidence": "The airport operator identifies this halt as the rail transfer between the city station and the airport terminal. The model uses glass lift under a barrel roof, low trackside canopy and elevated walkway to the terminal. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://vilnius-airport.lt/en/transportation/public-transport/trains/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://ltglink.lt/gelezinkelio-stotys"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/node/4213571063"
+      },
+      {
+        "name": "Mapped airport branch centreline",
+        "url": "https://www.openstreetmap.org/way/23392889"
+      }
+    ]
+  }
+]

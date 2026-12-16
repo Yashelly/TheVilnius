@@ -1,0 +1,37 @@
+[
+  {
+    "target": "building-osm-way-225592879",
+    "name": "Eišiškių pl. 34",
+    "recipe": "clock_office",
+    "params": {
+      "wall": "#393e44",
+      "roof": "#767b81",
+      "edge": "#616972",
+      "accent": "#b13843",
+      "glass": "#7692a3",
+      "face": "#f8f6df",
+      "skirt_m": 3.1
+    },
+    "evidence": "Mapped five-storey office. Charcoal bands, red stair accent and large analogue clock observed in the address listing. The short western return is an estimated placement. Clock hands are decorative. The same palette is extrapolated to other wings.",
+    "sources": [
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/225592879"
+      },
+      {
+        "name": "Eišiškių pl. 34 address record",
+        "url": "https://vilnius21.lt/eisiskiupl34-n21686.html"
+      },
+      {
+        "name": "Aruodas, office exterior, visual reference only",
+        "url": "https://www.aruodas.lt/patalpu-nuoma-vilniuje-naujamiestyje-eisiskiu-pl-nuomojamos-irengtos-administracines-patalpos-6-802641/"
+      }
+    ],
+    "anchors": {
+      "clock": [
+        25.260947,
+        54.63953
+      ]
+    }
+  }
+]

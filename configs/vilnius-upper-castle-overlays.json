@@ -1,0 +1,9 @@
+{
+  "sources": [{"name":"Gediminas Hill summit aerial photograph (2020-06-13 EXIF; published 2024); approximate visual interpretation", "url":"https://www.skrastas.lt/kultura/pirma-karta-istorijoje-andriaus-mamontovo-koncertas-ant-gedimino-pilies-kalno", "license":"Reference only; interpreted geometry is an estimate."}],
+  "plaza_path_osm_ids": [119430042, 146482546, 1484288530],
+  "features": [{
+    "type":"Feature", "id":"estimated-upper-castle-courtyard",
+    "properties":{"kind":"plaza", "parcelCover":"sand", "parcelHoleCover":"lawn", "name":"Upper Castle courtyard", "geometryStatus":"Estimated", "materialStatus":"Estimated", "surface":"paving_stones", "sourceUrl":"https://www.skrastas.lt/kultura/pirma-karta-istorijoje-andriaus-mamontovo-koncertas-ant-gedimino-pilies-kalno"},
+    "geometry":{"type":"Polygon","coordinates":[[[25.29059,54.68679],[25.29068,54.68684],[25.29077,54.68697],[25.29103,54.68708],[25.29125,54.68708],[25.29146,54.68713],[25.29172,54.68713],[25.29194,54.68710],[25.29206,54.68702],[25.29205,54.68692],[25.29187,54.68680],[25.29165,54.68675],[25.29146,54.68673],[25.29119,54.68670],[25.29094,54.68668],[25.29077,54.68670],[25.29070,54.68670],[25.29059,54.68679]],[[25.29103,54.68694],[25.29108,54.68698],[25.29134,54.68706],[25.29154,54.68708],[25.29148,54.68703],[25.29119,54.68693],[25.29103,54.68694]],[[25.29127,54.68678],[25.29140,54.68680],[25.29172,54.68694],[25.29182,54.68696],[25.29172,54.68690],[25.29143,54.68677],[25.29127,54.68678]]]}
+  }]
+}

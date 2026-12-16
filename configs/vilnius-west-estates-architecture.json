@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Karoliniškių poliklinika",
+    "target": "building-osm-relation-16006847",
+    "recipe": "karoliniskes_clinic",
+    "evidence": "OSM relation with a lightwell and seven mapped storeys. The estimated 22.4 m applies to the two tall wings. ORT10LT shows the lower connecting blocks. Warm panel grid, vertical divisions and entrance canopy follow the exterior photograph. Wing heights, entrance position and window spacing are estimates.",
+    "sources": [
+      {
+        "name": "Mapped building",
+        "url": "https://www.openstreetmap.org/relation/16006847"
+      },
+      {
+        "name": "Clinic address",
+        "url": "https://www.karpol.lt/contacts/"
+      },
+      {
+        "name": "Delfi, clinic exterior",
+        "url": "https://images.delfi.lt/media-api-image-cropper/v1/16f379d0-71c3-11ed-a360-4b2b1941ee45.jpg?ch=0.8443&cw=1&cx=0&cy=0&fx=0.5&fy=0.25&h=711&noup=&r=16%3A9&w=1200"
+      }
+    ]
+  },
+  {
+    "name": "Spaudos rūmai",
+    "target": "building-osm-relation-7127692",
+    "recipe": "press_palace",
+    "evidence": "Mapped office complex with two courts. The 64 m estimate from 20 storeys applies to the southeastern volume. ORT10LT roof plan and exterior photographs inform the narrower upper slab, tall pale ribs and low connected printing works. Floor divisions, roof fittings and exact setbacks estimated. Tenant branding omitted.",
+    "sources": [
+      {
+        "name": "Mapped building",
+        "url": "https://www.openstreetmap.org/relation/7127692"
+      },
+      {
+        "name": "Press Palace, address and exterior",
+        "url": "https://vilnius21.lt/laisves60-n9906.html"
+      },
+      {
+        "name": "Viršuliškės district walk",
+        "url": "https://neakivaizdinisvilnius.lt/studijos/virsuliskes/"
+      },
+      {
+        "name": "RadioMap exterior view",
+        "url": "https://radiomap.eu/lt/vilnius"
+      }
+    ]
+  }
+]

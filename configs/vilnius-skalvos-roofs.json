@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1123644921": {
+      "color": "#c6c5bd",
+      "finish": "felt",
+      "evidence": "Light roof with a long narrow equipment bank and scattered edge vents. Reference skalvos. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.27676564,
+              54.78517019
+            ],
+            [
+              25.27678122,
+              54.78543114
+            ]
+          ],
+          "width_m": 10,
+          "rise_m": 0.26
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27620482,
+              54.78519719
+            ],
+            [
+              25.2762204,
+              54.78553912
+            ]
+          ],
+          "width_m": 1,
+          "rise_m": 0.47
+        }
+      ]
+    },
+    "building-osm-way-188737357": {
+      "color": "#686d7a",
+      "finish": "felt",
+      "evidence": "Darker flat roof with a raised service band. Reference skalvos. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.27633057,
+              54.78465185
+            ],
+            [
+              25.27703158,
+              54.78464286
+            ]
+          ],
+          "width_m": 2.65,
+          "rise_m": 0.85
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27631499,
+              54.78476883
+            ],
+            [
+              25.27695369,
+              54.78475983
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.51
+        }
+      ]
+    }
+  }
+}

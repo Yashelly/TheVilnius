@@ -1,0 +1,31 @@
+[
+  {
+    "target": "building-osm-way-513992818",
+    "name": "Repnin Chapel",
+    "recipe": "repnin_chapel",
+    "anchors": {},
+    "evidence": "A compact rectangular chapel stands in the cemetery woods. Its pale paired columns, front pediment and short ridge distinguish it at walking scale. Plan and orientation use the OSM footprint. Heights, spacing and colours are estimated from exterior and aerial references. The enclosure and its pedimented gate are visible in the 2022 photograph. Wall position, opening and height are estimates; tree crowns obscure the enclosure in the national orthophoto.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://vilnius.lt/savivaldybe/miesto-pletra/naujai-irengiami-ir-tvarkomi-zeldynai/vingio-parkas"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://commons.wikimedia.org/wiki/File:Vingis_2022h.jpg"
+      },
+      {
+        "name": "OpenStreetMap footprint",
+        "url": "https://www.openstreetmap.org/way/513992818"
+      },
+      {
+        "name": "Esri World Imagery, acquisition date unknown",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "National Land Service, ORT10LT 2024–2026",
+        "url": "https://www.geoportal.lt/arcgis/rest/services/NZT/ORT10LT_2024_2026/MapServer"
+      }
+    ]
+  }
+]

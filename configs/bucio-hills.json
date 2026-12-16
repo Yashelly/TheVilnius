@@ -1,0 +1,46 @@
+{
+  "id": "bucio-hills",
+  "title": "Būčio and Lozoraičio hillside streets",
+  "bbox": [
+    25.37,
+    54.675,
+    25.4,
+    54.694
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "bucio-hills",
+      "name": "Būčio and Lozoraičio hillside streets",
+      "lon": 25.384542,
+      "lat": 54.677764,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "woodland_stride": 2,
+  "roof_plans_file": "vilnius-bucio-hills-roofs.json"
+}

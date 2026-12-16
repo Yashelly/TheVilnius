@@ -1,0 +1,49 @@
+{
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "id": "ciurlionio-bridge",
+  "title": "M. K. Čiurlionio Street Bridge",
+  "bbox": [
+    25.246083,
+    54.680824,
+    25.251883,
+    54.684024
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "ciurlionio-bridge",
+      "name": "M. K. Čiurlionio Street Bridge",
+      "lon": 25.248983,
+      "lat": 54.682424,
+      "camera": {
+        "eye": [
+          25.24949,
+          54.68294
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.248983,
+          54.682424
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "5783417",
+      "osm_bridge_outline": "503424028",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 5.9,
+        "parallel_carriageways": [],
+        "deck_lift_m": 4.8,
+        "surface": "asphalt"
+      },
+      "profile_method": "Mapped beam deck boundary and road axis. Deck rise above terrain is estimated from the lower road and the mapped crossing order."
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+[
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420968",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 1",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "anchors": {
+   "f0": [
+    25.2877567,
+    54.796538
+   ],
+   "f1": [
+    25.287657,
+    54.7965644
+   ],
+   "f2": [
+    25.2876208,
+    54.7965191
+   ],
+   "f3": [
+    25.287432,
+    54.7965692
+   ],
+   "f4": [
+    25.2874681,
+    54.7966144
+   ],
+   "f5": [
+    25.2873461,
+    54.7966467
+   ],
+   "f6": [
+    25.2874399,
+    54.7967644
+   ],
+   "f7": [
+    25.2876533,
+    54.7967079
+   ],
+   "f8": [
+    25.2877106,
+    54.7967797
+   ],
+   "f9": [
+    25.2881167,
+    54.7966531
+   ],
+   "f10": [
+    25.2880158,
+    54.7965266
+   ],
+   "f11": [
+    25.287901,
+    54.796557
+   ],
+   "f12": [
+    25.2878752,
+    54.7965246
+   ],
+   "f13": [
+    25.2877685,
+    54.7965528
+   ]
+  },
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1,
+   "fence": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "f12",
+    "f13"
+   ]
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto. The site hoarding follows the footprints buffered 3 m, with mapped roads and paths cut out.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420968"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420967",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 2",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420967"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420971",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 3",
+  "areas": [
+   "verkiai-padvares-2"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420971"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420973",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 4",
+  "areas": [
+   "verkiai-padvares-2"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420973"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420970",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 5",
+  "areas": [
+   "verkiai-padvares-2"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420970"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420972",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 6",
+  "areas": [
+   "verkiai-padvares-2"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420972"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420969",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 7",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420969"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420963",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 8",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420963"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420964",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 9",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420964"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420966",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 10",
+  "areas": [
+   "verkiai-padvares-2"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420966"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1460420965",
+  "name": "Sėkmės g. 19 (Verkiai): strip foundations of eleven houses · 11",
+  "areas": [
+   "verkiai-padvares"
+  ],
+  "params": {
+   "stage": "foundation",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Strip foundations and pads are visible on every footprint in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'); OSM marks the footprints as construction (edited 2026-07-29). No later public source was found, so the stage is as observed on the orthophoto.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1460420965"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379045",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 1",
+  "areas": [
+   "stotis"
+  ],
+  "anchors": {
+   "f0": [
+    25.2844125,
+    54.6723499
+   ],
+   "f1": [
+    25.2841779,
+    54.6723713
+   ],
+   "f2": [
+    25.284217,
+    54.6725148
+   ],
+   "f3": [
+    25.2844517,
+    54.6724934
+   ],
+   "f4": [
+    25.2844557,
+    54.6725083
+   ],
+   "f5": [
+    25.285072,
+    54.6724388
+   ],
+   "f6": [
+    25.2850989,
+    54.6724705
+   ],
+   "f7": [
+    25.2853923,
+    54.6723869
+   ],
+   "f8": [
+    25.2851775,
+    54.6721346
+   ],
+   "f9": [
+    25.2848372,
+    54.672163
+   ],
+   "f10": [
+    25.2849551,
+    54.6723015
+   ],
+   "f11": [
+    25.2847371,
+    54.6723211
+   ],
+   "f12": [
+    25.2846974,
+    54.6721752
+   ],
+   "f13": [
+    25.284373,
+    54.6722048
+   ],
+   "crane": [
+    25.2834139,
+    54.6723888
+   ]
+  },
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1,
+   "fence": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "f12",
+    "f13"
+   ],
+   "crane": {
+    "at": "crane",
+    "height_m": 45,
+    "jib_m": 40,
+    "yaw_deg": 80
+   }
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates. The site hoarding follows the footprints buffered 3 m, with mapped roads and paths cut out. A tower crane stands at the mast base read from the 2025-06-15 orthophoto; its height, jib length and direction are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379045"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379039",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 2",
+  "areas": [
+   "stotis"
+  ],
+  "anchors": {
+   "crane": [
+    25.2848767,
+    54.6722096
+   ]
+  },
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1,
+   "crane": {
+    "at": "crane",
+    "height_m": 45,
+    "jib_m": 40,
+    "yaw_deg": 80
+   }
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates. A tower crane stands at the mast base read from the 2025-06-15 orthophoto; its height, jib length and direction are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379039"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379041",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 3",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379041"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379038",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 4",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379038"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379044",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 5",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379044"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379036",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 6",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379036"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379037",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 7",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 4,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379037"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379040",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 8",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379040"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379042",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 9",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379042"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-1376379035",
+  "name": "Sodų g. 14 / Seinų g. (Naujamiestis): the frame of an apartment complex · 10",
+  "areas": [
+   "stotis"
+  ],
+  "params": {
+   "stage": "frame",
+   "levels": 1,
+   "floor_m": 3.1
+  },
+  "evidence": "Partly cast storeys and two tower cranes are visible in the ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos'). The developer's materials describe 181 apartments; a listing at neighbouring Seinų g. 4 gives completion in 2027, so work continues. The four-storey frame and the crane heights are estimates.",
+  "sources": [
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Station district permit report",
+    "url": "https://madeinvilnius.lt/en/business/construction-in-Vilnius/the-station-district-will-change-the-unrecognizably-obtained-construction-permit-for-an-exclusive-apartment-complex/"
+   },
+   {
+    "name": "Seinų g. 4 project (completion 2027)",
+    "url": "https://finonamai.lt/informacija/ppi-group-nekilnojamasis-turtas/"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/1376379035"
+   }
+  ]
+ },
+ {
+  "recipe": "construction_site",
+  "target": "building-osm-way-126448284",
+  "name": "Linkmenų g. 13 (Šnipiškės): Naujasis Skansenas stage 6, enclosed, under finishing · 1",
+  "areas": [
+   "snipiskes-north"
+  ],
+  "anchors": {
+   "f0": [
+    25.271932,
+    54.7014405
+   ],
+   "f1": [
+    25.2719214,
+    54.7013902
+   ],
+   "f2": [
+    25.2708778,
+    54.7014567
+   ],
+   "f3": [
+    25.2705638,
+    54.7015068
+   ],
+   "f4": [
+    25.270173,
+    54.7014982
+   ],
+   "f5": [
+    25.2701502,
+    54.7017181
+   ],
+   "f6": [
+    25.2702661,
+    54.702262
+   ],
+   "f7": [
+    25.2706911,
+    54.7022319
+   ],
+   "f8": [
+    25.2706398,
+    54.7019912
+   ],
+   "f9": [
+    25.2705499,
+    54.7019976
+   ],
+   "f10": [
+    25.2705202,
+    54.7018582
+   ],
+   "f11": [
+    25.2704672,
+    54.7018619
+   ],
+   "f12": [
+    25.2704454,
+    54.7017591
+   ],
+   "f13": [
+    25.2706287,
+    54.7017596
+   ],
+   "f14": [
+    25.2706261,
+    54.7016525
+   ],
+   "f15": [
+    25.2708715,
+    54.7016336
+   ],
+   "f16": [
+    25.2708935,
+    54.7017156
+   ],
+   "f17": [
+    25.2713195,
+    54.7016857
+   ],
+   "f18": [
+    25.271348,
+    54.7018043
+   ],
+   "f19": [
+    25.2718238,
+    54.7018141
+   ],
+   "f20": [
+    25.2717379,
+    54.7014556
+   ]
+  },
+  "params": {
+   "stage": "enclosed",
+   "levels": 6,
+   "floor_m": 3.1,
+   "fence": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "f16",
+    "f17",
+    "f18",
+    "f19",
+    "f20"
+   ],
+   "scaffold_sides": 2
+  },
+  "evidence": "The ORT10LT aerial photography dated 2025-06-15 (service layer 'aerofotografavimo datos') shows the frame with a tower crane. 2026 listings for this address offer premises with partial finishing (6 storeys; another listing says 5), so the building is drawn enclosed with scaffolding and without the 2025 crane. Storey count from the 2026 listing and the supplier reference; facade and scaffold placement are illustrative. The site hoarding follows the footprints buffered 3 m, with mapped roads and paths cut out.",
+  "sources": [
+   {
+    "name": "Project listing (YIT Lietuva, stage 6)",
+    "url": "https://citify.eu/en/naujasis-skansenas-6-etapas-horizonto-siaures-saulynes-vakario/"
+   },
+   {
+    "name": "Supplier reference (6 floors)",
+    "url": "https://peikko.com/reference/naujasis-skansenas/"
+   },
+   {
+    "name": "ORT10LT orthophoto, flown 2025-06-15",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+   },
+   {
+    "name": "Mapped outline",
+    "url": "https://www.openstreetmap.org/way/126448284"
+   }
+  ]
+ }
+]

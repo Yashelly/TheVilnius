@@ -1,0 +1,73 @@
+{
+  "id": "puckoriai-footbridges",
+  "title": "Pūčkoriai Trail Footbridges",
+  "bbox": [
+    25.3619,
+    54.6829,
+    25.3681,
+    54.68535
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "puckoriai-east-footbridge",
+      "name": "Pūčkoriai Trail Eastern Footbridge",
+      "lon": 25.366294,
+      "lat": 54.684053,
+      "camera": {
+        "offset": [
+          12,
+          10,
+          -16
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "223904532"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "223904532": [
+          0,
+          0.25,
+          0.35,
+          0.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "puckoriai-west-footbridge",
+      "name": "Pūčkoriai Trail Western Footbridge",
+      "lon": 25.363339,
+      "lat": 54.684303,
+      "camera": {
+        "offset": [
+          -7,
+          12,
+          25
+        ],
+        "target_height_m": 1,
+        "min_distance_m": 3
+      },
+      "bridge_centerlines": [
+        "223904533"
+      ],
+      "join_approaches": true,
+      "straight_deck_rise_m": {
+        "223904533": [
+          0,
+          0.25,
+          0.35,
+          0.25,
+          0
+        ]
+      }
+    }
+  ],
+  "terrain_source": "skadi"
+}

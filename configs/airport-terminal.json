@@ -1,0 +1,80 @@
+{
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "id": "airport-terminal",
+  "title": "Vilnius Airport Historic Arrivals Terminal",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2758,
+    54.64175,
+    25.2833,
+    54.64535
+  ],
+  "landmarks": [
+    {
+      "id": "airport-arrivals",
+      "name": "Vilnius Airport Historic Arrivals Terminal",
+      "lon": 25.27976,
+      "lat": 54.643055,
+      "camera": {
+        "eye": [
+          25.278385,
+          54.64325
+        ],
+        "eye_height_m": 35,
+        "look_at": [
+          25.27976,
+          54.643055
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "airport-arrivals-forecourt",
+      "name": "Historic Arrivals from the Forecourt",
+      "lon": 25.27976,
+      "lat": 54.643055,
+      "camera": {
+        "eye": [
+          25.27705,
+          54.64252
+        ],
+        "eye_height_m": 38,
+        "look_at": [
+          25.27976,
+          54.643055
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "airport-departures",
+      "name": "Vilnius Airport Departures Terminal",
+      "lon": 25.28065,
+      "lat": 54.644195,
+      "camera": {
+        "offset": [
+          -113,
+          51,
+          -105
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-airport-terminal-architecture.json",
+  "airfield": {
+    "taxiway_width_m": 18,
+    "runway_width_m": 45,
+    "apron_cover": "concrete",
+    "markings": true,
+    "note": "Vilnius Airport (harness/airfield.py). Runway 01/19 is mapped 2,515 m by 50 m, asphalt (OSM way 4871126). Taxiway widths are not mapped: 18 m, Estimated (ICAO code C). The apron is OSM relation 3536241, surface not mapped: concrete, Estimated. Markings follow ICAO Annex 14 (Derived) on the mapped centre lines."
+  }
+}

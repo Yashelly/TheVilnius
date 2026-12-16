@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Pilaitė Gymnasium",
+    "target": "building-osm-way-970720241",
+    "recipe": "pilaite_school",
+    "anchors": {
+      "nw": [
+        25.18106,
+        54.70775
+      ],
+      "ne": [
+        25.181365,
+        54.70775
+      ],
+      "se": [
+        25.18136,
+        54.7076
+      ],
+      "sw": [
+        25.181052,
+        54.7076
+      ]
+    },
+    "evidence": "The architects designed a compact concrete classroom ring around a communal core. Deep-set rectangular windows and the inset terrace above the sports hall distinguish the school from the nearby parish complex. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://www.doarchitects.lt/pilaites-gimnazija"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-pilaites-gimnazija/"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/1113713319"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/970720241"
+      }
+    ]
+  }
+]

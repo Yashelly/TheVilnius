@@ -1,0 +1,45 @@
+{
+  "id": "estonian-embassy",
+  "title": "Estonian Embassy in Žvėrynas",
+  "bbox": [
+    25.253994,
+    54.689194,
+    25.256894,
+    54.691094
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "landmarks": [
+    {
+      "id": "estonian-embassy",
+      "name": "Embassy of Estonia in Vilnius",
+      "lon": 25.255444,
+      "lat": 54.690144,
+      "camera": {
+        "eye": [
+          25.25587,
+          54.69053
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.25545,
+          54.69017
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-estonian-embassy-architecture.json",
+  "building_overrides": {
+    "building-osm-way-69010463": {
+      "name": "Embassy of Estonia in Vilnius",
+      "height_m": 10.7,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.openhousevilnius.lt/atlasas/estijos-respublikos-ambasada/"
+    }
+  }
+}

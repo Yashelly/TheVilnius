@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1110480543": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110480542": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1275473312": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110480541": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110480540": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1110480538": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Connected dark terraces along the curved approach road. Reference tilzes-gardens. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

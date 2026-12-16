@@ -1,0 +1,22 @@
+{
+  "inventory": "vilnius-fuel-inventory.json",
+  "reviewed": "2026-12-05",
+  "neutral": {"fascia":"#647079","stripe":"#e6e5dc","cap":"#929a9a"},
+  "network_reviews": {
+    "way/62379075": {"mapped_brand":"Neste","name":"Alauša","network":"Alauša","source":"https://www.alausa.lt/wp-content/uploads/pdf/degaliniu-sarasas.pdf"},
+    "way/105854007": {"mapped_brand":"Ecoil","name":"Jozita","network":"Jozita","source":"https://jozita.lt/degalines/"},
+    "way/77685143": {"mapped_brand":"Lukoil","name":"Baltic Petroleum","network":"Baltic Petroleum","source":"https://balticpetroleum.lt/degalines/bp-degalines"}
+  },
+  "networks": {
+    "Circle K": {"fascia":"#c82431","stripe":"#ff8b29","cap":"#eeeae1","source":"https://www.circlek.lt/"},
+    "Neste": {"fascia":"#07559b","stripe":"#52ab54","cap":"#e8ebea","source":"https://www.neste.lt/"},
+    "Viada": {"fascia":"#bf1d35","stripe":"#f3eddf","cap":"#bd2338","source":"https://www.viada.lt/author/viada/"},
+    "Baltic Petroleum": {"fascia":"#174991","stripe":"#ed8d2b","cap":"#dae3eb","source":"https://www.balticpetroleum.lt/"},
+    "EMSI": {"fascia":"#ee8025","stripe":"#17488c","cap":"#ede7d9","source":"https://emsi.lt/"},
+    "ORLEN": {"fascia":"#c92333","stripe":"#e4e6e5","cap":"#c5c6c5","source":"https://www.orlen.lt/"},
+    "Alauša": {"fascia":"#ebc51f","stripe":"#278047","cap":"#e6e5d7","source":"https://www.alausa.lt/apie-mus/"},
+    "Jozita": {"fascia":"#20773e","stripe":"#f68c2c","cap":"#d6ddd4","source":"https://www.jozita.lt/"},
+    "Saurida": {"fascia":"#ecbf26","stripe":"#294484","cap":"#e1e2d4","source":"https://www.saurida.lt/"},
+    "Stateta": {"fascia":"#b82e36","stripe":"#eeeeea","cap":"#babfba","source":"https://stateta.lt/"}
+  }
+}

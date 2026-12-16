@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Trakų Vokė Tyszkiewicz Palace",
+    "target": "building-osm-way-419999164",
+    "recipe": "voke_palace",
+    "evidence": "The mapped plan preserves three curved eastern bays. The estate history documents a portico and a belvedere. Roof divisions, central belvedere position and site orientation use ORT10LT 2024–2026. Colours, heights, window rhythm, piers and steps are illustrative estimates. Reviewed 2026-12-14.",
+    "sources": [
+      {
+        "name": "Estate history and architecture",
+        "url": "https://vokesdvaras.lt/istorija/"
+      },
+      {
+        "name": "Vilnius County Adomas Mickevičius Public Library, Paneriai walk",
+        "url": "https://amb.lt/data/public/uploads/2017/01/pasizvalgymai_po_vil_2015_1.pdf#page=129"
+      },
+      {
+        "name": "OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/419999164"
+      },
+      {
+        "name": "ORT10LT 2024–2026, visual reference only",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+      }
+    ]
+  }
+]

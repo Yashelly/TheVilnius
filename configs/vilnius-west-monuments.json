@@ -1,0 +1,106 @@
+[
+  {
+    "id": "art-3749404586",
+    "name": "In memory of the victims of January 13th 1991",
+    "target": "osm-node-3749404586-memorial-0",
+    "recipe": "cross",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a cross at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/3749404586"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.212207098,
+        54.687537035
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.5,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-7820949566",
+    "name": "Dr Eugenija Šimkūnaitė Memorial Stone",
+    "target": "osm-node-7820949566-memorial-0",
+    "recipe": "stone",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stone at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/7820949566"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.213660036,
+        54.678558598
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.57,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-2634996158",
+    "name": "Sacrifice",
+    "target": "osm-node-2634996158-memorial-0",
+    "recipe": "sacrifice",
+    "reviewed": "2026-12-05",
+    "observed": "A bronze woman lifts both arms above a large bell. The tower operator describes an eight-metre composition.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/2634996158"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://tvbokstas.lt/apie-mus/tv-boksto-istorija/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.214927532,
+        54.688344357
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 4.0,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-4483914894",
+    "name": "Morning",
+    "target": "osm-node-4483914894-memorial-0",
+    "recipe": "rider",
+    "reviewed": "2026-12-05",
+    "observed": "A rider and horse rise together on a low platform at the centre of Lazdynai.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/4483914894"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.vilnijosvartai.lt/vietoves/skulptura-rytas-architektu-g-152/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.213083277,
+        54.682946675
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.75,
+      "min_distance_m": 1.2
+    }
+  }
+]

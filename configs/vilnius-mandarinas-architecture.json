@@ -1,0 +1,40 @@
+[
+  {
+    "target": "building-osm-way-60634048",
+    "recipe": "mandarinas",
+    "name": "Mandarinas Shopping Centre",
+    "evidence": "Mandarinas has a broad flat roof with two raised blocks and a deep red rectangular frame around the glazed parking-side entrance. The entrance follows a mapped node. Plant units, signage proportions and colours are estimated.",
+    "sources": [
+      {
+        "name": "Architectural or institutional source",
+        "url": "https://www.mandarinas.lt/prekybos-centro-planas/"
+      },
+      {
+        "name": "Exterior or historical reference",
+        "url": "https://kt.gov.lt/lt/naujienos/su-rimi-lietuva-susijusi-bendrove-gales-isigyti-prekybos-centra-mandarinas"
+      },
+      {
+        "name": "Mapped location",
+        "url": "https://www.openstreetmap.org/way/60634048"
+      },
+      {
+        "name": "Aerial roof reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "anchors": {
+      "entrance": [
+        25.2461459,
+        54.7315472
+      ],
+      "plant": [
+        25.24487,
+        54.73219
+      ],
+      "rooflight": [
+        25.24564,
+        54.73155
+      ]
+    }
+  }
+]

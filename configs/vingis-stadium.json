@@ -1,0 +1,42 @@
+{
+  "id": "vingis-stadium",
+  "title": "Vingis Athletics Stadium",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.227846,
+    54.684273,
+    25.232346,
+    54.687173
+  ],
+  "landmarks": [
+    {
+      "id": "vingis-stadium",
+      "name": "Vingis Athletics Stadium",
+      "lon": 25.230096,
+      "lat": 54.685723,
+      "camera": {
+        "offset": [
+          91,
+          83,
+          115
+        ],
+        "target_height_m": 5
+      }
+    }
+  ],
+  "architecture_file": "vilnius-vingis-stadium-architecture.json",
+  "sports_surfaces": [
+    "382173317"
+  ],
+  "building_overrides": {
+    "building-osm-way-1341202462": {
+      "name": "Vingis East Grandstand",
+      "height_m": 5.8,
+      "height_method": "Estimated from storeys, roof form and exterior imagery.",
+      "url": "https://vilnius.lt/naujienos/v-benkunskas-daugiafunkcis-kompleksas-kodel-sostinei-reikalinga-visa-ji-sudaranti-infrastruktura"
+    }
+  }
+}

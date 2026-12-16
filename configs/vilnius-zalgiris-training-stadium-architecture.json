@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Former Žalgiris Training Ground",
+    "recipe": "zalgiris_training_ground",
+    "target": "osm-way-24033403-stadium-0",
+    "evidence": "The municipality identifies a football stadium at Žolyno Street 27. The mapped, rounded site outline and the imagery show open grass, two goals and a wooded perimeter. Goal positions and bare grading are estimated from aerial imagery and the available Skadi sample. The current operator and access remain unverified.",
+    "sources": [
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://vilnius.lt/naujienos/savivaldybe-gins-vilnieciu-interesus-del-zemes-sklypo-zolyno-gatveje-panaudojimo"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Exterior, aerial or mapped geometry reference",
+        "url": "https://www.openstreetmap.org/way/24033403"
+      }
+    ],
+    "anchors": {
+      "west_goal": [
+        25.32506,
+        54.708513
+      ],
+      "east_goal": [
+        25.326632,
+        54.708302
+      ]
+    },
+    "ground_anchor": {
+      "location": [
+        25.325872,
+        54.708398
+      ],
+      "offset_m": 0.7
+    }
+  }
+]

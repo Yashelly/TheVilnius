@@ -1,0 +1,46 @@
+{
+  "id": "daskunai",
+  "title": "Daškūnai and Katiliškės",
+  "bbox": [
+    25.282,
+    54.592,
+    25.312,
+    54.611
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-green-ring-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "daskunai",
+      "name": "Daškūnai and Katiliškės",
+      "lon": 25.306523,
+      "lat": 54.609287,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "woodland_stride": 2,
+  "roof_plans_file": "vilnius-daskunai-roofs.json"
+}

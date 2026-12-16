@@ -1,0 +1,54 @@
+{
+  "id": "wedding-palace",
+  "title": "Palace of Marriage",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.266913,
+    54.681846,
+    25.271313,
+    54.684446
+  ],
+  "landmarks": [
+    {
+      "id": "wedding-palace",
+      "name": "Palace of Marriage",
+      "lon": 25.269113,
+      "lat": 54.683146,
+      "camera": {
+        "eye": [
+          25.2687,
+          54.68255
+        ],
+        "eye_height_m": 21,
+        "look_at": [
+          25.26911,
+          54.68313
+        ],
+        "target_height_m": 5
+      },
+      "approach": {
+        "eye": [
+          25.26912,
+          54.68259
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.269117,
+          54.68293
+        ],
+        "target_height_m": 6
+      }
+    }
+  ],
+  "architecture_file": "vilnius-wedding-palace-architecture.json",
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-499372107",
+      "building-osm-way-52461050"
+    ]
+  },
+  "roof_plans_file": "vilnius-wedding-palace-roofs.json"
+}

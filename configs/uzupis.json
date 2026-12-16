@@ -1,0 +1,190 @@
+{
+  "id": "uzupis",
+  "title": "Užupis · Vilnelė and the artists’ quarter",
+  "bbox": [
+    25.29256,
+    54.678,
+    25.30255,
+    54.685
+  ],
+  "building_source": "osm",
+  "traffic_controls_file": "vilnius.json",
+  "building_fabric_file": "vilnius-neighbourhood-building-fabric.json",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "water_file": "vilnius-water.json",
+  "atlas_join": {
+    "whole_bridge_ways": ["8021035"],
+    "whole_road_ways": ["437406517", "437406518"],
+    "replace_geography": ["osm-way-8021035-bridge-0", "osm-way-437406517-road-0", "osm-way-437406518-road-0"],
+    "water_surface": {
+      "id": "vilnia-uzupis",
+      "name": "Vilnia",
+      "source_ids": ["osm-relation-3316378"],
+      "bbox": [25.2922, 54.678, 25.30255, 54.685],
+      "level": {
+        "profile": [
+          [25.30255, 54.6804477, 98.35],
+          [25.3017953, 54.6805506, 97.08],
+          [25.3014010, 54.6805630, 96.88],
+          [25.3005239, 54.6804560, 96.69],
+          [25.2997541, 54.6801536, 96.36],
+          [25.2989468, 54.6797086, 95.95],
+          [25.2981073, 54.6793473, 95.82],
+          [25.2977236, 54.6792769, 95.79],
+          [25.2968015, 54.6793045, 95.60],
+          [25.2956758, 54.6792704, 95.32],
+          [25.2944229, 54.6792030, 94.98],
+          [25.2938639, 54.6792196, 94.87],
+          [25.2934987, 54.6793083, 94.80],
+          [25.2932998, 54.6794138, 94.70],
+          [25.2930629, 54.6797269, 94.60],
+          [25.2927821, 54.6801097, 94.46],
+          [25.2925538, 54.6803506, 94.31],
+          [25.2925162, 54.6804258, 94.20],
+          [25.2925229, 54.6804808, 94.15],
+          [25.2925664, 54.6805649, 94.08],
+          [25.2926739, 54.6806998, 93.99],
+          [25.2932470, 54.6810874, 93.67],
+          [25.2934502, 54.6812582, 93.48],
+          [25.2935803, 54.6815222, 93.44],
+          [25.2935629, 54.6817477, 93.40],
+          [25.2934464, 54.6822134, 92.86],
+          [25.2935225, 54.6823292, 92.75],
+          [25.2937867, 54.6824088, 92.68],
+          [25.2943804, 54.6823812, 92.62],
+          [25.2955950, 54.6821370, 92.55],
+          [25.2960579, 54.6820469, 92.53],
+          [25.2968117, 54.6818768, 92.14],
+          [25.2974803, 54.6818521, 91.78],
+          [25.2980696, 54.6819710, 91.54],
+          [25.2983499, 54.6821165, 91.39],
+          [25.2986780, 54.6823653, 91.31],
+          [25.2988758, 54.6826141, 91.15],
+          [25.2990514, 54.6829944, 90.99],
+          [25.2990809, 54.6832053, 90.88],
+          [25.2990085, 54.6834503, 90.78],
+          [25.2988744, 54.6836751, 90.72],
+          [25.2986192, 54.6840012, 90.63],
+          [25.2982508, 54.6842930, 90.58],
+          [25.2976471, 54.6845739, 90.56],
+          [25.2966433, 54.6848429, 90.56],
+          [25.2962248, 54.6850000, 90.55]
+        ],
+        "evidence": "Estimated 2026-12-16 from documented atlas terrain windows and the mapped Vilnia centerline. The profile follows the riverbed, clears mapped bridges and meets existing adjacent surface models. Positions are WGS 84 [longitude, latitude]; elevations are metres in the atlas terrain datum, which is unverified. No water gauge or bridge deck survey was available."
+      }
+    }
+  },
+  "monuments_file": "vilnius-uzupis-monuments.json",
+  "landmarks": [
+    {
+      "id": "uzupis-art-incubator",
+      "name": "Užupis Art Incubator",
+      "lon": 25.301823,
+      "lat": 54.684131,
+      "camera": {
+        "eye": [
+          25.3014,
+          54.68388
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.301823,
+          54.684131
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "st-bartholomew-uzupis",
+      "name": "Church of St Bartholomew",
+      "lon": 25.2975722,
+      "lat": 54.6802806,
+      "camera": {
+        "eye": [
+          25.29554,
+          54.68007
+        ],
+        "eye_height_m": 42,
+        "look_at": [
+          25.2975722,
+          54.6802806
+        ],
+        "target_height_m": 7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "uzupio-street",
+      "name": "Užupio Street and Angel Square",
+      "lon": 25.295258,
+      "lat": 54.680574,
+      "camera": {
+        "offset": [
+          34,
+          33,
+          45
+        ],
+        "target_height_m": 8
+      }
+    },
+    {
+      "id": "uzupis-old-quarter",
+      "name": "Historic lanes and courtyards",
+      "lon": 25.29554,
+      "lat": 54.68007,
+      "camera": {
+        "offset": [
+          42,
+          38,
+          53
+        ],
+        "target_height_m": 6
+      }
+    },
+    {
+      "id": "uzupis-vilnele",
+      "name": "Vilnelė river bend and footbridges",
+      "lon": 25.29268,
+      "lat": 54.68046,
+      "camera": {
+        "offset": [
+          88,
+          49,
+          -96
+        ],
+        "target_height_m": 5
+      }
+    },
+    {
+      "id": "uzupis-paupys-edge",
+      "name": "Užupis to Paupys transition",
+      "lon": 25.29915,
+      "lat": 54.67936,
+      "camera": {
+        "offset": [
+          64,
+          35,
+          59
+        ],
+        "target_height_m": 7
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "architecture_file": "vilnius-uzupis-architecture.json",
+  "building_overrides": {
+    "building-osm-way-81426541": {
+      "name": "Church of St Bartholomew",
+      "height_m": 23.3,
+      "height_method": "Photographic estimate to the cross tip using the mapped width.",
+      "url": "https://www.ltvirtove.lt/foto/baznycios/t/vilniaus_sv_apastalo_baltramiejaus_baznycia.jpg"
+    }
+  },
+  "roof_plans_file": "vilnius-uzupis-roofs.json"
+}

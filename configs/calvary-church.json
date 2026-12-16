@@ -1,0 +1,58 @@
+{
+  "id": "calvary-church",
+  "title": "Church of the Discovery of the Holy Cross",
+  "bbox": [
+    25.2772,
+    54.739,
+    25.2832,
+    54.7424
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "calvary-church",
+      "name": "Church of the Discovery of the Holy Cross",
+      "lon": 25.2798,
+      "lat": 54.74047,
+      "camera": {
+        "look_at": [
+          25.2798,
+          54.74047
+        ],
+        "target_height_m": 15,
+        "min_distance_m": 4,
+        "offset": [
+          67,
+          14,
+          44
+        ]
+      },
+      "approach": {
+        "eye": [
+          25.28073,
+          54.7405
+        ],
+        "eye_height_m": 3.7,
+        "look_at": [
+          25.28,
+          54.740473
+        ],
+        "target_height_m": 14,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-calvary-church-architecture.json",
+  "building_overrides": {
+    "building-osm-way-53550055": {
+      "name": "Church of the Discovery of the Holy Cross",
+      "height_m": 37.5,
+      "height_status": "Observed",
+      "height_method": "Height of the twin facade towers documented by the parish.",
+      "url": "https://vilniauskalvarijos.lt/baznycia/architektura/"
+    }
+  }
+}

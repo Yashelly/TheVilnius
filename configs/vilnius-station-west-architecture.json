@@ -1,0 +1,23 @@
+[
+  {
+    "target": "building-osm-way-66508079",
+    "name": "Church of St Stephen",
+    "recipe": "st_stephen",
+    "anchors": {},
+    "evidence": "Crossed terracotta gables, semicircular western entrance and paired stair turrets. Plan based on the OSM footprint. Heights, surface colours and secondary details estimated.",
+    "sources": [
+      {
+        "name": "Architectural description",
+        "url": "https://vilnius.lt/rest/assets/9fb8430e-8a2b-43e0-8689-5556869ebbcd#page=7"
+      },
+      {
+        "name": "OpenStreetMap contributors",
+        "url": "https://www.openstreetmap.org/way/66508079"
+      },
+      {
+        "name": "ORT10LT 2024–2026, visual reference, 2026-12-14",
+        "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2813480.61%2C7297698.26%2C2813990.61%2C7298208.26&bboxSR=3857&imageSR=3857&size=640%2C640&format=jpg&f=image"
+      }
+    ]
+  }
+]

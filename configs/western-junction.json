@@ -1,0 +1,94 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "western-junction",
+  "title": "Western Bypass Junction",
+  "bbox": [
+    25.192657,
+    54.670124,
+    25.199913,
+    54.673924
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "western-bypass-flyover",
+      "name": "Western Bypass Flyover",
+      "lon": 25.196313,
+      "lat": 54.672024,
+      "camera": {
+        "eye": [
+          25.1971,
+          54.67197
+        ],
+        "eye_height_m": 23,
+        "look_at": [
+          25.19613,
+          54.67203
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "100088073",
+        "464284445"
+      ],
+      "deck_rise_m": {
+        "100088073": [
+          0,
+          2.0,
+          4.2,
+          6.6,
+          9.1,
+          10.5,
+          10.7,
+          10.4,
+          9.1,
+          7.15,
+          4.25
+        ],
+        "464284445": [
+          4.25,
+          2.35,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above terrain at successive mapped centreline vertices. OSM layers establish the grade order. Lifts taper to the approach surface and meet at the split roadway; clearances are unsurveyed."
+    },
+    {
+      "id": "western-junction-lower",
+      "name": "Western Bypass Lower Ramp",
+      "lon": 25.195857,
+      "lat": 54.671931,
+      "camera": {
+        "eye": [
+          25.19722,
+          54.67252
+        ],
+        "eye_height_m": 19,
+        "look_at": [
+          25.19604,
+          54.6721
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "bridge_centerlines": [
+        "100088072"
+      ],
+      "deck_rise_m": {
+        "100088072": [
+          0,
+          3.8,
+          5.75,
+          3.7,
+          0
+        ]
+      },
+      "profile_method": "Estimated rise above terrain at successive mapped centreline vertices. OSM layers establish the grade order. Lifts taper to the approach surface and meet at the split roadway; clearances are unsurveyed."
+    }
+  ]
+}

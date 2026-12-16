@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-633621838": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-452894272": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633689099": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-252786205": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633689108": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633689095": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633621848": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-252786199": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633689110": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-633621850": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Kirtimai garden grid, small grey and red-brown roof groups. Reference kirtimai-south. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

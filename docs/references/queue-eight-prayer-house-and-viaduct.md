@@ -1,0 +1,11 @@
+# Fabijoniškės prayer house and the Laisvės Avenue crossing
+
+## Biblijos Kelias Prayer House
+
+The Pentecostal congregation gives Ukmergės 263 as its meeting address. The mapped rectangular hall stands inside the block behind Benedict’s Market. Regroup’s reconstruction proposal (project 1911-TDP, sheets 16–18) shows the plaster elevations, rows of windows, dark gabled roof and cross on the retained south end. It distinguishes the existing roof from a proposed taller block at the north end. The aerial view shows a continuous red-brown roof. The game uses the existing profile. The date of the aerial imagery and completion of the proposed alterations are unverified. [Congregation](https://biblija.org/lt/biblija-contacts/vilniaus-etk-baznycia-biblijos-kelias-2/) · [Municipal project file](https://vilnius.lt/rest/assets/eba45481-8210-4010-87b6-ab3c3fb4bcf3) · [OSM footprint](https://www.openstreetmap.org/way/245200695) · [Esri aerial reference](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)
+
+The adapted model uses the same rectangular gable geometry as the Vingis hothouse and boiler house. The south gable carries the cross and three small openings. The two rows of side windows, plain north entrance, colours and ridge elevation above the local ground are approximate. The camera looks into the courtyard above the neighbouring market. Placement uses the OSM WGS84 outline. The published drawings and aerial image served as visual references, reviewed 5 December 2026. Daylight game view
+
+## Architektų Street over Laisvės Avenue
+
+This Lazdynai deck crosses Laisvės Avenue roughly 600 m from the previously reviewed Oslo Street crossing. Its road centreline, deck outline, shared path and opposite footway each have their own OSM way. The adapted deck preserves both parallel paths and the two levels of the crossing. Three mapped lanes give an estimated 10.5 m carriageway. The WGS84 map establishes placement. Structural support details and surveyed clearance are unavailable. [Deck](https://www.openstreetmap.org/way/1412490711) · [Carriageway](https://www.openstreetmap.org/way/4964176) · [Shared path](https://www.openstreetmap.org/way/701720205) · [Footway](https://www.openstreetmap.org/way/739950641) · [Lower avenue](https://www.openstreetmap.org/way/219146947) · Buildings-off game view

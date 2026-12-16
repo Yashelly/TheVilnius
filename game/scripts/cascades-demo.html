@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cascaded shadow test scene</title>
+<style>html,body{margin:0;background:#000}#viewport{width:960px;height:600px}</style>
+</head>
+<body>
+<div id="viewport"></div>
+<script type="module">
+// Test scene for scripts/cascades-demo.mjs: boxes, a pole, a 0.065 m kerb and a 0.065 m wide
+// marking in three clusters, one per cascade. Driven from Playwright through window.demo.
+import * as THREE from 'three';
+import {createCascades} from '/src/cascades.js';
+import {skyState} from '/src/sun.js';
+
+const params = new URLSearchParams(location.search);
+const W = 960, H = 600;
+const renderer = new THREE.WebGLRenderer({antialias: true});
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = false;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+document.getElementById('viewport').append(renderer.domElement);
+
+const scene = new THREE.Scene();
+const hemisphere = new THREE.HemisphereLight(0xeef2fa, 0x78766e, 2.12);
+scene.add(hemisphere);
+const options = {};
+if (params.get('snap') === '0') options.snap = false;
+if (params.has('nb')) options.normalBiasTexels = Number(params.get('nb'));
+if (params.has('slack')) options.slack = Number(params.get('slack'));
+if (params.has('bias')) options.biasMetres = Number(params.get('bias'));
+const cascades = createCascades(renderer, scene, {color: 0xfff6ea, intensity: 2.13}, options);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(8000, 8000).rotateX(-Math.PI / 2),
+  new THREE.MeshStandardMaterial({color: 0x9a9891, roughness: 0.95}));
+ground.receiveShadow = ground.castShadow = true;
+scene.add(ground);
+
+// Casters are axis-aligned boxes so the expected shadow can be computed exactly.
+const boxes = [];
+const wall = new THREE.MeshStandardMaterial({color: 0xc9b9a3, roughness: 0.85});
+const marking = new THREE.MeshStandardMaterial({color: 0xf4f4f0, roughness: 0.7});
+function box(x, z, sx, sy, sz, material = wall, cast = true, kind = 'top') {
+  const mesh = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), material);
+  mesh.position.set(x, sy / 2, z);
+  mesh.castShadow = cast; mesh.receiveShadow = true;
+  scene.add(mesh);
+  const entry = {min: [x - sx / 2, 0, z - sz / 2], max: [x + sx / 2, sy, z + sz / 2], cast, kind};
+  boxes.push(entry);
+  return entry;
+}
+const clusters = {};
+function cluster(name, cx, cz, s) {
+  clusters[name] = {
+    cx, cz, s,
+    building: box(cx - 4 * s, cz - 3 * s, 4 * s, 6 * s, 4 * s),
+    low: box(cx + 4 * s, cz - 4 * s, 2.5 * s, 1.2 * s, 1.5 * s),
+    pole: box(cx + 1.5 * s, cz, 0.12 * s, 4 * s, 0.12 * s),
+    // Street kerbs do not cast shadows in the game (street-space.js); ?kerbcast=1 tests a casting kerb.
+    kerb: box(cx, cz + 3 * s, 14 * s, 0.065, 0.15 * s, wall, params.get('kerbcast') === '1', 'kerb'),
+    // Road marking: 0.065 m wide (scaled with the cluster), 4 mm thick, on the ground.
+    marking: box(cx - 1 * s, cz + 1 * s, 0.065 * s, 0.004, 12 * s, marking, false, 'marking'),
+  };
+}
+cluster('near', 0, 0, 1);
+cluster('mid', 0, -420, 5);
+cluster('far', 0, -1500, 20);
+
+const driver = new THREE.PerspectiveCamera(42, W / H, 1, 20000);
+const views = {};
+for (const [name, c] of Object.entries(clusters)) {
+  const halfW = 12 * c.s, halfH = halfW * H / W;
+  const cam = new THREE.OrthographicCamera(-halfW, halfW, halfH, -halfH, 1, 400 * c.s);
+  cam.position.set(c.cx, 200 * c.s, c.cz);
+  cam.up.set(0, 0, -1);
+  cam.lookAt(c.cx, 0, c.cz);
+  cam.updateMatrixWorld();
+  views[name] = {camera: cam, cx: c.cx, cz: c.cz, halfW, halfH};
+}
+views.game = {camera: driver};
+
+let sun = new THREE.Vector3(0, 1, 0);
+function setSun(elevation, azimuth) {
+  const e = THREE.MathUtils.degToRad(elevation), a = THREE.MathUtils.degToRad(azimuth);
+  sun.set(Math.cos(e) * Math.sin(a), Math.sin(e), -Math.cos(e) * Math.cos(a));
+  cascades.setSun(sun);
+  const s = skyState(elevation);
+  scene.background = new THREE.Color().setHex(s.sky);
+  hemisphere.color.setHex(s.hemisphereSky); hemisphere.groundColor.setHex(s.hemisphereGround);
+  hemisphere.intensity = s.hemisphereIntensity;
+  cascades.setLight({color: s.sun, intensity: s.sunIntensity});
+  renderer.toneMappingExposure = s.exposure;
+}
+function setDriver(px, py, pz, tx, ty, tz) {
+  driver.position.set(px, py, pz);
+  driver.lookAt(tx, ty, tz);
+  driver.updateMatrixWorld();
+}
+
+let renderedLog = [];
+function frame(view = 'game') {
+  cascades.update(driver);
+  const rendered = cascades.stats().rendered;
+  renderedLog.push(rendered);
+  renderer.render(scene, views[view].camera);
+  return rendered;
+}
+function read() {
+  const gl = renderer.getContext();
+  const pixels = new Uint8Array(W * H * 4);
+  gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+  return pixels;
+}
+const stored = {};
+function capture(view, key) { stored[key] = (renderer.render(scene, views[view].camera), read()); return key; }
+function diff(a, b, threshold = 2) {
+  const A = stored[a], B = stored[b];
+  let count = 0, max = 0;
+  for (let i = 0; i < A.length; i += 4) {
+    const d = Math.max(Math.abs(A[i] - B[i]), Math.abs(A[i + 1] - B[i + 1]), Math.abs(A[i + 2] - B[i + 2]));
+    if (d > threshold) count++;
+    if (d > max) max = d;
+  }
+  return {pixels: count, max};
+}
+
+// Exact ray/AABB test towards the sun.
+function shadowed(x, y, z, ignore) {
+  for (const b of boxes) {
+    if (!b.cast || b === ignore) continue;
+    let t0 = 1e-6, t1 = 1e9, ok = true;
+    const o = [x, y, z], d = [sun.x, sun.y, sun.z];
+    for (let k = 0; k < 3 && ok; k++) {
+      if (Math.abs(d[k]) < 1e-12) { if (o[k] < b.min[k] || o[k] > b.max[k]) ok = false; continue; }
+      let a = (b.min[k] - o[k]) / d[k], c = (b.max[k] - o[k]) / d[k];
+      if (a > c) [a, c] = [c, a];
+      t0 = Math.max(t0, a); t1 = Math.min(t1, c);
+      if (t0 > t1) ok = false;
+    }
+    if (ok) return true;
+  }
+  return false;
+}
+function surfaceAt(x, z) {
+  let top = 0, owner = null;
+  for (const b of boxes) if (x >= b.min[0] && x <= b.max[0] && z >= b.min[2] && z <= b.max[2] && b.max[1] > top) { top = b.max[1]; owner = b; }
+  return {top, owner};
+}
+const lum = (p, i) => 0.2126 * p[i] + 0.7152 * p[i + 1] + 0.0722 * p[i + 2];
+
+// Renders the view with and without shadow reception and compares against the exact shadow.
+// The reference shadow lifts receivers by the cascade's normal offset, as the shader does: the
+// resulting shortening of shadow tips (lift / tan(elevation)) is reported, not counted as missing.
+// At low sun a nearer cascade's box (stretched along the sun azimuth on the ground) can cover part of
+// the cluster, so pixels whose reference differs between this cascade's lift and the nearer one's are
+// treated as uncertain, like edge pixels.
+function analyse(view, cascade) {
+  const v = views[view];
+  const {texel, normalBias} = cascades.stats().cascades[cascade];
+  const nearerBias = cascade > 0 ? cascades.stats().cascades[cascade - 1].normalBias : normalBias;
+  const uncertain = new Uint8Array(W * H);
+  const meshes = [];
+  scene.traverse(o => { if (o.isMesh) meshes.push(o); });
+  renderer.render(scene, v.camera); const A = read();
+  for (const m of meshes) m.receiveShadow = false;
+  renderer.render(scene, v.camera); const B = read();
+  for (const m of meshes) m.receiveShadow = true;
+  const sunIntensity = cascades.lights[0].intensity;
+  cascades.setLight({intensity: 0});
+  renderer.render(scene, v.camera); const C = read();
+  cascades.setLight({intensity: sunIntensity});
+  // Share of direct sun reaching a pixel: 1 lit, 0 fully shadowed (tone mapping cancels out).
+  const sunShare = i => {
+    const b = lum(B, i), c = lum(C, i);
+    return b - c < 6 ? null : (lum(A, i) - c) / (b - c);
+  };
+  const mpp = 2 * v.halfW / W;
+  const expected = new Uint8Array(W * H), surface = new Uint8Array(W * H);
+  for (let py = 0; py < H; py++) for (let px = 0; px < W; px++) {
+    const x = v.cx - v.halfW + (px + 0.5) * mpp, z = v.cz - v.halfH + (py + 0.5) * mpp;
+    const {top, owner} = surfaceAt(x, z);
+    // readPixels rows run bottom-up; screen top is -z (camera up is -z).
+    const row = H - 1 - py, idx = row * W + px;
+    surface[idx] = owner === null ? 1 : {marking: 2, kerb: 3, top: 4}[owner.kind];
+    expected[idx] = shadowed(x, top + normalBias, z, owner) ? 1 : 0;
+    if (nearerBias !== normalBias && expected[idx] !== (shadowed(x, top + nearerBias, z, owner) ? 1 : 0)) uncertain[idx] = 1;
+  }
+  // Exclude a band of two texels around every expected shadow edge (PCF footprint plus normal offset).
+  const band = Math.ceil(2 * texel / mpp);
+  const edge = new Uint8Array(W * H);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const e = expected[y * W + x];
+    if ((x + 1 < W && expected[y * W + x + 1] !== e) || (y + 1 < H && expected[(y + 1) * W + x] !== e)) {
+      for (let dy = -band; dy <= band; dy++) for (let dx = -band; dx <= band; dx++) {
+        const yy = y + dy, xx = x + dx;
+        if (yy >= 0 && yy < H && xx >= 0 && xx < W) edge[yy * W + xx] = 1;
+      }
+    }
+  }
+  const debug = new Uint8ClampedArray(A);
+  const mark = (i, r, g, b) => { debug[i * 4] = r; debug[i * 4 + 1] = g; debug[i * 4 + 2] = b; };
+  const out = {texel, normal_bias: normalBias, tip_shortening_m: normalBias / Math.tan(Math.asin(sun.y)), band_px: band, metres_per_pixel: mpp, acne: {}, missing: {}, lit: {}, shade: {}, unmeasurable: 0};
+  for (let i = 0; i < W * H; i++) {
+    if (edge[i] || uncertain[i]) continue;
+    const kind = ['', 'ground', 'marking', 'kerb', 'top'][surface[i]];
+    const share = sunShare(i * 4);
+    if (share === null) { out.unmeasurable++; continue; }
+    if (expected[i]) {
+      out.shade[kind] = (out.shade[kind] || 0) + 1;
+      if (share > 0.5) { out.missing[kind] = (out.missing[kind] || 0) + 1; mark(i, 0, 80, 255); }
+    } else {
+      out.lit[kind] = (out.lit[kind] || 0) + 1;
+      if (share < 0.9) { out.acne[kind] = (out.acne[kind] || 0) + 1; mark(i, 255, 0, 0); }
+    }
+  }
+  // Debug image: acne red, missing shadow blue (readPixels rows flipped back to screen order).
+  for (let y = 0; y < H / 2; y++) for (let x = 0; x < W * 4; x++) {
+    const a = y * W * 4 + x, b = (H - 1 - y) * W * 4 + x;
+    [debug[a], debug[b]] = [debug[b], debug[a]];
+  }
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
+  canvas.getContext('2d').putImageData(new ImageData(debug, W, H), 0, 0);
+  out.debugPng = canvas.toDataURL('image/png');
+  // Contact gap: walk from the building wall away from the sun along the ground.
+  const c = clusters[view], dir = new THREE.Vector2(-sun.x, -sun.z).normalize();
+  out.gaps = {};
+  for (const name of ['building', 'pole', 'kerb']) {
+    const b = c[name];
+    const mid = new THREE.Vector2((b.min[0] + b.max[0]) / 2, (b.min[2] + b.max[2]) / 2);
+    let t = 0;
+    while (surfaceAt(mid.x + dir.x * t, mid.y + dir.y * t).owner === b) t += mpp / 4;
+    const start = t;
+    let gap = null, shadowEnd = null;
+    const expectedLength = b.max[1] / Math.tan(Math.asin(sun.y)) / Math.max(1e-6, Math.hypot(dir.x, dir.y));
+    for (; t < start + Math.min(expectedLength + 2, 12 * c.s); t += mpp / 2) {
+      const x = mid.x + dir.x * t, z = mid.y + dir.y * t;
+      const px = Math.floor((x - (v.cx - v.halfW)) / mpp), py = Math.floor((z - (v.cz - v.halfH)) / mpp);
+      if (px < 0 || px >= W || py < 0 || py >= H) break;
+      const share = sunShare(((H - 1 - py) * W + px) * 4);
+      if (share !== null && share < 0.7 && gap === null) gap = t - start;
+      if (share !== null && share < 0.7) shadowEnd = t - start;
+    }
+    out.gaps[name] = {gap_m: gap, shadow_length_m: shadowEnd, expected_length_m: expectedLength};
+  }
+  return out;
+}
+
+window.demo = {
+  setSun, setDriver, frame, capture, diff, analyse,
+  png: view => { renderer.render(scene, views[view].camera); return renderer.domElement.toDataURL('image/png'); },
+  stats: () => cascades.stats(),
+  pending: () => cascades.pending(),
+  setMoving: on => cascades.setMoving(on),
+  renderedLog: () => { const log = renderedLog; renderedLog = []; return log; },
+  info: () => ({calls: renderer.info.render.calls, triangles: renderer.info.render.triangles}),
+};
+window.demoReady = true;
+</script>
+</body>
+</html>

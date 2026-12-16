@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-71108337": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Light and dark ridges facing the railway. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-71108311": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Light and dark ridges facing the railway. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-226044896": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Light and dark ridges facing the railway. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211323939": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Light and dark ridges facing the railway. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-211324007": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Light and dark ridges facing the railway. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-59101114": {
+      "color": "#5d6776",
+      "finish": "felt",
+      "evidence": "Dark workshop wing with a much paler lower bay. Reference kojelaviciaus-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.41027797,
+              54.69509679
+            ],
+            [
+              25.41049558,
+              54.69516877
+            ]
+          ],
+          "width_m": 6,
+          "rise_m": 0.55
+        }
+      ]
+    }
+  }
+}

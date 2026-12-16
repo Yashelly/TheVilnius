@@ -1,0 +1,149 @@
+{
+  "id": "fabijoniskes",
+  "title": "Fabijoniškės · Pool, School Courts and Ateities Street",
+  "bbox": [
+    25.232114,
+    54.731056,
+    25.25416,
+    54.74366
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60
+  },
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "building_fabric_file": "vilnius-fabijoniskes-building-fabric.json",
+  "architecture_file": "vilnius-fabijoniskes-architecture.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [
+    {
+      "id": "fabijoniskes-study-fabijoniskes-pool",
+      "name": "Fabijoniškės Swimming Pool",
+      "lon": 25.234615,
+      "lat": 54.736873,
+      "camera": {
+        "eye": [
+          25.23386,
+          54.73738
+        ],
+        "eye_height_m": 17,
+        "look_at": [
+          25.23461,
+          54.73692
+        ],
+        "target_height_m": 3.7,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "fabijoniskes-study-ateities-chapel",
+      "name": "Vilnius Latter-day Saints Meetinghouse",
+      "lon": 25.248855,
+      "lat": 54.73238,
+      "camera": {
+        "offset": [
+          -36,
+          23,
+          41
+        ],
+        "target_height_m": 3
+      }
+    },
+    {
+      "id": "fabijoniskes-study-mandarinas",
+      "name": "Mandarinas Shopping Centre",
+      "lon": 25.245391,
+      "lat": 54.731859,
+      "camera": {
+        "eye": [
+          25.24679,
+          54.73083
+        ],
+        "eye_height_m": 40,
+        "look_at": [
+          25.245391,
+          54.731859
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "fabijoniskes-kulvietis",
+      "name": "Kulvietis school and sports courts",
+      "lon": 25.237324,
+      "lat": 54.737724,
+      "camera": {
+        "eye": [
+          25.238824,
+          54.739224
+        ],
+        "eye_height_m": 128,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "fabijoniskes-loop",
+      "name": "Gedvydžių terminal and blocks",
+      "lon": 25.240843,
+      "lat": 54.739493,
+      "camera": {
+        "eye": [
+          25.242343,
+          54.740993
+        ],
+        "eye_height_m": 128,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "fabijoniskes-south",
+      "name": "Fabijoniškės school and viaduct approach",
+      "lon": 25.240677,
+      "lat": 54.731895,
+      "camera": {
+        "eye": [
+          25.242177,
+          54.733395
+        ],
+        "eye_height_m": 128,
+        "target_height_m": 4,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-32923983": {
+      "name": "Vilnius Latter-day Saints Meetinghouse",
+      "height_m": 7.7,
+      "height_method": "Estimated ridge of the one-storey gabled meetinghouse.",
+      "url": "https://local.churchofjesuschrist.org/en/lt/vilnius/ateities-g.-83"
+    },
+    "building-osm-way-60634048": {
+      "name": "Mandarinas Shopping Centre",
+      "height_m": 12,
+      "height_method": "Exterior estimate from mapped footprint and referenced roof or facade.",
+      "url": "https://www.mandarinas.lt/prekybos-centro-planas/"
+    },
+    "building-osm-relation-2007150": {
+      "name": "Abraomo Kulviečio klasikinė gimnazija"
+    },
+    "building-osm-relation-943688": {
+      "name": "Vilniaus Fabijoniškių gimnazija"
+    }
+  },
+  "roof_plans_file": "vilnius-fabijoniskes-building-fabric.json",
+  "streetscapes_file": "vilnius-fabijoniskes-building-fabric.json"
+}

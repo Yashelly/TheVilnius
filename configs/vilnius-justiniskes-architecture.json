@@ -1,0 +1,40 @@
+[
+  {
+    "target": "building-osm-way-28666571",
+    "name": "Justiniškės Market",
+    "recipe": "justiniskes_market",
+    "anchors": {
+      "roof_start": [
+        25.2237579,
+        54.7176625
+      ],
+      "roof_end": [
+        25.2234974,
+        54.7172814
+      ]
+    },
+    "evidence": "Mapped building outline and roof-row orientation read from imagery. Trading uses and covered places follow the market operator. Ridge heights, glazing, supports, individual stall arrangements and goods are estimated.",
+    "sources": [
+      {
+        "name": "Market operator",
+        "url": "https://www.justiniskiuturgaviete.lt/apie-mus/"
+      },
+      {
+        "name": "Outdoor trading stalls",
+        "url": "https://www.justiniskiuturgaviete.lt/vidaus-tvarkos-taisykles/"
+      },
+      {
+        "name": "Market tenant",
+        "url": "https://www.gudeliuduona.lt/pages/where-to-find-us"
+      },
+      {
+        "name": "Mapped trading building",
+        "url": "https://www.openstreetmap.org/way/28666571"
+      },
+      {
+        "name": "Roof alignment in Esri World Imagery",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=25.22275,54.7168,25.22465,54.71797&bboxSR=4326&imageSR=3857&size=700,700&format=jpg&f=image"
+      }
+    ]
+  }
+]

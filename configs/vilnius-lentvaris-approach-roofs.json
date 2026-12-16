@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-767613211": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-767613212": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-767613210": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-710047659": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1125638834": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-710047661": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-767613213": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-767613219": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-710047660": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-710047662": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Repeated detached houses along two staggered streets. Reference lentvaris-approach. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

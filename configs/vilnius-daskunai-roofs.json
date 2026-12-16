@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-486095913": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-632147486": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-486095911": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-486095920": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-632147485": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-486095915": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Rural yard roofs with fields and a few taller trees between groups. Reference daskunai. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

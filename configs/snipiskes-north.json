@@ -1,0 +1,288 @@
+{
+  "id": "snipiskes-north",
+  "title": "Northern Šnipiškės and the Ozas Approaches",
+  "bbox": [
+    25.26,
+    54.6975,
+    25.2885,
+    54.7156
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-northwest-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "replace_geography": [
+      "osm-way-4946740-bridge-0",
+      "osm-way-27284810-bridge-0"
+    ],
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "existing_building_shells": {
+      "building-osm-way-105914240": [
+        "building-grpk-274f2254-cc11-484a-a6d3-a631b108f7fc"
+      ],
+      "building-osm-way-1060649186": [
+        "building-grpk-405ac937-248b-49eb-be75-554d29c8ccb4"
+      ],
+      "building-osm-way-1062989373": [
+        "building-grpk-078f9183-e6d5-4f80-becf-46781fadaa7a"
+      ],
+      "building-osm-way-1090419207": [
+        "building-grpk-7aca9523-bb69-4747-ae5e-b8a09c21661b"
+      ],
+      "building-osm-way-114024491": [
+        "building-grpk-a0a0fc12-0181-458b-ac8c-ad8250711b0b"
+      ],
+      "building-osm-way-114024530": [
+        "building-grpk-53436853-00f9-4f94-835a-1e439c5d384e"
+      ],
+      "building-osm-way-1221530247": [
+        "building-grpk-e02bc345-9059-4b4a-aaf1-df6ec292bc4f"
+      ],
+      "building-osm-way-126550274": [
+        "building-grpk-6f65bf3a-7d59-45ea-9935-2bd160d39a0e"
+      ],
+      "building-osm-way-126550275": [
+        "building-grpk-a1ce8a00-ead9-4ba5-a0d3-787afae1b5a3"
+      ],
+      "building-osm-way-126560369": [
+        "building-grpk-e13502e6-e1d8-4e2c-99fa-889fbf8c886a"
+      ],
+      "building-osm-way-126560371": [
+        "building-grpk-740d8257-1418-46b7-8efc-9ab2cb6d2475"
+      ],
+      "building-osm-way-126560399": [
+        "building-grpk-1ec3ecda-15f0-42bd-bd1f-4eb82167ccce"
+      ],
+      "building-osm-way-126560407": [
+        "building-grpk-5ad7a78b-0236-499a-b096-3cf6045a8876"
+      ],
+      "building-osm-way-126560413": [
+        "building-grpk-3fd2c8c8-5675-4f7e-bbe0-886714205867"
+      ],
+      "building-osm-way-1364926292": [
+        "building-grpk-84fd4322-67b1-4ada-835c-c367ab1c3a6a"
+      ],
+      "building-osm-way-1364926293": [
+        "building-grpk-31ce58ad-8140-4320-94c2-68c40e929b02"
+      ],
+      "building-osm-way-263620273": [
+        "building-grpk-e02bc345-9059-4b4a-aaf1-df6ec292bc4f"
+      ],
+      "building-osm-way-263620277": [
+        "building-grpk-b7e2af3c-60d2-49fd-a490-a0e185888547"
+      ],
+      "building-osm-way-263620278": [
+        "building-grpk-b7e2af3c-60d2-49fd-a490-a0e185888547"
+      ],
+      "building-osm-way-371155551": [
+        "building-grpk-a2ecc059-ec96-4051-b806-9f90fb83a126"
+      ],
+      "building-osm-way-434901446": [
+        "building-grpk-e84c1b47-8144-4248-a592-ce0b3e5dc0ab"
+      ],
+      "building-osm-way-52073997": [
+        "building-grpk-34aeb20b-3c9b-4bd5-8585-d028fcd9a3c7"
+      ],
+      "building-osm-way-52074003": [
+        "building-grpk-dac6b0e8-bdd5-4ea6-a098-0058f5b358f6"
+      ],
+      "building-osm-way-52074004": [
+        "building-grpk-ca7de343-7333-4735-b20b-234d91089f16"
+      ],
+      "building-osm-way-62065779": [
+        "building-grpk-0e311140-51a5-407f-a838-c04baf3317a4"
+      ],
+      "building-osm-way-63461289": [
+        "building-grpk-533c41ba-0be8-42a2-b779-f3f9e1d37f9f"
+      ],
+      "building-osm-way-63461301": [
+        "building-grpk-70d2233e-f87d-45f5-8ecb-eb26e6fea60c"
+      ],
+      "building-osm-way-63461302": [
+        "building-grpk-0b0270a5-2435-4946-89a6-1d3c307348d8"
+      ],
+      "building-osm-way-63461304": [
+        "building-grpk-69c71e4c-0702-4eaf-8e1d-96223eb29c86"
+      ],
+      "building-osm-way-729305873": [
+        "building-grpk-62f25b8d-f62f-4202-90cb-c4b91f57e28e"
+      ],
+      "building-osm-way-738431539": [
+        "building-grpk-8d1c996f-7bfc-442c-a9a6-5318db31bb43"
+      ],
+      "building-osm-way-738431540": [
+        "building-grpk-6450923a-d4da-4557-b89b-3f6d8abc21c8"
+      ],
+      "building-osm-way-859177778": [
+        "building-grpk-8f2af161-5ad3-493e-9b46-5e7fb273bdcb"
+      ],
+      "building-osm-way-89504204": [
+        "building-grpk-41f76e26-8f60-41d0-8ff6-2f430b78307d",
+        "building-grpk-5f922f22-aff9-4f7e-9cb6-f6d3061f2ff7",
+        "building-grpk-bfe1a887-f568-4061-b92e-f2ad0f77e7aa"
+      ],
+      "building-osm-way-93097727": [
+        "building-grpk-2f7bdcef-d83d-4eda-bb31-45375b45afee"
+      ],
+      "building-osm-way-94692479": [
+        "building-grpk-260819e5-2537-4752-b51f-b9a61d9a4298"
+      ],
+      "building-osm-way-94692487": [
+        "building-grpk-8fa97d3c-2cc3-454f-9326-5bdf8f1f2ef7"
+      ],
+      "building-osm-way-94692490": [
+        "building-grpk-e02bc345-9059-4b4a-aaf1-df6ec292bc4f"
+      ],
+      "building-osm-way-94692491": [
+        "building-grpk-38f53d49-234c-4559-85e0-4f0a536e8677"
+      ]
+    }
+  },
+  "context_bridges": [
+    {
+      "id": "snipiskes-westbound-link",
+      "name": "Geležinio Vilko interchange ramp",
+      "bridge_centerlines": [
+        "4946740"
+      ],
+      "join_approaches": true,
+      "deck_rise_m": {
+        "4946740": [
+          0,
+          2.25,
+          3.55,
+          4.55,
+          5.1,
+          5.75,
+          6.35,
+          6.6,
+          6.8,
+          6.65,
+          6.3,
+          5.9,
+          5.55,
+          5,
+          4.85,
+          4.65,
+          4.35,
+          4,
+          3.7,
+          3.25,
+          2.5,
+          1.9
+        ]
+      },
+      "profile_method": "Estimated game deck above sampled terrain at the 22 mapped nodes. Clear both footways, the service road and the main carriageways, then blend into the westbound exit. No surveyed heights."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "snipiskes-west-roofs",
+      "name": "Western Šnipiškės block roofs",
+      "lon": 25.269,
+      "lat": 54.7045,
+      "camera": {
+        "eye": [
+          25.266,
+          54.7021
+        ],
+        "eye_height_m": 104,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "kalvariju-ozo-approach",
+      "name": "Kalvarijų Street and the Ozas approach",
+      "lon": 25.2859,
+      "lat": 54.71375,
+      "camera": {
+        "eye": [
+          25.2882,
+          54.7111
+        ],
+        "eye_height_m": 115,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "snipiskes-akropolis-approach",
+      "name": "Northern approach to Akropolis",
+      "lon": 25.267,
+      "lat": 54.709,
+      "camera": {
+        "eye": [
+          25.2695,
+          54.7066
+        ],
+        "eye_height_m": 115,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "snipiskes-kernaves-houses",
+      "name": "Kernavės and Giedraičių Street roofs",
+      "lon": 25.2785,
+      "lat": 54.7067,
+      "camera": {
+        "eye": [
+          25.2758,
+          54.7045
+        ],
+        "eye_height_m": 85,
+        "target_height_m": 5,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "terrain_source": "skadi",
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "streetscapes_file": "vilnius-snipiskes-north-streetscapes.json",
+  "building_overrides": {
+    "building-osm-way-126391110": {
+      "name": "Utenos Street 17",
+      "height_m": 6.4,
+      "height_status": "Estimated",
+      "height_method": "Low timber-house type estimated from district fieldwork. No address-level survey.",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "building-osm-way-126404907": {
+      "name": "Širvintų Street 37",
+      "height_m": 6.4,
+      "height_status": "Estimated",
+      "height_method": "Low timber-house type estimated from district fieldwork. No address-level survey.",
+      "url": "https://vilnius.lt/rest/assets/498178bf-85bb-4f63-82f1-418ca71afeed.pdf#page=4"
+    },
+    "building-osm-way-361919398": {
+      "height_m": 7.01,
+      "height_status": "Observed",
+      "height_method": "Roof highest corner 7.01 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/361919398"
+    },
+    "building-osm-way-383033002": {
+      "height_m": 7.7,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.7 m, body 7.7 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c4-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/383033002"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-construction-sites.json": [
+      "building-osm-way-126448284"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-361919398",
+      "building-osm-way-383033002"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "education_file": "vilnius-education-profiles.json",
+  "activity_file": "vilnius-building-activity.json",
+  "date": "2026-12-06",
+  "method": "Illustrative contexts checked against the National Land Service ORT10LT 2024–2026 orthophoto. The bounds are sketches of the low-rise Paplaujos housing and the broad commercial roofs along the main road.",
+  "source": "https://data.gov.lt/datasets/3189/?resource_version=2558",
+  "areas": {
+    "paupys-markuciai": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.31160, 54.67735, 25.31715, 54.67855], "context": "office"},
+        {"bbox": [25.31200, 54.67855, 25.31715, 54.68005], "context": "timber"}
+      ]
+    }
+  }
+}

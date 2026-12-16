@@ -1,0 +1,37 @@
+[
+  {
+    "target": "building-osm-way-88534413",
+    "name": "St. Peter and St. Paul's Church",
+    "recipe": "peter_paul",
+    "sources": [
+      {
+        "name": "Open House architectural atlas",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-sv-apastalu-petro-ir-povilo-baznycia/"
+      },
+      {
+        "name": "Architectural history",
+        "url": "https://www.openhousevilnius.lt/2024/en/atlas/church-of-st-peter-and-st-paul-vilnius/"
+      },
+      {
+        "name": "OpenStreetMap outline and height",
+        "url": "https://www.openstreetmap.org/way/88534413"
+      },
+      {
+        "name": "Aerial roof orientation",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ],
+    "osm_building_parts": {
+      "lantern": 1582701332,
+      "drum": 1582701333,
+      "tower_s": 1582701334,
+      "tower_n": 1582701335,
+      "chapel_n": 1582701336,
+      "chapel_s": 1582701337,
+      "apse": 1582701338,
+      "nave": 1582701339,
+      "crossing": 1582701340
+    },
+    "evidence": "The OSM survey supplies the footprint, two bell towers, central drum and lantern, cruciform upper range and eastern apses. The overall 36 m height is mapped. The forecourt photograph supplies the columned screen and belfry profile. Cornice dimensions, ridge joins, openings and colours are estimated."
+  }
+]

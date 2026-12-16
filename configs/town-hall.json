@@ -1,0 +1,96 @@
+{
+  "fountains_file": "vilnius-fountains.json",
+  "id": "town-hall",
+  "title": "Vilnius Town Hall",
+  "bbox": [
+    25.283996,
+    54.676495,
+    25.289796,
+    54.679695
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "town-hall",
+      "name": "Vilnius Town Hall",
+      "lon": 25.286896,
+      "lat": 54.678095,
+      "camera": {
+        "eye": [
+          25.28749,
+          54.67877
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.286965,
+          54.67817
+        ],
+        "target_height_m": 5.4,
+        "min_distance_m": 4
+      },
+      "approach": {
+        "eye": [
+          25.28738,
+          54.67868
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.287055,
+          54.67829
+        ],
+        "target_height_m": 6.9,
+        "min_distance_m": 4
+      }
+    },
+    {
+      "id": "varnelis-museum",
+      "name": "Kazys Varnelis House-Museum",
+      "lon": 25.287832,
+      "lat": 54.67835,
+      "camera": {
+        "eye": [
+          25.28717,
+          54.678255
+        ],
+        "eye_height_m": 20,
+        "look_at": [
+          25.287825,
+          54.67837
+        ],
+        "target_height_m": 6.3,
+        "min_distance_m": 4
+      },
+      "host_building": {
+        "id": "building-osm-relation-3630209",
+        "name": "Kazys Varnelis House-Museum"
+      }
+    }
+  ],
+  "paved_square_ways": [
+    "54055201"
+  ],
+  "architecture_file": "vilnius-town-hall-architecture.json",
+  "building_overrides": {
+    "building-osm-relation-3630209": {
+      "name": "Kazys Varnelis House-Museum",
+      "height_m": 15.4,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://lnm.lt/muziejai/kazio-varnelio-namai-muziejus/"
+    },
+    "building-osm-way-111866535": {
+      "name": "Vilnius Town Hall",
+      "height_m": 18.1,
+      "height_method": "Height estimated from the exterior profile and mapped footprint.",
+      "url": "https://www.govilnius.lt/visit-vilnius/places/town-hall-of-vilnius"
+    },
+    "building-osm-relation-1580584": {
+      "height_m": 17.9,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0332.las, 76_32-0352.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0332.las"
+    }
+  },
+  "roof_plans_file": "vilnius-town-hall-roofs.json"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "faustina-house",
+  "title": "House of Saint Faustina",
+  "bbox": [
+    25.315832,
+    54.703893,
+    25.320432,
+    54.706493
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [
+    {
+      "id": "faustina-house",
+      "name": "House of Saint Faustina",
+      "lon": 25.318132,
+      "lat": 54.705193,
+      "camera": {
+        "eye": [
+          25.317691999999997,
+          54.704946
+        ],
+        "eye_height_m": 34,
+        "look_at": [
+          25.318132,
+          54.705193
+        ],
+        "min_distance_m": 3,
+        "target_height_m": 3.8
+      }
+    }
+  ],
+  "architecture_file": "vilnius-faustina-house-architecture.json"
+}

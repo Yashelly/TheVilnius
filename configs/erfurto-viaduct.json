@@ -1,0 +1,35 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "erfurto-viaduct",
+  "title": "Erfurto Street Viaduct",
+  "bbox": [
+    25.195855,
+    54.670648,
+    25.199255,
+    54.672848
+  ],
+  "vegetation_source": "vilnius",
+  "building_source": "osm",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "erfurto-viaduct",
+      "name": "Erfurto Street Viaduct",
+      "lon": 25.197555,
+      "lat": 54.671748,
+      "camera": {
+        "offset": [
+          66,
+          37,
+          77
+        ],
+        "target_height_m": 3
+      },
+      "bridge_centerlines": [
+        "29392461",
+        "835879442"
+      ]
+    }
+  ]
+}

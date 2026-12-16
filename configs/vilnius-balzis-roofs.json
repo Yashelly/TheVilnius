@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-392426191": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392426237": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392426221": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392426151": {
+      "color": "#a75b4b",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392426161": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-392426158": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Warm and grey roofs in the lakeside and field-edge clearings. Reference balzis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "lazdynai-bridge",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Lazdynai Bridge over the Neris",
+  "bbox": [
+    25.2251,
+    54.66775,
+    25.2348,
+    54.67265
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "lazdynai-crossing",
+      "name": "Lazdynai Bridge",
+      "lon": 25.22978,
+      "lat": 54.67039,
+      "camera": {
+        "eye": [
+          25.23145,
+          54.67129
+        ],
+        "eye_height_m": 34,
+        "look_at": [
+          25.22978,
+          54.67039
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "332753452",
+      "osm_bridge_outline": "407539269",
+      "road_deck": {
+        "carriageway_width_m": 28,
+        "axis_width_m": 14,
+        "parallel_carriageways": [
+          {
+            "way": "192923489",
+            "width_m": 7
+          },
+          {
+            "way": "4926815",
+            "width_m": 7
+          }
+        ],
+        "walkways": [
+          "1296946313",
+          "925816365"
+        ]
+      }
+    }
+  ],
+  "architecture_file": "vilnius-lazdynai-bridge-architecture.json"
+}

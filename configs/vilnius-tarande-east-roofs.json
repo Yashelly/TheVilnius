@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-382304215": {
+      "color": "#d6d5d1",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-382304235": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-382304226": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-382304242": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-382304207": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-1239101104": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "Separate ridges along narrow hillside lanes. Reference tarande-east. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

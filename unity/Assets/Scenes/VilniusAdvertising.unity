@@ -1,0 +1,5248 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!104 &1
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_AmbientSkyColor: {r: .65, g: .67, b: .69, a: 1}
+  m_AmbientEquatorColor: {r: .65, g: .67, b: .69, a: 1}
+  m_AmbientGroundColor: {r: .65, g: .67, b: .69, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 3
+  m_SkyboxMaterial: {fileID: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_Sun: {fileID: 108}
+--- !u!1 &100
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 101}
+  - component: {fileID: 102}
+  m_Layer: 0
+  m_Name: "Local street context"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &101
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 100}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.00000000, z: 0.00000000, w: 1.00000000}
+  m_LocalPosition: {x: 0.00000000, y: 0.00000000, z: 0.00000000}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b45707f94942a9be0f86314e707c0e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  context: {fileID: 4900000, guid: 897ff21f0464cff32f2c90b85c4787dd, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+--- !u!1 &103
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 104}
+  - component: {fileID: 105}
+  m_Layer: 0
+  m_Name: "Advertising review camera"
+  m_TagString: MainCamera
+  m_IsActive: 1
+--- !u!4 &104
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 103}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.14552166, y: -0.34405331, z: -0.05406664, w: 0.92602784}
+  m_LocalPosition: {x: -381.98725211, y: 3.56329773, z: -516.11260451}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &105
+Camera:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 103}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: .66, g: .76, b: .84, a: 1}
+  m_NormalizedViewPortRect: {serializedVersion: 2, x: 0, y: 0, width: 1, height: 1}
+  near clip plane: .07
+  far clip plane: 300
+  field of view: 47
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask: {serializedVersion: 2, m_Bits: 4294967295}
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_OcclusionCulling: 1
+--- !u!1 &106
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 107}
+  - component: {fileID: 108}
+  m_Layer: 0
+  m_Name: "Sun"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &107
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 106}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.06924205, y: 0.90312787, z: -0.39269117, w: 0.15924581}
+  m_LocalPosition: {x: 0.00000000, y: 0.00000000, z: 0.00000000}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!108 &108
+Light:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 106}
+  m_Enabled: 1
+  serializedVersion: 11
+  m_Type: 1
+  m_Shape: 0
+  m_Color: {r: 1, g: .95, b: .82, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.8
+  m_Shadows: {m_Type: 0}
+  m_CullingMask: {serializedVersion: 2, m_Bits: 4294967295}
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+--- !u!1 &109
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 110}
+  m_Layer: 0
+  m_Name: "Outdoor advertising"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &110
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 109}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.00000000, z: 0.00000000, w: 1.00000000}
+  m_LocalPosition: {x: 0.00000000, y: 0.00000000, z: 0.00000000}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 112}
+  - {fileID: 115}
+  - {fileID: 118}
+  - {fileID: 121}
+  - {fileID: 124}
+  - {fileID: 127}
+  - {fileID: 130}
+  - {fileID: 133}
+  - {fileID: 136}
+  - {fileID: 139}
+  - {fileID: 142}
+  - {fileID: 145}
+  - {fileID: 148}
+  - {fileID: 151}
+  - {fileID: 154}
+  - {fileID: 157}
+  - {fileID: 160}
+  - {fileID: 163}
+  - {fileID: 166}
+  - {fileID: 169}
+  - {fileID: 172}
+  - {fileID: 175}
+  - {fileID: 178}
+  - {fileID: 181}
+  - {fileID: 184}
+  - {fileID: 187}
+  - {fileID: 190}
+  - {fileID: 193}
+  - {fileID: 196}
+  - {fileID: 199}
+  - {fileID: 202}
+  - {fileID: 205}
+  - {fileID: 208}
+  - {fileID: 211}
+  - {fileID: 214}
+  - {fileID: 217}
+  - {fileID: 220}
+  - {fileID: 223}
+  - {fileID: 226}
+  - {fileID: 229}
+  - {fileID: 232}
+  - {fileID: 235}
+  - {fileID: 238}
+  - {fileID: 241}
+  - {fileID: 244}
+  - {fileID: 247}
+  - {fileID: 250}
+  - {fileID: 253}
+  - {fileID: 256}
+  - {fileID: 259}
+  - {fileID: 262}
+  - {fileID: 265}
+  - {fileID: 268}
+  - {fileID: 271}
+  - {fileID: 274}
+  - {fileID: 277}
+  - {fileID: 280}
+  - {fileID: 283}
+  - {fileID: 286}
+  - {fileID: 289}
+  - {fileID: 292}
+  - {fileID: 295}
+  - {fileID: 298}
+  - {fileID: 301}
+  - {fileID: 304}
+  - {fileID: 307}
+  - {fileID: 310}
+  - {fileID: 313}
+  - {fileID: 316}
+  - {fileID: 319}
+  - {fileID: 322}
+  - {fileID: 325}
+  - {fileID: 328}
+  - {fileID: 331}
+  - {fileID: 334}
+  - {fileID: 337}
+  - {fileID: 340}
+  - {fileID: 343}
+  - {fileID: 346}
+  - {fileID: 349}
+  - {fileID: 352}
+  - {fileID: 355}
+  - {fileID: 358}
+  - {fileID: 361}
+  - {fileID: 364}
+  - {fileID: 367}
+  - {fileID: 370}
+  - {fileID: 373}
+  - {fileID: 376}
+  - {fileID: 379}
+  - {fileID: 382}
+  - {fileID: 385}
+  - {fileID: 388}
+  - {fileID: 391}
+  - {fileID: 394}
+  - {fileID: 397}
+  - {fileID: 400}
+  - {fileID: 403}
+  - {fileID: 406}
+  - {fileID: 409}
+  - {fileID: 412}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &111
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 112}
+  - component: {fileID: 113}
+  m_Layer: 0
+  m_Name: "banner · ad-operator-vil00015bw"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &112
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 111}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.88781539, z: -0.00000000, w: 0.46019978}
+  m_LocalPosition: {x: -393.53656393, y: 1.86329773, z: -502.71547435}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 111}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "VIL00015BW"
+  kind: "banner"
+  mount: "building"
+  lighting: "external"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 7.7
+  heightM: 10.4
+  baseHeightM: 2.2
+  totalHeightM: 0
+  faces: 1
+  supports: 0
+  headingDegrees: 125.200000
+--- !u!1 &114
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 115}
+  - component: {fileID: 116}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-object-32"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &115
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 114}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.65474081, z: -0.00000000, w: -0.75585347}
+  m_LocalPosition: {x: 524.86453062, y: -11.94819679, z: -113.19860637}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "object-32"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "unknown"
+  creativeId: "vilnius-by-bike"
+  cap: "unknown"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.25
+  heightM: 2.9
+  baseHeightM: 0.4
+  totalHeightM: 3.3
+  faces: 3
+  supports: 0
+  headingDegrees: 278.200000
+--- !u!1 &117
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 118}
+  - component: {fileID: 119}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-013"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &118
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 117}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98977623, z: -0.00000000, w: -0.14262893}
+  m_LocalPosition: {x: -737.26787075, y: -5.63534250, z: -187.54138136}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-013"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "local-stage"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 196.400000
+--- !u!1 &120
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 121}
+  - component: {fileID: 122}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-014"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &121
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 120}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.14262893, z: -0.00000000, w: 0.98977623}
+  m_LocalPosition: {x: -735.35510386, y: -5.26511823, z: -215.66013973}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &122
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 120}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-014"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "cinema-after-dark"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 16.400000
+--- !u!1 &123
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 124}
+  - component: {fileID: 125}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-016"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &124
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 123}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.14262893, z: -0.00000000, w: 0.98977623}
+  m_LocalPosition: {x: -657.10219940, y: -4.86900654, z: -238.32935197}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &125
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-016"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "chocolate-break"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 16.400000
+--- !u!1 &126
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 127}
+  - component: {fileID: 128}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-018"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &127
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 126}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.77988448, z: -0.00000000, w: 0.62592347}
+  m_LocalPosition: {x: -545.23416249, y: -4.83888929, z: -240.54134573}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-018"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 102.500000
+--- !u!1 &129
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 130}
+  - component: {fileID: 131}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-020"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &130
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 129}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.62456136, z: -0.00000000, w: -0.78097574}
+  m_LocalPosition: {x: -530.23783089, y: -4.61583328, z: -274.29333894}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-020"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "market-morning"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 282.700000
+--- !u!1 &132
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 133}
+  - component: {fileID: 134}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-021"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &133
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 132}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98939944, z: -0.00000000, w: -0.14521967}
+  m_LocalPosition: {x: -431.90682563, y: -4.39259143, z: -284.03019757}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-021"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "river-weekend"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 196.700000
+--- !u!1 &135
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 136}
+  - component: {fileID: 137}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-022"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &136
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 135}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.79068957, z: -0.00000000, w: 0.61221728}
+  m_LocalPosition: {x: -354.64900382, y: -3.99737517, z: -300.39974758}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-022"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 104.500000
+--- !u!1 &138
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 139}
+  - component: {fileID: 140}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-023"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &139
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 138}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.65408096, z: -0.00000000, w: -0.75642455}
+  m_LocalPosition: {x: -343.50488181, y: -3.69004196, z: -330.86344553}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &140
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-023"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 278.300000
+--- !u!1 &141
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 142}
+  - component: {fileID: 143}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-1-026"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &142
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 141}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98977623, z: -0.00000000, w: -0.14262893}
+  m_LocalPosition: {x: -236.84271867, y: -3.70767739, z: -316.00657577}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-026"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 196.400000
+--- !u!1 &144
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 145}
+  - component: {fileID: 146}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-027"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &145
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 144}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.15126082, z: -0.00000000, w: 0.98849389}
+  m_LocalPosition: {x: -243.58398084, y: -3.87373740, z: -303.52945575}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-027"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "local-stage"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 17.400000
+--- !u!1 &147
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 148}
+  - component: {fileID: 149}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-1-028"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &148
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 147}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.15126082, z: -0.00000000, w: 0.98849389}
+  m_LocalPosition: {x: -229.49318328, y: -4.37968720, z: -286.39435276}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-028"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 17.400000
+--- !u!1 &150
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 151}
+  - component: {fileID: 152}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-030"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &151
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 150}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.62251464, z: -0.00000000, w: -0.78260816}
+  m_LocalPosition: {x: -102.08831440, y: -5.03375670, z: -370.62176737}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-030"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 283.000000
+--- !u!1 &153
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 154}
+  - component: {fileID: 155}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-031"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &154
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 153}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.14694628, z: -0.00000000, w: 0.98914447}
+  m_LocalPosition: {x: -69.77805790, y: -5.73482851, z: -405.23712387}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 153}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-031"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "city-behind-doors"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 16.900000
+--- !u!1 &156
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 157}
+  - component: {fileID: 158}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-1-032"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &157
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 156}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98795987, z: -0.00000000, w: -0.15471039}
+  m_LocalPosition: {x: -52.19761010, y: -5.94151748, z: -413.53758131}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-032"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.37
+  totalHeightM: 3.05
+  faces: 2
+  supports: 0
+  headingDegrees: 197.800000
+--- !u!1 &159
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 160}
+  - component: {fileID: 161}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-033"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &160
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 159}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.61840840, z: -0.00000000, w: -0.78585689}
+  m_LocalPosition: {x: -43.90431069, y: -5.96529987, z: -390.50235379}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-033"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 283.600000
+--- !u!1 &162
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 163}
+  - component: {fileID: 164}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-036"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &163
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 162}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.80437564, z: -0.00000000, w: 0.59412106}
+  m_LocalPosition: {x: 26.39010287, y: -6.42335753, z: -411.64644074}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-036"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 107.100000
+--- !u!1 &165
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 166}
+  - component: {fileID: 167}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-1-037"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &166
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 165}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.60390378, z: -0.00000000, w: -0.79705723}
+  m_LocalPosition: {x: 33.69548385, y: -6.57509638, z: -440.01213218}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-037"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "local-stage"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.36
+  totalHeightM: 3.04
+  faces: 2
+  supports: 0
+  headingDegrees: 285.700000
+--- !u!1 &168
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 169}
+  - component: {fileID: 170}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-038"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &169
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 168}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.86207174, z: -0.00000000, w: 0.50678626}
+  m_LocalPosition: {x: 96.95458119, y: -7.60018408, z: -434.54234075}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 168}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-038"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 119.100000
+--- !u!1 &171
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 172}
+  - component: {fileID: 173}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-1-040"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &172
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 171}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.55557023, z: -0.00000000, w: -0.83146961}
+  m_LocalPosition: {x: 310.75078411, y: -12.67942395, z: -530.18928292}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-040"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.36
+  totalHeightM: 3.04
+  faces: 2
+  supports: 0
+  headingDegrees: 292.500000
+--- !u!1 &174
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 175}
+  - component: {fileID: 176}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-1-041"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &175
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 174}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.15126082, z: -0.00000000, w: 0.98849389}
+  m_LocalPosition: {x: 339.84037347, y: -13.13268366, z: -540.89940388}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 174}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-1-041"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 17.400000
+--- !u!1 &177
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 178}
+  - component: {fileID: 179}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-022"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &178
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 177}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.39634685, z: -0.00000000, w: 0.91810085}
+  m_LocalPosition: {x: -660.32586590, y: -10.64190672, z: 244.85095238}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-022"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.62
+  totalHeightM: 3.7
+  faces: 3
+  supports: 0
+  headingDegrees: 46.700000
+--- !u!1 &180
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 181}
+  - component: {fileID: 182}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-023"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &181
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 180}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.36487678, z: -0.00000000, w: -0.93105582}
+  m_LocalPosition: {x: -602.11155922, y: -11.54141617, z: 182.53114232}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &182
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 180}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-023"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 0
+  supports: 0
+  headingDegrees: 317.200000
+--- !u!1 &183
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 184}
+  - component: {fileID: 185}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-024"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &184
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 183}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.90408255, z: -0.00000000, w: 0.42735786}
+  m_LocalPosition: {x: -589.91939549, y: -11.30160270, z: 155.65819395}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-024"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "home-in-vilnius"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 129.400000
+--- !u!1 &186
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 187}
+  - component: {fileID: 188}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-026"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &187
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 186}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.94915111, z: -0.00000000, w: -0.31482087}
+  m_LocalPosition: {x: -537.71240169, y: -12.60598974, z: 163.81255302}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-026"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 216.700000
+--- !u!1 &189
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 190}
+  - component: {fileID: 191}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-027"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &190
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 189}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.29737487, z: -0.00000000, w: 0.95476080}
+  m_LocalPosition: {x: -517.88514081, y: -11.48356228, z: 120.68656436}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-027"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 34.600000
+--- !u!1 &192
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 193}
+  - component: {fileID: 194}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-028"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &193
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 192}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.96053679, z: -0.00000000, w: -0.27815299}
+  m_LocalPosition: {x: -470.69562107, y: -11.81757460, z: 115.25515027}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 192}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-028"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 212.300000
+--- !u!1 &195
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 196}
+  - component: {fileID: 197}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-029"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &196
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 195}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.62524266, z: -0.00000000, w: -0.78043041}
+  m_LocalPosition: {x: -448.00977175, y: -10.76687702, z: 69.90329091}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-029"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 282.600000
+--- !u!1 &198
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 199}
+  - component: {fileID: 200}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-030"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &199
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 198}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.11233612, z: -0.00000000, w: 0.99367027}
+  m_LocalPosition: {x: -348.51434532, y: -11.52279958, z: 36.89066444}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-030"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "cinema-after-dark"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 12.900000
+--- !u!1 &201
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 202}
+  - component: {fileID: 203}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-032"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &202
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 201}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99744078, z: -0.00000000, w: -0.07149744}
+  m_LocalPosition: {x: -278.04649224, y: -12.41940284, z: 51.92708126}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 201}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-032"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "chocolate-break"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 188.200000
+--- !u!1 &204
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 205}
+  - component: {fileID: 206}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-033"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &205
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 204}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.14090123, z: -0.00000000, w: 0.99002366}
+  m_LocalPosition: {x: -275.06370416, y: -11.96008781, z: 23.65313775}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-033"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 16.200000
+--- !u!1 &207
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 208}
+  - component: {fileID: 209}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-034"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &208
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 207}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.14003722, z: -0.00000000, w: 0.99014624}
+  m_LocalPosition: {x: -223.51310585, y: -11.76497167, z: 10.34123206}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-034"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "market-morning"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 16.100000
+--- !u!1 &210
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 211}
+  - component: {fileID: 212}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-037"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &211
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 210}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.61497357, z: -0.00000000, w: -0.78854772}
+  m_LocalPosition: {x: -152.78831169, y: -11.33380418, z: -24.34082150}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-037"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 284.100000
+--- !u!1 &213
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 214}
+  - component: {fileID: 215}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-038"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &214
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 213}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.36650123, z: -0.00000000, w: 0.93041757}
+  m_LocalPosition: {x: -127.72044802, y: -12.09151524, z: -38.68186911}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &215
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-038"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 43.000000
+--- !u!1 &216
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 217}
+  - component: {fileID: 218}
+  m_Layer: 0
+  m_Name: "billboard · ad-survey-rm-2018-2-039"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &217
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 216}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.93041757, z: -0.00000000, w: -0.36650123}
+  m_LocalPosition: {x: -108.52235081, y: -11.85781272, z: -17.59453039}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-039"
+  kind: "billboard"
+  mount: "freestanding"
+  lighting: "external"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: b8747afbff7105e7debfaf8eb16e3341, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 4.84
+  heightM: 2.42
+  baseHeightM: 2.18
+  totalHeightM: 4.6
+  faces: 3
+  supports: 3
+  headingDegrees: 223.000000
+--- !u!1 &219
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 220}
+  - component: {fileID: 221}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-040"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &220
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 219}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.37784079, z: -0.00000000, w: 0.92587058}
+  m_LocalPosition: {x: -76.11330451, y: -12.86360055, z: -77.22316079}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-040"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 44.400000
+--- !u!1 &222
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 223}
+  - component: {fileID: 224}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-042"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &223
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 222}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99947877, z: -0.00000000, w: -0.03228298}
+  m_LocalPosition: {x: 59.73651179, y: -14.41719141, z: 13.24289561}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-042"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 183.700000
+--- !u!1 &225
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 226}
+  - component: {fileID: 227}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-043"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &226
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 225}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.91740770, z: -0.00000000, w: -0.39794863}
+  m_LocalPosition: {x: 329.41355815, y: -14.26778259, z: -130.10015534}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-043"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 226.900000
+--- !u!1 &228
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 229}
+  - component: {fileID: 230}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-045"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &229
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 228}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.95292644, z: -0.00000000, w: -0.30320159}
+  m_LocalPosition: {x: 415.40122414, y: -14.38547401, z: -222.39672750}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-045"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 215.300000
+--- !u!1 &231
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 232}
+  - component: {fileID: 233}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-046"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &232
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 231}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.87546453, z: -0.00000000, w: 0.48328238}
+  m_LocalPosition: {x: 412.05306378, y: -14.47457500, z: -248.25863653}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-046"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 122.200000
+--- !u!1 &234
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 235}
+  - component: {fileID: 236}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-048"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &235
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 234}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.95906722, z: -0.00000000, w: -0.28317851}
+  m_LocalPosition: {x: 465.08010410, y: -13.95195244, z: -251.70807504}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-048"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 212.900000
+--- !u!1 &237
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 238}
+  - component: {fileID: 239}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-050"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &238
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 237}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.08976347, z: -0.00000000, w: -0.99596311}
+  m_LocalPosition: {x: 578.04915570, y: -14.95879190, z: -280.83954636}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-050"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 349.700000
+--- !u!1 &240
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 241}
+  - component: {fileID: 242}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-053"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &241
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 240}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.49166384, z: -0.00000000, w: -0.87078509}
+  m_LocalPosition: {x: 476.25529209, y: -14.72771535, z: -339.50486701}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-053"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 301.100000
+--- !u!1 &243
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 244}
+  - component: {fileID: 245}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-055"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &244
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 243}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.86295494, z: -0.00000000, w: 0.50528089}
+  m_LocalPosition: {x: 516.67947556, y: -13.61402127, z: -416.02029913}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-055"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.2
+  heightM: 1.74
+  baseHeightM: 0.52
+  totalHeightM: 2.26
+  faces: 2
+  supports: 0
+  headingDegrees: 119.300000
+--- !u!1 &246
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 247}
+  - component: {fileID: 248}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-058"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &247
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 246}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.57714519, z: -0.00000000, w: -0.81664156}
+  m_LocalPosition: {x: 406.30821536, y: -13.76537072, z: -481.02083955}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 246}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-058"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.2
+  heightM: 1.74
+  baseHeightM: 0.52
+  totalHeightM: 2.26
+  faces: 2
+  supports: 0
+  headingDegrees: 289.500000
+--- !u!1 &249
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 250}
+  - component: {fileID: 251}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-059"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &250
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 249}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98195871, z: -0.00000000, w: -0.18909544}
+  m_LocalPosition: {x: 368.74556702, y: -14.04694382, z: -471.03102766}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-059"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 201.800000
+--- !u!1 &252
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 253}
+  - component: {fileID: 254}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-061"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &253
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 252}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.80541135, z: -0.00000000, w: 0.59271626}
+  m_LocalPosition: {x: 326.15494109, y: -13.14725797, z: -597.16908673}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-061"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "city-behind-doors"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 107.300000
+--- !u!1 &255
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 256}
+  - component: {fileID: 257}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-063"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &256
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 255}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99988996, z: -0.00000000, w: -0.01483475}
+  m_LocalPosition: {x: 375.42653099, y: -12.42298564, z: -645.42553842}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 255}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-063"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.2
+  heightM: 1.74
+  baseHeightM: 0.52
+  totalHeightM: 2.26
+  faces: 2
+  supports: 0
+  headingDegrees: 181.700000
+--- !u!1 &258
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 259}
+  - component: {fileID: 260}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-065"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &259
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 258}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.01483475, z: -0.00000000, w: 0.99988996}
+  m_LocalPosition: {x: 375.09204574, y: -12.67943191, z: -670.70822399}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-065"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 1.700000
+--- !u!1 &261
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 262}
+  - component: {fileID: 263}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-066"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &262
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 261}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.08280821, z: -0.00000000, w: -0.99656550}
+  m_LocalPosition: {x: 550.06191207, y: -11.90339564, z: -660.59974159}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 261}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-066"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.38
+  totalHeightM: 3.06
+  faces: 2
+  supports: 0
+  headingDegrees: 350.500000
+--- !u!1 &264
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 265}
+  - component: {fileID: 266}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-069"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &265
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 264}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.90069824, z: -0.00000000, w: -0.43444526}
+  m_LocalPosition: {x: 578.85541111, y: -11.57434085, z: -654.52195383}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-069"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "local-stage"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 231.500000
+--- !u!1 &267
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 268}
+  - component: {fileID: 269}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-2-070"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &268
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 267}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.08541692, z: -0.00000000, w: 0.99634530}
+  m_LocalPosition: {x: 585.41194464, y: -11.09834066, z: -686.47422748}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-070"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.05
+  heightM: 2.49
+  baseHeightM: 1.61
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 9.800000
+--- !u!1 &270
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 271}
+  - component: {fileID: 272}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-2-071"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &271
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 270}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.99443030, z: -0.00000000, w: 0.10539631}
+  m_LocalPosition: {x: 598.50509579, y: -11.38125184, z: -664.09928841}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-2-071"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.37
+  totalHeightM: 3.05
+  faces: 2
+  supports: 0
+  headingDegrees: 167.900000
+--- !u!1 &273
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 274}
+  - component: {fileID: 275}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-027"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &274
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 273}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.77273357, z: -0.00000000, w: -0.63473051}
+  m_LocalPosition: {x: -67.17228186, y: 0.76325696, z: -796.86025705}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-027"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.16
+  heightM: 1.68
+  baseHeightM: 1.32
+  totalHeightM: 3
+  faces: 2
+  supports: 0
+  headingDegrees: 258.800000
+--- !u!1 &276
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 277}
+  - component: {fileID: 278}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-028"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &277
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 276}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.77273357, z: -0.00000000, w: -0.63473051}
+  m_LocalPosition: {x: -64.34083115, y: 0.70781547, z: -791.55792799}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 276}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-028"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "external"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.35
+  heightM: 2.63
+  baseHeightM: 0.47
+  totalHeightM: 3.1
+  faces: 0
+  supports: 0
+  headingDegrees: 258.800000
+--- !u!1 &279
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 280}
+  - component: {fileID: 281}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-029"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &280
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 279}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.30153796, z: -0.00000000, w: 0.95345417}
+  m_LocalPosition: {x: -92.18767832, y: 0.52011888, z: -776.86272642}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-029"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 35.100000
+--- !u!1 &282
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 283}
+  - component: {fileID: 284}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-032"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &283
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 282}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.97992470, z: -0.00000000, w: -0.19936793}
+  m_LocalPosition: {x: -54.70478509, y: -9.35025337, z: -261.39454605}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-032"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 203.000000
+--- !u!1 &285
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 286}
+  - component: {fileID: 287}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-033"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &286
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 285}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.74489406, z: -0.00000000, w: 0.66718277}
+  m_LocalPosition: {x: -49.63640562, y: -9.80747054, z: -242.14185690}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 285}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-033"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 96.300000
+--- !u!1 &288
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 289}
+  - component: {fileID: 290}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-035"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &289
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 288}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.74837719, z: -0.00000000, w: -0.66327338}
+  m_LocalPosition: {x: -23.79858170, y: -13.10775670, z: -115.43314191}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-035"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 263.100000
+--- !u!1 &291
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 292}
+  - component: {fileID: 293}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-036"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &292
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 291}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.54390695, z: -0.00000000, w: -0.83914554}
+  m_LocalPosition: {x: -23.43249930, y: -13.24778354, z: -109.84708869}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 291}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-036"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 294.100000
+--- !u!1 &294
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 295}
+  - component: {fileID: 296}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-038"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &295
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 294}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.24446129, z: -0.00000000, w: 0.96965905}
+  m_LocalPosition: {x: 7.31425595, y: -13.30779513, z: -111.11621532}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-038"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "chocolate-break"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 28.300000
+--- !u!1 &297
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 298}
+  - component: {fileID: 299}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-040"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &298
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 297}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.74256062, z: -0.00000000, w: 0.66977887}
+  m_LocalPosition: {x: -50.71418287, y: -10.68046522, z: 134.36098561}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-040"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "river-weekend"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 95.900000
+--- !u!1 &300
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 301}
+  - component: {fileID: 302}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-041"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &301
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 300}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.02704930, z: -0.00000000, w: 0.99963410}
+  m_LocalPosition: {x: -84.52267454, y: -9.79902319, z: 141.96380132}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-041"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 3.100000
+--- !u!1 &303
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 304}
+  - component: {fileID: 305}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-042"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &304
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 303}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99950656, z: -0.00000000, w: -0.03141076}
+  m_LocalPosition: {x: -111.63499650, y: -9.91425499, z: 162.88275280}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-042"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 0
+  supports: 0
+  headingDegrees: 183.600000
+--- !u!1 &306
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 307}
+  - component: {fileID: 308}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-045"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &307
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 306}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.18223553, z: -0.00000000, w: -0.98325491}
+  m_LocalPosition: {x: 31.50496479, y: -8.80955273, z: 146.09432187}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &308
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-045"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.5
+  heightM: 4.67
+  baseHeightM: 0.83
+  totalHeightM: 5.5
+  faces: 0
+  supports: 0
+  headingDegrees: 339.000000
+--- !u!1 &309
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 310}
+  - component: {fileID: 311}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-046"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &310
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 309}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99932839, z: -0.00000000, w: -0.03664371}
+  m_LocalPosition: {x: -42.27023174, y: -8.66656015, z: 163.90870236}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-046"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 184.200000
+--- !u!1 &312
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 313}
+  - component: {fileID: 314}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-047"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &313
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 312}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.93326734, z: -0.00000000, w: 0.35918252}
+  m_LocalPosition: {x: -4.11669345, y: -8.92605121, z: 158.26404662}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-047"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "city-behind-doors"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 137.900000
+--- !u!1 &315
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 316}
+  - component: {fileID: 317}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-057"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &316
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 315}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.84479520, z: -0.00000000, w: 0.53508978}
+  m_LocalPosition: {x: -12.69531951, y: -6.55648541, z: 215.11783134}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &317
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-057"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 115.300000
+--- !u!1 &318
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 319}
+  - component: {fileID: 320}
+  m_Layer: 0
+  m_Name: "billboard · ad-survey-rm-2018-4-058"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &319
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 318}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.97904547, z: -0.00000000, w: -0.20364175}
+  m_LocalPosition: {x: 30.36008450, y: -4.14276464, z: 205.98126377}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-058"
+  kind: "billboard"
+  mount: "freestanding"
+  lighting: "external"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: d295181cfe74bb83ee945ca0ae543ef3, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 5.83
+  heightM: 2.92
+  baseHeightM: 2.88
+  totalHeightM: 5.8
+  faces: 1
+  supports: 1
+  headingDegrees: 203.500000
+--- !u!1 &321
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 322}
+  - component: {fileID: 323}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-059"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &322
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 321}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.55120907, z: -0.00000000, w: -0.83436716}
+  m_LocalPosition: {x: 20.68827840, y: -5.62507745, z: 209.42879025}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-059"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 293.100000
+--- !u!1 &324
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 325}
+  - component: {fileID: 326}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-060"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &325
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 324}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.55120907, z: -0.00000000, w: -0.83436716}
+  m_LocalPosition: {x: 17.61528933, y: -6.21989391, z: 220.14367985}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &326
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 324}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-060"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "river-weekend"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 293.100000
+--- !u!1 &327
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 328}
+  - component: {fileID: 329}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-062"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &328
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 327}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.56063899, z: -0.00000000, w: -0.82806033}
+  m_LocalPosition: {x: 50.89882019, y: -2.54809596, z: 307.96314277}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 327}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-062"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 291.800000
+--- !u!1 &330
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 331}
+  - component: {fileID: 332}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-064"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &331
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 330}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.98836151, z: -0.00000000, w: -0.15212339}
+  m_LocalPosition: {x: 100.57685364, y: -0.21358318, z: 452.43829352}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 330}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-064"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 197.500000
+--- !u!1 &333
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 334}
+  - component: {fileID: 335}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-4-066"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &334
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 333}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.15039814, z: -0.00000000, w: 0.98862551}
+  m_LocalPosition: {x: 64.70607604, y: 0.16131735, z: 496.60503573}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &335
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-066"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 17.300000
+--- !u!1 &336
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 337}
+  - component: {fileID: 338}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-4-067"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &337
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 336}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.75183981, z: -0.00000000, w: 0.65934582}
+  m_LocalPosition: {x: 70.53650633, y: 1.05089967, z: 646.41961361}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-4-067"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "local-stage"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 97.500000
+--- !u!1 &339
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 340}
+  - component: {fileID: 341}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-162"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &340
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 339}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.24107506, z: -0.00000000, w: 0.97050647}
+  m_LocalPosition: {x: -621.22250132, y: 1.93234407, z: 742.48491979}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 339}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-162"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.02
+  totalHeightM: 4.1
+  faces: 3
+  supports: 0
+  headingDegrees: 27.900000
+--- !u!1 &342
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 343}
+  - component: {fileID: 344}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-163"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &343
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 342}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.97417339, z: -0.00000000, w: -0.22580127}
+  m_LocalPosition: {x: -603.17588753, y: 1.86266402, z: 781.78859217}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-163"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "local-stage"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 206.100000
+--- !u!1 &345
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 346}
+  - component: {fileID: 347}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-167"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &346
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 345}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.26050451, z: -0.00000000, w: 0.96547263}
+  m_LocalPosition: {x: -468.47447097, y: 1.05705190, z: 642.23437382}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-167"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 0.6
+  heightM: 1.78
+  baseHeightM: 0.32
+  totalHeightM: 2.1
+  faces: 0
+  supports: 0
+  headingDegrees: 30.200000
+--- !u!1 &348
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 349}
+  - component: {fileID: 350}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-168"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &349
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 348}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.27731465, z: -0.00000000, w: 0.96077915}
+  m_LocalPosition: {x: -421.79828191, y: -2.06732412, z: 605.77178198}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-168"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 0.6
+  heightM: 1.78
+  baseHeightM: 0.32
+  totalHeightM: 2.1
+  faces: 0
+  supports: 0
+  headingDegrees: 32.200000
+--- !u!1 &351
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 352}
+  - component: {fileID: 353}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-169"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &352
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 351}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.96126170, z: -0.00000000, w: -0.27563736}
+  m_LocalPosition: {x: -349.39351625, y: 0.10334796, z: 627.74441890}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-169"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.02
+  totalHeightM: 4.1
+  faces: 3
+  supports: 0
+  headingDegrees: 212.000000
+--- !u!1 &354
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 355}
+  - component: {fileID: 356}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-170"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &355
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 354}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.27731465, z: -0.00000000, w: 0.96077915}
+  m_LocalPosition: {x: -378.50232403, y: -0.03075726, z: 600.74198198}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-170"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "vilnius-by-bike"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: c23f577e99201b587e7c0e445ddbda3b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 32.200000
+--- !u!1 &357
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 358}
+  - component: {fileID: 359}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-175"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &358
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 357}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.37622426, z: -0.00000000, w: 0.92652863}
+  m_LocalPosition: {x: -354.85567248, y: -0.27322484, z: 555.15275056}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-175"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 0.66
+  heightM: 1.53
+  baseHeightM: 0.27
+  totalHeightM: 1.8
+  faces: 0
+  supports: 0
+  headingDegrees: 44.200000
+--- !u!1 &360
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 361}
+  - component: {fileID: 362}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-176"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &361
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 360}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.59060567, z: -0.00000000, w: -0.80696031}
+  m_LocalPosition: {x: -239.05358474, y: -0.77575031, z: 518.48614656}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 360}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-176"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "cinema-after-dark"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 287.600000
+--- !u!1 &363
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 364}
+  - component: {fileID: 365}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-183"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &364
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 363}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.20193269, z: -0.00000000, w: 0.97939940}
+  m_LocalPosition: {x: -212.45115363, y: -0.63427413, z: 511.01749436}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-183"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "city-behind-doors"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 9c9ed3bdc12a82cb21caa2e7281327cf, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 23.300000
+--- !u!1 &366
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 367}
+  - component: {fileID: 368}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-184"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &367
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 366}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.17880222, z: -0.00000000, w: 0.98388504}
+  m_LocalPosition: {x: -155.31513402, y: -0.72187907, z: 483.50638713}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-184"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 20.600000
+--- !u!1 &369
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 370}
+  - component: {fileID: 371}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-186"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &370
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 369}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.78854772, z: -0.00000000, w: 0.61497357}
+  m_LocalPosition: {x: -79.57564201, y: -0.06894872, z: 508.17950516}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 369}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-186"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.17
+  heightM: 1.69
+  baseHeightM: 0.91
+  totalHeightM: 2.6
+  faces: 2
+  supports: 0
+  headingDegrees: 104.100000
+--- !u!1 &372
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 373}
+  - component: {fileID: 374}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-187"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &373
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 372}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.15815807, z: -0.00000000, w: 0.98741381}
+  m_LocalPosition: {x: -94.52755879, y: -0.16912398, z: 463.08673722}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-187"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.91
+  heightM: 4.93
+  baseHeightM: 0.87
+  totalHeightM: 5.8
+  faces: 0
+  supports: 0
+  headingDegrees: 18.200000
+--- !u!1 &375
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 376}
+  - component: {fileID: 377}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-188"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &376
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 375}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.61497357, z: -0.00000000, w: -0.78854772}
+  m_LocalPosition: {x: -52.24959219, y: -0.18192472, z: 499.36686061}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-188"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "home-in-vilnius"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 284.100000
+--- !u!1 &378
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 379}
+  - component: {fileID: 380}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-189"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &379
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 378}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.58990124, z: -0.00000000, w: -0.80747541}
+  m_LocalPosition: {x: -62.42551609, y: -0.31385909, z: 453.94881806}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-189"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "cinema-after-dark"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 287.700000
+--- !u!1 &381
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 382}
+  - component: {fileID: 383}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-193"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &382
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 381}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99337277, z: -0.00000000, w: -0.11493715}
+  m_LocalPosition: {x: 124.99695236, y: -0.32937625, z: 446.68948224}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-193"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "local-stage"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 193.200000
+--- !u!1 &384
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 385}
+  - component: {fileID: 386}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-194"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &385
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 384}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.23514211, z: -0.00000000, w: 0.97196100}
+  m_LocalPosition: {x: 126.93649108, y: -0.24496370, z: 456.67710624}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &386
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-194"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "market-morning"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: b236eb464edb03eafc7018ef7ee307f5, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.37
+  heightM: 0.94
+  baseHeightM: 0.17
+  totalHeightM: 1.1
+  faces: 0
+  supports: 0
+  headingDegrees: 27.200000
+--- !u!1 &387
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 388}
+  - component: {fileID: 389}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-197"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &388
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 387}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.99580493, z: -0.00000000, w: -0.09150162}
+  m_LocalPosition: {x: 224.12810526, y: -0.85559304, z: 425.71741247}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 387}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-197"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "home-in-vilnius"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: 21c71ef63ed8f052b4f28408e2d395c8, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 190.500000
+--- !u!1 &390
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 391}
+  - component: {fileID: 392}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-198"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &391
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 390}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.07323820, z: -0.00000000, w: 0.99731448}
+  m_LocalPosition: {x: 256.34997872, y: -0.86056791, z: 388.34533501}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-198"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "local-stage"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 3299fd073dd492ff71812628dda3af4d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 2.01
+  heightM: 4.42
+  baseHeightM: 0.78
+  totalHeightM: 5.2
+  faces: 0
+  supports: 0
+  headingDegrees: 8.400000
+--- !u!1 &393
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 394}
+  - component: {fileID: 395}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-6-199"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &394
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 393}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.56063899, z: -0.00000000, w: -0.82806033}
+  m_LocalPosition: {x: 290.13212556, y: -0.86847644, z: 390.39894820}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-199"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "chocolate-break"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.05
+  heightM: 2.63
+  baseHeightM: 0.47
+  totalHeightM: 3.1
+  faces: 0
+  supports: 0
+  headingDegrees: 291.800000
+--- !u!1 &396
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 397}
+  - component: {fileID: 398}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-6-205"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &397
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.99479214, z: -0.00000000, w: 0.10192446}
+  m_LocalPosition: {x: 516.03044786, y: -0.42465730, z: 462.65980265}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-205"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "market-morning"
+  cap: "flat"
+  variant: ""
+  creative: {fileID: 2800000, guid: 33624599933b7ea9f2739bc2eb480975, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 0.72
+  totalHeightM: 3.8
+  faces: 3
+  supports: 0
+  headingDegrees: 168.300000
+--- !u!1 &399
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 400}
+  - component: {fileID: 401}
+  m_Layer: 0
+  m_Name: "billboard · ad-survey-rm-2018-6-207"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &400
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 399}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.12360148, z: -0.00000000, w: -0.99233194}
+  m_LocalPosition: {x: 530.18762114, y: 0.31886236, z: 474.10913427}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-6-207"
+  kind: "billboard"
+  mount: "freestanding"
+  lighting: "external"
+  creativeId: "river-weekend"
+  cap: ""
+  variant: ""
+  creative: {fileID: 2800000, guid: b8747afbff7105e7debfaf8eb16e3341, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 5.87
+  heightM: 2.94
+  baseHeightM: 1.76
+  totalHeightM: 4.7
+  faces: 2
+  supports: 1
+  headingDegrees: 345.800000
+--- !u!1 &402
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 403}
+  - component: {fileID: 404}
+  m_Layer: 0
+  m_Name: "panel · ad-survey-rm-2018-8-003"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &403
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 402}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.93105582, z: -0.00000000, w: 0.36487678}
+  m_LocalPosition: {x: -661.41720542, y: -10.30551827, z: 150.88170474}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-8-003"
+  kind: "panel"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "cinema-after-dark"
+  cap: ""
+  variant: "pylon"
+  creative: {fileID: 2800000, guid: 955af3b4435f893c686d5fc6e005a15b, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.92
+  heightM: 3.74
+  baseHeightM: 0.66
+  totalHeightM: 4.4
+  faces: 0
+  supports: 0
+  headingDegrees: 137.200000
+--- !u!1 &405
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 406}
+  - component: {fileID: 407}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-8-004"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &406
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 405}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000000, y: 0.42735786, z: -0.00000000, w: -0.90408255}
+  m_LocalPosition: {x: -630.33392855, y: -9.34754628, z: 65.49010411}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-8-004"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "chocolate-break"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: c36dcab2a006c5d064cc59910757157d, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 309.400000
+--- !u!1 &408
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 409}
+  - component: {fileID: 410}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-8-009"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &409
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 408}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.49014329, z: -0.00000000, w: 0.87164187}
+  m_LocalPosition: {x: -651.72679836, y: -8.05797957, z: 12.65989070}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-8-009"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "backlit"
+  creativeId: "river-weekend"
+  cap: "dome"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.23
+  heightM: 2.91
+  baseHeightM: 1.19
+  totalHeightM: 4.6
+  faces: 3
+  supports: 0
+  headingDegrees: 58.700000
+--- !u!1 &411
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 412}
+  - component: {fileID: 413}
+  m_Layer: 0
+  m_Name: "poster-column · ad-survey-rm-2018-8-010"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &412
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 411}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.06975647, z: -0.00000000, w: 0.99756405}
+  m_LocalPosition: {x: -705.28929302, y: -7.06511460, z: -16.50050617}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 110}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca7b0b38adc4ad2a57a948cf21a2709, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sourceId: "RM-2018-8-010"
+  kind: "poster-column"
+  mount: "freestanding"
+  lighting: "none"
+  creativeId: "river-weekend"
+  cap: "none"
+  variant: ""
+  creative: {fileID: 2800000, guid: ceef79425f0ee360f35b229531e8a2ef, type: 3}
+  surfaceShader: {fileID: 4800000, guid: d499586d05f8425493e5bacc97e24179, type: 3}
+  widthM: 1.3
+  heightM: 3.07
+  baseHeightM: 0.45
+  totalHeightM: 3.6
+  faces: 3
+  supports: 0
+  headingDegrees: 8.000000
+--- !u!1 &414
+GameObject:
+  m_ObjectHideFlags: 0
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 415}
+  - component: {fileID: 416}
+  m_Layer: 0
+  m_Name: "Advertising review controls"
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &415
+Transform:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 414}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00000000, y: 0.00000000, z: 0.00000000, w: 1.00000000}
+  m_LocalPosition: {x: 0.00000000, y: 0.00000000, z: 0.00000000}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12a6171130d04c65925ea91aa5a65f4f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  reviewCamera: {fileID: 105}
+  sun: {fileID: 108}
+  displays:
+  - {fileID: 113}
+  - {fileID: 116}
+  - {fileID: 119}
+  - {fileID: 122}
+  - {fileID: 125}
+  - {fileID: 128}
+  - {fileID: 131}
+  - {fileID: 134}
+  - {fileID: 137}
+  - {fileID: 140}
+  - {fileID: 143}
+  - {fileID: 146}
+  - {fileID: 149}
+  - {fileID: 152}
+  - {fileID: 155}
+  - {fileID: 158}
+  - {fileID: 161}
+  - {fileID: 164}
+  - {fileID: 167}
+  - {fileID: 170}
+  - {fileID: 173}
+  - {fileID: 176}
+  - {fileID: 179}
+  - {fileID: 182}
+  - {fileID: 185}
+  - {fileID: 188}
+  - {fileID: 191}
+  - {fileID: 194}
+  - {fileID: 197}
+  - {fileID: 200}
+  - {fileID: 203}
+  - {fileID: 206}
+  - {fileID: 209}
+  - {fileID: 212}
+  - {fileID: 215}
+  - {fileID: 218}
+  - {fileID: 221}
+  - {fileID: 224}
+  - {fileID: 227}
+  - {fileID: 230}
+  - {fileID: 233}
+  - {fileID: 236}
+  - {fileID: 239}
+  - {fileID: 242}
+  - {fileID: 245}
+  - {fileID: 248}
+  - {fileID: 251}
+  - {fileID: 254}
+  - {fileID: 257}
+  - {fileID: 260}
+  - {fileID: 263}
+  - {fileID: 266}
+  - {fileID: 269}
+  - {fileID: 272}
+  - {fileID: 275}
+  - {fileID: 278}
+  - {fileID: 281}
+  - {fileID: 284}
+  - {fileID: 287}
+  - {fileID: 290}
+  - {fileID: 293}
+  - {fileID: 296}
+  - {fileID: 299}
+  - {fileID: 302}
+  - {fileID: 305}
+  - {fileID: 308}
+  - {fileID: 311}
+  - {fileID: 314}
+  - {fileID: 317}
+  - {fileID: 320}
+  - {fileID: 323}
+  - {fileID: 326}
+  - {fileID: 329}
+  - {fileID: 332}
+  - {fileID: 335}
+  - {fileID: 338}
+  - {fileID: 341}
+  - {fileID: 344}
+  - {fileID: 347}
+  - {fileID: 350}
+  - {fileID: 353}
+  - {fileID: 356}
+  - {fileID: 359}
+  - {fileID: 362}
+  - {fileID: 365}
+  - {fileID: 368}
+  - {fileID: 371}
+  - {fileID: 374}
+  - {fileID: 377}
+  - {fileID: 380}
+  - {fileID: 383}
+  - {fileID: 386}
+  - {fileID: 389}
+  - {fileID: 392}
+  - {fileID: 395}
+  - {fileID: 398}
+  - {fileID: 401}
+  - {fileID: 404}
+  - {fileID: 407}
+  - {fileID: 410}
+  - {fileID: 413}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_Roots:
+  - {fileID: 101}
+  - {fileID: 104}
+  - {fileID: 107}
+  - {fileID: 110}
+  - {fileID: 415}

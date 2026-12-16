@@ -1,0 +1,44 @@
+{
+  "education_file": "vilnius-education-profiles.json",
+  "activity_file": "vilnius-building-activity.json",
+  "date": "2026-12-05",
+  "method": "Illustrative local contexts for detailed scene footprints. Rectangles are WGS84 sketch areas, not administrative boundaries. First matching zone wins.",
+  "areas": {
+    "pilot": {
+      "default": "avenue",
+      "zones": [
+        {"bbox": [25.269, 54.6940, 25.2865, 54.698], "context": "office"},
+        {"bbox": [25.269, 54.6914, 25.2792, 54.6940], "context": "office"},
+        {"bbox": [25.2865, 54.6918, 25.292, 54.698], "context": "timber"},
+        {"bbox": [25.279, 54.6835, 25.292, 54.6858], "context": "historic"}
+      ]
+    },
+    "neighbor": {"default": "historic"},
+    "old-town": {"default": "historic"},
+    "composers-house": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.2479, 54.68980, 25.24870, 54.69064], "context": "estate"},
+        {"bbox": [25.24871, 54.69015, 25.24958, 54.69063], "context": "estate"}
+      ]
+    },
+    "big-vilnius": {"default": "estate"},
+    "domus-pro": {
+      "default": "mixed",
+      "zones": [
+        {"bbox": [25.2227, 54.73865, 25.2241, 54.74142], "context": "estate"}
+      ]
+    },
+    "snipiskes": {"default": "timber"},
+    "stotis": {"default": "station"},
+    "taxi-park": {"default": "station"},
+    "west": {"default": "estate"},
+    "pilaite-parish": {"default": "estate"},
+    "mandarinas": {"default": "estate"},
+    "naujininkai-market": {"default": "estate"},
+    "karoliniskes-arena": {"default": "estate"},
+    "justiniskes": {"default": "estate"},
+    "ozo-arena": {"default": "office"},
+    "gariunai": {"default": "market"}
+  }
+}

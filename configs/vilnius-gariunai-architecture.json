@@ -1,0 +1,86 @@
+[
+  {
+    "recipe": "gariunai_hall",
+    "name": "Gariūnai Market Hall",
+    "target": "building-osm-way-251592947",
+    "evidence": "Two retail floors, roof parking, pale metal cladding, circular green entrances, yellow escape towers and a glazed roof lantern follow the operator photograph. Six mapped doors anchor the frontages and roof lantern. Deck height, paint, tower spacing and window divisions are estimated.",
+    "sources": [
+      {
+        "name": "Site use and rooftop parking",
+        "url": "https://gariunai.lt/prekybos-vietos/pastatas/"
+      },
+      {
+        "name": "Operator exterior photograph",
+        "url": "https://gariunai.lt/wp-content/uploads/Gariunai-originalus-dydis-70-1024x683.jpg"
+      },
+      {
+        "name": "Mapped two-storey hall",
+        "url": "https://www.openstreetmap.org/way/251592947"
+      },
+      {
+        "name": "Mapped inbound roof drive",
+        "url": "https://www.openstreetmap.org/way/1368333079"
+      },
+      {
+        "name": "Mapped outbound roof drive",
+        "url": "https://www.openstreetmap.org/way/1368333078"
+      }
+    ],
+    "anchors": {
+      "southwest": [
+        25.1529458,
+        54.6586167
+      ],
+      "south": [
+        25.1538449,
+        54.6588339
+      ],
+      "southeast": [
+        25.1546558,
+        54.6588267
+      ],
+      "east": [
+        25.1555159,
+        54.6592434
+      ],
+      "roof_west": [
+        25.1537856,
+        54.6592123
+      ],
+      "roof_east": [
+        25.1547586,
+        54.6592053
+      ]
+    },
+    "roof_access": {
+      "feature": "osm-way-1368333079-road-0",
+      "height_m": 13.8,
+      "other_ramps": [
+        {
+          "feature": "osm-way-1368333078-road-0",
+          "descending": true
+        }
+      ],
+      "aisles": [
+        "osm-way-1368333062-road-0",
+        "osm-way-1368333063-road-0",
+        "osm-way-1368333064-road-0",
+        "osm-way-1368333065-road-0",
+        "osm-way-1368333066-road-0",
+        "osm-way-1368333067-road-0",
+        "osm-way-1368333068-road-0",
+        "osm-way-1368333069-road-0",
+        "osm-way-1368333070-road-0",
+        "osm-way-1368333071-road-0",
+        "osm-way-1368333072-road-0",
+        "osm-way-1368333073-road-0",
+        "osm-way-1368333074-road-0",
+        "osm-way-1368333075-road-0",
+        "osm-way-1368333076-road-0",
+        "osm-way-1368333077-road-0",
+        "osm-way-1368333060-path-0",
+        "osm-way-1368333061-path-0"
+      ]
+    }
+  }
+]

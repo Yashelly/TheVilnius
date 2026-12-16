@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-272610174": {
+      "color": "#626572",
+      "finish": "felt",
+      "evidence": "Long service building with a small central plant strip. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.18352244,
+              54.6134444
+            ],
+            [
+              25.18392576,
+              54.61323744
+            ]
+          ],
+          "width_m": 1.3,
+          "rise_m": 0.46
+        }
+      ]
+    },
+    "building-osm-way-272610181": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale roofs on the far edge of the yard. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-272610179": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Pale roofs on the far edge of the yard. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-272610185": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Pale roofs on the far edge of the yard. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-272610178": {
+      "color": "#795b56",
+      "finish": "felt",
+      "evidence": "Pale roofs on the far edge of the yard. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-272610184": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale roofs on the far edge of the yard. Reference baltoji-voke-road. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

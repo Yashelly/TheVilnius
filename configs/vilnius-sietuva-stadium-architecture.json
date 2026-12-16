@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Sietuva School Stadium",
+    "target": "osm-way-607470396-court-0",
+    "recipe": "school_field",
+    "anchors": {
+      "a": [
+        25.2265057,
+        54.7214424
+      ],
+      "b": [
+        25.225942,
+        54.7214471
+      ],
+      "c": [
+        25.2259565,
+        54.722032
+      ],
+      "d": [
+        25.2265202,
+        54.7220274
+      ],
+      "track": [
+        25.2258831,
+        54.722237
+      ]
+    },
+    "evidence": "The mapped grass football pitch is the visible part of the school sports site. Its playing rectangle, open goals and touchlines give the school grounds their local identity. Footprints are mapped. Secondary proportions, heights and colour are visual estimates.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://active.vilnius.lt/institution/50"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/relation/8444751"
+      },
+      {
+        "name": "Exterior reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      },
+      {
+        "name": "Mapped footprint or site",
+        "url": "https://www.openstreetmap.org/way/607470396"
+      }
+    ]
+  }
+]

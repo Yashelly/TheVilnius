@@ -1,0 +1,11 @@
+{
+  "city": "vilnius",
+  "profiles": {
+    "sites": "vilnius-visible-sites.json",
+    "heritage": "vilnius-visible-heritage.json",
+    "ruins": "vilnius-visible-ruins.json",
+    "paint": "vilnius-street-art.json",
+    "monuments": "vilnius-visible-monuments.json",
+    "power": "vilnius-visible-power.json"
+  }
+}

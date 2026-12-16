@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-51232425": {
+      "color": "#bb654c",
+      "finish": "tile",
+      "evidence": "Orange pitched library roof with short hips and a pale ridge. Approximate colour and dimensions from the library view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-52028019": {
+      "color": "#565764",
+      "finish": "felt",
+      "evidence": "Dark flat school wings around the two open courts. Approximate colour and dimensions from the g-school view. Materials are estimated.",
+      "runs": []
+    },
+    "building-osm-way-51519896": {
+      "color": "#565e6b",
+      "finish": "felt",
+      "evidence": "Repeated transverse upstands on the shorter housing bar. Approximate colour and dimensions from the g-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.09107859,
+              54.67053846
+            ],
+            [
+              25.09078339,
+              54.67018938
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    },
+    "building-osm-way-148613096": {
+      "color": "#676b74",
+      "finish": "felt",
+      "evidence": "Long grey east wing with a repeated line of roof fittings. Approximate colour and dimensions from the g-flats view. Materials are estimated.",
+      "runs": [
+        {
+          "kind": "stacks",
+          "axis": [
+            [
+              25.09235217,
+              54.67036846
+            ],
+            [
+              25.09144603,
+              54.67062404
+            ]
+          ],
+          "width_m": 1.1,
+          "rise_m": 0.62
+        }
+      ]
+    }
+  }
+}

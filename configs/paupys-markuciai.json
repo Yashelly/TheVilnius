@@ -1,0 +1,126 @@
+{
+  "id": "paupys-markuciai",
+  "title": "Paupys to Markučiai",
+  "bbox": [
+    25.3025,
+    54.67205,
+    25.3272,
+    54.68065
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-markuciai-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "water_names": {
+    "3316378": "Vilnia",
+    "6081903": "Vilnia"
+  },
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "water_surface": {
+      "id": "vilnia-paupys-markuciai",
+      "name": "Vilnia",
+      "source_ids": [
+        "osm-relation-3316378",
+        "osm-relation-6081903"
+      ],
+      "bbox": [
+        25.30255,
+        54.67475,
+        25.3272,
+        54.68065
+      ],
+      "level": {
+        "origin": [
+          25.30255,
+          54.68044
+        ],
+        "elevation": 98.35,
+        "east": 0.0045,
+        "north": -0.002,
+        "evidence": "Estimated visual profile matched to the eastern edge of the Užupis detail and to the existing modeled water under Raitelių Footbridge. Skadi checks guide the slope. Vertical datum unverified."
+      }
+    }
+  },
+  "street_views": [
+    {
+      "id": "paupys-markuciai-valley",
+      "name": "Paplaujos Street and the Vilnia bend",
+      "lon": 25.3141,
+      "lat": 54.6792,
+      "camera": {
+        "offset": [
+          -126,
+          87,
+          134
+        ],
+        "target_height_m": 4
+      }
+    },
+    {
+      "id": "markuciai-park-approach",
+      "name": "Subačiaus Street and Markučiai Park",
+      "lon": 25.32495,
+      "lat": 54.6738,
+      "camera": {
+        "offset": [
+          36,
+          91,
+          36
+        ],
+        "target_height_m": 6
+      }
+    }
+  ],
+  "architecture_file": "vilnius-markuciai-manor-architecture.json",
+  "building_overrides": {
+    "building-osm-way-53811988": {
+      "name": "Markučiai Manor",
+      "height_m": 8,
+      "height_method": "Photographic estimate of the highest roof or street pediment relative to the mapped footprint.",
+      "url": "https://vilniausmuziejus.lt/muziejaus-padalinys/markuciu-dvaras/"
+    },
+    "building-osm-way-388820955": {
+      "name": "St Barbara’s Chapel",
+      "height_m": 12.33,
+      "height_method": "Photographic estimate to the cross tip using the mapped width.",
+      "url": "https://neakivaizdinis-vilnius-uploads.s3-accelerate.amazonaws.com/2019/03/03.-%C5%A0v.-Varvaros-koply%C4%8Dia-2017-1.jpg"
+    }
+  },
+  "terrain_seam_blend_m": 110,
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "landmarks": [
+    {
+      "id": "st-barbara-markuciai",
+      "name": "St Barbara’s Chapel",
+      "lon": 25.323783,
+      "lat": 54.673505,
+      "camera": {
+        "eye": [
+          25.323772,
+          54.673316
+        ],
+        "eye_height_m": 5.8,
+        "look_at": [
+          25.323783,
+          54.673505
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_imports": {
+    "vilnius-central-heritage-architecture.json": [
+      "building-osm-way-312142890"
+    ]
+  },
+  "roof_plans_file": "vilnius-paupys-markuciai-roofs.json"
+}

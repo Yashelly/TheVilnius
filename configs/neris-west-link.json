@@ -1,0 +1,372 @@
+{
+  "id": "neris-west-link",
+  "title": "Šnipiškės and Žirmūnai Connection",
+  "bbox": [
+    25.283,
+    54.698,
+    25.292,
+    54.708
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-neris-riverfront-building-fabric.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "water_file": "vilnius-water.json",
+  "water_names": {
+    "968968": "Neris"
+  },
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "fountains_file": "vilnius-fountains.json",
+  "landmarks": [
+    {
+      "id": "district-offices",
+      "name": "Vilnius District Municipality",
+      "lon": 25.284846,
+      "lat": 54.701667,
+      "camera": {
+        "offset": [
+          56,
+          48,
+          93
+        ],
+        "target_height_m": 7.1594999999999995,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "street_views": [
+    {
+      "id": "neris-rinktines-blocks",
+      "name": "Rinktinės Street and the Šnipiškės link",
+      "lon": 25.2863541,
+      "lat": 54.7007965,
+      "camera": {
+        "eye": [
+          25.2884,
+          54.6993
+        ],
+        "eye_height_m": 126,
+        "look_at": [
+          25.2859,
+          54.701
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "neris-minties-west",
+      "name": "Minties Street toward Žirmūnai",
+      "lon": 25.2898398,
+      "lat": 54.7038406,
+      "camera": {
+        "eye": [
+          25.2915,
+          54.7026
+        ],
+        "eye_height_m": 106,
+        "look_at": [
+          25.2896,
+          54.704
+        ],
+        "target_height_m": 8,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "terrain_seam_blend_m": 90,
+  "atlas_join": {
+    "terrain_edge_margin_m": 90,
+    "continue_streets": true,
+    "existing_building_shells": {
+      "building-osm-way-1062989373": [
+        "building-grpk-078f9183-e6d5-4f80-becf-46781fadaa7a"
+      ],
+      "building-osm-way-52074004": [
+        "building-grpk-ca7de343-7333-4735-b20b-234d91089f16"
+      ],
+      "building-osm-way-52074012": [
+        "building-grpk-387a0989-1db2-4bb5-8b7a-7f87ee00da0c"
+      ],
+      "building-osm-way-52074017": [
+        "building-grpk-bd2c4951-1021-4572-b17d-4d67aff6b6c5"
+      ],
+      "building-osm-way-52074018": [
+        "building-grpk-67e7d3a7-b29e-403f-bb41-ee38b90b722f"
+      ],
+      "building-osm-way-63461301": [
+        "building-grpk-70d2233e-f87d-45f5-8ecb-eb26e6fea60c"
+      ]
+    }
+  },
+  "architecture_imports": {
+    "vilnius-river-approaches-architecture.json": [
+      "building-osm-relation-5117451"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-742097487",
+      "building-osm-way-107205805"
+    ]
+  },
+  "building_overrides": {
+    "building-osm-relation-5117451": {
+      "name": "Vilnius District Municipality",
+      "height_m": 16.65,
+      "height_status": "Estimated",
+      "height_method": "Roof and floor heights estimated from the linked exterior photograph and mapped footprint",
+      "url": "https://vilnius21.lt/rinktines50-n5309.html"
+    },
+    "building-osm-way-106493241": {
+      "name": "Kalvarijų Market · East hall",
+      "height_m": 8.6,
+      "height_status": "Estimated",
+      "height_method": "Long gabled sales hall; eave and ridge estimated from the orthophoto roof planes and shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364899": {
+      "name": "Kalvarijų Market · Pyramid pavilion 3",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364900": {
+      "name": "Kalvarijų Market · Pyramid pavilion 4",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364901": {
+      "name": "Kalvarijų Market · Pyramid pavilion 5",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364902": {
+      "name": "Kalvarijų Market · Pyramid pavilion 6",
+      "height_m": 7.0,
+      "height_status": "Estimated",
+      "height_method": "Square pyramid roof over open stalls, read from the orthophoto; eave and rise estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364910": {
+      "name": "Kalvarijų Market · Glazed aisle hall 1",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364909": {
+      "name": "Kalvarijų Market · Glazed aisle hall 2",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364908": {
+      "name": "Kalvarijų Market · Glazed aisle hall 3",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364897": {
+      "name": "Kalvarijų Market · Glazed aisle hall 4",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-106493245": {
+      "name": "Kalvarijų Market · Glazed aisle hall 5",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364884": {
+      "name": "Kalvarijų Market · Glazed aisle hall 6",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364885": {
+      "name": "Kalvarijų Market · Glazed aisle hall 7",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-428249611": {
+      "name": "Kalvarijų Market · Glazed aisle hall 8",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1090940713": {
+      "name": "Kalvarijų Market · Glazed aisle hall 9",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1090940714": {
+      "name": "Kalvarijų Market · Glazed aisle hall 10",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1090419201": {
+      "name": "Kalvarijų Market · Glazed aisle hall 11",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364886": {
+      "name": "Kalvarijų Market · Glazed aisle hall 12",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364887": {
+      "name": "Kalvarijų Market · Glazed aisle hall 13",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364888": {
+      "name": "Kalvarijų Market · Glazed aisle hall 14",
+      "height_m": 5.4,
+      "height_status": "Estimated",
+      "height_method": "Low aisle hall whose white roof sheets alternate with translucent bands in the orthophoto; eave and ridge estimated.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364896": {
+      "name": "Kalvarijų Market · Kiosk row 7",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364917": {
+      "name": "Kalvarijų Market · Kiosk row 8",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364918": {
+      "name": "Kalvarijų Market · Kiosk row 9",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364919": {
+      "name": "Kalvarijų Market · Kiosk row 10",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364920": {
+      "name": "Kalvarijų Market · Kiosk row 11",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364921": {
+      "name": "Kalvarijų Market · Kiosk row 12",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364892": {
+      "name": "Kalvarijų Market · Kiosk row 13",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364893": {
+      "name": "Kalvarijų Market · Kiosk row 14",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364894": {
+      "name": "Kalvarijų Market · Kiosk row 15",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364895": {
+      "name": "Kalvarijų Market · Kiosk row 16",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364889": {
+      "name": "Kalvarijų Market · Kiosk row 17",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1103364930": {
+      "name": "Kalvarijų Market · Kiosk row 18",
+      "height_m": 3.0,
+      "height_status": "Estimated",
+      "height_method": "Single-storey kiosk row; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-1065458502": {
+      "height_m": 4.5,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-323871753": {
+      "height_m": 5.5,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-323871719": {
+      "height_m": 5.5,
+      "height_status": "Estimated",
+      "height_method": "Low flat-roofed market building; height estimated from the orthophoto shadow.",
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer"
+    },
+    "building-osm-way-742097487": {
+      "height_m": 7.48,
+      "height_method": "Roof highest corner 7.48 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified), plane fitted to the roof returns; docs/evidence/claude-retail-b-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/742097487",
+      "height_status": "Observed"
+    },
+    "building-osm-way-107205805": {
+      "height_m": 7.3,
+      "height_status": "Observed",
+      "height_method": "Highest measured part 7.3 m, body 7.3 m, 2019 municipal LAS (headers dated 2019-06-10; vertical datum and redistribution terms unverified); docs/evidence/claude-retail-c3-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/107205805"
+    }
+  },
+  "architecture_file": "vilnius-kalvariju-market-architecture.json"
+}

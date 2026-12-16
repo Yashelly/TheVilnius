@@ -1,0 +1,209 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "monuments_file": "vilnius-empty-monuments.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "vegetation_source": "vilnius",
+  "id": "stotis",
+  "title": "Vilnius Station District",
+  "land_cover_source": "vilnius-mowing",
+  "bbox": [
+    25.2792,
+    54.6683,
+    25.288,
+    54.6748
+  ],
+  "building_source": "osm",
+  "station_rail": true,
+  "building_overrides": {
+    "building-osm-way-4871081": {
+      "name": "Vilnius Railway Station",
+      "height_m": 20.8,
+      "height_method": "Estimated ridge from mapped front width and photographed pediment proportions",
+      "url": "https://autc.lt/architekturos-objektas/?id=740"
+    },
+    "building-osm-way-24571032": {
+      "name": "Vilnius Bus Station",
+      "height_m": 9.95,
+      "height_method": "Estimated two-storey roof and fins from facade photographs",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilnius_bus_station_September_2022.jpg"
+    },
+    "building-osm-way-26282639": {
+      "name": "Halė Market",
+      "height_m": 12.7,
+      "height_method": "Estimated historic roof ridge from measured hall width and documented basilican section",
+      "url": "https://architekturalietuvoje.lt/en/lankytinos-vietos/turgaus-hale/"
+    },
+    "building-osm-way-42752935": {
+      "name": "Coach bay canopy",
+      "height_m": 4.4,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/42752935"
+    },
+    "building-osm-way-222790322": {
+      "name": "Coach bay canopy",
+      "height_m": 4.4,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/222790322"
+    },
+    "building-osm-way-1144795281": {
+      "name": "Station entrance platform canopy",
+      "height_m": 4.6,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/1144795281"
+    },
+    "building-osm-way-1395913272": {
+      "name": "Rail platform canopy",
+      "height_m": 4.6,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/1395913272"
+    },
+    "building-osm-way-1395913273": {
+      "name": "Rail platform canopy",
+      "height_m": 4.6,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/1395913273"
+    },
+    "building-osm-way-1395913274": {
+      "name": "Rail platform canopy",
+      "height_m": 4.6,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/1395913274"
+    },
+    "building-osm-way-1395913283": {
+      "name": "Rail platform canopy",
+      "height_m": 4.6,
+      "height_method": "Estimated clearance for a station boarding canopy",
+      "url": "https://www.openstreetmap.org/way/1395913283"
+    },
+    "building-osm-way-77923834": {
+      "height_m": 10.2,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0352.las, 76_32-0372.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0352.las"
+    },
+    "building-osm-way-29359744": {
+      "height_m": 4.8,
+      "height_status": "Observed",
+      "height_method": "Roof 4.8 m, 2019 municipal LAS; docs/evidence/claude-mcdonalds-2026-12-16",
+      "url": "https://www.openstreetmap.org/way/29359744"
+    }
+  },
+  "architecture_file": "vilnius-stotis-architecture.json",
+  "landmarks": [
+    {
+      "id": "railway-station",
+      "name": "Vilnius Railway Station",
+      "lon": 25.284414,
+      "lat": 54.670227,
+      "camera": {
+        "offset": [
+          -48,
+          27,
+          -91
+        ],
+        "target_height_m": 9
+      }
+    },
+    {
+      "id": "bus-station",
+      "name": "Vilnius Bus Station",
+      "lon": 25.281846,
+      "lat": 54.670706,
+      "camera": {
+        "offset": [
+          18,
+          32,
+          118
+        ],
+        "target_height_m": 6,
+        "look_at": [
+          25.28143,
+          54.67065
+        ]
+      },
+      "approach": {
+        "eye": [
+          25.2824332,
+          54.6709161
+        ],
+        "eye_height_m": 2.2,
+        "look_at": [
+          25.2820572,
+          54.6708542
+        ],
+        "target_height_m": 4.5
+      }
+    },
+    {
+      "id": "hales-market",
+      "name": "Halė Market",
+      "lon": 25.286463,
+      "lat": 54.673375,
+      "camera": {
+        "offset": [
+          -71,
+          18,
+          -57
+        ],
+        "look_at": [
+          25.28602,
+          54.67365
+        ],
+        "target_height_m": 7
+      }
+    },
+    {
+      "id": "panorama-hotel",
+      "name": "Panorama Hotel",
+      "lon": 25.284243,
+      "lat": 54.672114,
+      "camera": {
+        "eye": [
+          25.28345,
+          54.67175
+        ],
+        "eye_height_m": 5,
+        "target_height_m": 11,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "station_surfaces": {
+    "222790323": {
+      "kind": "road",
+      "name": "Coach manoeuvring apron",
+      "material": "asphalt",
+      "evidence": "Mapped service-road area. Asphalt is inferred from the two bus-only asphalt driveways and reviewed overhead imagery."
+    },
+    "1001978824": {
+      "kind": "platform",
+      "name": "Covered coach boarding island",
+      "evidence": "Mapped covered footway perimeter with an observed paving-stones surface, underneath the coach canopy."
+    },
+    "29359194": {
+      "kind": "road",
+      "name": "Station parking apron",
+      "evidence": "Mapped paved parking area and asphalt surface tag."
+    }
+  },
+  "roof_plans_file": "vilnius-stotis-roofs.json",
+  "architecture_imports": {
+    "vilnius-construction-sites.json": [
+      "building-osm-way-1376379035",
+      "building-osm-way-1376379036",
+      "building-osm-way-1376379037",
+      "building-osm-way-1376379038",
+      "building-osm-way-1376379039",
+      "building-osm-way-1376379040",
+      "building-osm-way-1376379041",
+      "building-osm-way-1376379042",
+      "building-osm-way-1376379044",
+      "building-osm-way-1376379045"
+    ],
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-29359744"
+    ]
+  }
+}

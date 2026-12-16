@@ -1,0 +1,22 @@
+[
+{
+  "name": "Gediminas Hill grass-only orthophoto",
+  "light_stone_osm_ids": [119430042, 146482546, 1484288530, 242092423, 744109353],
+  "asset": "terrain/vilnius-hill-grass.png",
+  "sourceName": "ORT10LT 2024–2026 (adapted grass colour)",
+  "mapCredit": "© NŽT, © VšĮ SSVA",
+  "source": "ORT10LT 2024–2026, National Land Service and SSVA",
+  "sourceUrl": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+  "exportUrl": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=25.289%2C54.685%2C25.29425%2C54.688&bboxSR=4326&imageSR=4326&size=1400%2C800&format=png32&f=image",
+  "sourceSha256": "e83a7db32b8b8531e053d31f36090c0bd291093d6135010e74f7e12b7da7bcda",
+  "licence": "CC BY 4.0",
+  "licenceEvidence": "https://data.gov.lt/datasets/2564/?resource_version=1276",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "© Nacionalinė žemės tarnyba prie Aplinkos ministerijos, © VšĮ SSVA; CC BY 4.0",
+  "retrieved": "2026-12-06",
+  "crs": "EPSG:4326",
+  "bbox": [25.289, 54.685, 25.29425, 54.688],
+  "size": [1400, 800],
+  "processing": "Manually bounded south-western and northern slope masks, with courtyard, buildings, tree belt, eastern work site and cast shadows excluded; edges are feathered. Pale reinforced-soil areas are retained. Only grayscale luminance and alpha are packaged; fully transparent pixels contain zero luminance. The raster is blended over mapped grass; it is an estimated appearance, not an inventory. Source imagery remains in the external cache."
+}
+]

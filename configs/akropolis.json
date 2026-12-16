@@ -1,0 +1,90 @@
+{
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "traffic_controls_file": "vilnius.json",
+  "id": "akropolis",
+  "title": "Akropolis Shopping Quarter",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "bbox": [
+    25.2577,
+    54.7079,
+    25.2678,
+    54.713
+  ],
+  "landmarks": [
+    {
+      "id": "akropolis-mall",
+      "name": "Akropolis Mall",
+      "lon": 25.263087,
+      "lat": 54.710626,
+      "camera": {
+        "eye": [
+          25.25778,
+          54.71053
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.26024,
+          54.7103
+        ],
+        "target_height_m": 6,
+        "min_distance_m": 8
+      }
+    },
+    {
+      "id": "akropolis-roof-and-neighbourhood",
+      "name": "Akropolis roof and Šeškinė approach",
+      "lon": 25.263087,
+      "lat": 54.710626,
+      "camera": {
+        "eye": [
+          25.2548,
+          54.7154
+        ],
+        "eye_height_m": 250,
+        "look_at": [
+          25.2631,
+          54.7106
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 35
+      }
+    },
+    {
+      "id": "akropolis-ozo-approach",
+      "name": "Akropolis Ozo Street arrival",
+      "lon": 25.2599,
+      "lat": 54.7104,
+      "camera": {
+        "eye": [
+          25.2576,
+          54.7101
+        ],
+        "eye_height_m": 24,
+        "look_at": [
+          25.2604,
+          54.7105
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 8
+      }
+    }
+  ],
+  "building_overrides": {
+    "building-osm-way-5097813": {
+      "name": "Akropolis Mall",
+      "height_m": 13,
+      "height_method": "Estimated retail parapet from the two mapped levels and the operator’s published exterior photographs.",
+      "url": "https://www.akropolis.eu/en/projects/akropolis-vilnius"
+    },
+    "building-osm-way-108813357": {
+      "name": "Akropolis Entrance Colonnade",
+      "height_m": 9,
+      "height_method": "Estimated clearance and fascia depth from photographs of the northwestern shopping arcade.",
+      "url": "https://commons.wikimedia.org/wiki/File:Acro_by_Augustas_Didzgalvis.jpg"
+    }
+  },
+  "architecture_file": "vilnius-akropolis-architecture.json"
+}

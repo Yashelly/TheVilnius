@@ -1,0 +1,39 @@
+{
+  "id": "lojoteka",
+  "title": "Lojoteka Educational Media Centre",
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.2879,
+    54.67674,
+    25.2912,
+    54.67874
+  ],
+  "landmarks": [
+    {
+      "id": "lojoteka",
+      "name": "Lojoteka Educational Media Centre",
+      "lon": 25.28955,
+      "lat": 54.67774,
+      "camera": {
+        "offset": [
+          -28,
+          23,
+          -25
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-lojoteka-architecture.json",
+  "roof_plans_file": "vilnius-lojoteka-roofs.json",
+  "building_overrides": {
+    "building-osm-way-56000531": {
+      "height_m": 11.3,
+      "height_method": "Estimated from Vilnius municipal LAS dated 2019-06-10 (76_32-0333.las, 76_32-0334.las, EPSG:3346). P90 of interior returns excluding ground and noise, inset 1 m, minus median ground in a 1–16 m ring. Roof class unavailable.",
+      "url": "https://isorei.blob.core.windows.net/isorei/LIDAR/76_32-0333.las"
+    }
+  }
+}

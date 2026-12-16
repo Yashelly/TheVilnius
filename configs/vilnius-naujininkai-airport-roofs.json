@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-13",
+  "source": {
+    "name": "OpenStreetMap contributors, footprint alignment only",
+    "url": "https://www.openstreetmap.org/",
+    "license": "ODbL 1.0"
+  },
+  "buildings": {
+    "building-osm-way-78029395": {
+      "color": "#919593",
+      "finish": "metal",
+      "evidence": "Synthetic light and vent rows derived from the long mapped axis. Positions, profile and finish are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.27015743,
+              54.63365905
+            ],
+            [
+              25.27205325,
+              54.63349715
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27021402,
+              54.63382657
+            ],
+            [
+              25.27221862,
+              54.63365538
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.27025701,
+              54.63399524
+            ],
+            [
+              25.27226161,
+              54.63382405
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-78029380": {
+      "color": "#919593",
+      "finish": "metal",
+      "evidence": "Synthetic light and vent rows derived from the long mapped axis. Positions, profile and finish are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.27296535,
+              54.6383637
+            ],
+            [
+              25.27270171,
+              54.63971935
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.27282986,
+              54.63835488
+            ],
+            [
+              25.27256622,
+              54.63971052
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.27269437,
+              54.63834605
+            ],
+            [
+              25.27243072,
+              54.63970171
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-835244349": {
+      "color": "#787e80",
+      "finish": "metal",
+      "evidence": "Synthetic light and vent rows derived from the long mapped axis. Positions, profile and finish are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26884039,
+              54.64050364
+            ],
+            [
+              25.27044194,
+              54.64061722
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26882554,
+              54.64057382
+            ],
+            [
+              25.27042709,
+              54.6406874
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26881068,
+              54.64064401
+            ],
+            [
+              25.27041224,
+              54.64075759
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-274818478": {
+      "color": "#919593",
+      "finish": "metal",
+      "evidence": "Synthetic light and vent rows derived from the long mapped axis. Positions, profile and finish are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26403295,
+              54.63510592
+            ],
+            [
+              25.26524235,
+              54.63499981
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26402505,
+              54.63521411
+            ],
+            [
+              25.26495109,
+              54.63513286
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26405258,
+              54.63531919
+            ],
+            [
+              25.2649786,
+              54.63523795
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        }
+      ]
+    },
+    "building-osm-way-209586693": {
+      "color": "#787e80",
+      "finish": "metal",
+      "evidence": "Synthetic light and vent rows derived from the long mapped axis. Positions, profile and finish are illustrative.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26133574,
+              54.63012897
+            ],
+            [
+              25.26105037,
+              54.62928291
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.26147297,
+              54.63011348
+            ],
+            [
+              25.26118759,
+              54.6292674
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.26161019,
+              54.63009798
+            ],
+            [
+              25.26132481,
+              54.62925189
+            ]
+          ],
+          "width_m": 1.6,
+          "rise_m": 0.55
+        }
+      ]
+    }
+  }
+}

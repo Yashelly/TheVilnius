@@ -1,0 +1,45 @@
+{
+  "id": "traku-voke-stables",
+  "title": "Trakų Vokė Manor Stables",
+  "bbox": [
+    25.103684,
+    54.628976,
+    25.106984,
+    54.631076
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "landmarks": [
+    {
+      "id": "traku-voke-stables",
+      "name": "Trakų Vokė Manor Stables · Paneriai Eldership",
+      "lon": 25.105334,
+      "lat": 54.630026,
+      "camera": {
+        "eye": [
+          25.10451,
+          54.6299
+        ],
+        "eye_height_m": 13.8,
+        "look_at": [
+          25.10534,
+          54.63003
+        ],
+        "target_height_m": 4.7,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-traku-voke-stables-architecture.json",
+  "building_overrides": {
+    "building-osm-way-29040679": {
+      "name": "Trakų Vokė Manor Stables · Paneriai Eldership",
+      "height_m": 11.1,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://kpc.kpd.lt/dvaras-227/Traku-Vokes/"
+    }
+  }
+}

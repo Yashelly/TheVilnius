@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-51694053": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Grey blocks behind the supermarket. Reference skroblu-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-52092274": {
+      "color": "#515768",
+      "finish": "felt",
+      "evidence": "Grey blocks behind the supermarket. Reference skroblu-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-24373851": {
+      "color": "#707786",
+      "finish": "felt",
+      "evidence": "Raised service equipment along the skewed roof. Reference skroblu-link. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.24752386,
+              54.67395439
+            ],
+            [
+              25.24781904,
+              54.67408037
+            ]
+          ],
+          "width_m": 1.5,
+          "rise_m": 0.75
+        }
+      ]
+    }
+  }
+}

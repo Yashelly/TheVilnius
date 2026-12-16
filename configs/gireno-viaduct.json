@@ -1,0 +1,76 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "gireno-viaduct",
+  "title": "Dariaus ir Girėno Street Viaduct",
+  "bbox": [
+    25.268822,
+    54.654843,
+    25.275022,
+    54.658243
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "gireno-viaduct",
+      "name": "Dariaus ir Girėno Street Viaduct",
+      "lon": 25.271922,
+      "lat": 54.656543,
+      "camera": {
+        "eye": [
+          25.27278,
+          54.65696
+        ],
+        "eye_height_m": 43,
+        "look_at": [
+          25.271922,
+          54.656543
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "24611265",
+      "osm_bridge_outline": "1108923339",
+      "road_deck": {
+        "walkways": [
+          "551147507",
+          "589053377"
+        ],
+        "carriageway_width_m": 21,
+        "surface": "asphalt",
+        "deck_lift_m": 4.8
+      },
+      "profile_method": "Mapped deck, road and side-path alignments. Width and clearance are estimated for this terrain sample."
+    },
+    {
+      "id": "gireno-southern-viaduct",
+      "name": "Dariaus ir Girėno Street Southern Viaduct",
+      "lon": 25.271528,
+      "lat": 54.65547,
+      "camera": {
+        "offset": [
+          52,
+          32,
+          49
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "29183553",
+      "osm_bridge_outline": "1108923340",
+      "road_deck": {
+        "walkways": [
+          "551147504",
+          "589053375"
+        ],
+        "carriageway_width_m": 21,
+        "surface": "asphalt",
+        "deck_lift_m": 4.8
+      },
+      "profile_method": "Mapped deck, road and side-path alignments. Width and clearance are estimated for this terrain sample."
+    }
+  ]
+}

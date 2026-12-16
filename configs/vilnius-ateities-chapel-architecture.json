@@ -1,0 +1,48 @@
+[
+  {
+    "recipe": "ateities",
+    "target": "building-osm-way-32923983",
+    "name": "Vilnius Latter-day Saints Meetinghouse",
+    "evidence": "The church lists its Vilnius meetinghouse at Ateities 83. Its short cross-wing and larger silver-grey gabled hall follow the mapped outline and overhead appearance. Eave heights, window placement and masonry tones are estimated.",
+    "sources": [
+      {
+        "name": "Exterior reference",
+        "url": "https://local.churchofjesuschrist.org/en/lt/vilnius/ateities-g.-83"
+      },
+      {
+        "name": "Additional reference",
+        "url": "https://newsroom.churchofjesuschrist.org/article/lithuanian-saints-celebrate-30th-anniversary-of-missionary-work"
+      },
+      {
+        "name": "Mapped source",
+        "url": "https://www.openstreetmap.org/way/32923983"
+      }
+    ],
+    "anchors": {
+      "p0": [
+        25.2485773,
+        54.7323625
+      ],
+      "p1": [
+        25.2487845,
+        54.7322242
+      ],
+      "p2": [
+        25.2492962,
+        54.7324797
+      ],
+      "p3": [
+        25.2491736,
+        54.7325615
+      ],
+      "p4": [
+        25.2488462,
+        54.732398
+      ],
+      "p5": [
+        25.2487615,
+        54.7324545
+      ]
+    }
+  }
+]

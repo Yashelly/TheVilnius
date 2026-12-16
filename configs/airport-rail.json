@@ -1,0 +1,77 @@
+{
+  "id": "airport-rail",
+  "title": "Vilnius Airport Railway Stop",
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "bbox": [
+    25.274587,
+    54.641528,
+    25.278387,
+    54.643728
+  ],
+  "landmarks": [
+    {
+      "id": "airport-rail",
+      "name": "Vilnius Airport Railway Stop",
+      "lon": 25.27659,
+      "lat": 54.64261,
+      "camera": {
+        "eye": [
+          25.27599,
+          54.64234
+        ],
+        "eye_height_m": 15,
+        "look_at": [
+          25.27659,
+          54.64261
+        ],
+        "target_height_m": 5,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "station_rail": true,
+  "architecture_file": "vilnius-airport-rail-architecture.json",
+  "terrain_source": "skadi",
+  "road_views": [
+    {
+      "id": "vaitkaus-viaduct",
+      "name": "F. Vaitkus Street Viaduct",
+      "lon": 25.276561,
+      "lat": 54.643061,
+      "camera": {
+        "eye": [
+          25.27612,
+          54.64254
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.276561,
+          54.643061
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      },
+      "osm_bridge_way": "5435537",
+      "osm_bridge_outline": "1226197768",
+      "road_deck": {
+        "parallel_carriageways": [
+          {
+            "way": "5435593",
+            "width_m": 8.5
+          }
+        ],
+        "axis_width_m": 8.5,
+        "walkways": [
+          "277590523",
+          "277590527"
+        ],
+        "carriageway_width_m": 17.4,
+        "surface": "asphalt",
+        "deck_lift_m": 4.8
+      },
+      "profile_method": "Deck outline, two mapped one-way carriageways and two independent sidewalks. Width allocation and clearance are estimated from the outline and sampled terrain."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "target": "osm-way-226261187-footbridge-deck-0",
+    "name": "Necktie Bridge",
+    "recipe": "necktie_bridge",
+    "anchors": {},
+    "evidence": "Artist Julius Žėkas documents this participatory installation fixed to a pedestrian crossing in Karoliniškės. The model uses yellow through-truss over the bypass, coloured neckties along the pedestrian railings. Heights, colours and secondary dimensions are estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://juliuszekas.portfoliobox.net/kuryba/image/2"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/226261187"
+      }
+    ]
+  }
+]

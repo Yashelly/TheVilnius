@@ -1,0 +1,48 @@
+{
+  "id": "republic-west",
+  "title": "Abiejų Tautų Respublikos Western Crossing",
+  "bbox": [
+    25.133854,
+    54.627875,
+    25.140054,
+    54.631275
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "atlas_join": {
+    "continue_streets": true
+  },
+  "terrain_source": "skadi",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "republic-west",
+      "name": "Abiejų Tautų Respublikos Western Crossing",
+      "lon": 25.136954,
+      "lat": 54.629575,
+      "camera": {
+        "eye": [
+          25.13745,
+          54.6291
+        ],
+        "eye_height_m": 29,
+        "look_at": [
+          25.136954,
+          54.629575
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "265745024",
+      "osm_bridge_outline": "586922054",
+      "road_deck": {
+        "walkways": [],
+        "carriageway_width_m": 10.4,
+        "surface": "asphalt",
+        "deck_lift_m": 1.6
+      },
+      "profile_method": "Mapped deck, road and side-path alignments. Width and clearance are estimated for this terrain sample."
+    }
+  ]
+}

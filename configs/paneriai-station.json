@@ -1,0 +1,48 @@
+{
+  "id": "paneriai-station",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true
+  },
+  "title": "Paneriai Railway Station",
+  "bbox": [
+    25.174759,
+    54.628442,
+    25.179359,
+    54.631042
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "paneriai-station",
+      "name": "Paneriai Passenger Station",
+      "lon": 25.178351041200315,
+      "lat": 54.62958528130083,
+      "camera": {
+        "eye": [
+          25.17791,
+          54.62989
+        ],
+        "eye_height_m": 13,
+        "look_at": [
+          25.17835,
+          54.6296
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-paneriai-station-architecture.json",
+  "building_overrides": {
+    "building-osm-way-225924077": {
+      "name": "Paneriai Passenger Station",
+      "height_m": 8.8,
+      "height_method": "Envelope estimated from mapped footprint and exterior photograph.",
+      "url": "https://doc.ltginfra.lt/lt/infrastruktura/NTD/ES01_prieziuros_remonto_taisykles.pdf#page=20"
+    }
+  }
+}

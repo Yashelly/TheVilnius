@@ -1,0 +1,37 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-13",
+  "method": "OSM uses, levels and roof tags first. Estimate panel and flat roof families in the dense east and north. Retain mixed pitched homes in the lower western streets.",
+  "areas": {
+    "pilaite-centre": {
+      "default": "mixed",
+      "zones": [
+        {
+          "bbox": [
+            25.175,
+            54.701,
+            25.1875,
+            54.71109
+          ],
+          "context": "estate"
+        },
+        {
+          "bbox": [
+            25.168,
+            54.706,
+            25.175,
+            54.71109
+          ],
+          "context": "estate"
+        }
+      ]
+    }
+  },
+  "frontages": [],
+  "source": {
+    "name": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/",
+    "license": "ODbL 1.0"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "id": "pilaites-crossings",
+  "title": "Pilaitės Avenue Crossings",
+  "bbox": [
+    25.1875,
+    54.7066,
+    25.1933,
+    54.7097
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [],
+  "road_views": [
+    {
+      "id": "pilaites-north-deck",
+      "name": "Pilaitės Avenue Northern Deck",
+      "lon": 25.190409,
+      "lat": 54.708347,
+      "camera": {
+        "offset": [
+          55,
+          27,
+          73
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "273700696",
+      "osm_bridge_outline": "1114825451",
+      "road_deck": {
+        "walkways": [
+          "472080837"
+        ],
+        "carriageway_width_m": 7.4,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      },
+      "profile_method": "Mapped deck and approaches. Width and local deck clearance are estimated."
+    },
+    {
+      "id": "pilaites-south-deck",
+      "name": "Pilaitės Avenue Southern Crossing",
+      "lon": 25.190392,
+      "lat": 54.707909,
+      "camera": {
+        "eye": [
+          25.19134,
+          54.70742
+        ],
+        "eye_height_m": 32,
+        "look_at": [
+          25.190392,
+          54.707909
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 3
+      },
+      "osm_bridge_way": "273700697",
+      "osm_bridge_outline": "1114825452",
+      "road_deck": {
+        "walkways": [
+          "472080834"
+        ],
+        "carriageway_width_m": 10.4,
+        "surface": "asphalt",
+        "deck_lift_m": 0.32
+      }
+    }
+  ]
+}

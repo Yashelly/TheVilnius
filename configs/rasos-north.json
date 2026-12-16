@@ -1,0 +1,66 @@
+{
+  "id": "rasos-north",
+  "title": "Švenčionių and Gervėčių streets",
+  "bbox": [
+    25.293,
+    54.6725,
+    25.3025,
+    54.6745
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "land_cover_source": "vilnius-mowing",
+  "building_fabric_file": "vilnius-central-gaps-building-fabric.json",
+  "water_file": "vilnius-water.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "transport_stops_file": "vilnius-stops.json",
+  "atlas_join": {
+    "continue_streets": true,
+    "continue_land_cover": true,
+    "terrain_edge_margin_m": 60,
+    "whole_bridge_ways": [
+      "69694904"
+    ],
+    "replace_geography": [
+      "osm-way-69694904-bridge-0"
+    ]
+  },
+  "fountains_file": "vilnius-fountains.json",
+  "education_file": "vilnius-education-profiles.json",
+  "fuel_stations_file": "vilnius-fuel-stations.json",
+  "outdoor_advertising_file": "vilnius-advertising.json",
+  "landmarks": [],
+  "street_views": [
+    {
+      "id": "rasos-north",
+      "name": "Švenčionių and Gervėčių streets",
+      "lon": 25.300247,
+      "lat": 54.673489,
+      "camera": {
+        "offset": [
+          50,
+          82,
+          86
+        ],
+        "target_height_m": 3,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "map_farmland": true,
+  "roof_plans_file": "vilnius-rasos-north-roofs.json",
+  "building_overrides": {
+    "building-osm-way-276548348": {
+      "height_m": 7.5,
+      "height_status": "Observed",
+      "height_method": "Roof 7.5 m at the street side falling to 5.8 m, 2019 municipal LAS (municipal-lidar-*.las; headers dated 2019-06-10; vertical datum and redistribution terms unverified)",
+      "url": "https://commons.wikimedia.org/wiki/File:Lidl_on_Ras%C5%B3_Street_in_Vilnius,_May_2026.jpg"
+    }
+  },
+  "architecture_imports": {
+    "vilnius-retail-architecture.json": [
+      "building-osm-way-276548348"
+    ]
+  }
+}

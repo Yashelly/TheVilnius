@@ -1,0 +1,744 @@
+[
+  {
+    "id": "art-31319735",
+    "name": "Frank Zappa",
+    "target": "osm-node-31319735-memorial-0",
+    "recipe": "bust",
+    "reviewed": "2026-12-05",
+    "observed": "A bronze portrait bust stands high on a narrow column.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/31319735"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-frank-zappa"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2761337,
+        54.682948
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.3,
+      "min_distance_m": 1.2
+    },
+    "column": true,
+    "pedestal_m": 4,
+    "detail_level": "individual"
+  },
+  {
+    "id": "art-489934149",
+    "name": "Vilnius Gaon Elijah",
+    "target": "osm-node-489934149-memorial-0",
+    "recipe": "bust",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a bust at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/489934149"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.285071811,
+        54.680258728
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.1,
+      "min_distance_m": 1.2
+    },
+    "pedestal_m": 1.5
+  },
+  {
+    "id": "art-2115240125",
+    "name": "Zemach Shabad",
+    "target": "osm-node-2115240125-memorial-0",
+    "recipe": "shabad",
+    "reviewed": "2026-12-05",
+    "observed": "The doctor faces a smaller girl holding a cat.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/2115240125"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-zemach-shabad"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.2842329,
+        54.6773893
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.9,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-3597171812",
+    "name": "Stanislovas Moniuška",
+    "target": "osm-node-3597171812-memorial-0",
+    "recipe": "bust",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a bust at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/3597171812"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.280497528,
+        54.682124453
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.1,
+      "min_distance_m": 1.2
+    },
+    "pedestal_m": 1.5
+  },
+  {
+    "id": "art-6331724496",
+    "name": "Memorial to the Martyrs and Fighters of the Vilnius Ghetto",
+    "target": "osm-node-6331724496-memorial-0",
+    "recipe": "stele",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a stele at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/6331724496"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.284380921,
+        54.677607673
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 0.93,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-9834422621",
+    "name": "General Jonas Žemaitis-Vytautas",
+    "target": "osm-node-9834422621-memorial-0",
+    "recipe": "bust",
+    "reviewed": "2026-12-05",
+    "observed": "The map identifies a bust at this location.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/9834422621"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28298,
+        54.682855
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.15,
+      "min_distance_m": 1.2
+    },
+    "pedestal_m": 1.5
+  },
+  {
+    "id": "art-1756187176",
+    "name": "Barbora Radvilaitė",
+    "target": "osm-node-1756187176-memorial-0",
+    "recipe": "portrait",
+    "reviewed": "2026-12-05",
+    "observed": "A broad, flared bronze gown defines the silhouette on Vokiečių Street.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/1756187176"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/monument-to-barbora-radvilaite"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.285267279,
+        54.678489015
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.3,
+      "min_distance_m": 1.2
+    },
+    "figure_m": 2.6,
+    "lamp": false,
+    "gown": true,
+    "seated": false,
+    "detail_level": "individual"
+  },
+  {
+    "id": "art-8909369732",
+    "name": "Vilnius Portal",
+    "target": "osm-node-8909369732-memorial-0",
+    "recipe": "portal",
+    "reviewed": "2026-12-05",
+    "observed": "A circular screen stands upright in a thick ring in Town Hall Square.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/8909369732"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://vilnius.lt/naujienos/vilniaus-rotuses-aiksteje-atidarytas-portalas"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.287278491,
+        54.679073409
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.65,
+      "min_distance_m": 1.2
+    }
+  },
+  {
+    "id": "art-2471812217",
+    "name": "Lamplighter",
+    "target": "osm-node-2471812217-memorial-0",
+    "recipe": "portrait",
+    "reviewed": "2026-12-05",
+    "observed": "A lamplighter raises his lamp from a ladder.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/2471812217"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://www.govilnius.lt/visit-vilnius/places/statue-of-the-lamplighter"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.287693206,
+        54.682116065
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.8,
+      "min_distance_m": 1.2
+    },
+    "figure_m": 2.2,
+    "lamp": true,
+    "gown": false,
+    "seated": false,
+    "detail_level": "individual"
+  },
+  {
+    "id": "art-4580274655",
+    "name": "Konstanty Kalinowski Memorial Plaque",
+    "target": "osm-node-4580274655-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/4580274655"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.284554333,
+        54.681491564
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.284487353,
+        54.681480919
+      ]
+    },
+    "wall_target": "building-osm-relation-15314542",
+    "center_m": [
+      0.042,
+      1.85,
+      -0.091
+    ],
+    "yaw": -0.43768
+  },
+  {
+    "id": "art-5151200205",
+    "name": "Pranciškus Skorina",
+    "target": "osm-node-5151200205-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/5151200205"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.287165696,
+        54.679135888
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.287101476,
+        54.67915213
+      ]
+    },
+    "wall_target": "building-osm-way-482212688",
+    "center_m": [
+      0.095,
+      1.85,
+      0.03
+    ],
+    "yaw": -1.87801
+  },
+  {
+    "id": "art-7769531977",
+    "name": "Atgimimas Weekly Memorial Plaque",
+    "target": "osm-node-7769531977-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/7769531977"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.277470104,
+        54.68284703
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.277454443,
+        54.682930534
+      ]
+    },
+    "wall_target": "building-osm-way-55449883",
+    "center_m": [
+      -0.068,
+      1.85,
+      0.074
+    ],
+    "yaw": 2.39932
+  },
+  {
+    "id": "art-8119003117",
+    "name": "Josif Brodskij",
+    "target": "osm-node-8119003117-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/8119003117"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.280347909,
+        54.683
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.280471578,
+        54.682950319
+      ]
+    },
+    "wall_target": "building-osm-way-1303276809",
+    "center_m": [
+      -0.04,
+      1.85,
+      -0.091
+    ],
+    "yaw": 0.41595
+  },
+  {
+    "id": "art-10855642211",
+    "name": "Martynas Paleckis",
+    "target": "osm-node-10855642211-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/10855642211"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.286716926,
+        54.679768472
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.286722904,
+        54.679808024
+      ]
+    },
+    "wall_target": "building-osm-way-112500547",
+    "center_m": [
+      -0.077,
+      1.85,
+      0.064
+    ],
+    "yaw": -0.8755
+  },
+  {
+    "id": "art-10855642212",
+    "name": "Kazimir Svajak",
+    "target": "osm-node-10855642212-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/10855642212"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.287082149,
+        54.679404319
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.287139135,
+        54.679395006
+      ]
+    },
+    "wall_target": "building-osm-relation-1579070",
+    "center_m": [
+      -0.075,
+      1.85,
+      0.066
+    ],
+    "yaw": 2.29821
+  },
+  {
+    "id": "art-11131449850",
+    "name": "Marcelijus Martinaitis",
+    "target": "osm-node-11131449850-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/11131449850"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.287796187,
+        54.682986729
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.287850484,
+        54.6829371
+      ]
+    },
+    "wall_target": "building-osm-way-531948783",
+    "center_m": [
+      -0.001,
+      1.85,
+      -0.1
+    ],
+    "yaw": -3.13359
+  },
+  {
+    "id": "art-11132417143",
+    "name": "Former Vilnius Rabbinical Council House",
+    "target": "osm-node-11132417143-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/11132417143"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.281259673,
+        54.682800419
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.281178138,
+        54.682789501
+      ]
+    },
+    "wall_target": "building-osm-relation-2664705",
+    "center_m": [
+      0.099,
+      1.85,
+      0.011
+    ],
+    "yaw": -1.6775
+  },
+  {
+    "id": "art-11187867088",
+    "name": "Vasilijus Kačialovas",
+    "target": "osm-node-11187867088-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/11187867088"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.288983654,
+        54.679841259
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.288838253,
+        54.6797737
+      ]
+    },
+    "wall_target": "building-osm-relation-571130",
+    "center_m": [
+      -0.003,
+      1.85,
+      -0.1
+    ],
+    "yaw": 0.0283
+  },
+  {
+    "id": "art-12066642356",
+    "name": "Markas Antokolskis",
+    "target": "osm-node-12066642356-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/12066642356"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.285550224,
+        54.679240749
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.285584908,
+        54.679205452
+      ]
+    },
+    "wall_target": "building-osm-relation-226825",
+    "center_m": [
+      -0.096,
+      1.85,
+      -0.028
+    ],
+    "yaw": 1.28739
+  },
+  {
+    "id": "art-12066656952",
+    "name": "Pope John Paul II",
+    "target": "osm-node-12066656952-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/12066656952"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28417508,
+        54.680993851
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.284146459,
+        54.681032663
+      ]
+    },
+    "wall_target": "building-osm-way-81434371",
+    "center_m": [
+      0.036,
+      1.85,
+      0.093
+    ],
+    "yaw": 0.3676
+  },
+  {
+    "id": "art-13354099564",
+    "name": "Vilna Gaon",
+    "target": "osm-node-13354099564-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/13354099564"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.285178042,
+        54.680136896
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.285242364,
+        54.680155641
+      ]
+    },
+    "wall_target": "building-osm-way-40090858",
+    "center_m": [
+      -0.086,
+      1.85,
+      0.051
+    ],
+    "yaw": -1.03066
+  },
+  {
+    "id": "art-13354099565",
+    "name": "Memorial Plaque",
+    "target": "osm-node-13354099565-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/13354099565"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.286381255,
+        54.68072131
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.286408308,
+        54.680681552
+      ]
+    },
+    "wall_target": "building-osm-way-112500528",
+    "center_m": [
+      -0.096,
+      1.85,
+      -0.028
+    ],
+    "yaw": -1.85536
+  },
+  {
+    "id": "art-13354099566",
+    "name": "Vilnius Ghetto Map",
+    "target": "osm-node-13354099566-memorial-0",
+    "recipe": "wall_plaque",
+    "reviewed": "2026-12-05",
+    "observed": "Mapped commemorative plaque next to a building edge.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/13354099566"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.28647515,
+        54.680897014
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 1.9,
+      "min_distance_m": 1.2,
+      "look_at": [
+        25.286425476,
+        54.680875303
+      ]
+    },
+    "wall_target": "building-osm-way-112399330",
+    "center_m": [
+      0.095,
+      1.85,
+      0.033
+    ],
+    "yaw": 1.23866
+  }
+]

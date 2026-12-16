@@ -1,0 +1,18 @@
+{
+  "activity_file": "vilnius-building-activity.json",
+  "education_file": "vilnius-education-profiles.json",
+  "date": "2026-12-13",
+  "method": "Mapped OSM footprints and uses. Context, materials and roof families inferred for gameplay where tags are absent.",
+  "areas": {
+    "naujamiestis-south": {
+      "default": "mixed",
+      "zones": []
+    }
+  },
+  "frontages": [],
+  "source": {
+    "name": "OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/",
+    "license": "ODbL 1.0"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1241963870": {
+      "color": "#c2c5ca",
+      "finish": "felt",
+      "evidence": "Broad pale warehouse roof with scattered plant. Reference saltkalviu-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.2603816,
+              54.66173845
+            ],
+            [
+              25.26104943,
+              54.66152249
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.92
+        },
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.26053691,
+              54.66156748
+            ],
+            [
+              25.26059904,
+              54.66154949
+            ]
+          ],
+          "width_m": 2.2,
+          "rise_m": 1.1
+        }
+      ]
+    },
+    "building-osm-way-272848102": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Flat loading wing on the uphill side. Reference saltkalviu-west. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

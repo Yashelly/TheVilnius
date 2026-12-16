@@ -1,0 +1,24 @@
+{
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "id": "signs-pilot-north",
+  "title": "Business signs pilot, pilot bbox (city form)",
+  "bbox": [
+    25.269,
+    54.6835,
+    25.292,
+    54.698
+  ],
+  "business_signs": {
+    "file": "vilnius-business-signs.json",
+    "names": false,
+    "inventory": "vilnius-inventory.json",
+    "form": "city",
+    "streets": [
+      "Gedimino pr.",
+      "Vilniaus g.",
+      "Pylimo g."
+    ],
+    "note": "Pilot on Gedimino pr., Vilniaus g. and Pylimo g. (Viktoryia, 2026-12-12). The pilot area's bbox, so its cached sources serve (municipal footprints and LiDAR terrain, as the pilot district). Own sample scene; not part of the city bundle."
+  }
+}

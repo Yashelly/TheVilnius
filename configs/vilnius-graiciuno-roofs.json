@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-263958761": {
+      "color": "#85858a",
+      "finish": "felt",
+      "evidence": "Repetitive rooftop equipment on the long western production wing. Reference graiciuno. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "raised",
+          "axis": [
+            [
+              25.14140611,
+              54.62461462
+            ],
+            [
+              25.14153024,
+              54.62444365
+            ]
+          ],
+          "width_m": 4,
+          "rise_m": 0.89
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.14148369,
+              54.62452464
+            ],
+            [
+              25.14180954,
+              54.62409272
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.71
+        }
+      ]
+    },
+    "building-osm-way-213874261": {
+      "color": "#747886",
+      "finish": "felt",
+      "evidence": "Parallel rooftop rows separated by a broad central service strip. Reference graiciuno. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "panels",
+          "axis": [
+            [
+              25.14211721,
+              54.62476718
+            ],
+            [
+              25.14233444,
+              54.62447924
+            ]
+          ],
+          "width_m": 3.7,
+          "rise_m": 0.28
+        },
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.14225686,
+              54.62477618
+            ],
+            [
+              25.14252064,
+              54.62444324
+            ]
+          ],
+          "width_m": 2.6,
+          "rise_m": 0.68
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14234996,
+              54.62474918
+            ],
+            [
+              25.14256719,
+              54.62446124
+            ]
+          ],
+          "width_m": 1.42,
+          "rise_m": 0.39
+        }
+      ]
+    },
+    "building-osm-way-79567069": {
+      "color": "#717680",
+      "finish": "felt",
+      "evidence": "Repeated diagonal roof bays on the main hall east of the production wing. Reference graiciuno. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.145778,
+              54.62592471
+            ],
+            [
+              25.14627455,
+              54.62525883
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14602627,
+              54.62598806
+            ],
+            [
+              25.14652282,
+              54.62532218
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14627455,
+              54.62605141
+            ],
+            [
+              25.1467711,
+              54.62538553
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14652282,
+              54.62611475
+            ],
+            [
+              25.14701937,
+              54.62544888
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.1467711,
+              54.6261781
+            ],
+            [
+              25.14726764,
+              54.62551223
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14701937,
+              54.62624145
+            ],
+            [
+              25.14751592,
+              54.62557558
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        },
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.14726764,
+              54.6263048
+            ],
+            [
+              25.14776419,
+              54.62563892
+            ]
+          ],
+          "width_m": 2.1,
+          "rise_m": 0.54
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "target": "building-osm-relation-934768",
+    "name": "Vilnius St Joseph Seminary",
+    "recipe": "seminary",
+    "anchors": {
+      "west": [
+        25.278623,
+        54.737585
+      ],
+      "east": [
+        25.278972,
+        54.73769
+      ],
+      "north": [
+        25.27855,
+        54.73775
+      ],
+      "court0": [
+        25.2785432,
+        54.738095
+      ],
+      "court1": [
+        25.278576,
+        54.7380087
+      ],
+      "court2": [
+        25.2786351,
+        54.7378662
+      ],
+      "court3": [
+        25.2787771,
+        54.7378894
+      ],
+      "court4": [
+        25.2787961,
+        54.7381925
+      ],
+      "court5": [
+        25.2785171,
+        54.7381983
+      ]
+    },
+    "evidence": "Clinker-brick wings wrap a long open courtyard. Their stepped southern chapel ends in a vertical slit of glass and a raised gable carrying a cross. The map supplies the horizontal envelope. Roof heights, elevations and secondary details are estimated from published photographs and aerial imagery.",
+    "sources": [
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/atlasas/vilniaus-sv-juozapo-kunigu-seminarija/"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openhousevilnius.lt/wp-content/uploads/atlas/10018-1-Norbert_Tukaj.jpg"
+      },
+      {
+        "name": "Architectural and site documentation",
+        "url": "https://www.openstreetmap.org/relation/934768"
+      },
+      {
+        "name": "Aerial roof and site reference",
+        "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer"
+      }
+    ]
+  }
+]

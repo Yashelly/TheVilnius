@@ -1,0 +1,30 @@
+[
+  {
+    "id": "art-3993686089",
+    "name": "Deportation Memorial Cross",
+    "target": "osm-node-3993686089-memorial-0",
+    "recipe": "leaning_cross",
+    "reviewed": "2026-12-05",
+    "observed": "An inclined metal cross stands in the square opposite the station.",
+    "estimated": "Local proportions, finish, orientation and mounting height are illustrative. Placement follows the mapped object.",
+    "sources": [
+      {
+        "name": "Mapped object",
+        "url": "https://www.openstreetmap.org/node/3993686089"
+      },
+      {
+        "name": "Visual or descriptive reference",
+        "url": "https://naujojivilnia.lt/objektas/tremtiniu-memorialas/"
+      }
+    ],
+    "camera": {
+      "eye": [
+        25.409465795,
+        54.693182942
+      ],
+      "eye_height_m": 1.7,
+      "target_height_m": 2.05,
+      "min_distance_m": 1.2
+    }
+  }
+]

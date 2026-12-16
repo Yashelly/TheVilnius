@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Lazdynai Olympic Pool",
+    "recipe": "lazdynai_pool",
+    "target": "building-osm-way-876523541",
+    "anchors": {
+      "ridge_w": [
+        25.20828,
+        54.677682
+      ],
+      "ridge_e": [
+        25.2102,
+        54.67824
+      ]
+    },
+    "evidence": "The mapped 17 m hall and 5 m entrance terrace follow the athletic and diving pools. A rising folded white roof, strip openings and glazed podium distinguish the complex across the car park. Secondary heights, facade divisions, colours and small reliefs are estimates.",
+    "sources": [
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.architekturoslinija.lt/index.php?pid=610"
+      },
+      {
+        "name": "Architectural and site reference",
+        "url": "https://www.sportas.vilnius.lt/produktas/individualus-sportas/lazdynu-baseinas/"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/1152308168"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/1155183407"
+      },
+      {
+        "name": "Mapped site geometry",
+        "url": "https://www.openstreetmap.org/way/876523541"
+      }
+    ],
+    "osm_building_parts": {
+      "hall": "1152308168",
+      "terrace": "1155183407"
+    }
+  }
+]

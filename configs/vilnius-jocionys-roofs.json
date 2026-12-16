@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-352451817": {
+      "color": "#70717a",
+      "finish": "felt",
+      "evidence": "Dark workshop deck around the service apron. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "vents",
+          "axis": [
+            [
+              25.15621259,
+              54.67201695
+            ],
+            [
+              25.15653882,
+              54.67201695
+            ]
+          ],
+          "width_m": 1.2,
+          "rise_m": 0.56
+        }
+      ]
+    },
+    "building-osm-way-352451803": {
+      "color": "#747885",
+      "finish": "felt",
+      "evidence": "Long shed facing a pale service yard. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": [
+        {
+          "kind": "rooflights",
+          "axis": [
+            [
+              25.15704039,
+              54.6718549
+            ],
+            [
+              25.15704039,
+              54.67209786
+            ]
+          ],
+          "width_m": 1.65,
+          "rise_m": 0.32
+        }
+      ]
+    },
+    "building-osm-way-353443484": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Pale factory extensions. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-352451800": {
+      "color": "#d6d5d1",
+      "finish": "felt",
+      "evidence": "Pale factory extensions. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-352451809": {
+      "color": "#898790",
+      "finish": "felt",
+      "evidence": "Pale factory extensions. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-352451822": {
+      "color": "#696a72",
+      "finish": "felt",
+      "evidence": "Pale factory extensions. Reference jocionys. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

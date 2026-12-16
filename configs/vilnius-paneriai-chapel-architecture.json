@@ -1,0 +1,32 @@
+[
+  {
+    "target": "building-osm-way-453819236",
+    "name": "Paneriai Cemetery Chapel",
+    "recipe": "paneriai_chapel",
+    "anchors": {
+      "front_west": [
+        25.1872864,
+        54.6406988
+      ],
+      "front_east": [
+        25.187349,
+        54.640703
+      ]
+    },
+    "evidence": "The Archdiocese identifies the cemetery chapel as a place of worship in the Sacred Heart parish. The heritage register identifies the protected chapel. The model uses yellow chapel with brick-red tiled roof and polygonal apse, stacked belfry with white cornices and a slender cross. Opening dimensions, heights and finishes are visual estimates.",
+    "sources": [
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://vilnensis.lt/baznycios/nukryziuotojo-koplycia-paneriuose/"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?lang=lt&MC=1793"
+      },
+      {
+        "name": "Geometry or exterior reference",
+        "url": "https://www.openstreetmap.org/way/453819236"
+      }
+    ]
+  }
+]

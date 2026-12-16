@@ -1,0 +1,47 @@
+{
+  "id": "sauletekis-stadium",
+  "title": "Vilnius University Stadium",
+  "bbox": [
+    25.3373,
+    54.7241,
+    25.3423,
+    54.7277
+  ],
+  "building_source": "osm",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "landmarks": [
+    {
+      "id": "sauletekis-stadium",
+      "name": "Vilnius University Stadium",
+      "lon": 25.339717,
+      "lat": 54.725707,
+      "camera": {
+        "eye": [
+          25.34098,
+          54.72421
+        ],
+        "eye_height_m": 79,
+        "look_at": [
+          25.339717,
+          54.725707
+        ],
+        "target_height_m": 0,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "sports_surfaces": [
+    "6857603"
+  ],
+  "architecture_file": "vilnius-sauletekis-stadium-architecture.json",
+  "terrain_source": "skadi",
+  "graded_sports_surfaces": {
+    "osm-way-6857603-stadium-0": {
+      "level_m": 132,
+      "level_margin_m": 12,
+      "blend_width_m": 28,
+      "evidence": "Estimated grading at the Skadi field-centre level. The campus plan shows a level running oval, and the municipal lidar does not cover the field."
+    }
+  }
+}

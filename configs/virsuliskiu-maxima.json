@@ -1,0 +1,45 @@
+{
+  "id": "virsuliskiu-maxima",
+  "title": "Viršuliškės Maxima",
+  "bbox": [
+    25.220579,
+    54.708485,
+    25.223879,
+    54.710585
+  ],
+  "building_source": "osm",
+  "terrain_source": "skadi",
+  "vegetation_source": "vilnius",
+  "building_fabric_file": "vilnius-building-fabric.json",
+  "street_lighting_file": "vilnius-lighting.json",
+  "landmarks": [
+    {
+      "id": "virsuliskiu-maxima",
+      "name": "Viršuliškės Maxima XX",
+      "lon": 25.222229,
+      "lat": 54.709535,
+      "camera": {
+        "eye": [
+          25.22166,
+          54.709
+        ],
+        "eye_height_m": 27,
+        "look_at": [
+          25.22218,
+          54.70954
+        ],
+        "target_height_m": 4,
+        "min_distance_m": 4
+      }
+    }
+  ],
+  "architecture_file": "vilnius-virsuliskiu-maxima-architecture.json",
+  "building_overrides": {
+    "building-osm-way-60494716": {
+      "name": "Viršuliškės Maxima XX",
+      "height_m": 8.3,
+      "height_method": "Approximate peak from exterior and aerial references.",
+      "url": "https://www.maxima.lt/naujienos/virsuliskiu-maxima-atsinaujino-pokycius-pajus-kiekvienas-pirkejas"
+    }
+  }
+}

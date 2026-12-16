@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-1296045530": {
+      "color": "#e1e5dd",
+      "finish": "tile",
+      "evidence": "Median of 178 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-1498398438": {
+      "color": "#6a7b8e",
+      "finish": "tile",
+      "evidence": "Median of 124 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-56226064": {
+      "color": "#515a6b",
+      "finish": "tile",
+      "evidence": "Median of 62 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-604376023": {
+      "color": "#6a6c76",
+      "finish": "tile",
+      "evidence": "Median of 174 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-604376024": {
+      "color": "#798490",
+      "finish": "tile",
+      "evidence": "Median of 210 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-604376025": {
+      "color": "#ba7e7e",
+      "finish": "tile",
+      "evidence": "Median of 182 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    },
+    "building-osm-way-604376026": {
+      "color": "#6e7885",
+      "finish": "tile",
+      "evidence": "Median of 166 ORT10LT pixels inside the footprint shrunk by 1 m, canopy pixels removed, white-balanced on surface=asphalt, reference paneriai-alksnyno-meadows-10. Colour derived; material estimated.",
+      "runs": []
+    }
+  }
+}

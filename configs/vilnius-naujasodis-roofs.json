@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14",
+  "source": {
+    "name": "National Land Service ORT10LT 2024–2026 orthophoto",
+    "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+    "license": "Visual reference only. Original imagery stays in the external cache."
+  },
+  "buildings": {
+    "building-osm-way-330568048": {
+      "color": "#934849",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330568038": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330568055": {
+      "color": "#795b56",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-465170995": {
+      "color": "#898790",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330568069": {
+      "color": "#515768",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    },
+    "building-osm-way-330568039": {
+      "color": "#696a72",
+      "finish": "tile",
+      "evidence": "A red cottage and grey adjoining roofs. Reference naujasodis. Colours, material and fittings estimated from the aerial view.",
+      "runs": []
+    }
+  }
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "premise": "node/273153591",
+  "host": "building-osm-way-28982070",
+  "window": "karoliniskes-blocks",
+  "format": "XX",
+  "address": "Sausio 13-osios g. 2",
+  "height_m": 15.9
+ },
+ {
+  "premise": "node/314627775",
+  "host": "building-osm-way-28621187",
+  "window": "justiniskes-east",
+  "format": "X",
+  "address": "Taikos g. 1",
+  "entrance": [
+   25.2287726,
+   54.7167565
+  ],
+  "entrance_osm": "node/3884455435",
+  "height_m": 5.3
+ },
+ {
+  "premise": "node/322065260",
+  "host": "building-osm-way-32591793",
+  "window": "staneviciaus",
+  "format": "X",
+  "address": "S. Stanevičiaus g. 42",
+  "height_m": 8.7
+ },
+ {
+  "premise": "node/674109175",
+  "host": "building-osm-way-72845346",
+  "window": "stotis",
+  "format": "X",
+  "address": "Bazilijonų g. 3",
+  "height_m": 20.3,
+  "hold": "multi-storey host (body 16.5 m, top 20.3 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "node/1333738590",
+  "host": "building-osm-way-96581353",
+  "window": "pasilaiciai-south",
+  "format": null,
+  "address": "Gabijos g. 30",
+  "entrance": [
+   25.2206612,
+   54.7350922
+  ],
+  "entrance_osm": "node/3456226752",
+  "height_m": 29.9,
+  "hold": "multi-storey host (body 6.3 m, top 29.9 m): preserve its architecture; sign needs a verified exterior"
+ },
+ {
+  "premise": "way/29183440",
+  "host": "building-osm-way-29183440",
+  "window": "saltkalviu-east",
+  "format": "XX",
+  "address": "Šaltkalvių g. 2",
+  "height_m": 7.5
+ },
+ {
+  "premise": "way/51772977",
+  "host": "building-osm-way-51772977",
+  "window": "neris-riverfront",
+  "format": "X",
+  "address": "V. Grybo g. 21",
+  "entrance": [
+   25.3160688,
+   54.7040293
+  ],
+  "entrance_osm": "node/3414866087",
+  "height_m": 5.1
+ },
+ {
+  "premise": "way/59203439",
+  "host": "building-osm-way-59203439",
+  "window": "naujoji-vilnia-darzelio",
+  "format": "X",
+  "address": "Parko g. 23",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/59721143",
+  "host": "building-osm-way-59721143",
+  "window": "dvarcionys-village",
+  "format": "X",
+  "address": "Keramikų g. 4",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/60495042",
+  "host": "building-osm-way-60495042",
+  "window": "virsuliskes-blocks",
+  "format": "XX",
+  "address": "Taikos g. 162A",
+  "entrance": [
+   25.2153662,
+   54.7121308
+  ],
+  "entrance_osm": "node/4216889184",
+  "height_m": 4.8
+ },
+ {
+  "premise": "way/62040483",
+  "host": "building-osm-way-62040483",
+  "window": "snipiskes",
+  "format": "XX",
+  "address": "Žalgirio g. 105",
+  "height_m": 7.3
+ },
+ {
+  "premise": "way/107205805",
+  "host": "building-osm-way-107205805",
+  "window": "neris-west-link",
+  "format": "XX",
+  "address": "Tuskulėnų g. 66",
+  "entrance": [
+   25.2891702,
+   54.7022426
+  ],
+  "entrance_osm": "node/2552614587",
+  "height_m": 7.3
+ },
+ {
+  "premise": "way/203971914",
+  "host": "building-osm-way-203971914",
+  "window": "pergales-viaduct",
+  "format": "X",
+  "address": "Stepono Batoro g. 43",
+  "entrance": [
+   25.4103219,
+   54.6925629
+  ],
+  "entrance_osm": "node/12012111593",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/256998184",
+  "host": "building-osm-way-256998184",
+  "window": "voke-shops",
+  "format": "XX",
+  "address": "J. Tiškevičiaus g. 22",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/277267675",
+  "host": "building-osm-way-277267675",
+  "window": "burbiskes",
+  "format": "X",
+  "address": "Dariaus ir Girėno g. 19B",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/293186195",
+  "host": "building-osm-way-293186195",
+  "window": "salininkai-centre",
+  "format": "XX",
+  "address": "P. Žvirkos g. 1",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/334706001",
+  "host": "building-osm-way-334706001",
+  "window": "pilaite-centre",
+  "format": "XX",
+  "address": "Gilužio g. 5",
+  "height_m": 3.4,
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 10% of the footprint, lowest level 3.4 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/378304739",
+  "host": "building-osm-way-378304739",
+  "window": "turniskes-east",
+  "format": "X",
+  "address": "Nemenčinės pl. 33",
+  "entrance": [
+   25.3387658,
+   54.7346658
+  ],
+  "entrance_osm": "node/13565003309",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/517727277",
+  "host": "building-osm-way-517727277",
+  "window": "karoliniskes-blocks",
+  "format": "X",
+  "address": "Laisvės pr. 26",
+  "entrance": [
+   25.211101,
+   54.6899198
+  ],
+  "entrance_osm": "node/10996785653",
+  "height_m": 8.1
+ },
+ {
+  "premise": "way/518505832",
+  "host": "building-osm-way-518505832",
+  "window": "grigiskes-east",
+  "format": "XX",
+  "address": "Kovo 11-osios g. 38B",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/710485999",
+  "host": "building-osm-way-710485999",
+  "window": "petrulio",
+  "format": null,
+  "address": "Pergalės g. 40",
+  "entrance": [
+   25.4140633,
+   54.6817708
+  ],
+  "entrance_osm": "node/6520611183",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/756771724",
+  "host": "building-osm-way-756771724",
+  "window": "santaros-east",
+  "format": "XX",
+  "address": "Santaros g. 5",
+  "height_m": 2.1,
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 2% of the footprint, lowest level 2.1 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/918225699",
+  "host": "building-osm-way-918225699",
+  "window": "lazdyneliai",
+  "format": "X",
+  "address": "Lazdynėlių g. 23A",
+  "height_m": 13.0,
+  "hold": "the 2019 LAS does not show the building as mapped (roof returns over 9% of the footprint, lowest level 4.4 m): built or rebuilt after the survey"
+ },
+ {
+  "premise": "way/923065721",
+  "host": "building-osm-way-923065721",
+  "window": "liepkalnis-south",
+  "format": "XX",
+  "address": "Moravų g. 7",
+  "hold": "no municipal LAS coverage: the silhouette and height cannot be measured"
+ },
+ {
+  "premise": "way/1115952015",
+  "host": "building-osm-way-1115952015",
+  "window": "barsukyne",
+  "format": "X",
+  "address": "Centrinė g. 36",
+  "hold": "not in the chain's locator (possibly closed)"
+ }
+]
