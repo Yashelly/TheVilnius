@@ -12,6 +12,57 @@ Run `npm --prefix game run build` and `./city build AREA` before opening the pre
 
 The [Kudirka Square review](references/kudirka-square.md) documents the underground-garage correction, memorial and individual roof layouts in the central block.
 
+## Estimate panel apartment facades
+
+`scripts/panel_series.py` is an optional study for residential estates in Vilnius. It uses the
+[municipal panel housing survey](https://amiestas.lt/data/public/uploads/2025/06/pagrindinis_atnaujinkime-miesta-i-dalis-_-2024-11-22-_-patikslinta-po-viesinimo_.pdf#page=50)
+for the design families and its district maps for Lazdynai, Žirmūnai and Baltupiai. See also the
+[architecture guide for Viršuliškės and Karoliniškės](https://www.archfondas.lt/wp-content/uploads/2022/12/AEF_Vilniaus_miegamieji-rajonai.pdf#page=1),
+the [Justiniškės district history](https://www.15min.lt/gyvenimas/naujiena/keliones/ekskursija-po-vilniu-sigito-gedos-rajonas-justiniskes-1630-702601)
+and the [120V guide covering Pašilaičiai](https://visaginas.guide/serija-111-120v).
+
+| Estimated series | Study window | Shape and facade cues |
+|---|---|---|
+| 1-464A | Žirmūnai, 1963–67 | Five-storey straight slabs roughly 12 m deep, with projecting balconies |
+| 1-464LI | Lazdynai, Karoliniškės, Viršuliškės and Baltupiai, 1969–78 | Five- or nine-storey rows with repeated sections and recessed loggias, including angled five-storey pairs in Lazdynai |
+| 120V | Justiniškės and Pašilaičiai, 1982–90 | Five or nine floors with repeated setbacks and decorated concrete balcony panels |
+
+These are conservative study windows. The years and size tolerances exclude some real examples,
+especially transitional designs. The address must match a reviewed street and its geographic window.
+The [building register](https://data.gov.lt/datasets/2838/) must supply an observed panel wall, year
+and storey count consistent with the scene, with one registered multi-apartment purpose. A generic
+building tag requires a unique register match. An apartment block with a shop qualifies only when
+the activity layer attributes the mixed use to mapped premises in a residential building. The helper
+skips other uses, towers, known renovations, recorded finishes, special roof plans, conflicting facts
+and ambiguous outlines. It measures the WGS84 polygon in LKS-94 (EPSG:3346) and ignores minor bends
+when counting corners. A match estimates the series. Balcony placement, glazing and colour are
+illustrative. No subtype or renovation status can be inferred from this check.
+
+Run the study on the full building records of an **untiled** scene with the paired Tyaicoon engine
+on `PYTHONPATH`. The current city pin lacks the three new palettes. The regular city build stays
+unchanged. From the city root, set `AREA` to a built district and inspect the returned reasons before
+including any changes in a local preview.
+
+```python
+import json
+from pathlib import Path
+from scripts.panel_series import apply_series, classify
+
+scene = json.loads(Path("generated/AREA/scene.json").read_bytes())
+buildings = scene["buildings"]["features"]
+for i, building in enumerate(buildings):
+    match = classify(building)
+    if match:
+        print(building["id"], match["series"], match["reason"])
+        buildings[i] = apply_series(building, match)
+```
+
+The helper changes only the fabric decision and keeps the original facts. Buildings of the same
+estimated series in a study window share a fallback concrete colour. This keeps adjoining sections
+consistent across different building IDs and tile boundaries. The register does not establish the
+actual paint colour. Rebuild the render and inspection layers together from the same
+records. A scene with only render properties has insufficient evidence and yields no matches.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.
