@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import re
 from math import dist
 from pathlib import Path
 
@@ -27,8 +28,19 @@ _PLASTER = ("#d5d2c8", "#dbd8cf", "#cdcac2")
 _INSULATED = ("#e4dfd3", "#d9d9d3", "#dfd6c7", "#d7dcdb", "#dedbd1")
 
 
+def _address_labels(activity):
+    """A missing or malformed label makes the whole address set inconclusive."""
+    labels = set()
+    for address in activity.get("addresses") or []:
+        label = address.get("label") if isinstance(address, dict) else None
+        if not isinstance(label, str) or not label.strip():
+            return set()
+        labels.add(label)
+    return labels
+
+
 def _at_address(entry, activity):
-    if entry and {a.get("label") for a in (activity.get("addresses") or [])} == {entry["address"]}:
+    if entry and _address_labels(activity) == {entry["address"]}:
         return entry
     return None
 
@@ -175,8 +187,12 @@ def _observed(props):
 
 
 def _district(windows, activity, center):
-    streets = {a["label"].split(" g. ")[0] for a in activity.get("addresses") or []
-               if a.get("label") and " g. " in a["label"]}
+    streets = set()
+    for label in _address_labels(activity):
+        match = re.fullmatch(r"(.+) g\. [0-9]+[A-Za-z]?", label)
+        if not match:
+            return None
+        streets.add(match.group(1))
     if len(streets) != 1:
         return None
     for name, (west, south, east, north), allowed in windows:
@@ -247,7 +263,9 @@ def classify(feature):
     shape_points, date_points = 5, 3
     windows = _EARLY + _LOGGIA + _RELIEF
     completion = _at_address(_COMPLETIONS["projects"].get(feature["id"]), props["activity"])
-    if completion and ("renovated" in facts or props.get("finish") or "finish" in facts):
+    # Observed plaster is compatible with a completed project but cannot prove one.
+    if completion and ("renovated" in facts or props.get("finish")
+                       or facts.get("finish", {}).get("value") not in (None, "plaster")):
         completion = None
     if "renovated" in facts or completion:
         if not (18 <= length <= 160 and 10 <= depth <= 45 and fill >= .4):

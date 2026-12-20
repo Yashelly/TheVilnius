@@ -297,6 +297,19 @@ class PanelSeries(unittest.TestCase):
         self.assertIsNone(classify(feature))
 
     @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_recorded_plaster_keeps_an_independently_verified_completion(self):
+        for feature in (home(), plastered()):
+            feature["id"] = "building-osm-way-49047076"
+            feature["properties"]["activity"]["addresses"] = [dict(label="Minties g. 12")]
+            facts = deepcopy(feature["properties"]["fabric"]["facts"])
+            match = classify(feature)
+            self.assertEqual(match["family"], "panel-renovated")
+            fabric = apply_series(feature, match)["properties"]["fabric"]
+            self.assertEqual(fabric["facts"], facts)
+            self.assertEqual(fabric["renovation_project"]["completed"], "2025-06-11")
+            self.assertIn("amiestas.lt", fabric["renovation_project"]["source"])
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
     def test_plaster_is_written_without_changing_the_register_or_inputs(self):
         feature = plastered()
         before = deepcopy(feature)
@@ -333,7 +346,16 @@ class PanelSeries(unittest.TestCase):
         self.assertEqual((match["series"], match["score"]), ("120V", 8))
         # A transitional date and a marginal slab depth together need corroboration.
         self.assertIsNone(classify(home(box(0, 0, 71, 15), year=1979)))
-        self.assertEqual(classify(home(box(0, 0, 71, 15), **dict(LAZDYNAI, year=1979)))["score"], 8)
+        feature = home(box(0, 0, 71, 15), **dict(LAZDYNAI, year=1979))
+        self.assertEqual(classify(feature)["score"], 8)
+        addresses = feature["properties"]["activity"]["addresses"]
+        addresses.append(dict(label="Architektų g. 39A"))
+        self.assertEqual(classify(feature)["score"], 8)
+        for other in (dict(label="Laisvės pr. 39"), dict(label="Kita g. 39"), dict(label="Architektų pr. 39"),
+                      dict(label="Architektų g. "), dict(label="Architektų g. unknown"), {}, dict(label=42), None):
+            with self.subTest(other=other):
+                addresses[1] = other
+                self.assertIsNone(classify(feature))
 
     def test_tower_form_needs_a_compact_plan_and_no_series_number(self):
         for footprint, floors, year in ((TOWER, 10, 1991), (box(0, 0, 23, 16), 12, 1973)):

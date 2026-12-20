@@ -52,8 +52,9 @@ The score is a review checklist. It has no statistical interpretation. A match n
 
 - A matching plan earns five points. A slightly wider or narrower 1-464LI row earns four.
 - The year earns three points, reduced to two for transitional dates outside 1969–78 for 1-464LI or 1982–90 for 120V.
-- A supported floor count earns one point. Matching both a study window and one street within it adds one.
-  Buildings without that address evidence can qualify anywhere in the Vilnius scene and use `Vilnius` as the fallback.
+- A supported floor count earns one point. A study window adds one more if every address identifies the
+  same supported street. House numbers may differ. Missing or malformed labels, different streets and
+  other street suffixes withhold the point. Buildings can still qualify with `Vilnius` as the fallback.
 
 ### Finish and colour evidence
 
@@ -63,7 +64,8 @@ The score is a review checklist. It has no statistical interpretation. A match n
   or the [APVA project map](https://renomap.apva.lt/Vilniaus-miesto-57/)
   takes precedence over the historical layout. The extra entries in `configs/vilnius-panel-renovations.json`
   require both the building ID and a unique matching address. They fill gaps only after the same
-  register checks. The date and source stay in `fabric.renovation_project`, separate from `fabric.facts`.
+  register checks. A recorded plaster finish is compatible with a verified completion and stays in
+  `fabric.facts`. The project date and source stay in `fabric.renovation_project`.
 - At Naugarduko g. 55 the design sheet AE-2023-235965-TDP-SA.B-6 specifies a light grey tile near
   RAL 7035. Its screen colour is an approximation. The completion record does not verify installed colours.
 - Unrecorded colours are estimates. The helper replaces a previous renovation preset only when its
