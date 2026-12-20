@@ -207,12 +207,38 @@ def _dimensions(outline):
     box = list(metric.minimum_rotated_rectangle.exterior.coords)
     depth, length = sorted((dist(box[0], box[1]), dist(box[1], box[2])))
     corners = list(metric.simplify(0.35).exterior.coords)
-    span = max(dist(a, b) for a, b in zip(corners, corners[1:]))
-    return length, depth, metric.area / (length * depth), span, len(corners) - 1
+    edges = [dist(a, b) for a, b in zip(corners, corners[1:])]
+    return length, depth, metric.area / (length * depth), max(edges), edges
 
 
-def _additional_profile(year, floors, length, depth, fill, span, corners):
+def _early_rectangle(year, length, depth, center):
+    # Neither the short Žirmūnai rows nor the earliest rectangular plans
+    # establish a project number from the outline alone.
+    if 1967 <= year <= 1968:
+        return 35 <= length <= 37 and 11.5 <= depth <= 12.5
+    if 1959 <= year <= 1964 and 11.5 <= depth <= 13.6:
+        return (74 <= length <= 80 or
+                (57 <= length <= 62 and 25.23 <= center.x <= 25.27 and 54.66 <= center.y <= 54.69))
+    return False
+
+
+def _unequal_sections(length, span, edges):
+    # Look for the junction on both faces, including across the ring's starting
+    # vertex. A small end projection can shorten one long wall by up to 4 m.
+    if not (len(edges) in (8, 10) and 35 <= length - span <= 40
+            and (69 <= span <= 73 or 101 <= span <= 105)):
+        return False
+    ring = edges[-1:] + edges + edges[:1]
+    junctions = 0
+    for a, step, b in zip(ring, ring[1:], ring[2:]):
+        if 2 <= step <= 5 and 35 <= min(a, b) <= 40 and max(a, b) >= span - 4:
+            junctions += 1
+    return junctions == 2
+
+
+def _additional_profile(year, floors, length, depth, fill, span, edges):
     """Recognise longer rows after the usual use, register, roof and polygon checks."""
+    corners = len(edges)
     # Area divided by the long side gives the average occupied depth. It stays
     # close to a slab's depth even when offset wings widen the enclosing box.
     occupied = depth * fill
@@ -224,6 +250,9 @@ def _additional_profile(year, floors, length, depth, fill, span, corners):
                 and 7 <= span <= (15 if floors == 5 else 19)):
             return "120V", "stepped row with repeated setbacks"
     if floors == 5 and 1968 <= year <= 1978 and 11 <= occupied <= 13:
+        if (year <= 1971 and 14 <= depth <= 17 and 11.5 <= occupied <= 12.5
+                and _unequal_sections(length, span, edges)):
+            return "Offset row", "staggered row of unequal sections"
         # Two or three offset sections share a long wall module of roughly 39 m.
         if (14 <= depth <= 17 and 35 <= span <= 41 and 8 <= corners <= 24
                 and any(abs(length - count * span) <= 4 for count in (2, 3))):
@@ -255,12 +284,14 @@ def classify(feature):
         # Overall project extent, including areas outside all study windows.
         if not (25.02 <= center.x <= 25.49 and 54.56 <= center.y <= 54.84):
             return None
-        length, depth, fill, span, corners = _dimensions(outline)
+        length, depth, fill, span, edges = _dimensions(outline)
+        corners = len(edges)
     except (GEOSException, KeyError, TypeError, ValueError, ZeroDivisionError):
         return None
 
     facts = props["fabric"]["facts"]
     shape_points, date_points = 5, 3
+    label = None
     windows = _EARLY + _LOGGIA + _RELIEF
     completion = _at_address(_COMPLETIONS["projects"].get(feature["id"]), props["activity"])
     # Observed plaster is compatible with a completed project but cannot prove one.
@@ -295,12 +326,8 @@ def classify(feature):
           and span >= .8 * length and (55 <= length <= 62 or 90 <= length <= 97 or 118 <= length <= 123)):
         windows, series, family = _EARLY, "1-464A", "panel-balcony"
         form = "straight slab"
-    elif (floors == 5 and 1959 <= year <= 1964 and corners == 4 and fill >= .98
-          and 11.5 <= depth <= 13.6 and span >= .98 * length
-          and ((57 <= length <= 62 and 25.23 <= center.x <= 25.27 and 54.66 <= center.y <= 54.69)
-               or 74 <= length <= 80)):
-        # The first Naugarduko rows predate the later series. Similar longer
-        # plans recur elsewhere, so describe their form without a project number.
+    elif (floors == 5 and corners == 4 and fill >= .98 and span >= .98 * length
+          and _early_rectangle(year, length, depth, center)):
         windows, series, family = _EARLY, "Early slab", "panel-balcony"
         form = "early rectangular row"
         label = "Panel apartments, estimated early balcony layout"
@@ -310,7 +337,7 @@ def classify(feature):
         form = "stepped outline"
         if not 1982 <= year <= 1990:
             date_points = 2
-    elif extra := _additional_profile(year, floors, length, depth, fill, span, corners):
+    elif extra := _additional_profile(year, floors, length, depth, fill, span, edges):
         series, form = extra
         if series == "120V":
             windows, family = _RELIEF, "panel-relief"
@@ -318,6 +345,8 @@ def classify(feature):
                 date_points = 2
         else:
             windows, family = _LOGGIA, "panel-loggia"
+            if series == "Offset row":
+                label = "Panel apartments, estimated loggia layout on offset sections"
             if year == 1968:
                 date_points = 2
     elif 1968 <= year <= 1981:
@@ -343,7 +372,7 @@ def classify(feature):
     score = shape_points + date_points + 1 + bonus
     if score < 8:
         return None
-    if series not in ("Tower", "Renovated", "Early slab"):
+    if label is None:
         label = f"Panel apartments, estimated {series} series"
     district = district or "Vilnius"
     reason = (f"{district}, {year} (+{date_points}), {floors} floors (+1), "

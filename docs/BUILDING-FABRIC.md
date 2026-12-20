@@ -28,7 +28,8 @@ plans. The dimensions and date windows below are working estimates for matching 
 
 | Estimate | Candidate years | Required cues |
 |---|---|---|
-| Early slab | 1959–64 | Five floors and a narrow rectangular plan, including early Naugarduko rows. The exact series is unknown |
+| Early slab | 1959–64 or 1967–68 | Five floors and a narrow rectangular plan, including early Naugarduko rows and later short rows about 36 m long. The exact series is unknown |
+| Offset row | 1968–71 | Five floors with a short section and a longer one. Both long walls must step at the junction. The loggias are an estimate without a series number |
 | 1-464A | 1963–68 | Five floors and a straight row roughly 12 m deep with four, six or eight sections |
 | 1-464LI | 1968–81 | Five or nine floors with repeating sections, including staggered and angled five-storey wings |
 | 120V | 1978–91 | Five or nine floors with repeated setbacks and short wall spans |

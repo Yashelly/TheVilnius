@@ -357,6 +357,59 @@ class PanelSeries(unittest.TestCase):
                 addresses[1] = other
                 self.assertIsNone(classify(feature))
 
+    def test_short_early_rows_require_a_rectangular_five_storey_plan(self):
+        short = box(0, 0, 35.8, 12)
+        for year in (1967, 1968):
+            match = classify(home(rotate(short, 31), year=year))
+            self.assertEqual((match["series"], match["family"]), ("Early slab", "panel-balcony"))
+            self.assertNotIn("series", match["label"])
+        for outline, year, floors in (
+            (short, 1966, 5), (short, 1969, 5), (short, 1967, 9),
+            (box(0, 0, 34.9, 12), 1967, 5), (box(0, 0, 37.1, 12), 1967, 5),
+            (box(0, 0, 35.8, 12.6), 1967, 5), (short.difference(box(0, 0, 1, 1)), 1967, 5),
+        ):
+            with self.subTest(outline=outline, year=year, floors=floors):
+                self.assertIsNone(classify(home(outline, year=year, floors=floors)))
+
+    def test_unequal_sections_need_a_matching_step_on_both_faces(self):
+        short = box(0, 0, 39, 12)
+        pair = short.union(box(39, 4, 110, 16))
+        for outline, year in (
+            (box(0, 0, 35.7, 12).union(box(35.7, 2.5, 107, 14.5)), 1968),
+            (pair, 1969), (pair.union(box(107, 1, 110, 4)), 1970),
+            (short.union(box(39, 4, 142, 16)), 1971),
+        ):
+            with self.subTest(outline=outline, year=year):
+                points = list(outline.exterior.coords)[:-1]
+                for ring in (points, list(reversed(points[2:] + points[:2]))):
+                    match = classify(home(rotate(Polygon(ring), 32), year=year))
+                    self.assertEqual((match["series"], match["family"]), ("Offset row", "panel-loggia"))
+                    self.assertNotIn("series", match["label"])
+        for outline, year, floors in (
+            (pair, 1967, 5), (pair, 1972, 5), (pair, 1970, 9),
+            (short.union(box(39, 4, 106, 16)), 1970, 5),
+            (short.union(box(39, 6, 110, 18)), 1970, 5),
+            (pair.difference(box(0, 10, 8, 12)), 1970, 5),
+        ):
+            with self.subTest(outline=outline, year=year, floors=floors):
+                self.assertIsNone(classify(home(outline, year=year, floors=floors)))
+
+    def test_new_row_plans_respect_register_and_finish_evidence(self):
+        pair = box(0, 0, 39, 12).union(box(39, 4, 110, 16))
+        for outline, year in ((box(0, 0, 35.8, 12), 1967), (pair, 1970)):
+            with self.subTest(year=year):
+                feature = home(outline, year=year)
+                fabric = feature["properties"]["fabric"]
+                facts = fabric["facts"]
+                facts["renovated"] = dict(value=True, source="lt-ntr-register", status="Observed")
+                self.assertEqual(classify(feature)["family"], "panel-renovated")
+                del facts["renovated"]
+                fabric.update(family="rendered", rule="register-rendered-block", evidence="Derived")
+                facts["finish"] = dict(value="plaster", source="lt-ntr-register", status="Observed")
+                self.assertEqual(classify(feature)["wall_finish"], "plaster")
+                facts["wall"]["conflict"] = True
+                self.assertIsNone(classify(feature))
+
     def test_tower_form_needs_a_compact_plan_and_no_series_number(self):
         for footprint, floors, year in ((TOWER, 10, 1991), (box(0, 0, 23, 16), 12, 1973)):
             match = classify(home(rotate(footprint, 35), year=year, floors=floors))
