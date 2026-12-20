@@ -21,47 +21,52 @@ for the design families and its district maps for Lazdynai, Žirmūnai and Baltu
 the [Justiniškės district history](https://www.15min.lt/gyvenimas/naujiena/keliones/ekskursija-po-vilniu-sigito-gedos-rajonas-justiniskes-1630-702601)
 and the [120V guide covering Pašilaičiai](https://visaginas.guide/serija-111-120v).
 
-| Estimated series | Study window | Shape and facade cues |
+The [municipal guide, page 8](https://amiestas.lt/data/public/uploads/2025/06/pagrindinis_atnaujinkime-miesta-i-dalis-_-2024-11-22-_-patikslinta-po-viesinimo_.pdf#page=8)
+describes the five-storey 1-464A rows. The [housing study, page 15](https://lsta.lt/files/events/2016-04-13%20LRS%20Energetikos%20kom/5%20R%20Savicko%20studija%20del%20vidaus%20sistemu.pdf#page=15)
+places the start of construction in Šeškinė in 1978. These references describe estates and typical
+plans. The dimensions and date windows below are working estimates for matching local footprints.
+
+| Estimate | Candidate years | Required cues |
 |---|---|---|
-| 1-464A | Žirmūnai, 1963–67 | Five-storey straight slabs roughly 12 m deep, with projecting balconies |
-| 1-464LI | Lazdynai, Karoliniškės, Viršuliškės and Baltupiai, 1969–78 | Five- or nine-storey rows with repeated sections and recessed loggias, including angled five-storey pairs in Lazdynai |
-| 120V | Justiniškės and Pašilaičiai, 1982–90 | Five or nine floors with repeated setbacks and decorated concrete balcony panels |
+| 1-464A | 1963–68 | Five floors and a straight row roughly 12 m deep with four, six or eight sections |
+| 1-464LI | 1968–81 | Five or nine floors with repeating sections, or a five-storey angled pair of wings |
+| 120V | 1978–91 | Five or nine floors with repeated setbacks and short wall spans |
+| Tower | 1969–78 or 1982–91 | Compact twelve-storey rectangle or compact ten-storey stepped plan respectively |
+| Renovated | 1955–91 | Plausible apartment footprint with five, nine, ten or twelve floors and a positive register renovation flag |
 
-These are conservative study windows. The years and size tolerances exclude some real examples,
-especially transitional designs. The address must match a reviewed street and its geographic window.
 The [building register](https://data.gov.lt/datasets/2838/) must supply an observed panel wall, year
-and storey count consistent with the scene, with one registered multi-apartment purpose. A generic
-building tag requires a unique register match. An apartment block with a shop qualifies only when
-the activity layer attributes the mixed use to mapped premises in a residential building. The helper
-skips other uses, towers, known renovations, recorded finishes, special roof plans, conflicting facts
-and ambiguous outlines. It measures the WGS84 polygon in LKS-94 (EPSG:3346) and ignores minor bends
-when counting corners. A match estimates the series. Balcony placement, glazing and colour are
-illustrative. No subtype or renovation status can be inferred from this check.
+and storey count consistent with the scene, with one registered multi-apartment purpose. Untyped
+cadastre outlines and generic building tags require a unique register match. An apartment block with a
+shop qualifies only if the activity layer attributes the mixed use to mapped premises in that block. The study
+skips reviewed buildings, special roof plans, conflicting facts, mapped finishes and ambiguous outlines.
+It measures the WGS84 polygon in LKS-94 (EPSG:3346) and ignores minor bends when counting corners.
 
-Run the study on the full building records of an **untiled** scene with the paired Tyaicoon engine
-on `PYTHONPATH`. The current city pin lacks the three new palettes. The regular city build stays
-unchanged. From the city root, set `AREA` to a built district and inspect the returned reasons before
-including any changes in a local preview.
+The score is a review checklist. It has no statistical interpretation. A match needs at least eight points.
 
-```python
-import json
-from pathlib import Path
-from scripts.panel_series import apply_series, classify
+- A matching plan earns five points. A slightly wider or narrower 1-464LI row earns four.
+- The year earns three points, reduced to two for transitional dates outside 1969–78 for 1-464LI or 1982–90 for 120V.
+- A supported floor count earns one point. Matching both a study window and one street within it adds one.
+  Buildings without that address evidence can qualify anywhere in the Vilnius scene and use `Vilnius` as the fallback.
 
-scene = json.loads(Path("generated/AREA/scene.json").read_bytes())
-buildings = scene["buildings"]["features"]
-for i, building in enumerate(buildings):
-    match = classify(building)
-    if match:
-        print(building["id"], match["series"], match["reason"])
-        buildings[i] = apply_series(building, match)
+A positive register renovation flag takes precedence over a historical design. It remains an estimate.
+The helper preserves the city's existing renovation colour and any compatible register plaster record.
+It skips other recorded finishes. Neither the renovation nor the tower category assigns a series number.
+Balconies, glazing and fallback colours are illustrative. Buildings of the same family in the same study
+window share a fallback tone so adjacent sections do not change colour across building IDs or tile boundaries.
+
+Run the study on the full building records of an **untiled** scene before generating the render and
+inspection layers. Replace `AREA` with a built district. The first command only prints one JSON record
+per match with its ID, score and reasons. The second writes a separate scene and refuses to overwrite a file.
+
+```sh
+python scripts/panel_series.py generated/AREA/scene.json
+python scripts/panel_series.py generated/AREA/scene.json --output generated/AREA/panel-preview.json
 ```
 
-The helper changes only the fabric decision and keeps the original facts. Buildings of the same
-estimated series in a study window share a fallback concrete colour. This keeps adjoining sections
-consistent across different building IDs and tile boundaries. The register does not establish the
-actual paint colour. Rebuild the render and inspection layers together from the same
-records. A scene with only render properties has insufficient evidence and yields no matches.
+The optional output requires the paired Tyaicoon engine on `PYTHONPATH` because the current city pin
+lacks the five palettes. The regular city build stays unchanged. The command skips targets already in
+`scene.architecture` and changes only the fabric decision, keeping the survey facts. Render-only properties
+lack the full evidence and yield no matches. Rebuild the render and inspection layers from the same scene.
 
 ## Roof recognition review
 
