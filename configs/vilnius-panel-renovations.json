@@ -38,6 +38,16 @@
     "building-osm-way-149145295": {
       "address": "Laisvės pr. 39",
       "completed": "2025-12-20"
+    },
+    "building-osm-way-38884072": {
+      "address": "Birželio 23-iosios g. 11",
+      "completed": "2026-05-21",
+      "source": "https://renomap.apva.lt/project-VIJ81168/"
+    },
+    "building-osm-way-52091520": {
+      "address": "Žirmūnų g. 91",
+      "completed": "2026-08-26",
+      "source": "https://renomap.apva.lt/project-VIJ81230/"
     }
   }
 }

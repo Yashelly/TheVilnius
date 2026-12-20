@@ -165,6 +165,85 @@ class PanelSeries(unittest.TestCase):
         self.assertEqual(fabric["facts"], props["fabric"]["facts"])
         self.assertNotIn("renovated", fabric["facts"])
 
+    def test_completion_keeps_its_own_project_link(self):
+        feature = home(street="Žirmūnų", year=1966)
+        feature["id"] = "building-osm-way-52091520"
+        feature["properties"]["activity"]["addresses"] = [dict(label="Žirmūnų g. 91")]
+        match = classify(feature)
+        self.assertEqual(match["family"], "panel-renovated")
+        self.assertEqual(match["completion"]["source"], "https://renomap.apva.lt/project-VIJ81230/")
+        self.assertNotIn("photo", match)
+
+    def test_photo_requires_a_unique_address_and_the_reviewed_building(self):
+        feature = home(box(0, 0, 77, 12))
+        feature["id"] = "building-osm-way-000"
+        addresses = feature["properties"]["activity"]["addresses"]
+        addresses[:] = [dict(label="Apkasų g. 9")] * 2
+        self.assertNotIn("photo", classify(feature))
+        photos = json.loads((Path(__file__).parents[1] / "configs/vilnius-panel-colours.json").read_bytes())
+        feature["id"] = next(k for k, v in photos.items() if v["address"] == "Apkasų g. 9")
+        self.assertIn("APVA", classify(feature)["photo"]["reference"])
+        addresses.append(dict(label="Apkasų g. 11"))
+        self.assertNotIn("photo", classify(feature))
+        addresses.pop()
+        props = feature["properties"]
+        props["year_built"] = props["fabric"]["facts"]["year_built"]["value"] = 1963
+        self.assertNotIn("photo", classify(feature))
+        props["year_built"] = props["fabric"]["facts"]["year_built"]["value"] = 1964
+        props["fabric"]["facts"]["wall_colour"] = dict(value="grey")
+        self.assertNotIn("photo", classify(feature))
+        del props["fabric"]["facts"]["wall_colour"]
+        props["fabric"]["facts"]["renovated"] = dict(source="lt-ntr-register", value=True, status="Observed")
+        self.assertEqual(classify(feature)["family"], "panel-renovated")
+        self.assertNotIn("photo", classify(feature))
+
+    @unittest.skipUnless("panel-tower" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_painted_tower_end_does_not_change_wall_or_register(self):
+        tower = home(box(0, 0, 23, 16), year=1975, floors=12)
+        tower["id"] = "building-osm-way-149145299"
+        base = apply_series(tower, classify(tower))["properties"]["fabric"]
+        tower["properties"]["activity"]["addresses"] = [dict(label="Laisvės pr. 40")]
+        match = classify(tower)
+        painted = apply_series(tower, match)["properties"]["fabric"]
+        self.assertEqual(painted["wall_color"], base["wall_color"])
+        self.assertEqual(painted["gable_color"], match["photo"]["gable_color"])
+        self.assertEqual(painted["colour_reference"]["source"], match["photo"]["source"])
+        self.assertEqual(painted["facts"], base["facts"])
+        self.assertEqual(painted["evidence"], "Estimated")
+        tower["properties"]["fabric"]["gable_color"] = "#bb8866"
+        self.assertNotIn("photo", classify(tower))
+        with self.assertRaises(ValueError):
+            apply_series(tower, match)
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_renovation_photos_respect_known_paint_and_newer_work(self):
+        feature = renovated()
+        feature["id"] = "building-osm-way-39122211"
+        props = feature["properties"]
+        props["year_built"] = props["fabric"]["facts"]["year_built"]["value"] = 1961
+        props["activity"]["addresses"] = [dict(label="Vytenio g. 39")]
+        props["fabric"]["facts"]["renovated_year"]["value"] = 2019
+        self.assertNotIn("photo", classify(feature))
+        props["fabric"]["wall_color"] = "#c4d1da"
+        match = classify(feature)
+        result = apply_series(feature, match)["properties"]["fabric"]
+        self.assertEqual(result["wall_color"], match["photo"]["wall_color"])
+        props["fabric"]["facts"]["renovated_year"]["value"] = 2025
+        self.assertNotIn("photo", classify(feature))
+
+    def test_photo_references_are_traceable_and_only_use_full_colour_codes(self):
+        photos = json.loads((Path(__file__).parents[1] / "configs/vilnius-panel-colours.json").read_bytes())
+        for key, row in photos.items():
+            with self.subTest(key=key):
+                self.assertTrue(row["source"].startswith("https://"))
+                self.assertTrue(row["reference"] and row["address"])
+                self.assertIn(row["family"], {"panel-balcony", "panel-loggia", "panel-tower",
+                                             "panel-relief", "panel-renovated"})
+                keys = {"wall_color", "gable_color"}.intersection(row)
+                self.assertTrue(keys)
+                for field in keys:
+                    self.assertRegex(row[field], "^#[0-9a-f]{6}$")
+
     @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
     def test_unlisted_streets_and_addressless_sections_agree(self):
         tones = set()

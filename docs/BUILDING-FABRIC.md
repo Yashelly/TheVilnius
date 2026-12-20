@@ -60,6 +60,7 @@ The score is a review checklist. It has no statistical interpretation. A match n
 - With a recorded plaster finish and a matching plan, keep the windows and balconies and cover the
   concrete joints. Plaster alone does not establish a renovation.
 - A positive register flag or a matching entry in the [completed projects list](https://amiestas.lt/igyvendinti-projektai/renovuoti-daugiabuciai/105)
+  or the [APVA project map](https://renomap.apva.lt/Vilniaus-miesto-57/)
   takes precedence over the historical layout. The extra entries in `configs/vilnius-panel-renovations.json`
   require both the building ID and a unique matching address. They fill gaps only after the same
   register checks. The date and source stay in `fabric.renovation_project`, separate from `fabric.facts`.
@@ -69,6 +70,34 @@ The score is a review checklist. It has no statistical interpretation. A match n
   rule, variant and ID-based colour agree. It preserves other existing paint. Plastered and renovated
   sections use muted fallback tones shared by street in the study areas and by finish elsewhere.
   Balcony details and glazing remain estimates. Towers and renovated blocks have no inferred series number.
+
+### Reviewing street photographs
+
+`configs/vilnius-panel-colours.json` holds a small, manually reviewed set of colour estimates.
+Every entry needs the same footprint ID, unique address, construction year, floor count, facade
+family and registered renovation year (including a missing year). An existing paint choice takes
+precedence. A separate completion record also takes precedence over a pre-renovation photograph.
+If the engine is unavailable during a dry run, the helper keeps any old preset it cannot verify.
+
+Check the source link and compare the building outline, storeys, street signs and neighbouring
+buildings. A camera heading can follow the photographer's route. For APVA projects, check that
+the project point falls inside the footprint. The cited investment plan pictures show the building
+**before** work. The project date is not a capture date. Use ordinary daylight images when comparing
+the [city's examples of completed work](https://vilnius.lt/savivaldybe/daugiabuciu-valdymas/pastatu-renovacijos-nauda).
+
+Sample several clear wall patches between windows. Compare their median colours across views
+where possible. Avoid cast shadows, reflected sky, tree cover and coloured balcony fronts. Pick a
+nearby shared tone to account for lighting and limit texture layers. Use `gable_color` on its own
+when only the blank ends have a distinctive paint. The engine repeats this estimate on both ends
+at close and medium range. The distant shell keeps the main wall colour. The inspection layer
+stores the source in `fabric.colour_reference`. The build reads no remote imagery.
+
+The [Panoramax](https://docs.panoramax.fr/federated-catalog/#pictures-and-metadata-licenses)
+photographs by VietovesLt (2016) and Jurkis (2025) are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The colour estimates derived
+from those pictures are provided under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Keep the photographer, date and source link with the estimates. The older views may predate
+repainting. No source photographs are included in the repository.
 
 Run the study on the full building records of an **untiled** scene before generating the render and
 inspection layers. Replace `AREA` with a built district. The first command only prints one JSON record

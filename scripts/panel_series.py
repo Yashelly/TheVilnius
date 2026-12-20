@@ -16,7 +16,9 @@ _METRIC = Transformer.from_crs(4326, 3346, always_xy=True)
 
 # A small set of completed projects where the register had no renovation flag.
 # Require both identifiers so an address or a superseded footprint alone cannot select a project.
-_COMPLETIONS = json.loads((Path(__file__).resolve().parents[1] / "configs" / "vilnius-panel-renovations.json").read_bytes())
+_CONFIGS = Path(__file__).resolve().parents[1] / "configs"
+_COMPLETIONS = json.loads((_CONFIGS / "vilnius-panel-renovations.json").read_bytes())
+_PHOTOS = json.loads((_CONFIGS / "vilnius-panel-colours.json").read_bytes())
 
 # The original renovated-apartment-block preset used this exact sequence by ID.
 # Only replace a reproducible preset choice. Any other recorded colour takes precedence.
@@ -25,11 +27,43 @@ _PLASTER = ("#d5d2c8", "#dbd8cf", "#cdcac2")
 _INSULATED = ("#e4dfd3", "#d9d9d3", "#dfd6c7", "#d7dcdb", "#dedbd1")
 
 
-def _completion(identifier, activity):
-    project = _COMPLETIONS["projects"].get(identifier)
-    if project and {a.get("label") for a in (activity.get("addresses") or [])} == {project["address"]}:
-        return project
+def _at_address(entry, activity):
+    if entry and {a.get("label") for a in (activity.get("addresses") or [])} == {entry["address"]}:
+        return entry
     return None
+
+
+def _existing_color(feature):
+    fabric = feature["properties"]["fabric"]
+    color = fabric.get("wall_color")
+    if (not color or fabric.get("rule") != "register-renovated-block" or color not in _OLD_PRESET
+            or any(k in fabric["facts"] for k in ("color", "wall_color", "colour", "wall_colour"))):
+        return color
+    # Standalone review cannot verify a preset without the engine. Keep the existing paint.
+    try:
+        from harness.city_classify import seed_for
+    except ModuleNotFoundError as error:
+        if error.name not in ("harness", "harness.city_classify"):
+            raise
+        return color
+    return None if color == _OLD_PRESET[seed_for(feature["id"]) % len(_OLD_PRESET)] else color
+
+
+def _photo_estimate(feature, family):
+    props = feature["properties"]
+    photo = _at_address(_PHOTOS.get(feature["id"]), props["activity"])
+    if not photo:
+        return None
+    fabric = props["fabric"]
+    facts = fabric["facts"]
+    # A new renovation or a different building on the same plot invalidates the review.
+    if (photo["family"] != family or photo["floors"] != props["floors"]
+            or photo["year_built"] != props["year_built"]
+            or photo.get("renovated_year") != facts.get("renovated_year", {}).get("value")
+            or fabric.get("gable_color") or _existing_color(feature)
+            or any(key in facts for key in ("color", "colour", "wall_color", "wall_colour", "gable_color"))):
+        return None
+    return {k: photo[k] for k in ("wall_color", "gable_color", "source", "reference") if k in photo}
 
 
 # Study windows and street corridors give one supporting point. Several streets cross
@@ -212,7 +246,7 @@ def classify(feature):
     facts = props["fabric"]["facts"]
     shape_points, date_points = 5, 3
     windows = _EARLY + _LOGGIA + _RELIEF
-    completion = _completion(feature["id"], props["activity"])
+    completion = _at_address(_COMPLETIONS["projects"].get(feature["id"]), props["activity"])
     if completion and ("renovated" in facts or props.get("finish") or "finish" in facts):
         completion = None
     if "renovated" in facts or completion:
@@ -222,7 +256,7 @@ def classify(feature):
         label = "Panel apartments, estimated renovation"
         form = "register renovation flag"
         if completion:
-            form = f"Amiestas completion on {completion['completed']}"
+            form = f"documented completion on {completion['completed']}"
             label = f"Panel apartments, estimated facade after renovation ({completion['completed'][:4]})"
         elif "renovated_year" in facts:
             form += f" ({facts['renovated_year']['value']})"
@@ -298,7 +332,10 @@ def classify(feature):
               f"{form}, {length:.1f} × {depth:.1f} m (+{shape_points}), street and window (+{bonus})")
     result = dict(series=series, family=family, district=district, score=score, label=label, reason=reason)
     if completion:
-        result["completion"] = dict(completion, source=_COMPLETIONS["source"])
+        result["completion"] = {"source": _COMPLETIONS["source"], **completion}
+    elif photo := _photo_estimate(feature, family):
+        result["photo"] = photo
+        result["reason"] += ", colour estimated from a photograph"
     if family != "panel-renovated" and facts.get("finish", {}).get("value") == "plaster":
         result["wall_finish"] = "plaster"
         result["reason"] += ", recorded plaster finish"
@@ -318,12 +355,9 @@ def apply_series(feature, match):
     if family not in WALL_PALETTES:
         raise ValueError(f"The paired Tyaicoon engine with the {family} palette is required")
     props = feature["properties"]
-    previous = props["fabric"]
-    color = previous.get("wall_color")
-    if (previous.get("rule") == "register-renovated-block"
-            and color == _OLD_PRESET[seed_for(feature["id"]) % len(_OLD_PRESET)]
-            and not any(k in previous["facts"] for k in ("color", "wall_color", "colour", "wall_colour"))):
-        color = None
+    color = _existing_color(feature)
+    if "photo" in match:
+        color = match["photo"].get("wall_color")
     if not color and "completion" in match:
         color = match["completion"].get("design_wall_color")
     if not color:
@@ -342,6 +376,11 @@ def apply_series(feature, match):
     if "completion" in match:
         # Keep external evidence in the inspection record, separate from the register.
         fabric["renovation_project"] = dict(match["completion"])
+    if "photo" in match:
+        photo = match["photo"]
+        fabric["colour_reference"] = {k: photo[k] for k in ("source", "reference")}
+        if "gable_color" in photo:
+            fabric["gable_color"] = photo["gable_color"]
     if "wall_finish" in match:
         fabric["wall_finish"] = match["wall_finish"]
     fabric.pop("basis", None)

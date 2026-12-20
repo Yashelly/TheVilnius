@@ -1,0 +1,202 @@
+{
+  "building-osm-way-112712974": {
+    "address": "Žirmūnų g. 22",
+    "year_built": 1965,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#b6b6b3",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01287/",
+    "reference": "APVA, before renovation, photo 3"
+  },
+  "building-osm-way-149145299": {
+    "address": "Laisvės pr. 40",
+    "year_built": 1975,
+    "floors": 12,
+    "family": "panel-tower",
+    "gable_color": "#a65e50",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02012/",
+    "reference": "APVA, before renovation, photos 1 and 2"
+  },
+  "building-osm-way-38883666": {
+    "address": "Birželio 23-iosios g. 2",
+    "year_built": 1960,
+    "floors": 5,
+    "family": "panel-renovated",
+    "wall_color": "#d9d9d3",
+    "source": "https://panoramax.openstreetmap.fr/derivates/1f/8e/7b/fa/9e72-4d41-aa9e-2624b6da58b6/sd.jpg",
+    "reference": "Panoramax, Jurkis, 2025-08-26, CC BY-SA 4.0"
+  },
+  "building-osm-way-38907943": {
+    "address": "Birželio 23-iosios g. 8",
+    "year_built": 1960,
+    "floors": 5,
+    "family": "panel-renovated",
+    "wall_color": "#ccd0d1",
+    "source": "https://panoramax.openstreetmap.fr/derivates/7e/1d/e4/e7/f7ee-4ce9-befb-957ccd9088d7/sd.jpg",
+    "reference": "Panoramax, Jurkis, 2025-08-26, CC BY-SA 4.0"
+  },
+  "building-osm-way-39122033": {
+    "address": "Vytenio g. 29",
+    "year_built": 1961,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#bcb4a7",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01227/",
+    "reference": "APVA, before renovation, photo 1"
+  },
+  "building-osm-way-39122211": {
+    "address": "Vytenio g. 39",
+    "year_built": 1961,
+    "floors": 5,
+    "family": "panel-renovated",
+    "renovated_year": 2019,
+    "wall_color": "#d9d9d3",
+    "source": "https://vilnius.lt/savivaldybe/daugiabuciu-valdymas/pastatu-renovacijos-nauda",
+    "reference": "City of Vilnius, daylight photograph after renovation"
+  },
+  "building-osm-way-51694028": {
+    "address": "Geležinio Vilko g. 17",
+    "year_built": 1962,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#c4b197",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02102/",
+    "reference": "APVA, before renovation, photo 1"
+  },
+  "building-osm-way-51694047": {
+    "address": "Savanorių pr. 37",
+    "year_built": 1962,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#b6b6b3",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02007/",
+    "reference": "APVA, before renovation, photos 1 and 2"
+  },
+  "building-osm-way-52002268": {
+    "address": "P. Vileišio g. 27",
+    "year_built": 1963,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#bcb4a7",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01672/",
+    "reference": "APVA, before renovation, photo 4"
+  },
+  "building-osm-way-52032859": {
+    "address": "Architektų g. 90",
+    "year_built": 1970,
+    "floors": 5,
+    "family": "panel-loggia",
+    "wall_color": "#cec1aa",
+    "source": "https://panoramax.openstreetmap.fr/derivates/66/01/1c/a6/db10-4e28-be79-4ec555629d9a/sd.jpg",
+    "reference": "Panoramax, VietovesLt, 2016-10-16, CC BY-SA 4.0"
+  },
+  "building-osm-way-52074228": {
+    "address": "Apkasų g. 9",
+    "year_built": 1964,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#b6b6b3",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01280/",
+    "reference": "APVA, before renovation, photos 1 and 2"
+  },
+  "building-osm-way-52092273": {
+    "address": "V. Pietario g. 6",
+    "year_built": 1963,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#c4b197",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01417/",
+    "reference": "APVA, before renovation, photo 1"
+  },
+  "building-osm-way-52098578": {
+    "address": "S. Konarskio g. 10",
+    "year_built": 1987,
+    "floors": 5,
+    "family": "panel-renovated",
+    "renovated_year": 2016,
+    "wall_color": "#ccd0d1",
+    "source": "https://vilnius.lt/savivaldybe/daugiabuciu-valdymas/pastatu-renovacijos-nauda",
+    "reference": "City of Vilnius, daylight photograph after renovation"
+  },
+  "building-osm-way-53074484": {
+    "address": "Žirmūnų g. 20",
+    "year_built": 1965,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#bcb4a7",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01286/",
+    "reference": "APVA, before renovation, photo 4"
+  },
+  "building-osm-way-53237604": {
+    "address": "Architektų g. 33",
+    "year_built": 1978,
+    "floors": 5,
+    "family": "panel-loggia",
+    "wall_color": "#c7c5be",
+    "source": "https://panoramax.openstreetmap.fr/derivates/4a/4e/34/48/166d-4461-b40c-3b23ea4568f5/sd.jpg",
+    "reference": "Panoramax, VietovesLt, 2016-10-16, CC BY-SA 4.0"
+  },
+  "building-osm-way-58924779": {
+    "address": "Didlaukio g. 76",
+    "year_built": 1978,
+    "floors": 5,
+    "family": "panel-loggia",
+    "gable_color": "#a65e45",
+    "source": "https://panoramax.openstreetmap.fr/derivates/da/0d/42/ee/9c32-4888-9aa0-b21497abb2dd/sd.jpg",
+    "reference": "Panoramax, VietovesLt, 2016-05-27, CC BY-SA 4.0"
+  },
+  "building-osm-way-58924787": {
+    "address": "Didlaukio g. 25",
+    "year_built": 1978,
+    "floors": 5,
+    "family": "panel-loggia",
+    "gable_color": "#ab543c",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02463/",
+    "reference": "APVA, before renovation, photos 1 and 2"
+  },
+  "building-osm-way-60491334": {
+    "address": "Viršuliškių g. 61",
+    "year_built": 1976,
+    "floors": 9,
+    "family": "panel-loggia",
+    "wall_color": "#c5c3bd",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02536/",
+    "reference": "APVA, before renovation, photo 4"
+  },
+  "building-osm-way-60558658": {
+    "address": "Viršuliškių g. 17",
+    "year_built": 1979,
+    "floors": 5,
+    "family": "panel-loggia",
+    "wall_color": "#cec1aa",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02339/",
+    "reference": "APVA, before renovation, photos 1 and 2"
+  },
+  "building-osm-way-96820252": {
+    "address": "Minties g. 11",
+    "year_built": 1967,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#bcb4a7",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01376/",
+    "reference": "APVA, before renovation, photo 1"
+  },
+  "building-osm-way-98417882": {
+    "address": "Gelvonų g. 56",
+    "year_built": 1981,
+    "floors": 9,
+    "family": "panel-relief",
+    "wall_color": "#bcb4a7",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-01881/",
+    "reference": "APVA, before renovation, photo 1"
+  },
+  "building-osm-way-99299419": {
+    "address": "Didlaukio g. 74",
+    "year_built": 1978,
+    "floors": 9,
+    "family": "panel-loggia",
+    "gable_color": "#a65e45",
+    "source": "https://panoramax.openstreetmap.fr/derivates/fc/d3/34/ff/cc0e-4c80-bbe9-fd4764760f19/sd.jpg",
+    "reference": "Panoramax, VietovesLt, 2016-05-27, CC BY-SA 4.0"
+  }
+}
