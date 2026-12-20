@@ -12,12 +12,13 @@ from pyproj import Transformer
 from shapely import transform
 from shapely.affinity import rotate, translate
 from shapely.geometry import Polygon, box, mapping
+from shapely.ops import unary_union
 
 from scripts.panel_series import apply_series, classify, main
 
 
 if find_spec("harness.city_classify"):
-    from harness.city_classify import WALL_PALETTES
+    from harness.city_classify import WALL_PALETTES, seed_for
 else:
     WALL_PALETTES = {}
 
@@ -46,6 +47,19 @@ STEPPED = Polygon([(0, 0), (5, 0), (5, 2), (10, 2), (10, 0), (15, 0), (15, 2), (
 TOWER = Polygon([(0, 0), (8, 0), (8, 2), (15, 2), (15, 0), (23, 0), (23, 6), (20, 6), (20, 12),
                  (23, 12), (23, 18), (15, 18), (15, 16), (8, 16), (8, 18), (0, 18), (0, 12),
                  (3, 12), (3, 6), (0, 6)])
+
+
+def offset_row(width, offsets):
+    """Join 12 m deep sections along the street, offsetting each front wall."""
+    return unary_union([box(i * width, y, (i + 1) * width, y + 12) for i, y in enumerate(offsets)])
+
+
+def plastered():
+    feature = home()
+    fabric = feature["properties"]["fabric"]
+    fabric.update(family="rendered", rule="register-rendered-block", evidence="Derived", basis="finish")
+    fabric["facts"]["finish"] = dict(source="lt-ntr-register", value="plaster", status="Observed")
+    return feature
 
 
 def renovated():
@@ -84,12 +98,150 @@ class PanelSeries(unittest.TestCase):
     def test_age_or_location_alone_cannot_decide(self):
         for feature in (
             home(year=1962), home(floors=9), home(year=1970), home(center=(24.0, 55.0)),
-            home(box(0, 0, 77, 12)), home(box(0, 0, 58, 20)),
+            home(box(0, 0, 77, 12), year=1967), home(box(0, 0, 58, 20)),
             home(box(0, 0, 39, 12), floors=12, **LAZDYNAI),
             home(box(0, 0, 23, 15), **JUSTINISKES),
             home(STEPPED, **dict(JUSTINISKES, year=1977)),
         ):
             self.assertIsNone(classify(feature))
+
+    def test_multi_section_plans(self):
+        angled = Polygon([(0, 0), (74, 0), (106, 22.4), (99.1, 32.2), (70.2, 12), (0, 12)])
+        split = Polygon([(0, 0), (35, 0), (35, 2), (74, 2), (106, 24.4), (99.1, 34.2),
+                         (70.2, 14), (35, 14), (35, 12), (0, 12)])
+        for outline, year, floors, series in (
+            (offset_row(39, (0, 4)), 1970, 5, "1-464LI"),
+            (offset_row(39, (0, 4, 0)), 1971, 5, "1-464LI"),
+            (angled, 1972, 5, "1-464LI"),
+            (split, 1970, 5, "1-464LI"),
+            (offset_row(6, (0, 2, 8, 2, 8, 2, 6, 0)), 1981, 5, "120V"),
+            (offset_row(6, (0, 4, 8, 4) * 4), 1986, 9, "120V"),
+        ):
+            with self.subTest(outline=outline, year=year, floors=floors):
+                feature = home(rotate(outline, 34), year=year, floors=floors)
+                self.assertEqual(classify(feature)["series"], series)
+
+    def test_multi_section_plans_still_require_supported_dates_use_and_shape(self):
+        stepped = offset_row(6, (0, 4, 8, 4) * 4)
+        feature = home(stepped, year=1984)
+        feature["properties"]["fabric"]["facts"]["finish"] = dict(value="stone", status="Observed")
+        self.assertIsNone(classify(feature))
+        for outline, year, floors in (
+            (stepped, 1975, 5),
+            (stepped, 1984, 12),
+            (offset_row(39, (0, 4, 0)), 1970, 9),
+            (offset_row(39, (0, 4, 0)), 1988, 5),
+            (offset_row(24, (0, 4, 8, 4)), 1984, 5),
+            (box(0, 0, 96, 16), 1984, 9),
+        ):
+            with self.subTest(outline=outline, year=year, floors=floors):
+                self.assertIsNone(classify(home(outline, year=year, floors=floors)))
+
+    def test_early_rows_have_a_layout_without_a_series_number(self):
+        for feature in (home(box(0, 0, 77, 12)), home(year=1961, center=(25.26, 54.675))):
+            choice = classify(feature)
+            self.assertEqual(choice["series"], "Early slab")
+            self.assertEqual(choice["family"], "panel-balcony")
+            self.assertNotIn("1-464A", choice["label"])
+        self.assertIsNone(classify(home(box(0, 0, 77, 15))))
+        self.assertIsNone(classify(home(box(0, 0, 77, 12), floors=9)))
+        self.assertIsNone(classify(home(box(0, 0, 77, 12), year=1958)))
+        self.assertIsNone(classify(home(year=1961, center=(25.26, 54.72))))
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_completion_remains_separate_from_the_register(self):
+        feature = home(street="Naugarduko", year=1961, center=(25.26, 54.675))
+        feature["id"] = "building-osm-way-38883677"
+        props = feature["properties"]
+        props["activity"]["addresses"] = None
+        self.assertNotIn("completion", classify(feature))
+        props["activity"]["addresses"] = [dict(label="Naugarduko g. 55")]
+        match = classify(feature)
+        fabric = apply_series(feature, match)["properties"]["fabric"]
+        self.assertEqual(fabric["renovation_project"]["completed"], "2025-10-01")
+        self.assertEqual(fabric["renovation_project"]["source"], match["completion"]["source"])
+        self.assertIn("RAL 7035", fabric["renovation_project"]["design_reference"])
+        self.assertEqual(fabric["wall_color"], match["completion"]["design_wall_color"])
+        self.assertEqual(fabric["facts"], props["fabric"]["facts"])
+        self.assertNotIn("renovated", fabric["facts"])
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_unlisted_streets_and_addressless_sections_agree(self):
+        tones = set()
+        for addresses in (None, [], [dict(label="Example g. 42")]):
+            feature = plastered()
+            feature["properties"]["activity"]["addresses"] = addresses
+            tones.add(apply_series(feature, classify(feature))["properties"]["fabric"]["wall_color"])
+        self.assertEqual(len(tones), 1)
+
+    def test_plaster_does_not_imply_a_renovation(self):
+        choice = classify(plastered())
+        self.assertEqual((choice["family"], choice["wall_finish"]), ("panel-balcony", "plaster"))
+        self.assertIn("plaster", choice["label"])
+        self.assertNotIn("renovation", choice["reason"])
+        for change in (dict(source="elsewhere"), dict(value="stone"), dict(conflict=True), dict(status="Estimated")):
+            feature = plastered()
+            feature["properties"]["fabric"]["facts"]["finish"].update(change)
+            self.assertIsNone(classify(feature))
+        for change in (dict(review=True), dict(variant="special"), dict(wall_color="#ababab"),
+                       dict(rule="finish-plaster"), dict(wall_finish="stone")):
+            feature = plastered()
+            feature["properties"]["fabric"].update(change)
+            self.assertIsNone(classify(feature))
+
+    def test_only_compatible_concrete_mapping_passes(self):
+        mapped = dict(wall_material="concrete", source="fixture")
+        feature = home()
+        feature["properties"]["finish"] = mapped
+        self.assertEqual(classify(feature)["family"], "panel-balcony")
+        for change in (dict(wall_color="blue"), dict(wall_material="block"), dict(roof_material="metal")):
+            feature["properties"]["finish"] = dict(mapped, **change)
+            self.assertIsNone(classify(feature))
+        for feature in (plastered(), renovated()):
+            feature["properties"]["finish"] = mapped
+            self.assertIsNone(classify(feature))
+
+    def test_completion_requires_both_address_and_footprint_and_clear_evidence(self):
+        feature = home(street="Minties", year=1966)
+        props = feature["properties"]
+        props["activity"]["addresses"] = [dict(label="Minties g. 12")] * 2
+        self.assertNotIn("completion", classify(feature))
+        feature["id"] = "building-osm-way-49047076"
+        match = classify(feature)
+        self.assertEqual(match["family"], "panel-renovated")
+        self.assertEqual(match["completion"]["completed"], "2025-06-11")
+        self.assertIn("amiestas.lt", match["completion"]["source"])
+        props["activity"]["addresses"].append(dict(label="Minties g. 14"))
+        self.assertNotIn("completion", classify(feature))
+        props["activity"]["addresses"].pop()
+        props["fabric"]["facts"]["floors"]["conflict"] = True
+        self.assertIsNone(classify(feature))
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_plaster_is_written_without_changing_the_register_or_inputs(self):
+        feature = plastered()
+        before = deepcopy(feature)
+        fabric = apply_series(feature, classify(feature))["properties"]["fabric"]
+        self.assertEqual(fabric["wall_finish"], "plaster")
+        self.assertEqual(fabric["facts"], before["properties"]["fabric"]["facts"])
+        self.assertNotIn("renovated", fabric["facts"])
+        self.assertEqual(feature, before)
+
+    @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_only_reproducible_default_colours_are_replaced(self):
+        original = ("#ead9a0", "#e2b8a2", "#cfdcc6", "#c4d1da", "#e6ddcc")
+        tones = set()
+        for i in range(10):
+            feature = dict(renovated(), id=f"test-block-{i}")
+            color = original[seed_for(feature["id"]) % len(original)]
+            fabric = feature["properties"]["fabric"]
+            fabric["wall_color"] = color
+            tones.add(apply_series(feature, classify(feature))["properties"]["fabric"]["wall_color"])
+            self.assertEqual(fabric["wall_color"], color)
+            fabric["facts"]["wall_color"] = dict(value=color, status="Observed", source="fixture")
+            self.assertEqual(apply_series(feature, classify(feature))["properties"]["fabric"]["wall_color"], color)
+        self.assertEqual(len(tones), 1)
+        self.assertTrue(tones.isdisjoint(original))
 
     def test_address_is_supporting_evidence_only(self):
         self.assertEqual(classify(home(year=1968))["score"], 10)

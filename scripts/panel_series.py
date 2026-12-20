@@ -14,6 +14,24 @@ from shapely.geometry import shape
 
 _METRIC = Transformer.from_crs(4326, 3346, always_xy=True)
 
+# A small set of completed projects where the register had no renovation flag.
+# Require both identifiers so an address or a superseded footprint alone cannot select a project.
+_COMPLETIONS = json.loads((Path(__file__).resolve().parents[1] / "configs" / "vilnius-panel-renovations.json").read_bytes())
+
+# The original renovated-apartment-block preset used this exact sequence by ID.
+# Only replace a reproducible preset choice. Any other recorded colour takes precedence.
+_OLD_PRESET = ("#ead9a0", "#e2b8a2", "#cfdcc6", "#c4d1da", "#e6ddcc")
+_PLASTER = ("#d5d2c8", "#dbd8cf", "#cdcac2")
+_INSULATED = ("#e4dfd3", "#d9d9d3", "#dfd6c7", "#d7dcdb", "#dedbd1")
+
+
+def _completion(identifier, activity):
+    project = _COMPLETIONS["projects"].get(identifier)
+    if project and {a.get("label") for a in (activity.get("addresses") or [])} == {project["address"]}:
+        return project
+    return None
+
+
 # Study windows and street corridors give one supporting point. Several streets cross
 # estates, so a name alone does not establish a location or rule out a design.
 _EARLY = (
@@ -54,8 +72,12 @@ def _observed(props):
     fabric = props.get("fabric") or {}
     facts = fabric.get("facts") or {}
     activity = props.get("activity") or {}
+    mapped = props.get("finish") or {}
+    if mapped and (not isinstance(mapped, dict) or mapped.get("wall_material") != "concrete"
+                   or set(mapped) - {"wall_material", "source"}):
+        return False
     if (fabric.get("roof") != "flat" or fabric.get("review") or props.get("architecture_target")
-            or props.get("roof_shape") not in (None, "flat") or props.get("roof_plan") or props.get("finish")
+            or props.get("roof_shape") not in (None, "flat") or props.get("roof_plan") or fabric.get("wall_finish")
             or not _residential(props.get("building_type"), activity)
             or (fabric.get("use") or {}).get("value") != "residential"
             or activity.get("condition") not in (None, "unknown") or props.get("year_built_status") != "Observed"):
@@ -80,7 +102,22 @@ def _observed(props):
     plain = (fabric.get("family") == "panel" and fabric.get("rule") == "wall-panel"
              and fabric.get("evidence") == "Observed" and not fabric.get("variant") and not fabric.get("wall_color"))
     if "renovated" not in facts:
-        return plain and "finish" not in facts and "renovated_year" not in facts
+        if "renovated_year" in facts:
+            return False
+        if "finish" not in facts:
+            return plain
+        finish = facts["finish"]
+        if finish.get("source") != "lt-ntr-register" or finish.get("status") != "Observed":
+            return False
+        if finish.get("value") == "concrete":
+            return plain
+        # A plaster finish says nothing about insulation or a renovation date.
+        return (not mapped and finish.get("value") == "plaster" and fabric.get("family") == "rendered"
+                and fabric.get("rule") == "register-rendered-block" and fabric.get("evidence") == "Derived"
+                and not fabric.get("variant") and not fabric.get("wall_color"))
+
+    if mapped:
+        return False
 
     # The city adapter already assigns a rendered finish and colour for a positive
     # register flag. Accept only that specific decision or an untouched panel shell.
@@ -124,6 +161,31 @@ def _dimensions(outline):
     return length, depth, metric.area / (length * depth), span, len(corners) - 1
 
 
+def _additional_profile(year, floors, length, depth, fill, span, corners):
+    """Recognise longer rows after the usual use, register, roof and polygon checks."""
+    # Area divided by the long side gives the average occupied depth. It stays
+    # close to a slab's depth even when offset wings widen the enclosing box.
+    occupied = depth * fill
+    if floors in (5, 9) and 1978 <= year <= 1991:
+        # Count corners per metre after simplification. Long buildings need
+        # correspondingly more setbacks to qualify as a repeating stepped plan.
+        if (42 <= length <= 112 and 15 <= depth <= 29 and .47 <= fill <= .90
+                and 11.5 <= occupied <= 14.5 and .5 <= corners / length <= .95
+                and 7 <= span <= (15 if floors == 5 else 19)):
+            return "120V", "stepped row with repeated setbacks"
+    if floors == 5 and 1968 <= year <= 1978 and 11 <= occupied <= 13:
+        # Two or three offset sections share a long wall module of roughly 39 m.
+        if (14 <= depth <= 17 and 35 <= span <= 41 and 8 <= corners <= 24
+                and any(abs(length - count * span) <= 4 for count in (2, 3))):
+            return "1-464LI", "staggered row of repeated sections"
+        # On a bent three-section row, two consecutive sections can share
+        # one uninterrupted wall, or each can be slightly offset from the next.
+        if (105 <= length <= 115 and 24 <= depth <= 30 and 6 <= corners <= 10
+                and (35 <= span <= 41 or 70 <= span <= 76)):
+            return "1-464LI", "angled three-section row"
+    return None
+
+
 def classify(feature):
     """Return a scored facade estimate, or None to keep the current decision."""
     props = feature.get("properties") or {}
@@ -150,13 +212,19 @@ def classify(feature):
     facts = props["fabric"]["facts"]
     shape_points, date_points = 5, 3
     windows = _EARLY + _LOGGIA + _RELIEF
-    if "renovated" in facts:
+    completion = _completion(feature["id"], props["activity"])
+    if completion and ("renovated" in facts or props.get("finish") or "finish" in facts):
+        completion = None
+    if "renovated" in facts or completion:
         if not (18 <= length <= 160 and 10 <= depth <= 45 and fill >= .4):
             return None
         series, family = "Renovated", "panel-renovated"
         label = "Panel apartments, estimated renovation"
         form = "register renovation flag"
-        if "renovated_year" in facts:
+        if completion:
+            form = f"Amiestas completion on {completion['completed']}"
+            label = f"Panel apartments, estimated facade after renovation ({completion['completed'][:4]})"
+        elif "renovated_year" in facts:
             form += f" ({facts['renovated_year']['value']})"
     elif floors in (10, 12):
         # The two compact plans recur in the sample. Storeys alone also match
@@ -172,15 +240,34 @@ def classify(feature):
         series, family = "Tower", "panel-tower"
         label = "Panel apartments, estimated tower form"
     elif (1963 <= year <= 1968 and floors == 5 and 11 <= depth <= 13.5 and fill >= .96
-          and span >= .8 * length and (55 <= length <= 61 or 90 <= length <= 97 or 118 <= length <= 123)):
+          and span >= .8 * length and (55 <= length <= 62 or 90 <= length <= 97 or 118 <= length <= 123)):
         windows, series, family = _EARLY, "1-464A", "panel-balcony"
         form = "straight slab"
+    elif (floors == 5 and 1959 <= year <= 1964 and corners == 4 and fill >= .98
+          and 11.5 <= depth <= 13.6 and span >= .98 * length
+          and ((57 <= length <= 62 and 25.23 <= center.x <= 25.27 and 54.66 <= center.y <= 54.69)
+               or 74 <= length <= 80)):
+        # The first Naugarduko rows predate the later series. Similar longer
+        # plans recur elsewhere, so describe their form without a project number.
+        windows, series, family = _EARLY, "Early slab", "panel-balcony"
+        form = "early rectangular row"
+        label = "Panel apartments, estimated early balcony layout"
     elif (1978 <= year <= 1991 and 19 <= length <= 82 and 13.5 <= depth <= 20
           and .66 <= fill <= .93 and corners >= 12 and span <= 19 and span <= .8 * length):
         windows, series, family = _RELIEF, "120V", "panel-relief"
         form = "stepped outline"
         if not 1982 <= year <= 1990:
             date_points = 2
+    elif extra := _additional_profile(year, floors, length, depth, fill, span, corners):
+        series, form = extra
+        if series == "120V":
+            windows, family = _RELIEF, "panel-relief"
+            if not 1982 <= year <= 1990:
+                date_points = 2
+        else:
+            windows, family = _LOGGIA, "panel-loggia"
+            if year == 1968:
+                date_points = 2
     elif 1968 <= year <= 1981:
         windows, series, family = _LOGGIA, "1-464LI", "panel-loggia"
         if not 1969 <= year <= 1978:
@@ -204,12 +291,19 @@ def classify(feature):
     score = shape_points + date_points + 1 + bonus
     if score < 8:
         return None
-    if series not in ("Tower", "Renovated"):
+    if series not in ("Tower", "Renovated", "Early slab"):
         label = f"Panel apartments, estimated {series} series"
     district = district or "Vilnius"
     reason = (f"{district}, {year} (+{date_points}), {floors} floors (+1), "
               f"{form}, {length:.1f} × {depth:.1f} m (+{shape_points}), street and window (+{bonus})")
-    return dict(series=series, family=family, district=district, score=score, label=label, reason=reason)
+    result = dict(series=series, family=family, district=district, score=score, label=label, reason=reason)
+    if completion:
+        result["completion"] = dict(completion, source=_COMPLETIONS["source"])
+    if family != "panel-renovated" and facts.get("finish", {}).get("value") == "plaster":
+        result["wall_finish"] = "plaster"
+        result["reason"] += ", recorded plaster finish"
+        result["label"] += " with plaster finish"
+    return result
 
 
 def apply_series(feature, match):
@@ -223,13 +317,33 @@ def apply_series(feature, match):
     family = match["family"]
     if family not in WALL_PALETTES:
         raise ValueError(f"The paired Tyaicoon engine with the {family} palette is required")
-    palette = WALL_PALETTES[family]
-    # One physical block may span several mapped buildings and street numbers.
-    # Use a common fallback within an estate when the wall finish is unknown.
     props = feature["properties"]
-    color = props["fabric"].get("wall_color") or palette[seed_for(match["district"]) % len(palette)]
+    previous = props["fabric"]
+    color = previous.get("wall_color")
+    if (previous.get("rule") == "register-renovated-block"
+            and color == _OLD_PRESET[seed_for(feature["id"]) % len(_OLD_PRESET)]
+            and not any(k in previous["facts"] for k in ("color", "wall_color", "colour", "wall_colour"))):
+        color = None
+    if not color and "completion" in match:
+        color = match["completion"].get("design_wall_color")
+    if not color:
+        palette, key = WALL_PALETTES[family], match["district"]
+        if family == "panel-renovated" or match.get("wall_finish") == "plaster":
+            # Share a fallback across sections, including those without an address.
+            palette = _INSULATED if family == "panel-renovated" else _PLASTER
+            if key != "Vilnius":
+                streets = {a["label"].rsplit(" ", 1)[0] for a in props["activity"].get("addresses") or []
+                           if a.get("label")}
+                if len(streets) == 1:
+                    key = next(iter(streets))
+        color = palette[seed_for(key) % len(palette)]
     fabric = dict(props["fabric"], family=family, label=match["label"], wall_color=color,
                   evidence="Estimated", rule=f"vilnius-{family}", variant=family)
+    if "completion" in match:
+        # Keep external evidence in the inspection record, separate from the register.
+        fabric["renovation_project"] = dict(match["completion"])
+    if "wall_finish" in match:
+        fabric["wall_finish"] = match["wall_finish"]
     fabric.pop("basis", None)
     return dict(feature, properties=dict(props, fabric=fabric))
 

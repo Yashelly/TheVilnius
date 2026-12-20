@@ -28,18 +28,25 @@ plans. The dimensions and date windows below are working estimates for matching 
 
 | Estimate | Candidate years | Required cues |
 |---|---|---|
+| Early slab | 1959–64 | Five floors and a narrow rectangular plan, including early Naugarduko rows. The exact series is unknown |
 | 1-464A | 1963–68 | Five floors and a straight row roughly 12 m deep with four, six or eight sections |
-| 1-464LI | 1968–81 | Five or nine floors with repeating sections, or a five-storey angled pair of wings |
+| 1-464LI | 1968–81 | Five or nine floors with repeating sections, including staggered and angled five-storey wings |
 | 120V | 1978–91 | Five or nine floors with repeated setbacks and short wall spans |
 | Tower | 1969–78 or 1982–91 | Compact twelve-storey rectangle or compact ten-storey stepped plan respectively |
-| Renovated | 1955–91 | Plausible apartment footprint with five, nine, ten or twelve floors and a positive register renovation flag |
+| Renovated | 1955–91 | Plausible apartment footprint with five, nine, ten or twelve floors and a positive register flag or a matched completion record |
 
 The [building register](https://data.gov.lt/datasets/2838/) must supply an observed panel wall, year
 and storey count consistent with the scene, with one registered multi-apartment purpose. Untyped
 cadastre outlines and generic building tags require a unique register match. An apartment block with a
 shop qualifies only if the activity layer attributes the mixed use to mapped premises in that block. The study
-skips reviewed buildings, special roof plans, conflicting facts, mapped finishes and ambiguous outlines.
-It measures the WGS84 polygon in LKS-94 (EPSG:3346) and ignores minor bends when counting corners.
+skips reviewed buildings, special roof plans, conflicting facts and ambiguous outlines. A mapped concrete
+wall is compatible with a panel plan. The helper leaves other explicit material or colour selections alone.
+
+The [architecture guide](https://www.archfondas.lt/wp-content/uploads/2022/12/AEF_Vilniaus_miegamieji-rajonai.pdf#page=1)
+dates the first Naugarduko panel rows to 1959. The helper measures the WGS84 polygon in LKS-94
+(EPSG:3346) and ignores minor bends when counting corners. For staggered or angled wings, the depth
+of the bounding rectangle includes parts of the yard. Dividing the footprint area by the long side
+estimates how deep the occupied part is. Long stepped rows also need many short wall segments.
 
 The score is a review checklist. It has no statistical interpretation. A match needs at least eight points.
 
@@ -48,11 +55,20 @@ The score is a review checklist. It has no statistical interpretation. A match n
 - A supported floor count earns one point. Matching both a study window and one street within it adds one.
   Buildings without that address evidence can qualify anywhere in the Vilnius scene and use `Vilnius` as the fallback.
 
-A positive register renovation flag takes precedence over a historical design. It remains an estimate.
-The helper preserves the city's existing renovation colour and any compatible register plaster record.
-It skips other recorded finishes. Neither the renovation nor the tower category assigns a series number.
-Balconies, glazing and fallback colours are illustrative. Buildings of the same family in the same study
-window share a fallback tone so adjacent sections do not change colour across building IDs or tile boundaries.
+### Finish and colour evidence
+
+- With a recorded plaster finish and a matching plan, keep the windows and balconies and cover the
+  concrete joints. Plaster alone does not establish a renovation.
+- A positive register flag or a matching entry in the [completed projects list](https://amiestas.lt/igyvendinti-projektai/renovuoti-daugiabuciai/105)
+  takes precedence over the historical layout. The extra entries in `configs/vilnius-panel-renovations.json`
+  require both the building ID and a unique matching address. They fill gaps only after the same
+  register checks. The date and source stay in `fabric.renovation_project`, separate from `fabric.facts`.
+- At Naugarduko g. 55 the design sheet AE-2023-235965-TDP-SA.B-6 specifies a light grey tile near
+  RAL 7035. Its screen colour is an approximation. The completion record does not verify installed colours.
+- Unrecorded colours are estimates. The helper replaces a previous renovation preset only when its
+  rule, variant and ID-based colour agree. It preserves other existing paint. Plastered and renovated
+  sections use muted fallback tones shared by street in the study areas and by finish elsewhere.
+  Balcony details and glazing remain estimates. Towers and renovated blocks have no inferred series number.
 
 Run the study on the full building records of an **untiled** scene before generating the render and
 inspection layers. Replace `AREA` with a built district. The first command only prints one JSON record
