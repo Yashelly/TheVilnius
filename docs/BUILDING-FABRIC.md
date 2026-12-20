@@ -95,6 +95,12 @@ when only the blank ends have a distinctive paint. The engine repeats this estim
 at close and medium range. The distant shell keeps the main wall colour. The inspection layer
 stores the source in `fabric.colour_reference`. The build reads no remote imagery.
 
+Record `balcony_color` only when a repeated opaque front has a recognisable colour, as at
+Viršuliškių g. 17. A single bright side panel or a row with many different finishes is insufficient.
+`entrance_color` estimates the surround behind the door, such as the ochre recess at P. Vileišio g. 27.
+Each estimate repeats across the building. A photo of one entrance cannot establish the others.
+The positions of open and glazed balconies are procedural. The register facts stay unchanged.
+
 The [Panoramax](https://docs.panoramax.fr/federated-catalog/#pictures-and-metadata-licenses)
 photographs by VietovesLt (2016) and Jurkis (2025) are licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The colour estimates derived

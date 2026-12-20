@@ -207,6 +207,7 @@ class PanelSeries(unittest.TestCase):
         painted = apply_series(tower, match)["properties"]["fabric"]
         self.assertEqual(painted["wall_color"], base["wall_color"])
         self.assertEqual(painted["gable_color"], match["photo"]["gable_color"])
+        self.assertEqual(painted["balcony_color"], "#d6c9a1")
         self.assertEqual(painted["colour_reference"]["source"], match["photo"]["source"])
         self.assertEqual(painted["facts"], base["facts"])
         self.assertEqual(painted["evidence"], "Estimated")
@@ -214,6 +215,29 @@ class PanelSeries(unittest.TestCase):
         self.assertNotIn("photo", classify(tower))
         with self.assertRaises(ValueError):
             apply_series(tower, match)
+
+    @unittest.skipUnless("panel-balcony" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_entrance_paint_is_an_estimate_and_yields_to_existing_accents(self):
+        feature = home(box(0, 0, 78, 12), year=1963)
+        feature["id"] = "building-osm-way-52002268"
+        props = feature["properties"]
+        props["activity"]["addresses"] = [dict(label="P. Vileišio g. 27")]
+        match = classify(feature)
+        fabric = apply_series(feature, match)["properties"]["fabric"]
+        self.assertEqual(fabric["entrance_color"], "#cda654")
+        self.assertEqual(fabric["wall_color"], "#bcb4a7")
+        self.assertNotIn("balcony_color", fabric)
+        self.assertEqual(fabric["facts"], props["fabric"]["facts"])
+        self.assertIn("photos 3 and 4", fabric["colour_reference"]["reference"])
+        for field in ("entrance_color", "balcony_color"):
+            copy = deepcopy(feature)
+            copy["properties"]["fabric"][field] = "#353942"
+            self.assertNotIn("photo", classify(copy))
+            with self.assertRaises(ValueError):
+                apply_series(copy, match)
+            props_copy = deepcopy(feature)
+            props_copy["properties"]["fabric"]["facts"][field] = dict(value="#353942", status="Observed")
+            self.assertNotIn("photo", classify(props_copy))
 
     @unittest.skipUnless("panel-renovated" in WALL_PALETTES, "Requires the paired engine palettes")
     def test_renovation_photos_respect_known_paint_and_newer_work(self):

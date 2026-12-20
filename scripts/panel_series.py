@@ -20,6 +20,7 @@ _METRIC = Transformer.from_crs(4326, 3346, always_xy=True)
 _CONFIGS = Path(__file__).resolve().parents[1] / "configs"
 _COMPLETIONS = json.loads((_CONFIGS / "vilnius-panel-renovations.json").read_bytes())
 _PHOTOS = json.loads((_CONFIGS / "vilnius-panel-colours.json").read_bytes())
+_ACCENTS = ("gable_color", "balcony_color", "entrance_color")
 
 # The original renovated-apartment-block preset used this exact sequence by ID.
 # Only replace a reproducible preset choice. Any other recorded colour takes precedence.
@@ -72,10 +73,10 @@ def _photo_estimate(feature, family):
     if (photo["family"] != family or photo["floors"] != props["floors"]
             or photo["year_built"] != props["year_built"]
             or photo.get("renovated_year") != facts.get("renovated_year", {}).get("value")
-            or fabric.get("gable_color") or _existing_color(feature)
-            or any(key in facts for key in ("color", "colour", "wall_color", "wall_colour", "gable_color"))):
+            or any(fabric.get(key) for key in _ACCENTS) or _existing_color(feature)
+            or any(key in facts for key in ("color", "colour", "wall_color", "wall_colour", *_ACCENTS))):
         return None
-    return {k: photo[k] for k in ("wall_color", "gable_color", "source", "reference") if k in photo}
+    return {k: photo[k] for k in ("wall_color", *_ACCENTS, "source", "reference") if k in photo}
 
 
 # Study windows and street corridors give one supporting point. Several streets cross
@@ -426,8 +427,7 @@ def apply_series(feature, match):
     if "photo" in match:
         photo = match["photo"]
         fabric["colour_reference"] = {k: photo[k] for k in ("source", "reference")}
-        if "gable_color" in photo:
-            fabric["gable_color"] = photo["gable_color"]
+        fabric.update({key: photo[key] for key in _ACCENTS if key in photo})
     if "wall_finish" in match:
         fabric["wall_finish"] = match["wall_finish"]
     fabric.pop("basis", None)
