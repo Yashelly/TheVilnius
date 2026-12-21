@@ -1,14 +1,16 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Apply reviewed national orthophoto tones to matching flat roofs in the panel preview."""
+"""Apply reviewed flat roof colours and optional equipment footprints in the panel preview."""
 
 import argparse
 import hashlib
 import json
+import math
 import re
 from pathlib import Path
 
 
 REVIEW = Path(__file__).resolve().parents[1] / "configs" / "vilnius-panel-roofs.json"
+FIXTURES = REVIEW.with_name("vilnius-panel-roof-fixtures.json")
 
 
 def outline_id(geometry):
@@ -16,7 +18,19 @@ def outline_id(geometry):
     return hashlib.sha256(json.dumps(geometry, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
-def apply_roof(feature, review):
+def fixture_rows(rows):
+    """Check the wire format here. The renderer also checks the actual roof polygon."""
+    if not isinstance(rows, list) or not 1 <= len(rows) <= 48:
+        return False
+    for row in rows:
+        if (not isinstance(row, list) or len(row) != 5
+                or not all(type(v) in (float, int) and math.isfinite(v) for v in row)
+                or not 0.4 <= row[3] <= row[2] <= 5):
+            return False
+    return True
+
+
+def apply_roof(feature, review, fixtures=None):
     """Keep the original object unless this is the exact reviewed roof with no competing finish."""
     entry = review["buildings"].get(feature.get("id"))
     if not entry:
@@ -27,10 +41,14 @@ def apply_roof(feature, review):
     finish = props.get("finish") or {}
     activity = props.get("activity") or {}
     addresses = activity.get("addresses") or []
+    painted = ("roof_color" in fabric or "roof_colour_reference" in fabric)
+    if painted and (not fixtures or fabric.get("roof_color") != entry["color"]
+                    or fabric.get("roof_colour_reference") != review["source"]):
+        return feature
     if (props.get("architecture_target") or fabric.get("review") or props.get("roof_plan") is not None
             or props.get("roof_shape") not in (None, "flat") or fabric.get("roof") != "flat"
             or any(key in finish for key in ("roof_color", "roof_material"))
-            or any(key in fabric for key in ("roof_color", "roof_colour_reference", "roof_finish"))
+            or "roof_finish" in fabric
             or any(key in facts for key in ("roof_color", "roof_colour", "roof_material"))):
         return feature
     if (not addresses or any(not isinstance(a, dict) or a.get("label") != entry["address"] for a in addresses)
@@ -43,17 +61,28 @@ def apply_roof(feature, review):
     color = entry.get("color")
     if not isinstance(color, str) or not re.fullmatch(r"#[a-f0-9]{6}", color):
         raise ValueError(f"Invalid sampled colour for {feature['id']}")
-    painted = dict(fabric, roof_color=color, roof_colour_reference=review["source"])
-    return dict(feature, properties=dict(props, fabric=painted))
+    result = dict(fabric, roof_color=color, roof_colour_reference=review["source"])
+    layout = fixtures["buildings"].get(feature["id"]) if fixtures else None
+    if (layout and "roof_fixtures" not in fabric and "roof_fixture_reference" not in fabric
+            and all(layout[k] == entry[k] for k in ("outline", "address", "offset_px"))
+            and fixtures["exports"].get(entry["area"]) == review["areas"][entry["area"]]["sha256"]):
+        if not fixture_rows(layout.get("fixtures")):
+            raise ValueError(f"Invalid rooftop footprints for {feature['id']}")
+        result.update(roof_fixtures=layout["fixtures"], roof_fixture_reference=fixtures["source"])
+    elif painted:
+        return feature
+    return dict(feature, properties=dict(props, fabric=result))
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene", type=Path, help="Untiled output of panel_series.py")
+    parser.add_argument("--fixtures", action="store_true", help="Include reviewed rooftop footprints")
     parser.add_argument("--output", type=Path, help="Write a separate scene. The default is a dry run.")
     args = parser.parse_args(argv)
     scene = json.loads(args.scene.read_bytes())
     review = json.loads(REVIEW.read_bytes())
+    fixtures = json.loads(FIXTURES.read_bytes()) if args.fixtures else None
     buildings = (scene.get("buildings") or {}).get("features")
     if not isinstance(buildings, list):
         parser.error("Expected an untiled scene with buildings.features")
@@ -61,10 +90,15 @@ def main(argv=None):
     for i, building in enumerate(buildings):
         if building.get("id") in protected:
             continue
-        changed = apply_roof(building, review)
+        changed = apply_roof(building, review, fixtures)
         if changed is not building:
             buildings[i] = changed
-            print(json.dumps({"id": building["id"], "roof_color": changed["properties"]["fabric"]["roof_color"]}))
+            fabric = changed["properties"]["fabric"]
+            report = {"id": building["id"], "roof_color": fabric["roof_color"]}
+            if fixtures:
+                report["fixtures_added"] = (0 if "roof_fixtures" in building["properties"]["fabric"]
+                                            else len(fabric.get("roof_fixtures", [])))
+            print(json.dumps(report))
     if args.output:
         with args.output.open("x", encoding="utf-8") as output:
             json.dump(scene, output, ensure_ascii=False, separators=(",", ":"))

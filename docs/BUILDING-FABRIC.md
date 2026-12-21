@@ -180,6 +180,38 @@ subtract the area's `bias_rgb` from it. This correction uses 75% of the median c
 from each building's mean grey. These are colour estimates under one set of lighting conditions.
 Do not use the correction for coloured tiles or infer heights and roof pitches from a single view.
 
+### Preview equipment on the same flat roofs
+
+Add `--fixtures` to the colour command to use the [reviewed layouts](../configs/vilnius-panel-roof-fixtures.json).
+It also works on an existing colour preview from the same review. The paired engine must support
+`fabric.roof_fixtures`. The usual command without this option still applies colours alone.
+
+```sh
+python scripts/panel_roofs.py generated/AREA/roofs-preview.json --fixtures --output generated/AREA/fixtures-preview.json
+```
+
+The table contains 578 estimated footprints across 44 roofs. They replace the single generic
+equipment block in detailed views. Existing equipment and roof plans take precedence. Review
+the layout again if an export checksum, roof alignment, building outline or address changes.
+
+The source and licence are the same ORT10LT exports credited above. We marked repeated bright
+rectangles beside shadows at least four pixels inside each aligned roof. We checked them against
+the source image, discarding edge strips and ambiguous reflections. We left seven roofs out
+because of weak contrast, merged highlights, glare or overlapping estimates. Missing marks do
+not imply an empty roof. A single aerial view cannot identify the equipment or measure its height.
+
+Each row gives the east and north offsets in metres from the outer footprint bounding box centre,
+then width and depth in metres and the angle of the width axis in degrees counterclockwise from east.
+Subtract the centre of the aligned outline from the image coordinates, reverse the vertical offset
+and multiply both offsets by 0.2 metres per pixel. The decimal places preserve the estimated layout.
+The images do not establish centimetre accuracy.
+
+On close pairs, the bright edges can blend at a normal camera angle. For this preview we
+kept the centres and orientations fixed and trimmed both estimates equally in 5 cm steps
+until the nearest edges were at least 0.75 m apart. We kept each width at least 0.8 m
+and each depth at least 0.5 m, with the largest required trim winning for shared neighbours.
+The gap is a display choice. Keep this adjustment local to these estimates.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.
