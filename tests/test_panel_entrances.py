@@ -42,6 +42,62 @@ def repeated():
 
 
 class EntranceLayout(unittest.TestCase):
+    def test_partial_row_uses_the_mapped_side_and_never_moves_the_mapped_door(self):
+        # Matching rows on both walls. The wider spacing does not tell us
+        # whether the doors are in the recesses or on the projecting bays.
+        poly = box(-33, -7, 33, 7)
+        for x in (-22, 0, 22):
+            poly = poly.difference(box(x-4, 5.8, x+4, 8)).union(box(x-2, -8.2, x+2, -7))
+        f = block(poly)
+        f["properties"]["floors"] = 5
+        self.assertNotIn("panel_entrances", place(f))
+        for y in (5.8, -8.2):
+            result = place(f, node(.4, y))
+            self.assertEqual(result["panel_entrances"], [[x, round(y+.6, 1)] for x in (-22, .4, 22)])
+            self.assertEqual(result["entrance_basis"].count("Mapped staircase"), 1)
+            self.assertEqual(sum(v.startswith("Estimated") for v in result["entrance_basis"]), 2)
+        opposite = place(f, node(0, 5.8), node(-22, -8.2, 2))
+        self.assertEqual(len(opposite["panel_entrances"]), 2)
+
+    def test_residential_end_stair_can_continue_a_row_but_a_weak_or_misaligned_marker_cannot(self):
+        poly = unary_union([box(-32, -7, 32, 7), box(-24, -8.2, -20, -7), box(-2, -8.2, 2, -7)])
+        f = block(poly)
+        f["properties"]["floors"] = 5
+        self.assertEqual(len(place(f, node(22, -7))["panel_entrances"]), 3)
+        for marker in (node(22, -7, kind="yes"), node(16, -7), node(22, 7)):
+            self.assertEqual(len(place(f, marker)["panel_entrances"]), 1)
+        self.assertNotIn("panel_entrances", place(f))
+
+    def test_short_pitch_needs_a_full_row_and_no_courtyard(self):
+        def slab(length):
+            poly = box(-length, -8, length, 8)
+            for x in (-24, -8, 8, 24):
+                poly = poly.difference(box(x-4, -9, x+4, -6.8))
+            return poly
+
+        for poly in (slab(32), rotate(slab(32), 38), Polygon(list(slab(32).exterior.coords)[::-1])):
+            f = block(poly)
+            f["properties"]["floors"] = 5
+            self.assertEqual(len(place(f)["panel_entrances"]), 4)
+        for poly in (slab(48), slab(32).difference(box(-2, -2, 2, 2))):
+            f = block(poly)
+            f["properties"]["floors"] = 5
+            self.assertNotIn("panel_entrances", place(f))
+
+    def test_stepped_nine_storey_row_requires_both_widths_and_aligned_recesses(self):
+        poly = Polygon([(-25,-9), (-17,-9), (-17,-5.5), (-8,-5.5), (-8,-6.7),
+                        (6.5,-6.7), (6.5,-5.5), (18.5,-5.5), (18.5,-6.7), (25,-6.7), (25,9), (-25,9)])
+        self.assertEqual(place(block(poly))["panel_entrances"], [[-12.5,-5.5], [12.5,-5.5]])
+        self.assertEqual(place(block(poly), node(0, 9))["panel_entrances"], [[0, 9]])
+        self.assertNotIn("panel_entrances", place(block(poly.union(box(-25,-7,-8,-5.5)))))
+
+    def test_do_not_replace_automatic_projecting_cores_unless_a_map_is_partial(self):
+        poly = unary_union([box(-23, -6, 23, 6), box(-14.5, 6, -8.8, 7.4), box(8.8, 6, 14.5, 7.4)])
+        f = block(poly)
+        f["properties"]["fabric"]["family"] = "panel-loggia"
+        self.assertNotIn("panel_entrances", place(f))
+        self.assertEqual(len(place(f, node(11.5, 7.4))["panel_entrances"]), 2)
+
     def test_split_sides_same_across_ring_order_and_node_order(self):
         points = [(40, 0), (40, 12), (0, 12), (0, 0), (5, 0), (20, 0), (21, 0)]
         a = node(5, 0, 10)

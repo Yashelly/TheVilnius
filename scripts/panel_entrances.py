@@ -111,6 +111,106 @@ def _paired_bays(walls, ccw):
         for q, ux, uy in paired)]
 
 
+def _stair_runs(walls, ccw, floors):
+    """Group parallel bays by width, return depth and spacing, in metres."""
+    groups = {}
+    for i, wall in enumerate(walls):
+        length = wall.length
+        if not 3.7 <= length <= 12.6:
+            continue
+        nx, ny = _outward(wall, ccw)
+        returns = []
+        for side, adjacent in ((0, walls[i - 1]), (-1, walls[(i + 1) % len(walls)])):
+            x, y = wall.coords[side]
+            u, v = adjacent.coords[side]
+            offset = (x - u) * nx + (y - v) * ny
+            if abs(offset) < .965 * adjacent.length:
+                break
+            returns.append(offset)
+        if len(returns) != 2:
+            continue
+        lo, hi = sorted(returns)
+        kind = None
+        if floors == 5:
+            if 7.3 <= length <= 8.55 and -1.6 <= lo <= hi <= -.8:
+                kind = "recess"
+            elif 3.7 <= length <= 4.45 and .8 <= lo <= hi <= 1.65:
+                kind = "projection"
+        elif 5.35 <= length <= 6.1 and 1.18 <= lo <= hi <= 1.9:
+            kind = "core"
+        elif ((11.5 <= length <= 12.6 and -1.65 <= lo <= hi <= -.8)
+              or (8.95 <= length <= 9.8 and -3.85 <= lo <= -3.1 and -1.65 <= hi <= -.8)):
+            kind = "stepped"
+        if kind:
+            groups.setdefault(kind, []).append((wall.interpolate(.5, normalized=True), nx, ny, length))
+
+    for kind, group in groups.items():
+        if len(group) < 2:
+            continue
+        p, nx, ny, _ = group[0]
+        if any(nx * u + ny * v < .995 or abs((q.x - p.x) * nx + (q.y - p.y) * ny) > .8
+               for q, u, v, _ in group):
+            continue
+
+        def along(x, y):
+            return (x - p.x) * ny - (y - p.y) * nx
+
+        centres = sorted((q for q, *_ in group), key=lambda q: along(q.x, q.y))
+        pitch = [a.distance(b) for a, b in zip(centres, centres[1:])]
+        if kind == "stepped":
+            # A row of just the longer recesses also occurs opposite the stairs.
+            if not (min(w for *_, w in group) < 10 < max(w for *_, w in group)
+                    and all(24.5 <= d <= 25.65 for d in pitch)):
+                continue
+            standalone = True
+        elif kind == "core":
+            # The automatic renderer already recognises these cores. Only
+            # complete a partial map that would otherwise hide the rest.
+            if not all(22.9 <= d <= 23.7 for d in pitch):
+                continue
+            standalone = False
+        else:
+            # The renderer already handles pairs. Wider pitches occur in
+            # both orientations, so require a mapped entrance on that side.
+            standalone = kind == "recess" and len(group) >= 3 and all(15.75 <= d <= 16.65 for d in pitch)
+            if not all(15.75 <= d <= 16.65 or 19.3 <= d <= 20.15 or 21.7 <= d <= 22.9 for d in pitch):
+                continue
+        yield centres, nx, ny, standalone
+
+
+def _complete_stairs(walls, ccw, floors, mapped, stairs):
+    """A mapped stair can disambiguate a row or continue it on a plain end section."""
+    choices = []
+    for row, nx, ny, supported in _stair_runs(walls, ccw, floors):
+        if not mapped and not supported:
+            continue
+        plan = list(row)
+        for anchor in mapped:
+            if any(anchor.distance(p) <= 2 for p in row):
+                continue
+            # A five-storey terminal section can be set back from the repeated
+            # projection. Only a mapped residential stair can complete that end.
+            nearest = min(row, key=anchor.distance)
+            dx, dy = anchor.x - nearest.x, anchor.y - nearest.y
+            if (floors == 5 and nearest in (row[0], row[-1])
+                    and any(anchor.distance(p) < .25 for p in stairs)
+                    and 21.7 <= abs(dx * ny - dy * nx) <= 22.9 and abs(dx * nx + dy * ny) <= 3.35):
+                plan.append(anchor)
+            else:
+                break
+        else:
+            # Avoid applying a partial row to a longer slab, a corner or a wing.
+            p = row[0]
+            points = [w.coords[0] for w in walls]
+            depth = [(x - p.x) * nx + (y - p.y) * ny for x, y in points]
+            axis = [x * ny - y * nx for x, y in points]
+            centres = [q.x * ny - q.y * nx for q in plan]
+            if (11 <= max(depth) - min(depth) <= 19.5 and 6 <= min(centres) - min(axis) <= 16
+                    and 6 <= max(axis) - max(centres) <= 16):
+                choices.append(row)
+    return choices[0] if len(choices) == 1 else []
+
+
 def apply_entrances(feature, nodes, *, origin_lat):
     """Keep mapped and inferred centres distinct. Preserve a manual layout."""
     props = feature["properties"]
@@ -119,8 +219,11 @@ def apply_entrances(feature, nodes, *, origin_lat):
     if (not way or "panel_entrances" in fabric or "entrance_reference" in fabric
             or feature["geometry"]["type"] != "Polygon"):
         return feature
-    paired_plan = fabric["family"] == "panel-relief" and props.get("floors") == 9
-    if not nodes and not paired_plan:
+    floors = props.get("floors")
+    paired_plan = fabric["family"] == "panel-relief" and floors == 9
+    repeated = (fabric["family"] in ("panel-relief", "panel-renovated", "panel-loggia")
+                and floors in (5, 9))
+    if not nodes and not repeated:
         return feature
     outline = shape(feature["geometry"])
     if outline.is_empty or not outline.is_valid or outline.has_z or not -90 < origin_lat < 90:
@@ -164,6 +267,7 @@ def apply_entrances(feature, nodes, *, origin_lat):
     # One unlabelled path cannot establish a complete entrance layout.
     if not has_mapped and len(results) < 2:
         results.clear()
+    bays = []
     if paired_plan:
         bays = _paired_bays(walls, ccw)
         # Some similar blocks have the stairs on the deep side. Even a
@@ -173,6 +277,13 @@ def apply_entrances(feature, nodes, *, origin_lat):
         for p in bays:
             if all(p.distance(q) >= 2.21 for q, _ in results):
                 results.append((p, "Estimated from repeated stair bays"))
+    if (repeated and not bays and not outline.interiors and (has_mapped or not nodes)
+            and len(results) == sum(n["kind"] != "approach" for n in nodes)):
+        row = _complete_stairs(walls, ccw, floors, [p for p, _ in results], stairs)
+        extra = [(p, "Estimated from repeated facade bays") for p in row
+                 if all(p.distance(q) >= 2.21 for q, _ in results)]
+        if len(results) + len(extra) <= 16:
+            results.extend(extra)
     if not 1 <= len(results) <= 16:
         return feature
     results.sort(key=lambda row: (row[0].x, row[0].y))
