@@ -72,7 +72,7 @@ def districts(context, s, args):
     s["_districts"] = sorted(out, key=lambda item: item[0])
 
 
-@stage("footprints", version=2, reads=("_osm", "_districts"), writes=("_buildings", "footprints"),
+@stage("footprints", version=3, reads=("_osm", "_districts"), writes=("_buildings", "footprints"),
        attributes={"height_m": ("per building", "height_status and height_class on each record"),
                    "storeys": ("Observed", "register points inside exactly one footprint, agreeing")})
 def footprints(context, s, args):
@@ -87,7 +87,8 @@ def footprints(context, s, args):
     register_of = {id(record): agreed.get(index) for index, record in enumerate(osm)}
     atlas = Path(getattr(args, "atlas", None) or "")
     details, bboxes, targets, scene_files, duplicates = ([], [], set(), {}, {})
-    if atlas.is_dir() and (atlas / "scene.json").is_file():
+    manifest = getattr(args, "atlas_manifest", None) or atlas / "scene.json"
+    if atlas.is_dir() and manifest.is_file():
         details, bboxes, targets, scene_files, duplicates = detail_buildings(atlas, frame)
     kept = merge(osm, details, bboxes, frame)
     out = []
@@ -148,7 +149,7 @@ def generic_specs(context, areas):
     return out, catalogs
 
 
-@stage("classify", version=2, reads=("_buildings",), writes=("_classes",),
+@stage("classify", version=3, reads=("_buildings",), writes=("_classes",),
        attributes={"family": ("Derived", "building_fabric.fabric_decision; detailed scenes keep their own"),
                    "context": ("Synthetic", "city-wide context rules (massing file) outside the detailed scenes"),
                    "roof_color": ("per building", "Observed when mapped, else the detail palette rule (Synthetic)"),
@@ -158,6 +159,7 @@ def classify(context, s, args):
     from .buildings_osm import ROOF_SHAPES, mapped_finish
     from .city_classify import city_context, far_tone, rgb, roof_color, wall_color
     from .city_roofs import ROOF_CLASS
+    from .scene_tiles import PANEL_FAMILIES
     config = rules(context)
     roof_tone, facade = config["roof_tone"], config["facade_tone"]["factor"]
     out = []
@@ -177,7 +179,10 @@ def classify(context, s, args):
         wall_hex, wall_status = wall_color(props, family, record["id"])
         # An observed colour is paint; the far mass shows the facade's average (city_classify.far_tone).
         roof_hex = far_tone(roof_hex) if roof_status == "Observed" else roof_hex
-        wall_hex = far_tone(wall_hex) if wall_status == "Observed" else wall_hex
+        # A panel estimate also describes paint. Match the average used by the
+        # paired engine, so a change of distance does not brighten the facade.
+        if wall_status == "Observed" or (family in PANEL_FAMILIES and wall_status == "Derived"):
+            wall_hex = far_tone(wall_hex)
         out.append(dict(family=family, roof=roof, roof_class=ROOF_CLASS.get(roof, 0), finish=finish,
                         roof_rgb=rgb(roof_hex, roof_tone.get(finish, 1.0)), wall_rgb=rgb(wall_hex, facade),
                         roof_status=roof_status, wall_status=wall_status, context=fabric["context"]))
@@ -327,6 +332,9 @@ def massing_command(args):
     store = None if args.no_stage_cache else StageStore(args.stage_cache or default_root(context.cache))
     out = Path(args.out or ROOT / "generated" / f"{config['id']}-massing").resolve()
     state = {}
+    # File arguments are content-hashed even when an external atlas lives
+    # outside the cache. Its directory path alone survives a district rebuild.
+    args.atlas_manifest = Path(args.atlas) / "scene.json" if args.atlas else None
     rows = CITY.run(context, state, args, store=store, area=f"{config['id']}-city")
     out.mkdir(parents=True, exist_ok=True)
     files, index = state["_files"], state["massing"]

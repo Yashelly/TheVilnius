@@ -243,6 +243,14 @@ def _additional_profile(year, floors, length, depth, fill, span, edges):
     # Area divided by the long side gives the average occupied depth. It stays
     # close to a slab's depth even when offset wings widen the enclosing box.
     occupied = depth * fill
+    # Two short offset sections recur on the first nine-storey rows. Both ends
+    # are about 12 m wide, with four long walls and short connecting returns.
+    if (floors == 9 and 1965 <= year <= 1967 and 37 <= length <= 39.5
+            and 14.5 <= depth <= 19.5 and 12 <= occupied <= 14
+            and 8 <= corners <= 10 and 19 <= span <= 21.5
+            and sum(16 <= edge <= 21.5 for edge in edges) == 4
+            and sum(11.5 <= edge <= 14 for edge in edges) == 2):
+        return "Offset row", "two offset nine-storey sections"
     if floors in (5, 9) and 1978 <= year <= 1991:
         # Count corners per metre after simplification. Long buildings need
         # correspondingly more setbacks to qualify as a repeating stepped plan.
@@ -250,6 +258,13 @@ def _additional_profile(year, floors, length, depth, fill, span, edges):
                 and 11.5 <= occupied <= 14.5 and .5 <= corners / length <= .95
                 and 7 <= span <= (15 if floors == 5 else 19)):
             return "120V", "stepped row with repeated setbacks"
+    # An enclosing rectangle includes a large empty corner on bent blocks.
+    # Require the repeated short returns of the wings as well as a low fill.
+    if (floors in (5, 9) and 1978 <= year <= 1991 and 42 <= length <= 105
+            and 25 <= depth <= 42 and .34 <= fill <= .60 and 12 <= occupied <= 18
+            and .6 <= corners / length <= 1.05 and 9 <= span <= 15
+            and sum(.7 <= edge <= 2.5 for edge in edges) >= .25 * corners):
+        return "Stepped wings", "angled wings with repeated short returns"
     if floors == 5 and 1968 <= year <= 1978 and 11 <= occupied <= 13:
         if (year <= 1971 and 14 <= depth <= 17 and 11.5 <= occupied <= 12.5
                 and _unequal_sections(length, span, edges)):
@@ -272,7 +287,7 @@ def classify(feature):
     if not feature.get("id") or not _observed(props):
         return None
     year, floors = props["year_built"], props["floors"]
-    if floors not in (5, 9, 10, 12) or not 1955 <= year <= 1991:
+    if floors not in (5, 9, 10, 12) or not 1955 <= year <= 2000:
         return None
     geometry = feature.get("geometry") or {}
     if geometry.get("type") != "Polygon":
@@ -299,7 +314,21 @@ def classify(feature):
     if completion and ("renovated" in facts or props.get("finish")
                        or facts.get("finish", {}).get("value") not in (None, "plaster")):
         completion = None
-    if "renovated" in facts or completion:
+    if year > 1991:
+        # Repeated stepped plans continued after the historical study period.
+        # Match the layout alone, without assigning a Soviet series or extending
+        # any of the historical rules to later construction.
+        if ("renovated" in facts or completion or floors not in (5, 9)
+                or not (20 <= length <= 160 and 15 <= depth <= 22 and .65 <= fill <= .91
+                        and 12.5 <= depth * fill <= 15.5 and 6.5 <= span <= 14.5
+                        and 18 <= corners and .58 <= corners / length <= 1.1
+                        and sum(.65 <= edge <= 2.5 for edge in edges) >= .25 * corners)):
+            return None
+        windows, series, family = (), "Later stepped row", "panel-relief"
+        form = "stepped sections with short returns"
+        label = "Panel apartments, estimated stepped layout"
+        date_points = 2
+    elif "renovated" in facts or completion:
         if not (18 <= length <= 160 and 10 <= depth <= 45 and fill >= .4):
             return None
         series, family = "Renovated", "panel-renovated"
@@ -340,8 +369,10 @@ def classify(feature):
             date_points = 2
     elif extra := _additional_profile(year, floors, length, depth, fill, span, edges):
         series, form = extra
-        if series == "120V":
+        if series in ("120V", "Stepped wings"):
             windows, family = _RELIEF, "panel-relief"
+            if series == "Stepped wings":
+                label = "Panel apartments, estimated stepped layout on angled wings"
             if not 1982 <= year <= 1990:
                 date_points = 2
         else:

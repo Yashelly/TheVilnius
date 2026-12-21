@@ -74,6 +74,10 @@ def validate_scene(scene):
 
 
 def build(args):
+    panel_details = getattr(args, "panel_details", False)
+    if panel_details:
+        from scripts.panel_city import generate_panels, require_panel_engine
+        require_panel_engine()
     if getattr(args, "source_root", None):  # every context of this run, nested ones included, reads the roots
         os.environ["CITY_SOURCE_ROOTS"] = os.pathsep.join(
             [*filter(None, os.environ.get("CITY_SOURCE_ROOTS", "").split(os.pathsep)), *map(str, args.source_root)])
@@ -94,11 +98,17 @@ def build(args):
     state = {}
     rows = AREA.run(context, state, args, store=store)
     scene = scene_of(state)
+    # Keep the stage cache independent of the optional review. Atlas districts
+    # receive the same treatment only after ownership has been resolved.
+    if panel_details:
+        report = generate_panels(scene)
     directory = Path(args.output).resolve() / config["id"]
     write_json(directory / "scene.json", scene)
     checksum = digest(directory / "scene.json")
     manifest = {"area": config["id"], "bbox": config["bbox"], "scene_sha256": checksum,
                 "inputs": [context.records[k] for k in sorted(context.records)]}
+    if panel_details:
+        manifest["panel_details"] = report
     write_json(directory / "sources.json", manifest)
     # Stage keys, hits, timings and load averages: provenance, outside the hashed scene.
     hits = write_manifest(directory / "stages.json", AREA, config["id"], rows, store)
@@ -331,6 +341,8 @@ def main():
     builder = commands.add_parser("build", help="Acquire data and generate a versioned scene.")
     builder.add_argument("config", help="Area configuration path or a bundled area ID.")
     builder.add_argument("--offline", action="store_true", help="Require locally cached sources.")
+    builder.add_argument("--panel-details", action="store_true",
+                         help="Apply reviewed panel facades and rooftop details with a compatible engine.")
     builder.add_argument("--cache", default=os.environ.get("CITY_CACHE", DEFAULT_CACHE))
     builder.add_argument("--source-root", action="append", default=[], type=Path,
                          help="Another source cache to read, never write: a source missing from --cache is taken "

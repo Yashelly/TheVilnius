@@ -29,10 +29,12 @@ plans. The dimensions and date windows below are working estimates for matching 
 | Estimate | Candidate years | Required cues |
 |---|---|---|
 | Early slab | 1959–64 or 1967–68 | Five floors and a narrow rectangular plan, including early Naugarduko rows and later short rows about 36 m long. The exact series is unknown |
-| Offset row | 1968–71 | Five floors with a short section and a longer one. Both long walls must step at the junction. The loggias are an estimate without a series number |
+| Offset row | 1965–67 or 1968–71 | Nine floors in two short offset sections, or five floors with one longer section. The loggias are an estimate without a series number |
 | 1-464A | 1963–68 | Five floors and a straight row roughly 12 m deep with four, six or eight sections |
 | 1-464LI | 1968–81 | Five or nine floors with repeating sections, including staggered and angled five-storey wings |
 | 120V | 1978–91 | Five or nine floors with repeated setbacks and short wall spans |
+| Stepped wings | 1978–91 | A wide, partly empty bounding rectangle with repeated short returns on the wings. No series number inferred |
+| Later stepped row | 1992–2000 | Five or nine floors, short spans, repeated returns and an average occupied depth of 12.5–15.5 m. No series number inferred |
 | Tower | 1969–78 or 1982–91 | Compact twelve-storey rectangle or compact ten-storey stepped plan respectively |
 | Renovated | 1955–91 | Plausible apartment footprint with five, nine, ten or twelve floors and a positive register flag or a matched completion record |
 
@@ -52,10 +54,43 @@ estimates how deep the occupied part is. Long stepped rows also need many short 
 The score is a review checklist. It has no statistical interpretation. A match needs at least eight points.
 
 - A matching plan earns five points. A slightly wider or narrower 1-464LI row earns four.
-- The year earns three points, reduced to two for transitional dates outside 1969–78 for 1-464LI or 1982–90 for 120V.
+- The year earns three points, reduced to two for transitional dates outside 1969–78 for 1-464LI, outside 1982–90 for stepped forms, and for later rows.
 - A supported floor count earns one point. A study window adds one more if every address identifies the
   same supported street. House numbers may differ. Missing or malformed labels, different streets and
   other street suffixes withhold the point. Buildings can still qualify with `Vilnius` as the fallback.
+
+### Generate a whole district or city
+
+The combined pass needs the paired engine with the five panel palettes, storey defaults and
+panel viewer. The current public engine pin predates these features. Keep the default build
+on that pin. To try the generator independently, point `PYTHONPATH` at the paired checkout
+and supply a full district scene with survey facts, before exporting tiles.
+
+```sh
+PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json
+PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json --output generated/AREA/panels.json
+```
+
+The first command reports counts. The second runs the same code and writes a new file.
+On a compatible linked installation, use `./city build AREA --panel-details --tiles`
+or `./city build vilnius --panel-details --tiles`. In an atlas the pass runs after ownership
+and seam resolution, including on warm rebuilds. The receipt includes the counts. Rebuild
+the distant model with `./city massing vilnius --atlas generated/vilnius`. The stage cache
+tracks the manifest, including changes to the hashes of individual districts.
+
+The pass checks storeys, assigns a compatible facade, then applies the reviewed colour,
+equipment and cap tables. On remaining eligible flat roofs it estimates low rectangular
+units from the section spacing and roof boundary. Every rounded footprint must clear the
+perimeter and courtyards by 1 m and its neighbours by 0.9 m. A changed outline in the
+review table needs another review. The generator never fills those gaps with guessed units
+or copies round covers to new addresses. The renderer rechecks the layout against the
+actual polygon and keeps the units in the existing roof batch.
+
+Look in the inspection layer for `fabric.roof_fixture_method` and `fabric.synthetic_colours`.
+Muted entrance surrounds share a street palette. Unreviewed roofs with generated units
+use a stable grey tone. Neither choice is an observed paint colour. The five-storey
+stepped layout separates recessed entrances from rear loggias only where a single face
+has the characteristic pair of recesses. Check both sides when reviewing an address.
 
 ### Finish and colour evidence
 
