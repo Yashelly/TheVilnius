@@ -65,6 +65,20 @@ class CityDetails(unittest.TestCase):
         self.scene = dict(buildings=dict(features=[self.home]), bbox=[25, 54.6, 25.5, 54.8],
                           metrics=dict(buildings=dict(fabric_families={"panel": 1}, fabric_basis={"structure": 1})))
 
+    def test_project_entrances_after_classification_and_protect_models(self):
+        self.home["id"] = key = "building-osm-way-123"
+        a, b = self.home["geometry"]["coordinates"][0][:2]
+        point = dict(node=1, lon=(a[0]+b[0])/2, lat=(a[1]+b[1])/2, kind="yes", flats=True, connected=False)
+        self.assertEqual(panel_city.panel_ids(self.scene), {key})
+        protected = dict(deepcopy(self.scene), architecture=[dict(target=key)])
+        self.assertEqual(panel_city.generate_panels(protected, entrances={key: [point]}), {"matched": 0})
+        report = panel_city.generate_panels(self.scene, entrances={key: [point]})
+        self.assertEqual((report["entrance_buildings"], report["mapped_entrances"], report["estimated_entrances"]),
+                         (1, 1, 0))
+        fabric = self.scene["buildings"]["features"][0]["properties"]["fabric"]
+        self.assertEqual(fabric["entrance_basis"], ["Mapped entrance with apartment ranges"])
+        self.assertNotIn("panel_entrances", self.home["properties"]["fabric"])
+
     def test_all_steps_and_counts_are_repeatable_without_mutating_the_source(self):
         del self.home["properties"]["finish"]
         source = deepcopy(self.scene)

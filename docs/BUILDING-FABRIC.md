@@ -92,6 +92,44 @@ use a stable grey tone. Neither choice is an observed paint colour. The five-sto
 stepped layout separates recessed entrances from rear loggias only where a single face
 has the characteristic pair of recesses. Check both sides when reviewing an address.
 
+### Apartment entrances
+
+The municipal atlas reads the inventory OSM extract once for the candidate building
+ways when you run `./city build vilnius --panel-details --tiles`. It places doors on
+the final outlines after district ownership and seam resolution. For a single district
+or an untiled scene, supply a local extract from the same survey period.
+
+```sh
+./city build AREA --panel-details --entrance-osm lithuania.osm.pbf --tiles
+PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json --entrance-osm lithuania.osm.pbf
+```
+
+Use the second command on an ordinary scene before panel details have been applied.
+Without an extract the district and standalone commands retain the automatic layout.
+Use a paired engine that supports `fabric.panel_entrances`. Only coordinates travel
+in the render tile. Inspect `entrance_reference` and `entrance_basis` for the
+building way and the evidence behind each door. The source is
+[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL.
+
+- Use ground-level entrance nodes belonging to the actual building way. Staircase
+  tags and apartment ranges give stronger evidence of residential use than a general
+  entrance tag. No apartment numbers are copied. Service doors, shop nodes, shared
+  building nodes and passages through buildings are excluded.
+- Check the direction of a connected outside path at a corner. A small shift along
+  the wall to clear a return counts as an estimate. A single unlabelled footpath
+  cannot replace an automatic layout.
+- At Vydūno g. 19 and 21, marked stairs face the shallow projections opposite deeper
+  bays. Estimate missing centres on this repeated nine-storey plan only where both
+  profiles recur at a 21–23.5 m pitch. Conflicting mapped stairs veto this inference.
+  A rooftop enclosure alone cannot establish the entrance side.
+- The entire supplied layout replaces the automatic one. Mapping may be incomplete,
+  particularly when a long block has just one marked door. Compare both sides and
+  check the paths and stair windows before treating the count as complete. Keep
+  manually supplied layouts and custom architectural models intact.
+
+The build receipt separates `mapped_entrances` from `estimated_entrances`. The latter
+includes adjusted corner positions. The application does no OSM lookup at runtime.
+
 ### Optional ORT10LT roof survey
 
 Start with a street atlas or a single district built **without** panel details. The

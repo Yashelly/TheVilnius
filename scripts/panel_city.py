@@ -7,10 +7,14 @@ import json
 from pathlib import Path
 
 if __package__:
+    from .entrance_source import read_entrances
+    from .panel_entrances import apply_entrances
     from .panel_equipment import apply_equipment
     from .panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from .panel_series import apply_series, review
 else:
+    from entrance_source import read_entrances
+    from panel_entrances import apply_entrances
     from panel_equipment import apply_equipment
     from panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from panel_series import apply_series, review
@@ -57,7 +61,18 @@ def _tones(feature):
     return dict(feature, properties=dict(props, fabric=updated))
 
 
-def generate_panels(scene, *, origin_lat=None, survey=None):
+def _panel_wall(feature):
+    fabric = (feature.get("properties") or {}).get("fabric") or {}
+    facts = fabric.get("facts")
+    return isinstance(facts, dict) and isinstance(facts.get("wall"), dict) and facts["wall"].get("value") == "panel"
+
+
+def panel_ids(scene):
+    """Collect candidate ways across districts before scanning the atlas extract once."""
+    return {f["id"] for f in scene["buildings"]["features"] if _panel_wall(f)}
+
+
+def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
     """Update an untiled scene after ownership resolution. Keep input survey facts intact."""
     buildings = (scene.get("buildings") or {}).get("features")
     if not isinstance(buildings, list):
@@ -81,10 +96,7 @@ def generate_panels(scene, *, origin_lat=None, survey=None):
     for i, original in enumerate(buildings):
         if original.get("id") in protected:
             continue
-        props = original.get("properties") or {}
-        fabric = props.get("fabric") or {}
-        facts = fabric.get("facts")
-        if not isinstance(facts, dict) or not isinstance(facts.get("wall"), dict) or facts["wall"].get("value") != "panel":
+        if not _panel_wall(original):
             continue
         candidate, match = review(original, register_storeys=True)
         if not match:
@@ -99,6 +111,14 @@ def generate_panels(scene, *, origin_lat=None, survey=None):
             measurement = survey_entry(updated, survey) if survey is not None else None
             reviewed = apply_equipment(reviewed, origin_lat=origin_lat, measurement=measurement)
         buildings[i] = _tones(reviewed)
+        if entrances is not None and original["id"] in entrances:
+            placed = apply_entrances(buildings[i], entrances[original["id"]], origin_lat=origin_lat)
+            if placed is not buildings[i]:
+                basis = placed["properties"]["fabric"]["entrance_basis"]
+                totals["entrance_buildings"] += 1
+                totals["mapped_entrances"] += sum(label.startswith("Mapped") for label in basis)
+                totals["estimated_entrances"] += sum(label.startswith("Estimated") for label in basis)
+                buildings[i] = placed
         result = buildings[i]["properties"]["fabric"]
         totals["matched"] += 1
         totals[result["family"]] += 1
@@ -133,12 +153,14 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene", type=Path, help="Full untiled scene with register facts")
     parser.add_argument("--roof-survey", type=Path, help="Optional offline ORT10LT measurements")
+    parser.add_argument("--entrance-osm", type=Path, help="Local OSM extract for entrance placement")
     parser.add_argument("--output", type=Path, help="Write a new scene file. Omit for a coverage report only.")
     args = parser.parse_args(argv)
     scene = json.loads(args.scene.read_bytes())
     try:
         survey = json.loads(args.roof_survey.read_bytes()) if args.roof_survey else None
-        report = generate_panels(scene, survey=survey)
+        entrances = read_entrances(args.entrance_osm, panel_ids(scene)) if args.entrance_osm else None
+        report = generate_panels(scene, survey=survey, entrances=entrances)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
     if args.output:

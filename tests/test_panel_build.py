@@ -106,6 +106,44 @@ class PanelBuild(unittest.TestCase):
                 cli.build(args)
             area.assert_not_called()
 
+    def test_district_entrances_are_read_after_stages_and_recorded_in_the_receipt(self):
+        from harness import cli
+        from harness.area_pipeline import AREA
+        from harness.context import digest
+        from scripts import panel_city
+
+        key = "building-osm-way-123"
+        def stages(context, state, args, store):
+            feature = dict(id=key, properties=dict(fabric=dict(facts=dict(wall=dict(value="panel")))))
+            state.update(buildings=dict(features=[feature]), geography=dict(features=[]))
+            return []
+
+        config = dict(id="sample", title="Example", bbox=[1, 2, 3, 4])
+        context = Namespace(cache="unused", records={})
+        with (TemporaryDirectory() as output, redirect_stdout(StringIO()),
+              patch.object(cli, "area", return_value=config), patch.object(cli, "BuildContext", return_value=context),
+              patch.object(AREA, "run", side_effect=stages),
+              patch.object(panel_city, "require_panel_engine"),
+              patch.object(panel_city, "read_entrances", return_value={key: []}) as reader,
+              patch.object(panel_city, "generate_panels", return_value=dict(matched=0)) as generator):
+            path = Path(output) / "district.osm"
+            args = Namespace(config="sample", cache="unused", offline=True, no_stage_cache=True,
+                             output=output, entrance_osm=path)
+            with self.assertRaisesRegex(ValueError, "--entrance-osm requires"):
+                cli.build(args)
+            args.panel_details = True
+            with self.assertRaisesRegex(ValueError, "Missing --entrance-osm"):
+                cli.build(args)
+            path.write_text("<osm/>", encoding="utf-8")
+            cli.build(args)
+            reader.assert_called_once_with(path, {key})
+            self.assertEqual(generator.call_args.kwargs, {"entrances": {key: []}})
+            receipt = json.loads((Path(output) / "sample" / "sources.json").read_bytes())
+            self.assertEqual(receipt["panel_details"]["entrance_osm_sha256"], digest(path))
+            config["kind"] = "municipal_streets"
+            with self.assertRaisesRegex(ValueError, "inventory OSM"):
+                cli.build(args)
+
     def test_build_cli_passes_parsed_survey_to_district_and_atlas(self):
         from harness import cli, street_atlas
         from harness.area_pipeline import AREA
@@ -150,9 +188,10 @@ class PanelBuild(unittest.TestCase):
         details = dict(wall_color="#abcdef", roof_color="#888888", wall_finish="plaster", chimney=False,
                        gable_color="#999999", balcony_color="#aaaaaa", entrance_color="#454545",
                        roof_finish="felt", storey_m=2.8, roof_fixtures=[[0, 0, 2, 1, 45]], roof_caps=[[3, 0, 0.6]],
-                       roof_housings=[[-10, 0, 7, 3, 0]], roof_muted_lids=[0])
+                       roof_housings=[[-10, 0, 7, 3, 0]], roof_muted_lids=[0], panel_entrances=[[1, -6]])
         metadata = dict(roof_cap_reference={"name": "Example"}, roof_housing_reference={"name": "Photo"},
-                        roof_fixture_method="Estimated", facts={})
+                        roof_fixture_method="Estimated", entrance_basis=["Mapped staircase"],
+                        entrance_reference=dict(name="Map", url="https://example.org"), facts={})
         families = ("panel-balcony", "panel-loggia", "panel-relief", "panel-renovated", "panel-tower")
         for family in (*families, "panel", "rendered"):
             with self.subTest(family=family):
@@ -169,9 +208,9 @@ class PanelBuild(unittest.TestCase):
         for plan in (dict(evidence="Reviewed"), dict(color="#aaaaaa")):
             fabric = dict(family="panel-tower", roof="flat", roof_color="#eeeeee", roof_caps=[[3, 0, .6]],
                           roof_fixtures=[[0, 0, 2, 1, 45]], roof_housings=[[-10, 0, 7, 3, 0]],
-                          roof_muted_lids=[0], wall_color="#ababab")
+                          roof_muted_lids=[0], wall_color="#ababab", panel_entrances=[[1, -6]])
             feature = dict(id="block", properties=dict(fabric=fabric, roof_plan=plan))
             render, rest = tiles.split_feature("buildings", feature)
             self.assertEqual(render["properties"]["fabric"],
-                             dict(family="panel-tower", roof="flat", wall_color="#ababab"))
+                             dict(family="panel-tower", roof="flat", wall_color="#ababab", panel_entrances=[[1, -6]]))
             self.assertEqual(tiles.merge_feature(render, rest), feature)

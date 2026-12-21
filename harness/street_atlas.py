@@ -562,6 +562,7 @@ def _build_atlas(context, args, *, survey=None):
     shelter_catalog = creative_catalog(context) if config.get("outdoor_advertising_file") else {}
     with TemporaryDirectory(prefix="detail-build-", dir=directory) as staging:
         configs, summaries = {}, []
+        panel_ways = set()
         for key in config["details"]:
             config_path = context.reference(f"{key}.json")
             cfg = configs[key] = area(str(config_path))
@@ -574,8 +575,16 @@ def _build_atlas(context, args, *, survey=None):
                           stage_cache=getattr(args, "stage_cache", None), no_stage_cache=getattr(args, "no_stage_cache", False),
                           stage_prune=False)
             )
-            summaries.append(detail_summary(key, json.loads((Path(staging) / key / "scene.json").read_text()), cfg["bbox"],
+            component = json.loads((Path(staging) / key / "scene.json").read_text())
+            if getattr(args, "panel_details", False):
+                from scripts.panel_city import panel_ids
+                panel_ways.update(panel_ids(component))
+            summaries.append(detail_summary(key, component, cfg["bbox"],
                                             fabric_configured=fabric_configured(context, cfg, key)))
+            del component
+        if panel_ways:
+            from scripts.entrance_source import read_entrances
+            panel_options["entrances"] = read_entrances(paths["osm"], panel_ways)
         # One owner scene per building, decided here, before any district scene is stored (detail_owners); the
         # owner keeps the best-evidenced description of each attribute group among the copies, and reviewed
         # restorations bring back the part of a removed copy that no other building covers.

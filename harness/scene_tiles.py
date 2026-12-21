@@ -51,7 +51,8 @@ FEATURE_TOP = ("type", "id", "geometry")
 PANEL_FAMILIES = {"panel-balcony", "panel-loggia", "panel-relief", "panel-renovated", "panel-tower"}
 PANEL_FIELDS = ("fabric.wall_color", "fabric.roof_color", "fabric.roof_fixtures", "fabric.roof_caps",
                 "fabric.roof_housings", "fabric.roof_muted_lids",
-                "fabric.gable_color", "fabric.balcony_color", "fabric.entrance_color", "fabric.wall_finish",
+                "fabric.gable_color", "fabric.balcony_color", "fabric.entrance_color", "fabric.panel_entrances",
+                "fabric.wall_finish",
                 "fabric.roof_finish", "fabric.chimney", "fabric.storey_m")
 RENDER_ALLOWLIST = {
     "buildings": (
