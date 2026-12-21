@@ -37,16 +37,16 @@ def place(feature, *nodes, lat=LAT):
     return apply_entrances(feature, nodes, origin_lat=lat)["properties"]["fabric"]
 
 
-def sections(mixed=False, pitch=22.3):
+def sections(mixed=False, pitch=22.3, twin=False):
     outline = box(-pitch - 11.2, -6, pitch + 11.2, 6)
     for x in (-pitch, 0, pitch):
         module = box(x - 8.55, -7.2, x + 8.55, 7).union(box(x - 2.05, -8.45, x + 2.05, -7))
-        if mixed and x > 0:
-            # A deeper stair at the far end, opening towards the other two.
+        deep = mixed and (x > 0 or twin and x == 0)
+        if deep:
             module = module.union(box(x - 2.3, 6, x + 2.3, 11))
             module = rotate(module, 180, origin=(x, 0))
         outline = outline.union(module)
-        if not mixed or x <= 0:
+        if not deep:
             outline = outline.difference(box(x - 4, 5.8, x + 4, 8))
     return outline
 
@@ -104,6 +104,16 @@ class PairedSections(unittest.TestCase):
         self.assertEqual(result, [[-22.3, -7.175], [0, -7.175], [24.6, -8.575]])
         reverse = Polygon(poly.exterior.coords[::-1])
         self.assertEqual(self.layout(way, poly=reverse, floors=9, year=1995), result)
+
+    def test_twin_stair_projections_face_the_path_unless_the_door_is_mapped(self):
+        poly = sections(mixed=True, twin=True)
+        path = frontage(-16)
+        for ring in (poly, Polygon(poly.exterior.coords[::-1])):
+            options = dict(poly=ring, floors=9, year=1995)
+            self.assertEqual(self.layout(path, **options),
+                             [[-22.3, -7.175], [1.15, -9.725], [23.45, -9.725]])
+            self.assertEqual(self.layout(path, nodes=[node(2.3, -9)], **options), [[2.3, -7.725]])
+            self.assertFalse(self.layout(frontage(15), **options))
 
 
 def repeated():

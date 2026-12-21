@@ -4,6 +4,7 @@
 from itertools import pairwise
 from math import cos, dist, hypot, inf, radians
 import re
+from typing import NamedTuple
 
 from shapely import STRtree
 from shapely.geometry import LineString, Point, Polygon, shape
@@ -226,6 +227,15 @@ def access_index(features):
     return (STRtree(lines), driveways) if lines else None
 
 
+class _Section(NamedTuple):
+    axis: Point
+    pair: tuple[Point, Point]
+    nx: float
+    ny: float
+    kind: str
+    deep_wall: int | None = None
+
+
 def _paired_sections(walls, ccw, floors):
     """Pair shallow stair bays with the opposite wall and validate the full row."""
     projections, opposite = [], []
@@ -241,9 +251,7 @@ def _paired_sections(walls, ccw, floors):
         elif not mixed and 4.5 <= wall.length <= 5.8 and -4.1 <= lo <= -2 and -1.8 <= hi <= -.7:
             opposite.append((centre, nx, ny, "end", None))
         elif mixed and 4 <= wall.length <= 5 and 3.25 <= lo <= hi <= 5.3:
-            # At the deep stair the door fits on the return, clear of the corner.
-            side = walls[(i + 1) % len(walls)] if ccw else walls[i - 1]
-            opposite.append((centre, nx, ny, "deep", side.interpolate(1.15 if ccw else -1.15)))
+            opposite.append((centre, nx, ny, "deep", i))
     if not 3 <= len(projections) <= (3 if mixed else 16):
         return []
 
@@ -252,45 +260,61 @@ def _paired_sections(walls, ccw, floors):
     row = []
     for p, u, v in projections:
         hits = []
-        for q, x, y, kind, door in opposite:
+        for q, x, y, kind, index in opposite:
             if x * u + y * v > -.995:
                 continue
             dx, dy = p.x - q.x, p.y - q.y
             depth, bias = dx * u + dy * v, abs(dx * v - dy * u)
             if kind == "deep":
                 if 18.5 <= depth <= 19.8 and bias <= .55:
-                    hits.append((p, (p, door), x, y, kind))
+                    hits.append(_Section(p, (p, q), x, y, kind, index))
             elif 13.6 <= depth <= 15.1 and (1 <= bias <= 1.85 if kind == "end" else bias < .6):
-                hits.append((p, (q, p), u, v, kind))
+                hits.append(_Section(p, (q, p), u, v, kind))
         if len(hits) != 1:
             return []
         row.append(hits[0])
 
     # Staggered units may differ in depth. Check pitches on the shared axis.
-    nx, ny = sum(r[2] for r in row), sum(r[3] for r in row)
+    nx, ny = sum(r.nx for r in row), sum(r.ny for r in row)
     norm = hypot(nx, ny)
     if norm < .995 * len(row):
         return []
     nx, ny = nx / norm, ny / norm
-    if any(nx * u + ny * v < .995 for _, _, u, v, _ in row):
+    if any(nx * r.nx + ny * r.ny < .995 for r in row):
         return []
 
     def along(x, y):
         return x * ny - y * nx
 
-    row.sort(key=lambda t: along(t[0].x, t[0].y))
-    xs = [along(p.x, p.y) for p, *_ in row]
+    row.sort(key=lambda r: along(r.axis.x, r.axis.y))
+    xs = [along(r.axis.x, r.axis.y) for r in row]
     ends = [along(*w.coords[0]) for w in walls]
     left, right = xs[0] - min(ends), max(ends) - xs[-1]
     gaps = [b - a for a, b in pairwise(xs)]
     if mixed:
-        if (row[0][-1] == row[-1][-1] or not (10 <= left <= 12.5 and 10 <= right <= 12.5)
+        if (row[0].kind == row[-1].kind or not (10 <= left <= 12.5 and 10 <= right <= 12.5)
                 or not all(21.5 <= step <= 23.2 for step in gaps)):
             return []
-    elif (any(r[-1] == "end" for r in row[1:-1]) or not (7 <= left <= 13.5 and 7 <= right <= 13.5)
-          or not all(15.6 <= step <= 16.7 or 19.2 <= step <= 20.3 or 21.5 <= step <= 24.1 for step in gaps)):
+        # A single deep stair has a mapped side door at Tolminkiemio g. 9.
+        # On the twin plan at No. 17 both paths approach the front corners.
+        # Use the same corner clearance as for an adjusted mapped entrance.
+        twin = sum(r.kind == "deep" for r in row) == 2
+        pairs = []
+        for section in row:
+            back, front = section.pair
+            index = section.deep_wall
+            if index is not None:
+                if twin:
+                    front = walls[index].interpolate(-1.15 if ccw else 1.15)
+                else:
+                    side = walls[(index + 1) % len(walls)] if ccw else walls[index - 1]
+                    front = side.interpolate(1.15 if ccw else -1.15)
+            pairs.append((back, front))
+        return pairs
+    if (any(r.kind == "end" for r in row[1:-1]) or not (7 <= left <= 13.5 and 7 <= right <= 13.5)
+            or not all(15.6 <= step <= 16.7 or 19.2 <= step <= 20.3 or 21.5 <= step <= 24.1 for step in gaps)):
         return []
-    return [pair for _, pair, *_ in row]
+    return [section.pair for section in row]
 
 
 def _frontage(access, outline, local, scale, pairs):

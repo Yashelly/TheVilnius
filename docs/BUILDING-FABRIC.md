@@ -128,8 +128,11 @@ building way and the evidence behind each door. The source is
   A competing driveway blocks that estimate unless a closer driveway serves the
   whole recessed side. The later variant (1992–1996) needs a parallel footpath
   along the projecting side. A mixed nine-storey plan (1992–1999) also needs that
-  path and a row of three sections with different end profiles. The door near
-  a deep corner has an estimated orientation.
+  path and a row of three sections with different end profiles. With one deep
+  projection the estimated door sits on its side, as mapped at Tolminkiemio g. 9.
+  With two, the doors face forward near the corners, following the direction of
+  the two mapped approaches at Tolminkiemio g. 17. These examples do not establish
+  the actual orientation at other addresses. Mapped entrances take priority.
 - Only count paths or drives running beside a majority of the sections, 1–16 m
   away. Discard lines touching or crossing the footprint, closed ways, tagged
   crossings, restricted access, bridges and tunnels. These checks use the
