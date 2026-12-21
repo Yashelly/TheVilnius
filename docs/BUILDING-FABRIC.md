@@ -144,6 +144,42 @@ The storeys come from [Registrų centras, building register](https://data.gov.lt
 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The study uses facts already matched
 to the scene's footprints. It preserves those facts and calculates heights locally.
 
+### Review the flat roof colours
+
+The optional [roof table](../configs/vilnius-panel-roofs.json) covers 51 panel buildings near
+Taikos, Gedvydžių and Vaduvos streets. It contains derived colours only. The three
+[ORT10LT exports](https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer)
+come from layer 6. The [capture index](https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/2)
+dates these areas to 15 June 2025. ORT10LT © Nacionalinė žemės tarnyba prie Aplinkos ministerijos
+and © VšĮ SSVA. [Dataset](https://data.gov.lt/datasets/2564/?resource_version=1276) ·
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Run this on the full panel preview after choosing building owners, before generating distant models
+and tiles. Omit `--output` to list matching buildings. The paired engine must understand
+`fabric.roof_color`. The current city pin does not display the new field.
+
+```sh
+python scripts/panel_roofs.py generated/AREA/storeys-preview.json --output generated/AREA/roofs-preview.json
+```
+
+The overlay checks the ID, address, outline digest, construction year, storey count, facade family
+and renovation year. It skips competing finishes, plans, review flags and bespoke models. It changes
+neither the roof type nor the height. A new footprint or later renovation needs another review.
+
+For each 2,688-pixel square export, the table records the request, retrieval date and SHA-256.
+Confirm the extent with the same request using `f=json`. Project each outline to EPSG:3857 and
+convert it to image pixels from the top left. Tall roofs can appear several metres away from
+their footprint. The reviewed displacement in `offset_px` is rightward and downward in the image.
+Only the sampling mask moves. Always check the outline against neighbouring roofs before accepting it.
+
+The study aligned footprint boundaries to image gradients at about 20 cm per pixel, then sampled
+9 pixels inside each roof. It excluded dark shade, bright caps, saturated patches and green foliage.
+At least 70% of the interior had to fall within 21 levels per channel of the filtered median.
+The table gives the final median in sRGB. To reduce the common blue cast of these grey roofs,
+subtract the area's `bias_rgb` from it. This correction uses 75% of the median channel differences
+from each building's mean grey. These are colour estimates under one set of lighting conditions.
+Do not use the correction for coloured tiles or infer heights and roof pitches from a single view.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.
