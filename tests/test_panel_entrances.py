@@ -9,7 +9,7 @@ from shapely.affinity import rotate
 from shapely.geometry import Polygon, box
 from shapely.ops import unary_union
 
-from scripts.panel_entrances import apply_entrances
+from scripts.panel_entrances import access_index, apply_entrances
 
 LAT = 54.7
 
@@ -35,6 +35,75 @@ def block(poly):
 
 def place(feature, *nodes, lat=LAT):
     return apply_entrances(feature, nodes, origin_lat=lat)["properties"]["fabric"]
+
+
+def sections(mixed=False, pitch=22.3):
+    outline = box(-pitch - 11.2, -6, pitch + 11.2, 6)
+    for x in (-pitch, 0, pitch):
+        module = box(x - 8.55, -7.2, x + 8.55, 7).union(box(x - 2.05, -8.45, x + 2.05, -7))
+        if mixed and x > 0:
+            # A deeper stair at the far end, opening towards the other two.
+            module = module.union(box(x - 2.3, 6, x + 2.3, 11))
+            module = rotate(module, 180, origin=(x, 0))
+        outline = outline.union(module)
+        if not mixed or x <= 0:
+            outline = outline.difference(box(x - 4, 5.8, x + 4, 8))
+    return outline
+
+
+def frontage(y, highway="footway", start=-33, end=33, **tags):
+    return dict(geometry=dict(type="LineString", coordinates=[coords(start, y), coords(end, y)]),
+                properties=dict(kind="road" if highway == "service" else "path", highway=highway, **tags))
+
+
+class PairedSections(unittest.TestCase):
+    def layout(self, *ways, poly=None, year=1984, floors=5, family="panel-relief", nodes=()):
+        feature = block(sections() if poly is None else poly)
+        feature["properties"].update(year_built=year, floors=floors)
+        feature["properties"]["fabric"]["family"] = family
+        out = apply_entrances(feature, nodes, origin_lat=LAT, access=access_index(ways))
+        return out["properties"]["fabric"].get("panel_entrances", [])
+
+    def test_require_the_whole_row_and_handle_reversed_or_rotated_rings(self):
+        expected = [[-22.3, 6.525], [0, 6.525], [22.3, 6.525]]
+        self.assertEqual(self.layout(), expected)
+        self.assertEqual(self.layout(poly=Polygon(sections().exterior.coords[::-1])), expected)
+        self.assertEqual(len(self.layout(poly=rotate(sections(), 41), family="panel-renovated")), 3)
+        self.assertFalse(self.layout(poly=sections(pitch=25)))
+        self.assertFalse(self.layout(poly=sections().difference(box(0, 0, 2, 2))))
+        self.assertFalse(self.layout(family="panel-loggia"))
+        for year in (None, 1977, 1991, 1997, "1984"):
+            self.assertFalse(self.layout(frontage(-12), year=year))
+        self.assertEqual(self.layout(nodes=[node(-33.5, 0)]), [[-33.5, .725]])
+
+    def test_driveway_on_the_other_face_requires_a_closer_full_frontage(self):
+        back = frontage(-18, "service")
+        self.assertFalse(self.layout(back))
+        self.assertFalse(self.layout(back, frontage(14, "service")))
+        self.assertFalse(self.layout(back, frontage(10, "service", end=5)))
+        self.assertEqual(self.layout(back, frontage(10, "service")), self.layout())
+
+    def test_later_rows_need_walkable_access_along_more_than_half_the_bays(self):
+        for path in (frontage(-13, end=-15), frontage(-9), frontage(-27), frontage(14),
+                     frontage(-12, "service"), frontage(-12, "residential")):
+            self.assertFalse(self.layout(path, year=1993))
+        for tags in (dict(foot="no"), dict(access="private"), dict(bridge="yes"),
+                     dict(indoor="yes"), dict(layer=-1), dict(level="1"), dict(footway="crossing"),
+                     dict(tunnel="building_passage"), dict(service="parking_aisle")):
+            self.assertFalse(self.layout(frontage(-12, **tags), year=1993))
+        self.assertFalse(self.layout(frontage(-12), frontage(12, "service"), year=1993))
+        self.assertEqual(self.layout(frontage(-12, end=5), year=1993),
+                         [[-22.3, -7.725], [0, -7.725], [22.3, -7.725]])
+
+    def test_mixed_nine_storey_ends_need_a_path_and_a_matching_return(self):
+        poly = sections(mixed=True)
+        way = frontage(-16)
+        self.assertFalse(self.layout(poly=poly, floors=9, year=1995))
+        self.assertFalse(self.layout(way, floors=9, year=1995))
+        result = self.layout(way, poly=poly, floors=9, year=1995)
+        self.assertEqual(result, [[-22.3, -7.175], [0, -7.175], [24.6, -8.575]])
+        reverse = Polygon(poly.exterior.coords[::-1])
+        self.assertEqual(self.layout(way, poly=reverse, floors=9, year=1995), result)
 
 
 def repeated():

@@ -1,10 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Place panel doors on the final exterior, in the same metre frame as the renderer."""
 
-from math import cos, dist, radians
+from itertools import pairwise
+from math import cos, dist, hypot, inf, radians
 import re
 
-from shapely.geometry import LineString, Point, shape
+from shapely import STRtree
+from shapely.geometry import LineString, Point, Polygon, shape
 
 
 def _fronts(ring):
@@ -72,6 +74,20 @@ def _locate(walls, point, ccw, approach_from, *, mapped):
     return None
 
 
+def _returns(walls, ccw, min_width, max_width, alignment):
+    """Measure signed depths of nearly perpendicular neighbouring walls."""
+    for i, wall in enumerate(walls):
+        if not min_width <= wall.length <= max_width:
+            continue
+        nx, ny = _outward(wall, ccw)
+        left, right = walls[i - 1], walls[(i + 1) % len(walls)]
+        (x, y), (u, v) = wall.coords
+        a = (x - left.coords[0][0]) * nx + (y - left.coords[0][1]) * ny
+        b = (u - right.coords[-1][0]) * nx + (v - right.coords[-1][1]) * ny
+        if abs(a) >= alignment * left.length and abs(b) >= alignment * right.length:
+            yield i, wall, nx, ny, min(a, b), max(a, b)
+
+
 def _paired_bays(walls, ccw):
     """Recognise the repeated nine-storey plan seen at Vydūno 19 and 21.
 
@@ -80,18 +96,8 @@ def _paired_bays(walls, ccw):
     cannot identify which side of a staircase has a street entrance.
     """
     deep, shallow = [], []
-    for i, front in enumerate(walls):
-        if not 3.1 <= front.length <= 5.1:
-            continue
-        first, last = front.coords
-        nx, ny = _outward(front, ccw)
-        left, right = walls[i - 1], walls[(i + 1) % len(walls)]
-        a = (first[0] - left.coords[0][0]) * nx + (first[1] - left.coords[0][1]) * ny
-        b = (last[0] - right.coords[-1][0]) * nx + (last[1] - right.coords[-1][1]) * ny
-        if abs(a) < .97 * left.length or abs(b) < .97 * right.length:
-            continue
+    for _, front, nx, ny, lo, hi in _returns(walls, ccw, 3.1, 5.1, .97):
         row = (front.interpolate(.5, normalized=True), nx, ny)
-        lo, hi = sorted((a, b))
         if 4.1 <= lo and hi <= 5.6:
             deep.append(row)
         # The end section can meet a projecting wing on one side.
@@ -114,22 +120,8 @@ def _paired_bays(walls, ccw):
 def _stair_runs(walls, ccw, floors):
     """Group parallel bays by width, return depth and spacing, in metres."""
     groups = {}
-    for i, wall in enumerate(walls):
+    for _, wall, nx, ny, lo, hi in _returns(walls, ccw, 3.7, 12.6, .965):
         length = wall.length
-        if not 3.7 <= length <= 12.6:
-            continue
-        nx, ny = _outward(wall, ccw)
-        returns = []
-        for side, adjacent in ((0, walls[i - 1]), (-1, walls[(i + 1) % len(walls)])):
-            x, y = wall.coords[side]
-            u, v = adjacent.coords[side]
-            offset = (x - u) * nx + (y - v) * ny
-            if abs(offset) < .965 * adjacent.length:
-                break
-            returns.append(offset)
-        if len(returns) != 2:
-            continue
-        lo, hi = sorted(returns)
         kind = None
         if floors == 5:
             if 7.3 <= length <= 8.55 and -1.6 <= lo <= hi <= -.8:
@@ -211,7 +203,163 @@ def _complete_stairs(walls, ccw, floors, mapped, stairs):
     return choices[0] if len(choices) == 1 else []
 
 
-def apply_entrances(feature, nodes, *, origin_lat):
+def access_index(features):
+    """Index public ground-level frontages once per district, in WGS84."""
+    lines, driveways = [], []
+    for feature in features:
+        props = feature.get("properties") or {}
+        geometry = feature.get("geometry") or {}
+        highway = props.get("highway")
+        if (geometry.get("type") != "LineString" or props.get("kind") not in ("path", "road")
+                or highway not in ("footway", "path", "pedestrian", "service", "living_street")
+                or props.get("service") not in (None, "driveway", "alley")
+                or props.get("footway") == "crossing" or props.get("access:conditional")
+                or props.get("layer") not in (None, 0, "0") or props.get("level") not in (None, 0, "0")
+                or any(props.get(k) not in (None, False, "no") for k in ("bridge", "tunnel", "indoor", "area"))
+                or any(props.get(k) not in (None, "yes", "public", "permissive", "designated")
+                       for k in ("access", "foot"))):
+            continue
+        coords = geometry.get("coordinates") or []
+        if len(coords) >= 2 and coords[0] != coords[-1]:
+            lines.append(LineString(coords))
+            driveways.append(highway in ("service", "living_street"))
+    return (STRtree(lines), driveways) if lines else None
+
+
+def _paired_sections(walls, ccw, floors):
+    """Pair shallow stair bays with the opposite wall and validate the full row."""
+    projections, opposite = [], []
+    mixed = floors == 9
+    for i, wall, nx, ny, lo, hi in _returns(walls, ccw, 3.4, 8.6, .97 if mixed else .95):
+        centre = wall.interpolate(.5, normalized=True)
+        if wall.length <= 4.8 and .7 <= lo and hi <= 1.9:
+            flanks = sorted(walls[(i + j) % len(walls)].length for j in (-2, 2))
+            if 5.75 <= flanks[0] <= 7.65 and flanks[1] <= (7.3 if mixed else 13.5):
+                projections.append((centre, nx, ny))
+        elif 7.1 <= wall.length <= 8.6 and -1.8 <= lo <= hi <= -.7:
+            opposite.append((centre, nx, ny, "recess", None))
+        elif not mixed and 4.5 <= wall.length <= 5.8 and -4.1 <= lo <= -2 and -1.8 <= hi <= -.7:
+            opposite.append((centre, nx, ny, "end", None))
+        elif mixed and 4 <= wall.length <= 5 and 3.25 <= lo <= hi <= 5.3:
+            # At the deep stair the door fits on the return, clear of the corner.
+            side = walls[(i + 1) % len(walls)] if ccw else walls[i - 1]
+            opposite.append((centre, nx, ny, "deep", side.interpolate(1.15 if ccw else -1.15)))
+    if not 3 <= len(projections) <= (3 if mixed else 16):
+        return []
+
+    # Store both faces in a consistent orientation for the frontage check.
+    # Mixed nine-storey plans have deep stairs facing the shallow stairs' way.
+    row = []
+    for p, u, v in projections:
+        hits = []
+        for q, x, y, kind, door in opposite:
+            if x * u + y * v > -.995:
+                continue
+            dx, dy = p.x - q.x, p.y - q.y
+            depth, bias = dx * u + dy * v, abs(dx * v - dy * u)
+            if kind == "deep":
+                if 18.5 <= depth <= 19.8 and bias <= .55:
+                    hits.append((p, (p, door), x, y, kind))
+            elif 13.6 <= depth <= 15.1 and (1 <= bias <= 1.85 if kind == "end" else bias < .6):
+                hits.append((p, (q, p), u, v, kind))
+        if len(hits) != 1:
+            return []
+        row.append(hits[0])
+
+    # Staggered units may differ in depth. Check pitches on the shared axis.
+    nx, ny = sum(r[2] for r in row), sum(r[3] for r in row)
+    norm = hypot(nx, ny)
+    if norm < .995 * len(row):
+        return []
+    nx, ny = nx / norm, ny / norm
+    if any(nx * u + ny * v < .995 for _, _, u, v, _ in row):
+        return []
+
+    def along(x, y):
+        return x * ny - y * nx
+
+    row.sort(key=lambda t: along(t[0].x, t[0].y))
+    xs = [along(p.x, p.y) for p, *_ in row]
+    ends = [along(*w.coords[0]) for w in walls]
+    left, right = xs[0] - min(ends), max(ends) - xs[-1]
+    gaps = [b - a for a, b in pairwise(xs)]
+    if mixed:
+        if (row[0][-1] == row[-1][-1] or not (10 <= left <= 12.5 and 10 <= right <= 12.5)
+                or not all(21.5 <= step <= 23.2 for step in gaps)):
+            return []
+    elif (any(r[-1] == "end" for r in row[1:-1]) or not (7 <= left <= 13.5 and 7 <= right <= 13.5)
+          or not all(15.6 <= step <= 16.7 or 19.2 <= step <= 20.3 or 21.5 <= step <= 24.1 for step in gaps)):
+        return []
+    return [pair for _, pair, *_ in row]
+
+
+def _frontage(access, outline, local, scale, pairs):
+    """Measure the nearest parallel paths in front of each bay, in metres."""
+    def distances(side, segments):
+        for pair in pairs:
+            p, other = pair[side], pair[1 - side]
+            length = p.distance(other)
+            nx, ny = (p.x - other.x) / length, (p.y - other.y) / length
+            closest = inf
+            for a, b in segments:
+                # The segment must cross the outward ray almost at right angles.
+                u, v = b[0] - a[0], b[1] - a[1]
+                width = u * ny - v * nx
+                if abs(width) < .89 * hypot(u, v) or not width:
+                    continue
+                x, y = a[0] - p.x, a[1] - p.y
+                t = (y * nx - x * ny) / width
+                if 0 <= t <= 1:
+                    gap = (x + t * u) * nx + (y + t * v) * ny
+                    if 1 <= gap <= 16:
+                        closest = min(closest, gap)
+            yield closest
+
+    paths, drives = [], []
+    if access:
+        index, driveways = access
+        footprint = Polygon([local(x, y) for x, y in outline.exterior.coords])
+        for i in index.query(outline, predicate="dwithin", distance=16 / min(scale, 111132)):
+            line = LineString([local(x, y) for x, y in index.geometries[i].coords])
+            if line.length >= 5 and line.distance(footprint) >= 1:
+                (drives if driveways[i] else paths).extend(pairwise(line.coords))
+    # Missing ray hits are infinite. The upper median requires a strict majority.
+    middle = len(pairs) // 2
+    return [(sorted(distances(side, paths))[middle], sorted(distances(side, drives)))
+            for side in (0, 1)]
+
+
+def _section_entrances(walls, ccw, floors, year, access, outline, local, scale):
+    """Resolve the two faces of a slab only for recognisable plans."""
+    if type(year) is not int:
+        return []
+    if floors == 9 and not 1992 <= year <= 1999:
+        return []
+    if floors == 5 and not (1978 <= year <= 1990 or 1992 <= year <= 1996):
+        return []
+    pairs = _paired_sections(walls, ccw, floors)
+    if not pairs:
+        return []
+    (walk_in, drives_in), (walk_out, drives_out) = _frontage(access, outline, local, scale, pairs)
+    middle = len(pairs) // 2
+    # Earlier blocks usually open onto the recessed side. A competing driveway
+    # vetoes the guess unless a closer one serves the entire recessed row.
+    if year <= 1990:
+        if drives_out[middle] < inf and drives_in[-1] + 3 > drives_out[middle]:
+            return []
+        label = "Estimated from paired facade bays"
+        if drives_in[middle] < inf:
+            label = "Estimated from paired bays and a driveway"
+        elif walk_in < inf:
+            label = "Estimated from paired bays and a footpath"
+        return [(recess, label) for recess, _ in pairs]
+    # Later variants reverse the plan. Require corroborating pedestrian access.
+    if walk_out == inf or drives_in[middle] < inf:
+        return []
+    return [(projection, "Estimated from paired bays and a footpath") for _, projection in pairs]
+
+
+def apply_entrances(feature, nodes, *, origin_lat, access=None):
     """Keep mapped and inferred centres distinct. Preserve a manual layout."""
     props = feature["properties"]
     fabric = props["fabric"]
@@ -284,6 +432,9 @@ def apply_entrances(feature, nodes, *, origin_lat):
                  if all(p.distance(q) >= 2.21 for q, _ in results)]
         if len(results) + len(extra) <= 16:
             results.extend(extra)
+    if (not results and not nodes and not outline.interiors
+            and (paired_plan or floors == 5 and fabric["family"] in ("panel-relief", "panel-renovated"))):
+        results = _section_entrances(walls, ccw, floors, props.get("year_built"), access, outline, local, scale)
     if not 1 <= len(results) <= 16:
         return feature
     results.sort(key=lambda row: (row[0].x, row[0].y))

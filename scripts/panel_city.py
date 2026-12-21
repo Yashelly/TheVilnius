@@ -8,13 +8,13 @@ from pathlib import Path
 
 if __package__:
     from .entrance_source import read_entrances
-    from .panel_entrances import apply_entrances
+    from .panel_entrances import access_index, apply_entrances
     from .panel_equipment import apply_equipment
     from .panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from .panel_series import apply_series, review
 else:
     from entrance_source import read_entrances
-    from panel_entrances import apply_entrances
+    from panel_entrances import access_index, apply_entrances
     from panel_equipment import apply_equipment
     from panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from panel_series import apply_series, review
@@ -93,6 +93,8 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
     roofs = json.loads(REVIEW.read_bytes())
     layouts = json.loads(FIXTURES.read_bytes())
     totals = Counter(matched=0)
+    streets = (scene.get("geography") or {}).get("features")
+    access = None
     for i, original in enumerate(buildings):
         if original.get("id") in protected:
             continue
@@ -112,7 +114,10 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
             reviewed = apply_equipment(reviewed, origin_lat=origin_lat, measurement=measurement)
         buildings[i] = _tones(reviewed)
         if entrances is not None and original["id"] in entrances:
-            placed = apply_entrances(buildings[i], entrances[original["id"]], origin_lat=origin_lat)
+            if streets:
+                access = access_index(streets)
+                streets = None
+            placed = apply_entrances(buildings[i], entrances[original["id"]], origin_lat=origin_lat, access=access)
             if placed is not buildings[i]:
                 basis = placed["properties"]["fabric"]["entrance_basis"]
                 totals["entrance_buildings"] += 1

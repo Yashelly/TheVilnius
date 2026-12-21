@@ -122,6 +122,19 @@ building way and the evidence behind each door. The source is
   bays. Estimate missing centres on this repeated nine-storey plan only where both
   profiles recur at a 21–23.5 m pitch. Conflicting mapped stairs veto this inference.
   A rooftop enclosure alone cannot establish the entrance side.
+- For blocks without mapped doors, compare the two faces of every stair section.
+  Require at least three aligned pairs, with consistent spacing and end widths.
+  The earlier five-storey plan (1978–1990) usually opens onto the recessed side.
+  A competing driveway blocks that estimate unless a closer driveway serves the
+  whole recessed side. The later variant (1992–1996) needs a parallel footpath
+  along the projecting side. A mixed nine-storey plan (1992–1999) also needs that
+  path and a row of three sections with different end profiles. The door near
+  a deep corner has an estimated orientation.
+- Only count paths or drives running beside a majority of the sections, 1–16 m
+  away. Discard lines touching or crossing the footprint, closed ways, tagged
+  crossings, restricted access, bridges and tunnels. These checks use the
+  district's available geography. Missing or incomplete tags can affect a guess.
+  All such positions are estimates, including those supported by a path.
 - The entire supplied layout replaces the automatic one. Mapping may be incomplete,
   particularly when a long block has just one marked door. Compare both sides and
   check the paths and stair windows before treating the count as complete. Keep
