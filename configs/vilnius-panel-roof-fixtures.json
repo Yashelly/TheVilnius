@@ -12,6 +12,11 @@
   "method": "Bright caps beside dark patches on aligned roofs, reviewed by building. Offsets in metres from the footprint bounding box centre. Close estimates trimmed to keep 0.75 m clear. Heights and functions unknown.",
   "buildings": {
     "building-osm-way-101264092": {"address": "Vaduvos g. 25", "outline": "060ca6637ad9aee11cc916d712edc3bf30a516d776d319df61b95d642cfa267c", "offset_px": [10, -24],
+      "caps": [[-3.4, 9.7, 0.75], [-6.3, -6.5, 0.75]],
+      "cap_reference": {
+        "name": "VietovesLt · Panoramax · 2016-09-26 · CC BY-SA 4.0 · estimated profile",
+        "url": "https://panoramax.openstreetmap.fr/#pic=93db47d3-755f-47a1-a1e0-7ebd8519bda0"
+      },
       "fixtures": [
         [-0.61, 10.77, 1.6, 1.0, 79.0],
         [1.7, 10.03, 1.8, 1.1, 79.0],
@@ -71,6 +76,11 @@
       ]
     },
     "building-osm-way-101413641": {"address": "Vaduvos g. 16", "outline": "23466f0f1d238a62058472a5622e93934d969d5e4f1bf49d475aa1bc5fa65e75", "offset_px": [5, -20],
+      "caps": [[-5.0, 9.85, 0.75], [-6.25, -6.25, 0.75]],
+      "cap_reference": {
+        "name": "VietovesLt · Panoramax · 2016-09-26 · CC BY-SA 4.0 · estimated profile",
+        "url": "https://panoramax.openstreetmap.fr/#pic=f979b054-adf8-4b3c-90c5-1d288792e81f"
+      },
       "fixtures": [
         [2.2, 14.57, 1.6, 1.2, -3.8],
         [-1.85, 10.56, 1.7, 1.4, 86.2],
@@ -192,6 +202,11 @@
       ]
     },
     "building-osm-way-101413833": {"address": "Vaduvos g. 18", "outline": "40e7960b4be77d849e250d65f3c8d490728ceae3063ebc8c47d1c7c015b57049", "offset_px": [7, -21],
+      "caps": [[-5.25, 9.75, 0.75], [-6.35, -6.6, 0.75]],
+      "cap_reference": {
+        "name": "VietovesLt · Panoramax · 2016-09-26 · CC BY-SA 4.0 · estimated profile",
+        "url": "https://panoramax.openstreetmap.fr/#pic=651f3974-b875-43e8-85aa-a6d675083b35"
+      },
       "fixtures": [
         [1.85, 14.89, 1.8, 1.0, 85.2],
         [-1.78, 10.48, 1.8, 1.1, 85.2],
@@ -233,6 +248,11 @@
       ]
     },
     "building-osm-way-101413859": {"address": "Vaduvos g. 24", "outline": "04aa9595f0ed436e8e32c12baebfe0c6fb8805a0458994688d241b0cbb661ec1", "offset_px": [5, -20],
+      "caps": [[4.55, -8.8, 0.75]],
+      "cap_reference": {
+        "name": "VietovesLt · Panoramax · 2016-09-26 · CC BY-SA 4.0 · estimated profile",
+        "url": "https://panoramax.openstreetmap.fr/#pic=3c3b23ac-0402-4208-b39d-33a815558a7a"
+      },
       "fixtures": [
         [-2.42, 10.99, 1.8, 1.1, 86.5],
         [3.48, 10.68, 1.6, 0.9, 86.5],

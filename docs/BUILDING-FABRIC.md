@@ -212,6 +212,30 @@ until the nearest edges were at least 0.75 m apart. We kept each width at least 
 and each depth at least 0.5 m, with the largest required trim winning for shared neighbours.
 The gap is a display choice. Keep this adjustment local to these estimates.
 
+### Round covers on Vaduvos Street
+
+The same `--fixtures` pass includes seven small round covers near the parapet of four buildings.
+Each `caps` row gives the east and north offsets in the same frame as the rectangles, then the
+estimated diameter in metres. Only the exact reviewed layout can receive these additions.
+The photo link stays in the inspection record. The roof tiles contain the three numbers per cover.
+
+The street photos below are by VietovesLt on Panoramax, 26 September 2016,
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The ORT10LT licence above
+applies to the aerial source. The photo references have their own attribution.
+
+| Estimated placement | Street view | Visible cue |
+| --- | --- | --- |
+| Vaduvos g. 16 | [West side](https://panoramax.openstreetmap.fr/#pic=f979b054-adf8-4b3c-90c5-1d288792e81f) | Round overhang, dark underside and narrower shaft |
+| Vaduvos g. 18 | [South corner](https://panoramax.openstreetmap.fr/#pic=651f3974-b875-43e8-85aa-a6d675083b35) | Two covers above the recessed facade |
+| Vaduvos g. 24 | [South end](https://panoramax.openstreetmap.fr/#pic=3c3b23ac-0402-4208-b39d-33a815558a7a) | One cover above the entrance side |
+| Vaduvos g. 25 | [West side](https://panoramax.openstreetmap.fr/#pic=93db47d3-755f-47a1-a1e0-7ebd8519bda0) | Repeated brown covers over the stair bays |
+
+We estimated the building associations from the camera locations, directions, visible end walls
+and stair spacing. A single photo can include adjacent buildings. The centres follow the corresponding
+recesses in the mapped outline. The 0.75 m diameter, height and colour are illustrative. The photos
+predate the 2025 aerial survey and do not establish the present condition, material or function.
+The rectangular units retain their separate footprints. No grille pattern was visible.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.

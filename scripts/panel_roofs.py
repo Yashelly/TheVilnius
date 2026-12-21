@@ -30,6 +30,26 @@ def fixture_rows(rows):
     return True
 
 
+def add_layout(result, layout, source, building_id):
+    """Only add a second pass of detail to the exact layout reviewed with the photo."""
+    if "roof_fixtures" not in result and "roof_fixture_reference" not in result:
+        if not fixture_rows(layout.get("fixtures")):
+            raise ValueError(f"Invalid rooftop footprints for {building_id}")
+        result.update(roof_fixtures=layout["fixtures"], roof_fixture_reference=source)
+    if ("caps" not in layout or "roof_caps" in result or "roof_cap_reference" in result
+            or result.get("roof_fixtures") != layout["fixtures"] or result.get("roof_fixture_reference") != source):
+        return
+    caps, reference = layout["caps"], layout.get("cap_reference")
+    if (not isinstance(caps, list) or not 1 <= len(caps) <= 8
+            or any(not isinstance(row, list) or len(row) != 3
+                   or not all(type(v) in (float, int) and math.isfinite(v) for v in row)
+                   or not 0.4 <= row[2] <= 1 for row in caps)
+            or not isinstance(reference, dict) or not reference.get("name")
+            or not str(reference.get("url", "")).startswith("https://")):
+        raise ValueError(f"Invalid round caps or missing photo reference for {building_id}")
+    result.update(roof_caps=caps, roof_cap_reference=reference)
+
+
 def apply_roof(feature, review, fixtures=None):
     """Keep the original object unless this is the exact reviewed roof with no competing finish."""
     entry = review["buildings"].get(feature.get("id"))
@@ -63,13 +83,10 @@ def apply_roof(feature, review, fixtures=None):
         raise ValueError(f"Invalid sampled colour for {feature['id']}")
     result = dict(fabric, roof_color=color, roof_colour_reference=review["source"])
     layout = fixtures["buildings"].get(feature["id"]) if fixtures else None
-    if (layout and "roof_fixtures" not in fabric and "roof_fixture_reference" not in fabric
-            and all(layout[k] == entry[k] for k in ("outline", "address", "offset_px"))
+    if (layout and all(layout[k] == entry[k] for k in ("outline", "address", "offset_px"))
             and fixtures["exports"].get(entry["area"]) == review["areas"][entry["area"]]["sha256"]):
-        if not fixture_rows(layout.get("fixtures")):
-            raise ValueError(f"Invalid rooftop footprints for {feature['id']}")
-        result.update(roof_fixtures=layout["fixtures"], roof_fixture_reference=fixtures["source"])
-    elif painted:
+        add_layout(result, layout, fixtures["source"], feature["id"])
+    if result == fabric:
         return feature
     return dict(feature, properties=dict(props, fabric=result))
 
@@ -77,7 +94,7 @@ def apply_roof(feature, review, fixtures=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene", type=Path, help="Untiled output of panel_series.py")
-    parser.add_argument("--fixtures", action="store_true", help="Include reviewed rooftop footprints")
+    parser.add_argument("--fixtures", action="store_true", help="Include reviewed rooftop footprints and caps")
     parser.add_argument("--output", type=Path, help="Write a separate scene. The default is a dry run.")
     args = parser.parse_args(argv)
     scene = json.loads(args.scene.read_bytes())
@@ -96,8 +113,10 @@ def main(argv=None):
             fabric = changed["properties"]["fabric"]
             report = {"id": building["id"], "roof_color": fabric["roof_color"]}
             if fixtures:
-                report["fixtures_added"] = (0 if "roof_fixtures" in building["properties"]["fabric"]
-                                            else len(fabric.get("roof_fixtures", [])))
+                original = building["properties"]["fabric"]
+                for field in ("fixtures", "caps"):
+                    key = "roof_" + field
+                    report[field + "_added"] = 0 if key in original else len(fabric.get(key, []))
             print(json.dumps(report))
     if args.output:
         with args.output.open("x", encoding="utf-8") as output:

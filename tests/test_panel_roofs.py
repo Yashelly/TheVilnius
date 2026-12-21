@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from shapely.affinity import rotate
-from shapely.geometry import box
+from shapely.geometry import Point, box
 
 from scripts import panel_roofs as roofs
 
@@ -142,6 +142,37 @@ class PanelRoofs(unittest.TestCase):
                 for other in footprints:
                     self.assertGreaterEqual(rect.distance(other), .75 - 1e-8, layout["address"])
                 footprints.append(rect)
+            for x, y, diameter in layout.get("caps", []):
+                cap = Point(x, y).buffer(diameter / 2)
+                for other in footprints:
+                    self.assertGreaterEqual(cap.distance(other), .75, layout["address"])
+                footprints.append(cap)
+
+    def test_round_caps_can_upgrade_only_the_matching_layout_once(self):
+        self.entry.update(area="sample", offset_px=[2, 1])
+        self.table["areas"] = {"sample": {"sha256": "export"}}
+        layout = dict(self.entry, fixtures=[[0, 0, 1.4, 1, -45]])
+        layouts = dict(buildings={"test-block": layout}, exports={"sample": "export"},
+                       source=dict(name="Top view"))
+        base = roofs.apply_roof(self.feature, self.table, layouts)
+        layout.update(caps=[[4, 3, .7]], cap_reference=dict(name="Side view", url="https://example.org/view"))
+        changed = roofs.apply_roof(base, self.table, layouts)
+        self.assertEqual(changed, roofs.apply_roof(self.feature, self.table, layouts))
+        self.assertIs(roofs.apply_roof(changed, self.table, layouts), changed)
+        after = deepcopy(changed)
+        fabric = after["properties"]["fabric"]
+        self.assertEqual(fabric.pop("roof_caps"), layout["caps"])
+        self.assertEqual(fabric.pop("roof_cap_reference"), layout["cap_reference"])
+        self.assertEqual(after, base)
+        for field, value in (("roof_fixtures", []), ("roof_fixture_reference", {}),
+                             ("roof_caps", []), ("roof_cap_reference", {})):
+            protected = deepcopy(base)
+            protected["properties"]["fabric"][field] = value
+            self.assertIs(roofs.apply_roof(protected, self.table, layouts), protected)
+        for overrides in (dict(caps=[]), dict(caps=[[0, 0, 1.1]]), dict(caps=[[0, False, .6]]),
+                          dict(caps=[[0, 0, .6]] * 9), dict(cap_reference=None)):
+            with patch.dict(layout, overrides), self.assertRaises(ValueError):
+                roofs.apply_roof(base, self.table, layouts)
 
     def test_rejects_bad_rows_before_writing_a_scene(self):
         unit = [0, 0, 1.6, 1, 0]
