@@ -120,6 +120,15 @@
     "source": "https://renomap.apva.lt/project-DNM-AM-IP-01268/",
     "reference": "APVA, before renovation, photo 2"
   },
+  "building-osm-way-52091522": {
+    "address": "Žirmūnų g. 85",
+    "year_built": 1966,
+    "floors": 5,
+    "family": "panel-balcony",
+    "wall_color": "#c4b197",
+    "source": "https://renomap.apva.lt/project-DNM-AM-IP-02101/",
+    "reference": "APVA, before renovation, photo 1, estimated relative to window frames"
+  },
   "building-osm-way-52092273": {
     "address": "V. Pietario g. 6",
     "year_built": 1963,

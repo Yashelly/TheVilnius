@@ -324,6 +324,22 @@ class PanelSeries(unittest.TestCase):
         props["fabric"]["facts"]["renovated_year"]["value"] = 2025
         self.assertNotIn("photo", classify(feature))
 
+    @unittest.skipUnless("panel-balcony" in WALL_PALETTES, "Requires the paired engine palettes")
+    def test_photographed_plaster_keeps_the_registered_finish(self):
+        feature = plastered()
+        feature["id"] = "building-osm-way-52091522"
+        props = feature["properties"]
+        props["year_built"] = props["fabric"]["facts"]["year_built"]["value"] = 1966
+        props["activity"]["addresses"] = [dict(label="Žirmūnų g. 85")]
+        painted = apply_series(feature, classify(feature))["properties"]["fabric"]
+        self.assertIn("DNM-AM-IP-02101", painted["colour_reference"]["source"])
+        self.assertEqual(painted["wall_color"], "#c4b197")
+        self.assertEqual(painted["wall_finish"], "plaster")
+        self.assertEqual(painted["evidence"], "Estimated")
+        self.assertEqual(painted["facts"], props["fabric"]["facts"])
+        props["activity"]["addresses"].append(dict(label="Žirmūnų g. 83"))
+        self.assertNotIn("photo", classify(feature))
+
     def test_photo_references_are_traceable_and_only_use_full_colour_codes(self):
         photos = json.loads((Path(__file__).parents[1] / "configs/vilnius-panel-colours.json").read_bytes())
         for key, row in photos.items():
