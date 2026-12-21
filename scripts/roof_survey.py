@@ -14,6 +14,7 @@ from shapely.geometry import shape
 
 from .panel_roofs import outline_id
 from .panel_series import review
+from .roof_housings import measure_housings
 from .roof_imagery import CREDIT, LICENCE, SERVICE, SOURCE, load_export, pixel_outline
 from .roof_measure import measure_roof
 
@@ -159,13 +160,21 @@ def scan(features, tasks, cache, origin_lat, fetch_limit=0):
             if reason:
                 row = dict(status="missing", reason=reason)
             else:
-                row = measure_roof(f, pixel_outline(f["geometry"], meta), rgb, origin_lat=origin_lat)
+                pixels = pixel_outline(f["geometry"], meta)
+                row = measure_roof(f, pixels, rgb, origin_lat=origin_lat)
+                if row["status"] == "accepted":
+                    housings = measure_housings(f, pixels, rgb, row, origin_lat=origin_lat)
+                    if housings:
+                        row["housings"] = housings
             report["buildings"][building_id] = dict(row, area=key, outline=outline_id(f["geometry"]),
                                                     floors=props["floors"], year=props.get("year_built"),
                                                     height_m=props.get("height_m"))
     rows = report["buildings"].values()
     report["counts"] = dict(Counter(r["status"] for r in rows), layouts=sum(bool(r.get("fixtures")) for r in rows),
-                            units=sum(len(r.get("fixtures", [])) for r in rows), exports=len(report["exports"]))
+                            units=sum(len(r.get("fixtures", [])) for r in rows), exports=len(report["exports"]),
+                            muted_lids=sum(len(r.get("muted_lids", [])) for r in rows),
+                            housing_roofs=sum(bool(r.get("housings")) for r in rows),
+                            housings=sum(len(r.get("housings", [])) for r in rows))
     return report
 
 

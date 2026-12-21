@@ -8,7 +8,19 @@ from shapely import contains_xy
 from shapely.affinity import affine_transform, rotate, translate
 from shapely.geometry import box, mapping
 
-from scripts.roof_measure import measure_roof
+from scripts.roof_measure import _muted_lids, measure_roof
+
+
+class FixtureColour(unittest.TestCase):
+    def test_only_roof_toned_lids_are_muted(self):
+        image = np.full((100, 100, 3), 130, np.uint8)
+        image[36:44, 26:34] = 220
+        image[36:44, 66:74] = 52
+        rows = [[x, 2, 1.4, 1, 40] for x in (-4, 0, 4)]
+        roof = box(0, 0, 100, 100)
+        self.assertEqual(_muted_lids(roof, image, [125, 130, 135], rows), [1])
+        image[39:41, 49:51] = 220
+        self.assertEqual(_muted_lids(roof, image, [125, 130, 135], rows), [])
 
 
 def home(pixels, origin_lat=54.7):
@@ -48,6 +60,14 @@ def paired_image(*, broken=False, stray=False, shadow=True):
         rgb[77:97, 130:133] = 162
         rgb[95:100, 128:136] = 235
     return pixels, rgb
+
+
+def dark_lids(pixels, centres, dim):
+    """Keep shadows but give selected lids the same colour as the roof."""
+    rgb = image(pixels, centres, dx=0, dy=0)
+    for x, y in dim:
+        rgb[y-2:y+3, x-4:x+4] = (130, 140, 155)
+    return rgb
 
 
 class RoofMeasure(unittest.TestCase):
@@ -124,6 +144,32 @@ class RoofMeasure(unittest.TestCase):
             result = measure_roof(home(pixels), pixels, rgb)
             self.assertEqual(result["status"], "accepted")
             self.assertEqual(result["fixtures"], [])
+
+    def test_missing_highlights_need_repeated_shadows_with_room_at_the_edge(self):
+        centres = [(x, y) for y in (90, 116) for x in (82, 101, 120, 146, 165, 184)]
+        dim = [(82, 90), (120, 116)]
+        feature = home(self.pixels)
+        rgb = dark_lids(self.pixels, centres, dim)
+        result = measure_roof(feature, self.pixels, rgb)
+        self.assertEqual(len(result["fixtures"]), 12)
+        self.assertEqual(result["fixtures"][-2:], [[-10.4, 3.7, 1.6, 1., 0.], [-2.8, -1.5, 1.6, 1., 0.]])
+        for absent in (dim[:1], dim):
+            rgb = image(self.pixels, [p for p in centres if p not in absent], dx=0, dy=0)
+            self.assertEqual(len(measure_roof(feature, self.pixels, rgb)["fixtures"]), 12 - len(absent))
+        # A single shadow or a pair near the parapet cannot establish a layout.
+        rgb = dark_lids(self.pixels, centres, dim[:1])
+        self.assertEqual(len(measure_roof(feature, self.pixels, rgb)["fixtures"]), 11)
+        nearer = box(70, 64, 204, 154)
+        rgb = dark_lids(nearer, centres, dim)
+        self.assertEqual(len(measure_roof(home(nearer), nearer, rgb)["fixtures"]), 10)
+
+    def test_matching_shadow_shapes_must_continue_a_measured_row(self):
+        strong = [(96, 87), (125, 88), (146, 88), (166, 92), (166, 112), (165, 130)]
+        for end, count in ((127, 9), (135, 6)):
+            dim = [(96, 107), (96, end), (117, 114)]
+            rgb = dark_lids(self.pixels, strong + dim, dim)
+            result = measure_roof(home(self.pixels), self.pixels, rgb)
+            self.assertEqual(len(result["fixtures"]), count)
 
     def test_weak_ambiguous_and_mixed_surfaces_are_rejected(self):
         pixels = self.pixels

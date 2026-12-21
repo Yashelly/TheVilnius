@@ -149,8 +149,10 @@ class PanelBuild(unittest.TestCase):
 
         details = dict(wall_color="#abcdef", roof_color="#888888", wall_finish="plaster", chimney=False,
                        gable_color="#999999", balcony_color="#aaaaaa", entrance_color="#454545",
-                       roof_finish="felt", storey_m=2.8, roof_fixtures=[[0, 0, 2, 1, 45]], roof_caps=[[3, 0, 0.6]])
-        metadata = dict(roof_cap_reference={"name": "Example"}, roof_fixture_method="Estimated", facts={})
+                       roof_finish="felt", storey_m=2.8, roof_fixtures=[[0, 0, 2, 1, 45]], roof_caps=[[3, 0, 0.6]],
+                       roof_housings=[[-10, 0, 7, 3, 0]], roof_muted_lids=[0])
+        metadata = dict(roof_cap_reference={"name": "Example"}, roof_housing_reference={"name": "Photo"},
+                        roof_fixture_method="Estimated", facts={})
         families = ("panel-balcony", "panel-loggia", "panel-relief", "panel-renovated", "panel-tower")
         for family in (*families, "panel", "rendered"):
             with self.subTest(family=family):
@@ -166,7 +168,8 @@ class PanelBuild(unittest.TestCase):
 
         for plan in (dict(evidence="Reviewed"), dict(color="#aaaaaa")):
             fabric = dict(family="panel-tower", roof="flat", roof_color="#eeeeee", roof_caps=[[3, 0, .6]],
-                          roof_fixtures=[[0, 0, 2, 1, 45]], wall_color="#ababab")
+                          roof_fixtures=[[0, 0, 2, 1, 45]], roof_housings=[[-10, 0, 7, 3, 0]],
+                          roof_muted_lids=[0], wall_color="#ababab")
             feature = dict(id="block", properties=dict(fabric=fabric, roof_plan=plan))
             render, rest = tiles.split_feature("buildings", feature)
             self.assertEqual(render["properties"]["fabric"],

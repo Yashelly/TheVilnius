@@ -137,6 +137,33 @@ Source imagery is [ORT10LT © NŽT, © VšĮ SSVA](https://data.gov.lt/datasets/
 licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The survey
 derives colours and approximate rectangles from those images.
 
+#### Shadow checks and rooftop enclosures
+
+The same offline survey can recover additional small units where the lid blends
+into the roof or adjacent highlights merge. It estimates the direction and length
+of shadows from other units on that roof. Extra candidates require repeated spacing
+or a cluster of matching shadow shapes, a consistent displacement and at least 2 m
+of clearance from the roof boundary. The original measurements remain in order.
+The centre of each lid is sampled independently. The renderer uses muted grey for
+the indices in `fabric.roof_muted_lids` when their samples are similar to the roof.
+Snow still uses the shared roof material.
+
+The housing pass looks for a narrow projection with parallel bright rims that
+continue onto the main roof, a crosspiece at the inner end and a sustained shadow
+beside it. A parapet or a matching building outline alone is insufficient. The
+image cannot confirm whether the enclosure serves a staircase, a lift or equipment.
+The model reserves 2.3 m within the building height. The roof deck stays at the
+same level across detail settings. This height is an estimate.
+
+The survey stores each footprint as `[east, north, width, depth, angle]` in metres
+and degrees, relative to the centre of the building's bounding box. The generator
+validates `fabric.roof_housings` against the final outline and small units. If only
+the large enclosures are measurable, it leaves their footprints clear when estimating
+small units. A conflict with measured units suppresses the housing group. The
+inspection layer retains `fabric.roof_housing_reference`. Old surveys omit the
+optional fields and keep their original appearance. Use the paired Tyaicoon engine
+with support for these fields when generating and viewing new tiles.
+
 ### Finish and colour evidence
 
 - With a recorded plaster finish and a matching plan, keep the windows and balconies and cover the

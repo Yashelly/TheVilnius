@@ -111,6 +111,11 @@ def generate_panels(scene, *, origin_lat=None, survey=None):
             totals["survey_layouts"] += int("roof_fixture_reference" in result)
         totals["generated_layouts"] += int("roof_fixture_method" in result)
         totals["units"] += len(result.get("roof_fixtures", []))
+        if result.get("roof_muted_lids"):
+            totals["muted_lids"] += len(result["roof_muted_lids"])
+        if result.get("roof_housings"):
+            totals["housing_roofs"] += 1
+            totals["housings"] += len(result["roof_housings"])
         totals["caps"] += len(result.get("roof_caps", []))
 
     metrics = (scene.get("metrics") or {}).get("buildings")

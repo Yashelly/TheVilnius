@@ -32,7 +32,8 @@ class SurveyFixture:
         rows = [[x, 0, 1.5, 1, 0] for x in (-6, -3, 0, 3, 6)]
         reading = dict(status="accepted", color="#77777a", fixtures=rows)
         with patch.object(survey, "load_export", return_value=(receipt, None)), \
-                patch.object(survey, "pixel_outline"), patch.object(survey, "measure_roof", return_value=reading):
+                patch.object(survey, "pixel_outline"), patch.object(survey, "measure_roof", return_value=reading), \
+                patch.object(survey, "measure_housings", return_value=[]):
             return survey.scan(self.features, self.tasks, self.cache, 54.7, fetch_limit=1)
 
 
@@ -142,6 +143,50 @@ class Integration(SurveyFixture, unittest.TestCase):
         self.report["origin_lat"] = 54.72
         with self.assertRaisesRegex(ValueError, "origin"):
             self.render(self.report)
+
+    def test_housings_need_room_on_the_measured_roof_and_preserve_the_fixture_layout(self):
+        baseline = self.render(self.report)[1]
+        self.row["housings"] = [[-18, 0, 7, 3, 0], [18, 0, 7, 3, 0]]
+        totals, fabric = self.render(self.report)
+        self.assertEqual(fabric["roof_housings"], self.row["housings"])
+        self.assertEqual(fabric["roof_housing_reference"]["sha256"], "d"*64)
+        self.assertEqual(fabric["roof_fixtures"], baseline["roof_fixtures"])
+        self.assertEqual(totals["housing_roofs"], 1)
+        self.assertEqual(totals["housings"], 2)
+        for rows in ([[0, 0, 7, 3, 0]], [[28, 0, 7, 3, 0]],
+                     [[-18, 0, 7, 3, 0], [-18, 1, 7, 3, 0]], [[-18, 5, 6, 3, 45]]):
+            self.row["housings"] = rows
+            self.assertEqual(self.render(self.report)[1], baseline)
+
+    def test_lid_indices_refer_only_to_the_measured_layout(self):
+        self.row["muted_lids"] = [0, 3]
+        self.assertEqual(self.render(self.report)[1]["roof_muted_lids"], [0, 3])
+        for indices in ([True], [1, 1], [4, 0], [5], [-1], [], None):
+            self.row["muted_lids"] = indices
+            with self.assertRaises(ValueError):
+                validate_survey(self.report)
+        self.row.update(fixtures=[], muted_lids=[0])
+        with self.assertRaises(ValueError):
+            validate_survey(self.report)
+
+    def test_invalid_housings_are_rejected_before_rendering(self):
+        for rows in ([[0, 0, 5, 1, 0]], [[0, 0, 3, 3, 0]], [[0, 0, 5, 3, float("inf")]],
+                     [[0, 0, 13, 3, 0]], [[0, 0, 4, 5, 0]], [[0, 0, 6, 3, 0]] * 9, None):
+            self.row["housings"] = rows
+            with self.assertRaises(ValueError):
+                validate_survey(self.report)
+
+    def test_measured_housing_reserves_space_in_synthetic_layout(self):
+        self.row.update(fixtures=[])
+        baseline = self.render(self.report)[1]
+        x, y = baseline["roof_fixtures"][0][:2]
+        self.row["housings"] = [[x, y, 4, 2, 0]]
+        totals, fabric = self.render(self.report)
+        self.assertIn("roof_fixture_method", fabric)
+        self.assertNotIn("roof_fixture_reference", fabric)
+        self.assertEqual(fabric["roof_housings"], self.row["housings"])
+        self.assertNotIn(baseline["roof_fixtures"][0], fabric["roof_fixtures"])
+        self.assertEqual(totals["survey_layouts"], 0)
 
     def test_manual_review_and_existing_finishes_take_priority(self):
         with patch("scripts.panel_city.apply_roof", side_effect=lambda f, *args: f), \

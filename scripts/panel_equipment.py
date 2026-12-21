@@ -15,6 +15,7 @@ else:
 
 _FAMILIES = {"panel-relief", "panel-balcony", "panel-loggia", "panel-tower", "panel-renovated"}
 _RESERVED = {"roof_fixtures", "roof_caps", "roof_fixture_reference", "roof_cap_reference",
+             "roof_housings", "roof_housing_reference", "roof_muted_lids",
              "roof_fixture_method", "roof_plan", "roof_finish", "roof_color", "roof_colour",
              "roof_colour_reference", "roof_material"}
 _METHOD = ("Synthetic layout estimated from panel family, storeys and roof outline. "
@@ -56,7 +57,7 @@ def _section(family, floors, length, depth):
     return min(8, max(1, round(length / pitch))), units
 
 
-def _layout(roof, family, floors):
+def _layout(roof, family, floors, reserved=()):
     # Align to the long side of the enclosing rectangle. A stepped block's
     # longest individual edge can be the short end wall.
     corners = list(roof.minimum_rotated_rectangle.exterior.coords)
@@ -71,7 +72,7 @@ def _layout(roof, family, floors):
         return []
     count, pattern = _section(family, floors, length, depth)
     pitch = length / count
-    rows, occupied = [], []
+    rows, occupied = [], list(reserved)
     boundary = roof.boundary
     for i in range(count):
         x = left + (i + .5) * pitch
@@ -96,19 +97,19 @@ def _layout(roof, family, floors):
     return rows
 
 
-def _fits(roof, rows):
+def _checked_rectangles(roof, rows, occupied=()):
     """Recheck the metre offsets against the final tile frame, including inner courtyards."""
-    placed = []
+    placed = list(occupied)
     boundary = roof.boundary
     for x, y, w, d, angle in rows:
         if abs(x) > 600 or abs(y) > 600 or abs(angle) > 180:
-            return False
+            return None
         rect = rotate(box(x-w/2, y-d/2, x+w/2, y+d/2), angle)
         if (not roof.contains(rect) or boundary.distance(rect) < .4
                 or any(rect.distance(other) < .75 for other in placed)):
-            return False
+            return None
         placed.append(rect)
-    return True
+    return placed[len(occupied):]
 
 
 def apply_equipment(feature, *, origin_lat=54.7, measurement=None):
@@ -130,17 +131,31 @@ def apply_equipment(feature, *, origin_lat=54.7, measurement=None):
         mx, my = 111320 * cos(radians(origin_lat)), 111132
         roof = affine_transform(polygon, (mx, 0, 0, my, -mx * (west + east) / 2, -my * (south + north) / 2))
         result = dict(fabric)
+        reserved = []
         if measurement:
             entry, source = measurement
             result.update(roof_color=entry["color"], roof_colour_reference=source)
-            if entry["fixtures"] and _fits(roof, entry["fixtures"]):
+            small = _checked_rectangles(roof, entry["fixtures"])
+            housings = entry.get("housings", [])
+            if housings and small is not None:
+                reserved = _checked_rectangles(roof, housings, small) or []
+                if reserved:
+                    result.update(roof_housings=housings, roof_housing_reference=source)
+            if small:
                 result.update(roof_fixtures=entry["fixtures"], roof_fixture_reference=source)
+                if entry.get("muted_lids"):
+                    result["roof_muted_lids"] = entry["muted_lids"]
                 return dict(feature, properties=dict(props, fabric=result))
-        rows = _layout(roof.normalize(), fabric["family"], props["floors"])
+        # A visible stair enclosure does not establish a pattern for small units.
+        # Generate the latter independently, leaving the measured space clear.
+        rows = _layout(roof.normalize(), fabric["family"], props["floors"], reserved)
     except (GEOSException, KeyError, TypeError, ValueError, IndexError):
         return feature
     if rows:
         result.update(roof_fixtures=rows, roof_fixture_method=_METHOD)
+    elif reserved:
+        # The paired renderer requires an equipment layout for a raised deck.
+        del result["roof_housings"], result["roof_housing_reference"]
     if result == fabric:
         return feature
     return dict(feature, properties=dict(props, fabric=result))

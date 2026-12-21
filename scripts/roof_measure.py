@@ -169,6 +169,96 @@ def _repeated_layout(rows, gray, inside, level, centre, axis):
     return result
 
 
+def _shadow_cluster(gray, level, dark, local, matched, missing):
+    """Check for the same shadow shape continuing a row of measured equipment."""
+    if len(missing) < 3:
+        return []
+    profiles = []
+    for i in missing:
+        x, y = dark[i].astype(int)
+        patch = gray[y-5:y+6, x-5:x+6]
+        if patch.shape != (11, 11):
+            return []
+        profile = np.maximum(level - 15 - patch, 0).ravel()
+        norm = np.linalg.norm(profile)
+        if not norm:
+            return []
+        profiles.append(profile / norm)
+    similarity = np.asarray(profiles) @ np.asarray(profiles).T
+    # Require agreement for every pair in the cluster, not a chain of weak matches.
+    for mask in similarity > .9:
+        if mask.sum() < 3 or np.min(similarity[mask][:, mask]) < .9:
+            continue
+        cluster = missing[mask]
+        if np.max(np.linalg.norm(dark[cluster, None] - dark[cluster], axis=2)) > 35:
+            continue
+        for j in np.flatnonzero(matched.sum(axis=0) == 1):
+            delta = local[cluster] - local[j]
+            for step in delta:
+                if not 9 <= np.linalg.norm(step) <= 30 or np.min(np.abs(step)) > 2:
+                    continue
+                if np.min(np.linalg.norm(delta / 2 - step, axis=1)) > 2:
+                    continue
+                return [(i, int(matched[:, j].argmax())) for i in cluster]
+    return []
+
+
+def _shadow_rows(rows, gray, inside, level, centre, axes):
+    """Recover faint lids only where a repeated section and a local shadow agree."""
+    shadows, _, _ = _patches(inside & (gray < level - 30))
+    if not 6 <= len(shadows) <= 64:
+        return []
+    points = centre + np.asarray(rows)[:, :2] * [5, -5]
+    dark = np.asarray(shadows)
+    deltas = points[:, None] - dark
+    distances = np.linalg.norm(deltas, axis=2)
+    offsets = deltas[(distances >= 2.5) & (distances <= 8)]
+    if len(offsets) < 5:
+        return []
+    # Learn the direction and length of the shadows from this roof alone.
+    shift = np.median(offsets, axis=0)
+    if np.linalg.norm(shift) < 2.5:
+        return []
+    residuals = np.linalg.norm(deltas - shift, axis=2)
+    matched = residuals < 2.5
+    matched[matched.sum(axis=1) > 1] = False
+    support = matched.sum(axis=0) == 1
+    if support.sum() < max(5, .65 * len(rows)):
+        return []
+    # The roof provides the repeat distance. Require the same displacement
+    # along the long axis to align at least five independent pairs of shadows.
+    local = dark @ axes.T
+    vectors = local[:, None] - local
+    along = vectors[(vectors[:, :, 0] > 25) & (np.abs(vectors[:, :, 1]) < 3)]
+    result = []
+    missing = np.flatnonzero(residuals.min(axis=0) > 7)
+    for i in missing:
+        choices = []
+        for j in np.flatnonzero(support):
+            vector = vectors[i, j]
+            vector = vector if vector[0] > 0 else -vector
+            if vector[0] < 25 or abs(vector[1]) > 3:
+                continue
+            group = along[np.linalg.norm(along - vector, axis=1) < 2.5]
+            if len(group) < 5:
+                continue
+            k = int(matched[:, j].argmax())
+            delta = np.median(group, axis=0) @ axes * np.sign(vectors[i, j, 0])
+            proposal = points[k] + delta
+            error = np.linalg.norm(proposal - (dark[i] + shift))
+            if error < 2.5:
+                choices.append((len(group), -error, k, proposal))
+        if choices:
+            _, _, k, proposal = max(choices, key=lambda a: a[:2])
+            x, y = ((dark[i] + shift + proposal) / 2 - centre) * [.2, -.2]
+            result.append([round(float(x), 2), round(float(y), 2), *rows[k][2:]])
+    if not result:
+        for i, k in _shadow_cluster(gray, level, dark, local, matched, missing):
+            x, y = (dark[i] + shift - centre) * [.2, -.2]
+            result.append([round(float(x), 2), round(float(y), 2), *rows[k][2:]])
+    return result
+
+
 def _equipment(roof, rgb, median, outline):
     left, top, right, bottom = _window(roof)
     y, x = np.mgrid[top:bottom, left:right] + .5
@@ -214,7 +304,38 @@ def _equipment(roof, rgb, median, outline):
         layout, _ = _space(repeated, outline)
         if layout:
             return layout, "Repeated sections with matching highlights and shadows"
-    return _space(rows, outline)
+    layout, reason = _space(rows, outline)
+    if layout:
+        extra = _shadow_rows(layout, gray, inside, level, centre, axes)
+        # A parapet can cast a similar shadow. Require a wider margin for
+        # inferred positions and never extend a layout on a single dark spot.
+        if extra:
+            interior = outline.buffer(-2)
+            extra = [row for row in extra if interior.contains(_rect(row)[1])]
+        if len(extra) >= 2:
+            extended, _ = _space(layout + extra, outline)
+            if extended:
+                return extended, "Repeated shadows aligned with measured equipment"
+    return layout, reason
+
+
+def _muted_lids(roof, rgb, median, rows):
+    """Keep roof-toned lids distinct from bright ones, including merged highlights."""
+    if not rows:
+        return []
+    left, top, right, bottom = roof.bounds
+    east, north, width, depth, angle = np.asarray(rows, dtype=float).T[:, :, None]
+    # Sample the central half of the lid in its own axes. Avoid the dark edges,
+    # and keep pixel corners (projection) separate from pixel centres (SciPy).
+    v, u = np.mgrid[-1:2, -1:2].reshape(2, 9) * .25
+    cos_a, sin_a = np.cos(np.radians(angle)), np.sin(np.radians(angle))
+    x = (left + right) / 2 - .5 + 5 * (east + u * width * cos_a - v * depth * sin_a)
+    y = (top + bottom) / 2 - .5 - 5 * (north + u * width * sin_a + v * depth * cos_a)
+    samples = np.mean([ndimage.map_coordinates(c, [y, x], order=1) for c in np.moveaxis(rgb, 2, 0)], axis=0)
+    diff = samples - np.mean(median)
+    # Neither a bright patch nor the cast shadow by itself indicates a grey lid.
+    muted = (np.count_nonzero(np.abs(diff) <= 23, axis=1) >= 6) & (diff.max(axis=1) < 34)
+    return np.flatnonzero(muted).tolist()
 
 
 def measure_roof(feature, pixels, rgb, *, origin_lat=54.7):
@@ -279,8 +400,12 @@ def measure_roof(feature, pixels, rgb, *, origin_lat=54.7):
         corrected = median - np.rint(.75 * (median - median.mean())).astype(int)
         color = "#" + "".join(f"{channel:02x}" for channel in corrected)
         fixtures, reason = _equipment(roof, rgb, median, outline)
-        return dict(status="accepted", reason="Aligned outline and dominant neutral surface",
-                    offset_px=[dx, dy], score=round(score, 3), gap=round(gap, 3), share=share,
-                    median_rgb=median.tolist(), color=color, fixtures=fixtures, fixture_reason=reason)
+        reading = dict(status="accepted", reason="Aligned outline and dominant neutral surface",
+                       offset_px=[dx, dy], score=round(score, 3), gap=round(gap, 3), share=share,
+                       median_rgb=median.tolist(), color=color, fixtures=fixtures, fixture_reason=reason)
+        muted = _muted_lids(roof, rgb, median, fixtures)
+        if muted:
+            reading["muted_lids"] = muted
+        return reading
     except (GEOSException, ValueError, TypeError, KeyError, IndexError, AttributeError):
         return reject("Invalid geometry or image data")

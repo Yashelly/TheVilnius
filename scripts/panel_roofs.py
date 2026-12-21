@@ -35,6 +35,21 @@ def fixture_rows(rows):
     return True
 
 
+def housing_rows(rows):
+    """Validate the compact wire format for larger roof housings."""
+    return (isinstance(rows, list) and 1 <= len(rows) <= 8
+            and all(isinstance(row, list) and len(row) == 5
+                    and all(type(v) in (float, int) and math.isfinite(v) for v in row)
+                    and 4 <= row[2] <= 12 and 2 <= row[3] <= min(5, row[2])
+                    and abs(row[4]) <= 180 for row in rows))
+
+
+def _lid_indices(indices, rows):
+    return (isinstance(indices, list) and 0 < len(indices) <= len(rows)
+            and all(type(i) is int and 0 <= i < len(rows) for i in indices)
+            and all(a < b for a, b in zip(indices, indices[1:])))
+
+
 def add_layout(result, layout, source, building_id):
     """Only add a second pass of detail to the exact layout reviewed with the photo."""
     if "roof_fixtures" not in result and "roof_fixture_reference" not in result:
@@ -114,7 +129,9 @@ def validate_survey(survey):
                 or not re.fullmatch(r"[a-f0-9]{64}", str(meta.get("sha256")))
                 or not re.fullmatch(r"[a-f0-9]{64}", str(entry.get("outline")))
                 or not re.fullmatch(r"#[a-f0-9]{6}", str(entry.get("color")))
-                or (entry.get("fixtures") != [] and not fixture_rows(entry.get("fixtures")))):
+                or (entry.get("fixtures") != [] and not fixture_rows(entry.get("fixtures")))
+                or ("muted_lids" in entry and not _lid_indices(entry["muted_lids"], entry["fixtures"]))
+                or (entry.get("housings", []) != [] and not housing_rows(entry["housings"]))):
             raise ValueError(f"Invalid roof survey data for {key}")
 
 

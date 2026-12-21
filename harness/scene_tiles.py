@@ -50,6 +50,7 @@ NAME_LINK_M = 50
 FEATURE_TOP = ("type", "id", "geometry")
 PANEL_FAMILIES = {"panel-balcony", "panel-loggia", "panel-relief", "panel-renovated", "panel-tower"}
 PANEL_FIELDS = ("fabric.wall_color", "fabric.roof_color", "fabric.roof_fixtures", "fabric.roof_caps",
+                "fabric.roof_housings", "fabric.roof_muted_lids",
                 "fabric.gable_color", "fabric.balcony_color", "fabric.entrance_color", "fabric.wall_finish",
                 "fabric.roof_finish", "fabric.chimney", "fabric.storey_m")
 RENDER_ALLOWLIST = {
@@ -172,7 +173,7 @@ def split_feature(section, feature):
         # A plan can consist entirely of inspection metadata. Suppress the
         # competing estimates even when the render tile omits the plan.
         fabric = render_props.get("fabric") or {}
-        for key in ("roof_color", "roof_fixtures", "roof_caps"):
+        for key in ("roof_color", "roof_fixtures", "roof_caps", "roof_housings", "roof_muted_lids"):
             if key in fabric:
                 rest_props.setdefault("fabric", {})[key] = fabric.pop(key)
     render = {k: feature[k] for k in FEATURE_TOP if k in feature}
