@@ -4,7 +4,7 @@
 import argparse
 import json
 import re
-from math import dist
+from math import dist, isfinite
 from pathlib import Path
 
 from pyproj import Transformer
@@ -391,6 +391,42 @@ def classify(feature):
     return result
 
 
+def review(feature, *, register_storeys=False):
+    """Return the input for apply_series and its match. Never change an unmatched building."""
+    props = feature.get("properties") or {}
+    if (not register_storeys or props.get("floors") is not None or props.get("floors_source")
+            or props.get("height_status") != "Synthetic" or props.get("height_source") != "District massing rules"):
+        return feature, classify(feature)
+
+    fabric = props.get("fabric") or {}
+    facts = fabric.get("facts") or {}
+    count = facts.get("floors")
+    floors = count.get("value") if isinstance(count, dict) else None
+    area = props.get("footprint_area_m2")
+    uses = (props.get("activity") or {}).get("registeredPurposes")
+    if ("storey_m" in fabric or type(floors) is not int or floors not in (5, 9, 10, 12)
+            or type(area) not in (int, float) or not isfinite(area) or area <= 0
+            or not isinstance(uses, list) or len(uses) != 1 or not isinstance(uses[0], dict)
+            or not uses[0].get("record")):
+        return feature, None
+    source = uses[0].get("source")
+    if source not in ("https://data.gov.lt/datasets/2838/", "https://data.gov.lt/datasets/2838/?resource_version=1443"):
+        return feature, None
+
+    # Only replace an exact built-in footprint guess. A custom height rule may encode a local survey.
+    from harness.ordinary_defaults import STOREY_HEIGHT_M, estimated_height
+
+    if (props.get("height_m"), props.get("height_method")) != estimated_height(area):
+        return feature, None
+    updated = dict(props, floors=floors, floors_source=source, height_status="Estimated",
+                   height_m=round(floors * STOREY_HEIGHT_M, 2), height_source=source,
+                   height_method=f"Register storeys multiplied by {STOREY_HEIGHT_M:g} m")
+    candidate = dict(feature, properties=updated)
+    # The existing checks still require observed register facts and a compatible footprint.
+    match = classify(candidate)
+    return (candidate, match) if match else (feature, None)
+
+
 def apply_series(feature, match):
     """Return a feature with an updated fabric. Keep the input and its original survey facts intact."""
     if match is None:
@@ -437,6 +473,8 @@ def apply_series(feature, match):
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Review panel estimates for a full, untiled Vilnius scene.")
     parser.add_argument("scene", type=Path)
+    parser.add_argument("--register-storeys", action="store_true",
+                        help="Use observed register storeys for matching blocks with only a default footprint height.")
     parser.add_argument("--output", type=Path, help="Write an updated scene to a new file using the paired engine.")
     args = parser.parse_args(argv)
     scene = json.loads(args.scene.read_bytes())
@@ -447,11 +485,16 @@ def main(argv=None):
     for i, building in enumerate(buildings):
         if building.get("id") in models:
             continue
-        match = classify(building)
+        candidate, match = review(building, register_storeys=args.register_storeys)
         if match:
-            print(json.dumps(dict(id=building["id"], **match)))
+            report = dict(id=building["id"], **match)
+            if candidate is not building:
+                props = candidate["properties"]
+                report.update(register_floors=props["floors"], previous_height_m=building["properties"]["height_m"],
+                              estimated_height_m=props["height_m"], register_source=props["floors_source"])
+            print(json.dumps(report))
             if args.output:
-                buildings[i] = apply_series(building, match)
+                buildings[i] = apply_series(candidate, match)
     if args.output:
         with args.output.open("x", encoding="utf-8") as output:
             json.dump(scene, output, ensure_ascii=False, separators=(",", ":"))

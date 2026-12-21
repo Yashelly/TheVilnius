@@ -14,7 +14,7 @@ from shapely.affinity import rotate, translate
 from shapely.geometry import Polygon, box, mapping
 from shapely.ops import unary_union
 
-from scripts.panel_series import apply_series, classify, main
+from scripts.panel_series import apply_series, classify, main, review
 
 
 if find_spec("harness.city_classify"):
@@ -71,6 +71,75 @@ def renovated():
                            renovated_year=dict(source="lt-ntr-register", value=2012, status="Estimated"),
                            finish=dict(source="lt-ntr-register", value="plaster", status="Observed"))
     return feature
+
+
+@unittest.skipUnless("panel-balcony" in WALL_PALETTES, "Requires the paired engine")
+class RegisterStoreys(unittest.TestCase):
+    def setUp(self):
+        self.feature = home()
+        props = self.feature["properties"]
+        del props["floors"]
+        self.source = "https://data.gov.lt/datasets/2838/?resource_version=1443"
+        props["activity"]["registeredPurposes"][0].update(source=self.source, record="example")
+        props.update(footprint_area_m2=696, height_status="Synthetic", height_source="District massing rules",
+                     height_m=12.8, height_method="Large-footprint massing rule")
+
+    def test_only_uses_the_register_when_requested_and_keeps_facts(self):
+        before = deepcopy(self.feature)
+        self.assertEqual(review(self.feature), (self.feature, None))
+        candidate, match = review(self.feature, register_storeys=True)
+        result = apply_series(candidate, match)["properties"]
+        self.assertEqual(result["fabric"]["family"], "panel-balcony")
+        self.assertEqual(result["fabric"]["facts"], before["properties"]["fabric"]["facts"])
+        self.assertEqual((result["floors"], result["height_m"], result["height_status"]), (5, 16, "Estimated"))
+        self.assertEqual(result["height_source"], self.source)
+        self.assertEqual(result["floors_source"], self.source)
+        self.assertEqual(self.feature, before)
+
+    def test_protects_existing_heights_and_unmatched_buildings(self):
+        for change in (dict(height_status="Observed"), dict(height_status="Derived"), dict(height_status="Estimated"),
+                       dict(height_method="Custom guess"), dict(height_m=14), dict(height_source="Survey"),
+                       dict(footprint_area_m2=None), dict(footprint_area_m2=300), dict(floors=4),
+                       dict(floors_source="survey"), dict(roof_plan={"runs": []}), dict(architecture_target=True),
+                       dict(year_built=1990), dict(activity={"registeredPurposes": []})):
+            other = deepcopy(self.feature)
+            other["properties"].update(change)
+            with self.subTest(change=change):
+                self.assertEqual(review(other, register_storeys=True), (other, None))
+        unsupported = dict(self.feature, geometry=home(box(0, 0, 26, 26))["geometry"])
+        self.assertEqual(review(unsupported, register_storeys=True), (unsupported, None))
+        custom = deepcopy(self.feature)
+        custom["properties"]["fabric"]["storey_m"] = 2.8
+        self.assertEqual(review(custom, register_storeys=True), (custom, None))
+
+    def test_rejects_uncertain_counts_and_ambiguous_register_records(self):
+        for change in (dict(unread=True), dict(conflict={"scene": 3}), dict(status="Estimated"),
+                       dict(source="unknown"), dict(value=5.0), dict(value=True), dict(value="5")):
+            other = deepcopy(self.feature)
+            other["properties"]["fabric"]["facts"]["floors"].update(change)
+            self.assertEqual(review(other, register_storeys=True), (other, None))
+        record = self.feature["properties"]["activity"]["registeredPurposes"][0]
+        for uses in ([record, record], [dict(record, record=None)], [dict(record, source="elsewhere")]):
+            other = deepcopy(self.feature)
+            other["properties"]["activity"]["registeredPurposes"] = uses
+            self.assertEqual(review(other, register_storeys=True), (other, None))
+
+    def test_preview_and_saved_scene_agree_and_skip_landmarks(self):
+        with TemporaryDirectory() as work, redirect_stdout(StringIO()) as reports:
+            source, output = Path(work) / "in.json", Path(work) / "out.json"
+            model = dict(self.feature, id="protected")
+            scene = dict(buildings=dict(features=[self.feature, model]), architecture=[dict(target="protected")])
+            source.write_text(json.dumps(scene), encoding="utf-8")
+            main([str(source)])
+            self.assertFalse(reports.getvalue())
+            main([str(source), "--register-storeys", "--output", str(output)])
+            report = json.loads(reports.getvalue())
+            self.assertEqual((report["register_floors"], report["previous_height_m"]), (5, 12.8))
+            changed, saved = json.loads(output.read_bytes())["buildings"]["features"]
+            original, protected = json.loads(source.read_bytes())["buildings"]["features"]
+            self.assertEqual(changed["properties"]["height_m"], report["estimated_height_m"])
+            self.assertNotIn("floors", original["properties"])
+            self.assertEqual(saved, protected)
 
 
 class PanelSeries(unittest.TestCase):

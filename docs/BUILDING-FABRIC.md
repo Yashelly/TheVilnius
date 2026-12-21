@@ -119,8 +119,30 @@ python scripts/panel_series.py generated/AREA/scene.json --output generated/AREA
 
 The optional output requires the paired Tyaicoon engine on `PYTHONPATH` because the current city pin
 lacks the five palettes. The regular city build stays unchanged. The command skips targets already in
-`scene.architecture` and changes only the fabric decision, keeping the survey facts. Render-only properties
+`scene.architecture` and by default changes only the fabric decision, keeping the survey facts. Render-only properties
 lack the full evidence and yield no matches. Rebuild the render and inspection layers from the same scene.
+
+### Recover missing storeys from the building register
+
+Some apartment buildings have an observed floor count in `fabric.facts` but only a footprint-based
+height in the scene. To review these buildings alongside the usual matches, run the following command
+with the paired engine on `PYTHONPATH`.
+
+```sh
+python scripts/panel_series.py generated/AREA/scene.json --register-storeys
+```
+
+Rows with `register_floors` show the original height, the new estimate and the source. Add
+`--output generated/AREA/storeys-preview.json` to write the proposal. This option only fills a missing
+count when the height and method match the engine's default synthetic guess, the register identifies
+one apartment building, and the usual facade checks pass. It skips custom storey heights, conflicting
+records, existing floor counts and surveyed heights. The floor count is observed. The height is an
+estimate at 3.2 metres per storey. Rebuild detail, inspection and distant models together to keep
+the silhouette consistent across zoom levels.
+
+The storeys come from [Registrų centras, building register](https://data.gov.lt/datasets/2838/?resource_version=1443)
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The study uses facts already matched
+to the scene's footprints. It preserves those facts and calculates heights locally.
 
 ## Roof recognition review
 
