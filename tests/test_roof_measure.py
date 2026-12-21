@@ -74,6 +74,38 @@ class RoofMeasure(unittest.TestCase):
     pixels = box(64, 64, 204, 154)
     centres = [(x, y) for y in (91, 121) for x in (90, 114, 138)]
 
+    def test_distinctive_bright_rim_confirms_a_low_contrast_roof(self):
+        for bottom in (121, 147):
+            centres = [(x, y) for y in (91, bottom) for x in (90, 114, 138)]
+            rgb = image(self.pixels, centres)
+            rgb[rgb[:, :, 0] == 15] = 122
+            rgb[rgb[:, :, 0] == 220] = 175
+            result = measure_roof(home(self.pixels), self.pixels, rgb)
+            self.assertEqual(result["offset_px"], [7, -5])
+            self.assertIn("parapet", result["reason"])
+            self.assertEqual(len(result["fixtures"]), 6 if bottom == 121 else 0)
+            # Remove the bright edge without changing the deck or equipment.
+            rgb[rgb[:, :, 0] == 175] = 140
+            self.assertEqual(measure_roof(home(self.pixels), self.pixels, rgb)["status"], "rejected")
+
+    def test_perpendicular_wings_require_compact_equipment_shadows(self):
+        pixels = box(50, 65, 215, 100).union(box(50, 65, 90, 183))
+        centres = [(x, 84) for x in (66, 90, 114, 138, 162, 186)] + [(69, y) for y in (105, 130, 155)]
+        for shade in (True, False):
+            result = measure_roof(home(pixels), pixels, image(pixels, centres, shade=shade))
+            self.assertEqual(len(result["fixtures"]), 9 if shade else 0)
+            self.assertTrue(all(row[-1] == 0 for row in result["fixtures"]))
+
+    def test_only_an_unsupported_isolated_highlight_can_be_removed(self):
+        pixels = self.pixels
+        rgb = image(pixels, self.centres + [(188, 91)], dx=0, dy=0)
+        self.assertEqual(measure_roof(home(pixels), pixels, rgb)["fixtures"], [])
+        # A long dark strip under the stray highlight fails the compact shadow check.
+        rgb[81:90, 180:198] = 45
+        result = measure_roof(home(pixels), pixels, rgb)
+        self.assertEqual(len(result["fixtures"]), 6)
+        self.assertTrue(all(row[0] < 2 for row in result["fixtures"]))
+
     def test_alignment_and_pixel_centres_use_scene_axes_and_scale(self):
         pixels = self.pixels
         rgb = image(pixels, self.centres)

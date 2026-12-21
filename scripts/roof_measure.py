@@ -16,15 +16,22 @@ def _window(polygon):
     return floor(x), floor(y), ceil(right), ceil(bottom)
 
 
-def _alignment(pixels, rgb, limit):
+def _alignment(pixels, rgb, limit, *, rim=False):
     left, top, right, bottom = _window(pixels)
     height, width = rgb.shape[:2]
     # The extra pixels keep both Gaussian kernels away from artificial crop edges.
-    pad = limit + 12
+    pad = limit + (32 if rim else 12)
     x0, y0 = max(0, left - pad), max(0, top - pad)
     patch = rgb[y0:bottom + pad, x0:right + pad].astype(np.float32)
-    contrast = ndimage.gaussian_gradient_magnitude(patch.mean(axis=2), 1.1)
-    edges = ndimage.gaussian_filter(np.minimum(contrast / 11, 1.), 1.8)
+    gray = patch.mean(axis=2)
+    if rim:
+        # A sunlit parapet is brighter than its local surroundings. Allow a
+        # two-pixel inset between the roof outline and the top of the parapet.
+        ridge = (gray > 150) & (gray - ndimage.gaussian_filter(gray, 6) >= 20)
+        edges = ndimage.gaussian_filter(ndimage.maximum_filter(ridge, size=5).astype(np.float32), 1.)
+    else:
+        contrast = ndimage.gaussian_gradient_magnitude(gray, 1.1)
+        edges = ndimage.gaussian_filter(np.minimum(contrast / 11, 1.), 1.8)
     y, x = np.mgrid[top:bottom, left:right]
     mask = contains_xy(pixels, x + .5, y + .5)
     border = mask & ~ndimage.binary_erosion(mask)
@@ -259,6 +266,41 @@ def _shadow_rows(rows, gray, inside, level, centre, axes):
     return result
 
 
+def _wall_axis(roof):
+    """Look for a shared pair of perpendicular wall directions on a bent block."""
+    edges = np.diff(np.asarray(roof.exterior.coords), axis=0)
+    lengths = np.linalg.norm(edges, axis=1)
+    # Multiplying the angle by four makes opposite and perpendicular walls agree.
+    angles = np.arctan2(edges[:, 1], edges[:, 0])
+    direction = np.average(np.exp(4j * angles), weights=lengths)
+    if abs(direction) < .98:
+        return None
+    angle = np.angle(direction) / 4
+    return np.cos(angle), np.sin(angle)
+
+
+def _confirmed_group(rows, gray, inside, level, centre):
+    """Check compact lid shadows against the light direction on this roof."""
+    if not 6 <= len(rows) <= 48:
+        return []
+    shadows, _, _ = _patches(inside & (gray < level - 37))
+    if not 6 <= len(shadows) <= 64:
+        return []
+    points = centre + np.asarray(rows)[:, :2] * [5, -5]
+    deltas = points[:, None] - np.asarray(shadows)
+    distances = np.linalg.norm(deltas, axis=2)
+    offsets = deltas[(distances >= 2.5) & (distances <= 9)]
+    if len(offsets) < 6:
+        return []
+    shift = np.median(offsets, axis=0)
+    if np.linalg.norm(shift) < 2.5:
+        return []
+    matched = np.linalg.norm(deltas - shift, axis=2) < 2.5
+    matched[:, matched.sum(axis=0) != 1] = False
+    group = [row for row, count in zip(rows, matched.sum(axis=1)) if count == 1]
+    return group if len(group) >= max(6, .75 * len(rows)) else []
+
+
 def _equipment(roof, rgb, median, outline):
     left, top, right, bottom = _window(roof)
     y, x = np.mgrid[top:bottom, left:right] + .5
@@ -267,11 +309,16 @@ def _equipment(roof, rgb, median, outline):
     level = float(median.mean())
     labels, _ = ndimage.label(inside & (gray > max(level + 34, 167)), structure=np.ones((3, 3)))
     frame = roof.minimum_rotated_rectangle
-    if roof.area < .60 * frame.area:
-        return [], "Ambiguous roof axes"
-    edges = np.diff(np.asarray(frame.exterior.coords), axis=0)
-    lengths = np.linalg.norm(edges, axis=1)
-    u, v = edges[lengths.argmax()] / lengths.max()
+    bent = roof.area < .60 * frame.area
+    if bent:
+        axis = _wall_axis(roof)
+        if axis is None:
+            return [], "Ambiguous roof axes"
+        u, v = axis
+    else:
+        edges = np.diff(np.asarray(frame.exterior.coords), axis=0)
+        lengths = np.linalg.norm(edges, axis=1)
+        u, v = edges[lengths.argmax()] / lengths.max()
     axes = np.array([[u, v], [-v, u]])
     x0, y0, x1, y1 = roof.bounds
     rows = []
@@ -299,12 +346,25 @@ def _equipment(roof, rgb, median, outline):
         rows.append([round(float(px - (x0 + x1) / 2) * .2, 2), round(float((y0 + y1) / 2 - py) * .2, 2),
                      round(width * .2, 1), round(depth * .2, 1), round(angle, 1)])
     centre = np.array([(x0 + x1) / 2 - left, (y0 + y1) / 2 - top])
+    if bent:
+        group = _confirmed_group(rows, gray, inside, level, centre)
+        layout, _ = _space(group, outline)
+        if layout:
+            return layout, "Perpendicular walls and consistent equipment shadows"
+        return [], "Ambiguous roof axes"
     repeated = _repeated_layout(rows, gray, inside, level, centre, axes[0])
     if repeated is not rows:
         layout, _ = _space(repeated, outline)
         if layout:
             return layout, "Repeated sections with matching highlights and shadows"
     layout, reason = _space(rows, outline)
+    if reason == "Isolated bright patch":
+        # Drop a reflection only when its shadow disagrees with nearby equipment.
+        # An isolated but independently supported lid still vetoes the layout.
+        group = _confirmed_group(rows, gray, inside, level, centre)
+        checked, _ = _space(group, outline)
+        if checked:
+            return checked, "Compact group with consistent equipment shadows"
     if layout:
         extra = _shadow_rows(layout, gray, inside, level, centre, axes)
         # A parapet can cast a similar shadow. Require a wider margin for
@@ -387,8 +447,19 @@ def measure_roof(feature, pixels, rgb, *, origin_lat=54.7):
         if not match:
             return reject("Not enough roof edge evidence")
         dx, dy, score, gap = match
-        if score < .8 or gap < .1 or max(abs(dx), abs(dy)) >= limit:
+        if max(abs(dx), abs(dy)) >= limit:
             return reject("Weak or ambiguous edge match")
+        reason = "Aligned outline and dominant neutral surface"
+        rim = None
+        if score < .8 or gap < .1:
+            # Keep the original edge position only when a second, distinctive
+            # bright-rim match independently finds the same roof within 60 cm.
+            rim = _alignment(pixels, rgb, limit, rim=True)
+            if (not rim or rim[2] < .85 or rim[3] < .1 or dist((dx, dy), rim[:2]) > 3
+                    or max(abs(rim[0]), abs(rim[1])) >= limit):
+                return reject("Weak or ambiguous edge match")
+            score, gap = rim[2:]
+            reason = "Bright parapet agrees with roof edges and dominant neutral surface"
         if min(left + dx, top + dy, width - right - dx, height - bottom - dy) < 8:
             return reject("Aligned roof near image border")
         roof = translate(pixels, dx, dy)
@@ -399,10 +470,16 @@ def measure_roof(feature, pixels, rgb, *, origin_lat=54.7):
         # Reduce the blue cast of a neutral surface without erasing its entire tint.
         corrected = median - np.rint(.75 * (median - median.mean())).astype(int)
         color = "#" + "".join(f"{channel:02x}" for channel in corrected)
-        fixtures, reason = _equipment(roof, rgb, median, outline)
-        reading = dict(status="accepted", reason="Aligned outline and dominant neutral surface",
+        fixtures, fixture_reason = _equipment(roof, rgb, median, outline)
+        if rim and fixtures:
+            # The two positions can differ by up to 60 cm. Leave that much
+            # extra clearance beyond the ordinary 40 cm parapet margin.
+            inner = outline.buffer(-1)
+            if not all(inner.contains(_rect(row)[1]) for row in fixtures):
+                fixtures, fixture_reason = [], "Equipment too close to the fitted parapet"
+        reading = dict(status="accepted", reason=reason,
                        offset_px=[dx, dy], score=round(score, 3), gap=round(gap, 3), share=share,
-                       median_rgb=median.tolist(), color=color, fixtures=fixtures, fixture_reason=reason)
+                       median_rgb=median.tolist(), color=color, fixtures=fixtures, fixture_reason=fixture_reason)
         muted = _muted_lids(roof, rgb, median, fixtures)
         if muted:
             reading["muted_lids"] = muted
