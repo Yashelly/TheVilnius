@@ -1,0 +1,286 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Measure a single flat panel roof in a north-up 20 cm orthophoto."""
+
+from math import atan2, ceil, cos, degrees, dist, floor, radians
+
+import numpy as np
+from scipy import ndimage, signal
+from shapely import contains_xy
+from shapely.affinity import affine_transform, rotate, translate
+from shapely.errors import GEOSException
+from shapely.geometry import Polygon, box, shape
+
+
+def _window(polygon):
+    x, y, right, bottom = polygon.bounds
+    return floor(x), floor(y), ceil(right), ceil(bottom)
+
+
+def _alignment(pixels, rgb, limit):
+    left, top, right, bottom = _window(pixels)
+    height, width = rgb.shape[:2]
+    # The extra pixels keep both Gaussian kernels away from artificial crop edges.
+    pad = limit + 12
+    x0, y0 = max(0, left - pad), max(0, top - pad)
+    patch = rgb[y0:bottom + pad, x0:right + pad].astype(np.float32)
+    contrast = ndimage.gaussian_gradient_magnitude(patch.mean(axis=2), 1.1)
+    edges = ndimage.gaussian_filter(np.minimum(contrast / 11, 1.), 1.8)
+    y, x = np.mgrid[top:bottom, left:right]
+    mask = contains_xy(pixels, x + .5, y + .5)
+    border = mask & ~ndimage.binary_erosion(mask)
+    if border.sum() < 60:
+        return None
+    dx, dy = min(left, limit), min(top, limit)
+    plane = edges[top-y0-dy:min(height, bottom+limit)-y0, left-x0-dx:min(width, right+limit)-x0]
+    scores = signal.correlate(plane, border.astype(np.float32), mode="valid", method="fft") / border.sum()
+    i, j = np.unravel_index(scores.argmax(), scores.shape)
+    # Ignore the neighbouring pixels of this same match when measuring ambiguity.
+    rows, cols = np.ogrid[:scores.shape[0], :scores.shape[1]]
+    alternatives = scores[(rows - i)**2 + (cols - j)**2 > 15**2]
+    if not alternatives.size:
+        return None
+    return int(j - dx), int(i - dy), float(scores[i, j]), float(scores[i, j] - alternatives.max())
+
+
+def _surface(roof, rgb):
+    inner = roof.buffer(-9)
+    if inner.is_empty:
+        return None
+    x0, y0, x1, y1 = _window(inner)
+    y, x = np.mgrid[y0:y1, x0:x1]
+    samples = rgb[y0:y1, x0:x1][contains_xy(inner, x + .5, y + .5)].astype(np.float32)
+    brightness = samples.mean(axis=1)
+    neutral = ((brightness > 68) & (brightness < 205) & (np.ptp(samples, axis=1) < 44)
+               & (samples[:, 1] < (samples[:, 0] + samples[:, 2]) * .5 + 8))
+    if neutral.sum() < 250:
+        return None
+    centre = np.median(samples[neutral], axis=0)
+    field = neutral & (np.abs(samples - centre).max(axis=1) <= 21)
+    if field.mean() < .70:
+        return None
+    return np.median(samples[field], axis=0).round().astype(int), round(float(field.mean()), 3)
+
+
+def _rect(row, trim=0):
+    x, y, width, depth, angle = row
+    w, d = max(.8, round(width - trim, 2)), max(.5, round(depth - trim, 2))
+    bounds = rotate(box(x - w / 2, y - d / 2, x + w / 2, y + d / 2), angle)
+    return [x, y, w, d, angle], bounds
+
+
+def _space(rows, outline):
+    if not 5 <= len(rows) <= 48:
+        return [], "Insufficient repetition or too many components"
+    # A distant isolated reflection is poor evidence of a repeated installation.
+    for i, row in enumerate(rows):
+        if not any(j != i and dist(row[:2], other[:2]) <= 7 for j, other in enumerate(rows)):
+            return [], "Isolated bright patch"
+    # Check before trimming. Never turn a merged highlight into two separate units.
+    boxes = [_rect(row)[1] for row in rows]
+    trims = [0.] * len(rows)
+    boundary = outline.boundary
+    for i, unit in enumerate(boxes):
+        if not outline.contains(unit) or boundary.distance(unit) < .4:
+            return [], "Layout touches a parapet or courtyard"
+        for j, other in enumerate(boxes[:i]):
+            if unit.intersects(other):
+                return [], "Overlapping highlights"
+            if unit.distance(other) >= .75:
+                continue
+            # Trim each side of the pair equally. Further insets can only enlarge the gap.
+            for step in range(1, 13):
+                amount = .05 * step
+                if _rect(rows[i], amount)[1].distance(_rect(rows[j], amount)[1]) >= .75:
+                    trims[i] = max(trims[i], amount)
+                    trims[j] = max(trims[j], amount)
+                    break
+            else:
+                return [], "Insufficient space between fixtures"
+    return [_rect(row, trim)[0] for row, trim in zip(rows, trims)], "Repeated bright patches next to shadows"
+
+
+def _patches(mask):
+    """Separate compact regions from parapets and other long, connected features."""
+    labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
+    centres, large = [], set()
+    for label, region in enumerate(ndimage.find_objects(labels), 1):
+        sy, sx = region
+        h, w = sy.stop - sy.start, sx.stop - sx.start
+        if max(h, w) > 13:
+            large.add(label)
+        elif min(h, w) >= 3 and (labels[region] == label).sum() >= max(12, .35 * h * w):
+            centres.append(((sx.start + sx.stop) / 2, (sy.start + sy.stop) / 2))
+    return centres, labels, large
+
+
+def _repeated_layout(rows, gray, inside, level, centre, axis):
+    """Look for two copies of a section where some lids have low contrast.
+
+    A relaxed threshold alone confuses the parapet with a lid. Require a compact
+    shadow for every patch, a shared light direction and the same pattern twice.
+    Keep the stronger measurements wherever available.
+    """
+    if not 4 <= len(rows) <= 48:
+        return rows
+    shadows, _, _ = _patches(inside & (gray < level - 37))
+    if not 6 <= len(shadows) <= 64:
+        return rows
+    bright, labels, large = _patches(inside & (gray > level + 14))
+    pairs = []
+    for point in bright:
+        nearby = [s for s in shadows if 3 <= dist(point, s) <= 10]
+        if len(nearby) == 1:
+            pairs.append((point, nearby[0]))
+    if not 6 <= len(pairs) <= 48 or len(pairs) % 2 or len({s for _, s in pairs}) != len(pairs):
+        return rows
+    points, dark = np.asarray(pairs).transpose(1, 0, 2)
+    offsets = points - dark
+    if np.max(np.linalg.norm(offsets - np.median(offsets, axis=0), axis=1)) > 2:
+        return rows
+    # Compare halves along the building's long axis in pixel space.
+    first, second = np.split(points[np.argsort(points @ axis)], 2)
+    shift = second.mean(axis=0) - first.mean(axis=0)
+    distances = np.linalg.norm(first[:, None] + shift - second, axis=2)
+    if any(np.any((distances < 2.5).sum(axis=k) != 1) for k in (0, 1)):
+        return rows
+
+    # A strong observation may be discarded only when it rejoins a long bright
+    # structure at the lower threshold. Never discard an independent fixture.
+    matched = {}
+    for row in rows:
+        pos = centre + np.array([5 * row[0], -5 * row[1]])
+        nearest = np.linalg.norm(points - pos, axis=1)
+        i = int(nearest.argmin())
+        if nearest[i] <= 2.5 and i not in matched:
+            matched[i] = row
+        elif labels[int(pos[1]), int(pos[0])] not in large:
+            return rows
+    if len(matched) < max(4, len(points) // 2, len(rows) - 1) or len(matched) == len(points):
+        return rows
+    # Use the dimensions of the strong lids. Low thresholds enlarge bright edges.
+    dimensions = [r[2:] for r in matched.values()]
+    if len({r[2] for r in dimensions}) != 1:
+        return rows
+    width, depth, angle = np.median(dimensions, axis=0).tolist()
+    result = []
+    for i, (x, y) in enumerate(points - centre):
+        inferred = [round(float(x) * .2, 2), round(float(-y) * .2, 2), round(width, 2), round(depth, 2), angle]
+        result.append(matched.get(i, inferred))
+    return result
+
+
+def _equipment(roof, rgb, median, outline):
+    left, top, right, bottom = _window(roof)
+    y, x = np.mgrid[top:bottom, left:right] + .5
+    gray = rgb[top:bottom, left:right].mean(axis=2, dtype=np.float32)
+    inside = contains_xy(roof.buffer(-4), x, y)
+    level = float(median.mean())
+    labels, _ = ndimage.label(inside & (gray > max(level + 34, 167)), structure=np.ones((3, 3)))
+    frame = roof.minimum_rotated_rectangle
+    if roof.area < .60 * frame.area:
+        return [], "Ambiguous roof axes"
+    edges = np.diff(np.asarray(frame.exterior.coords), axis=0)
+    lengths = np.linalg.norm(edges, axis=1)
+    u, v = edges[lengths.argmax()] / lengths.max()
+    axes = np.array([[u, v], [-v, u]])
+    x0, y0, x1, y1 = roof.bounds
+    rows = []
+    for label, region in enumerate(ndimage.find_objects(labels), 1):
+        mask = labels[region] == label
+        count = int(mask.sum())
+        if count < 15:
+            continue
+        if count > .04 * roof.area:
+            return [], "Large bright area on the roof"
+        if count > 150:
+            continue
+        points = np.column_stack((x[region][mask], y[region][mask])) @ axes.T
+        spans = np.ptp(points, axis=0) + 1
+        width, depth = float(spans.max()), float(spans.min())
+        if width > 13 or depth < 2.8 or width > 3 * depth or count < .5 * width * depth:
+            continue
+        sy, sx = region
+        zone = (slice(max(0, sy.start - 5), sy.stop + 3), slice(max(0, sx.start - 6), sx.stop + 3))
+        if np.count_nonzero((gray[zone] < level - 37) & inside[zone]) < 5:
+            continue
+        a, b = axes[spans.argmax()]
+        angle = (round(-degrees(atan2(b, a)), 1) + 90) % 180 - 90
+        px, py = ((points.min(axis=0) + points.max(axis=0)) / 2) @ axes
+        rows.append([round(float(px - (x0 + x1) / 2) * .2, 2), round(float((y0 + y1) / 2 - py) * .2, 2),
+                     round(width * .2, 1), round(depth * .2, 1), round(angle, 1)])
+    centre = np.array([(x0 + x1) / 2 - left, (y0 + y1) / 2 - top])
+    repeated = _repeated_layout(rows, gray, inside, level, centre, axes[0])
+    if repeated is not rows:
+        layout, _ = _space(repeated, outline)
+        if layout:
+            return layout, "Repeated sections with matching highlights and shadows"
+    return _space(rows, outline)
+
+
+def measure_roof(feature, pixels, rgb, *, origin_lat=54.7):
+    """Match an outline in pixel-corner coordinates and return JSON-safe estimates.
+
+    The image is north-up RGB uint8. The caller projects the WGS84 polygon into
+    that image and supplies the latitude of the rendering scene's origin.
+    """
+    def reject(reason):
+        return dict(status="rejected", reason=reason)
+
+    if not isinstance(rgb, np.ndarray) or rgb.ndim != 3 or rgb.shape[2] != 3 or rgb.dtype != np.uint8:
+        return reject("Expected an RGB uint8 image")
+    if not isinstance(pixels, Polygon) or pixels.is_empty or not pixels.is_valid or pixels.has_z:
+        return reject("Invalid projected footprint")
+    left, top, right, bottom = pixels.bounds
+    height, width = rgb.shape[:2]
+    if min(left, top, width - right, height - bottom) < 2:
+        return reject("Partial image coverage")
+    if not isinstance(feature, dict) or not isinstance(feature.get("properties"), dict):
+        return reject("Missing building properties")
+    props = feature["properties"]
+    activity, fabric = props.get("activity") or {}, props.get("fabric") or {}
+    if not isinstance(activity, dict) or not isinstance(fabric, dict):
+        return reject("Invalid building properties")
+    addresses = activity.get("addresses") or []
+    if (not isinstance(addresses, list)
+            or any(not isinstance(a, dict) or not isinstance(a.get("label"), str) for a in addresses)
+            or len({a["label"] for a in addresses}) > 1):
+        return reject("Ambiguous building address")
+    floors = props.get("floors")
+    if type(floors) is not int or not 1 <= floors <= 30:
+        return reject("Missing or unsupported storey count")
+    if props.get("roof_shape") not in (None, "flat") or fabric.get("roof") != "flat":
+        return reject("Expected a flat roof")
+    try:
+        polygon = shape(feature["geometry"])
+        if (not isinstance(polygon, Polygon) or polygon.is_empty or not polygon.is_valid
+                or polygon.has_z or not -90 < origin_lat < 90):
+            return reject("Invalid building footprint")
+        west, south, east, north = polygon.bounds
+        mx, my = 111320 * cos(radians(origin_lat)), 111132
+        outline = affine_transform(polygon, (mx, 0, 0, my, -mx * (west + east) / 2, -my * (north + south) / 2))
+        check = affine_transform(pixels, (.2, 0, 0, -.2, -.1 * (left + right), .1 * (top + bottom)))
+        if outline.boundary.hausdorff_distance(check.boundary) > .5:
+            return reject("Image scale or outline does not match the scene")
+        limit = 16 + 6 * floors
+        match = _alignment(pixels, rgb, limit)
+        if not match:
+            return reject("Not enough roof edge evidence")
+        dx, dy, score, gap = match
+        if score < .8 or gap < .1 or max(abs(dx), abs(dy)) >= limit:
+            return reject("Weak or ambiguous edge match")
+        if min(left + dx, top + dy, width - right - dx, height - bottom - dy) < 8:
+            return reject("Aligned roof near image border")
+        roof = translate(pixels, dx, dy)
+        surface = _surface(roof, rgb)
+        if not surface:
+            return reject("Mixed roof surface or insufficient neutral pixels")
+        median, share = surface
+        # Reduce the blue cast of a neutral surface without erasing its entire tint.
+        corrected = median - np.rint(.75 * (median - median.mean())).astype(int)
+        color = "#" + "".join(f"{channel:02x}" for channel in corrected)
+        fixtures, reason = _equipment(roof, rgb, median, outline)
+        return dict(status="accepted", reason="Aligned outline and dominant neutral surface",
+                    offset_px=[dx, dy], score=round(score, 3), gap=round(gap, 3), share=share,
+                    median_rgb=median.tolist(), color=color, fixtures=fixtures, fixture_reason=reason)
+    except (GEOSException, ValueError, TypeError, KeyError, IndexError, AttributeError):
+        return reject("Invalid geometry or image data")

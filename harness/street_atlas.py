@@ -466,14 +466,15 @@ def detail_seams_gate(config, summaries, rows):
                 allowed=len(allowed), removed_copies=dict(sorted(removed.items())), reasons=dict(sorted(reasons.items())))
 
 
-def build_atlas(context, args):
+def build_atlas(context, args, *, survey=None):
     with atlas_writer(Path(args.output) / context.config["id"]):
-        _build_atlas(context, args)
+        _build_atlas(context, args, survey=survey)
 
 
-def _build_atlas(context, args):
+def _build_atlas(context, args, *, survey=None):
     from .cli import build
 
+    panel_options = {"survey": survey} if survey is not None else {}
     config = context.config
     inventory = json.loads(context.reference(config["inventory"]).read_text())
     sources = inventory["sources"]
@@ -608,7 +609,7 @@ def _build_atlas(context, args):
             panel_report = None
             if getattr(args, "panel_details", False):
                 from scripts.panel_city import generate_panels
-                panel_report = generate_panels(local_scene, origin_lat=frame.lat0)
+                panel_report = generate_panels(local_scene, origin_lat=frame.lat0, **panel_options)
             if changed or (panel_report and panel_report["matched"]):
                 summaries[config["details"].index(key)] = detail_summary(key, local_scene, cfg["bbox"])
             for lamp in local_scene.get("street_lighting", {}).get("features", []):

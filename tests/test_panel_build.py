@@ -87,6 +87,63 @@ class PanelBuild(unittest.TestCase):
                 cli.build(args)
             self.assertEqual(receipt["scene_sha256"], digest(scene))
 
+    def test_build_rejects_bad_survey_options_before_loading_inputs(self):
+        from harness import cli
+
+        with TemporaryDirectory() as output, patch.object(cli, "area") as area:
+            path = Path(output) / "survey.json"
+            args = Namespace(config="sample", panel_details=False, roof_survey=path)
+            with self.assertRaisesRegex(ValueError, "--roof-survey requires --panel-details"):
+                cli.build(args)
+            args.panel_details = True
+            with self.assertRaisesRegex(ValueError, "Invalid --roof-survey file"):
+                cli.build(args)
+            path.write_text("{", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Invalid --roof-survey file"):
+                cli.build(args)
+            path.write_text("{}", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "--roof-survey.*ORT10LT"):
+                cli.build(args)
+            area.assert_not_called()
+
+    def test_build_cli_passes_parsed_survey_to_district_and_atlas(self):
+        from harness import cli, street_atlas
+        from harness.area_pipeline import AREA
+        from scripts import panel_city, panel_roofs
+
+        def stages(context, state, args, store):
+            state.update(buildings=dict(features=[]), geography=dict(features=[]))
+            return []
+
+        config = dict(id="sample", title="Example", bbox=[1, 2, 3, 4])
+        context = Namespace(cache="unused", records={}, config=config)
+        survey = dict(schema=1, source=panel_roofs.SOURCE, credit=panel_roofs.CREDIT,
+                      licence=panel_roofs.LICENCE, service=panel_roofs.SERVICE, origin_lat=54.7,
+                      buildings={"sample-block": dict(status="missing")}, exports={})
+        with (TemporaryDirectory() as output, redirect_stdout(StringIO()),
+              patch.object(cli, "area", return_value=config), patch.object(cli, "BuildContext", return_value=context),
+              patch.object(AREA, "run", side_effect=stages), patch.object(panel_city, "require_panel_engine"),
+              patch.object(panel_roofs, "validate_survey", wraps=panel_roofs.validate_survey) as validate,
+              patch.object(panel_city, "generate_panels", return_value=dict(matched=0)) as generate,
+              patch.object(street_atlas, "_build_atlas") as atlas):
+            path = Path(output) / "survey.json"
+            path.write_text(json.dumps(survey), encoding="utf-8")
+            argv = ["city", "build", "sample", "--panel-details", "--roof-survey", str(path),
+                    "--output", output, "--no-stage-cache", "--offline"]
+            with patch("sys.argv", argv):
+                cli.main()
+                validate.assert_called_once_with(survey)
+                generate.assert_called_once()
+                self.assertEqual(generate.call_args.kwargs, {"survey": survey})
+                atlas.assert_not_called()
+                config["kind"] = "municipal_streets"
+                validate.reset_mock()
+                cli.main()
+                validate.assert_called_once_with(survey)
+                atlas.assert_called_once()
+                self.assertEqual(atlas.call_args.kwargs, {"survey": survey})
+                generate.assert_called_once()
+
     def test_only_the_five_panel_families_move_details_to_render_tiles(self):
         from harness import scene_tiles as tiles
 

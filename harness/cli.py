@@ -73,7 +73,26 @@ def validate_scene(scene):
         raise ValueError("Terrain contains invalid elevations.")
 
 
+def _panel_options(args):
+    """Read the survey once, before running stages or opening an atlas for writing."""
+    path = getattr(args, "roof_survey", None)
+    if path is None:
+        return {}
+    if not getattr(args, "panel_details", False):
+        raise ValueError("--roof-survey requires --panel-details")
+
+    from scripts.panel_roofs import validate_survey
+
+    try:
+        survey = json.loads(Path(path).read_bytes())
+        validate_survey(survey)
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"Invalid --roof-survey file {path}: {exc}") from exc
+    return {"survey": survey}
+
+
 def build(args):
+    panel_options = _panel_options(args)
     panel_details = getattr(args, "panel_details", False)
     if panel_details:
         from scripts.panel_city import generate_panels, require_panel_engine
@@ -85,7 +104,7 @@ def build(args):
     context = BuildContext(config, args.cache, args.offline)
     if config.get("kind") == "municipal_streets":
         from .street_atlas import build_atlas
-        return build_atlas(context, args)
+        return build_atlas(context, args, **panel_options)
 
     # The area build is a sequence of registered stages (harness/area_pipeline.py, docs/TILE-PIPELINE.md).
     from .area_pipeline import AREA, scene_of
@@ -101,7 +120,7 @@ def build(args):
     # Keep the stage cache independent of the optional review. Atlas districts
     # receive the same treatment only after ownership has been resolved.
     if panel_details:
-        report = generate_panels(scene)
+        report = generate_panels(scene, **panel_options)
     directory = Path(args.output).resolve() / config["id"]
     write_json(directory / "scene.json", scene)
     checksum = digest(directory / "scene.json")
@@ -343,6 +362,8 @@ def main():
     builder.add_argument("--offline", action="store_true", help="Require locally cached sources.")
     builder.add_argument("--panel-details", action="store_true",
                          help="Apply reviewed panel facades and rooftop details with a compatible engine.")
+    builder.add_argument("--roof-survey", type=Path, metavar="FILE",
+                         help="Use a local roof survey JSON file with --panel-details.")
     builder.add_argument("--cache", default=os.environ.get("CITY_CACHE", DEFAULT_CACHE))
     builder.add_argument("--source-root", action="append", default=[], type=Path,
                          help="Another source cache to read, never write: a source missing from --cache is taken "

@@ -7,6 +7,11 @@ from shapely.affinity import affine_transform, rotate
 from shapely.errors import GEOSException
 from shapely.geometry import LineString, box, shape
 
+if __package__:
+    from .panel_series import compatible_panel_facts
+else:
+    from panel_series import compatible_panel_facts
+
 
 _FAMILIES = {"panel-relief", "panel-balcony", "panel-loggia", "panel-tower", "panel-renovated"}
 _RESERVED = {"roof_fixtures", "roof_caps", "roof_fixture_reference", "roof_cap_reference",
@@ -27,8 +32,7 @@ def _eligible(props, fabric):
             and not props.get("architecture_target") and not fabric.get("review")
             and all(isinstance(part, dict) and _RESERVED.isdisjoint(part)
                     for part in (props, fabric, finish, facts))
-            and all(isinstance(fact, dict) and not fact.get("conflict") and not fact.get("unread")
-                    for fact in facts.values()))
+            and compatible_panel_facts(facts))
 
 
 def _section(family, floors, length, depth):
@@ -92,7 +96,22 @@ def _layout(roof, family, floors):
     return rows
 
 
-def apply_equipment(feature, *, origin_lat=54.7):
+def _fits(roof, rows):
+    """Recheck the metre offsets against the final tile frame, including inner courtyards."""
+    placed = []
+    boundary = roof.boundary
+    for x, y, w, d, angle in rows:
+        if abs(x) > 600 or abs(y) > 600 or abs(angle) > 180:
+            return False
+        rect = rotate(box(x-w/2, y-d/2, x+w/2, y+d/2), angle)
+        if (not roof.contains(rect) or boundary.distance(rect) < .4
+                or any(rect.distance(other) < .75 for other in placed)):
+            return False
+        placed.append(rect)
+    return True
+
+
+def apply_equipment(feature, *, origin_lat=54.7, measurement=None):
     """Use the scene origin latitude for the same metre scale as tileFrame."""
     props, geometry = feature.get("properties"), feature.get("geometry")
     if not isinstance(props, dict) or not isinstance(geometry, dict) or geometry.get("type") != "Polygon":
@@ -110,10 +129,18 @@ def apply_equipment(feature, *, origin_lat=54.7):
         # The renderer uses the outer ring bounds, even for asymmetric wings and courtyards.
         mx, my = 111320 * cos(radians(origin_lat)), 111132
         roof = affine_transform(polygon, (mx, 0, 0, my, -mx * (west + east) / 2, -my * (south + north) / 2))
+        result = dict(fabric)
+        if measurement:
+            entry, source = measurement
+            result.update(roof_color=entry["color"], roof_colour_reference=source)
+            if entry["fixtures"] and _fits(roof, entry["fixtures"]):
+                result.update(roof_fixtures=entry["fixtures"], roof_fixture_reference=source)
+                return dict(feature, properties=dict(props, fabric=result))
         rows = _layout(roof.normalize(), fabric["family"], props["floors"])
     except (GEOSException, KeyError, TypeError, ValueError, IndexError):
         return feature
-    if not rows:
+    if rows:
+        result.update(roof_fixtures=rows, roof_fixture_method=_METHOD)
+    if result == fabric:
         return feature
-    result = dict(fabric, roof_fixtures=rows, roof_fixture_method=_METHOD)
     return dict(feature, properties=dict(props, fabric=result))

@@ -92,6 +92,51 @@ use a stable grey tone. Neither choice is an observed paint colour. The five-sto
 stepped layout separates recessed entrances from rear loggias only where a single face
 has the characteristic pair of recesses. Check both sides when reviewing an address.
 
+### Optional ORT10LT roof survey
+
+Start with a street atlas or a single district built **without** panel details. The
+atlas reader verifies each district checksum and uses the footprints after ownership
+resolution. The survey selects the same five panel families as the generator. It
+does not classify pitched roofs, custom architecture or other building types.
+Run the commands from the city repository with the paired engine on `PYTHONPATH`.
+
+```sh
+python -m scripts.roof_survey generated/vilnius/scene.json --cache generated/ortho
+python -m scripts.roof_survey generated/vilnius/scene.json --cache generated/ortho --fetch-limit 10 --output generated/roofs-01.json
+python -m scripts.roof_survey generated/vilnius/scene.json --cache generated/ortho --output generated/roofs-offline.json
+./city build vilnius --panel-details --roof-survey generated/roofs-offline.json --tiles
+./city massing vilnius --atlas generated/vilnius
+```
+
+The first command reports the number of roofs, squares and uncached pixels. The
+second downloads at most ten new squares sequentially. Run it again with a fresh
+output name to continue. Keep the same input scene and reference order. The third
+command uses only cached PNGs and their matching JSON receipts. An optional repeated
+`--reference path/to/export.json` reuses earlier georeferenced squares before planning
+new ones. Missing imagery is recorded separately from rejected measurements. A corrupt
+or partial cached pair stops the run. Only the explicit fetch step contacts the source.
+Keep imagery, receipts and survey outputs outside version control.
+
+Each export covers a cluster of complete buildings at 20 cm per pixel. The survey
+aligns the footprint to roof edges, samples neutral pixels away from the parapet and
+looks for repeated bright components with adjacent shadows. A second pass can recover
+weak lids in repeated sections with consistent shadow offsets. These are estimated
+footprints. Their exact height and purpose cannot be inferred from this imagery.
+The outline digest, floor count, construction year, building height and scene projection
+must match at build time. Manual reviews and explicit roof finishes take priority.
+The generator checks each rectangle against courtyards, the perimeter (0.4 m) and
+other rectangles (0.75 m). When only the colour is usable, the equipment keeps its
+synthetic layout and its own provenance. Weak matches keep the existing fallback.
+The concrete finish recorded as observed by the Lithuanian register is understood by
+the panel classifier even when the base vocabulary flags it as unread. The original
+record stays intact.
+
+Inspect `fabric.roof_colour_reference` and `fabric.roof_fixture_reference` for the
+imagery credit and source digest. Only colour and geometry enter rendering tiles.
+Source imagery is [ORT10LT © NŽT, © VšĮ SSVA](https://data.gov.lt/datasets/2564/?resource_version=1276),
+licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The survey
+derives colours and approximate rectangles from those images.
+
 ### Finish and colour evidence
 
 - With a recorded plaster finish and a matching plan, keep the windows and balconies and cover the

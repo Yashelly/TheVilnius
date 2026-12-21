@@ -361,6 +361,26 @@ class PanelSeries(unittest.TestCase):
             feature["properties"]["fabric"].update(change)
             self.assertIsNone(classify(feature))
 
+    def test_only_observed_register_concrete_can_bypass_the_base_finish_vocabulary(self):
+        feature = home(STEPPED, floors=9, **JUSTINISKES)
+        facts = feature["properties"]["fabric"]["facts"]
+        concrete = dict(value="concrete", source="lt-ntr-register", status="Observed", unread=True)
+        facts["finish"] = concrete
+        before = deepcopy(feature)
+        self.assertEqual(classify(feature)["family"], "panel-relief")
+        self.assertEqual(feature, before)
+        for change in (dict(value="metal"), dict(value="unknown"), dict(source="unknown"),
+                       dict(status="Estimated"), dict(conflict={"scene": "brick"}), dict(unread="yes")):
+            with self.subTest(change=change):
+                facts["finish"] = dict(concrete, **change)
+                self.assertIsNone(classify(feature))
+        facts["finish"] = concrete
+        facts["floors"]["unread"] = True
+        self.assertIsNone(classify(feature))
+        for other in (plastered(), renovated()):
+            other["properties"]["fabric"]["facts"]["finish"]["unread"] = True
+            self.assertIsNone(classify(other))
+
     def test_only_compatible_concrete_mapping_passes(self):
         mapped = dict(wall_material="concrete", source="fixture")
         feature = home()

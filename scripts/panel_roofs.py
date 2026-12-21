@@ -8,6 +8,11 @@ import math
 import re
 from pathlib import Path
 
+if __package__:
+    from .roof_source import CREDIT, LICENCE, SERVICE, SOURCE
+else:
+    from roof_source import CREDIT, LICENCE, SERVICE, SOURCE
+
 
 REVIEW = Path(__file__).resolve().parents[1] / "configs" / "vilnius-panel-roofs.json"
 FIXTURES = REVIEW.with_name("vilnius-panel-roof-fixtures.json")
@@ -89,6 +94,42 @@ def apply_roof(feature, review, fixtures=None):
     if result == fabric:
         return feature
     return dict(feature, properties=dict(props, fabric=result))
+
+
+def validate_survey(survey):
+    """Reject malformed or unrelated inputs before processing an atlas."""
+    header = dict(schema=1, source=SOURCE, credit=CREDIT, licence=LICENCE, service=SERVICE)
+    if (not isinstance(survey, dict) or any(survey.get(k) != v for k, v in header.items())
+            or type(survey.get("origin_lat")) not in (int, float) or not -90 < survey["origin_lat"] < 90
+            or not isinstance(survey.get("buildings"), dict) or not isinstance(survey.get("exports"), dict)):
+        raise ValueError("Expected an ORT10LT roof survey with building records and export receipts")
+    for key, entry in survey["buildings"].items():
+        if not isinstance(entry, dict) or entry.get("status") not in ("accepted", "missing", "rejected"):
+            raise ValueError(f"Unknown roof survey status for {key}")
+        if entry["status"] != "accepted":
+            continue
+        area = entry.get("area")
+        meta = survey["exports"].get(area) if isinstance(area, str) else None
+        if (not isinstance(meta, dict) or meta.get("service") != SERVICE
+                or not re.fullmatch(r"[a-f0-9]{64}", str(meta.get("sha256")))
+                or not re.fullmatch(r"[a-f0-9]{64}", str(entry.get("outline")))
+                or not re.fullmatch(r"#[a-f0-9]{6}", str(entry.get("color")))
+                or (entry.get("fixtures") != [] and not fixture_rows(entry.get("fixtures")))):
+            raise ValueError(f"Invalid roof survey data for {key}")
+
+
+def survey_entry(feature, survey):
+    """A changed building invalidates its measurement, including a change in roof height."""
+    entry = survey["buildings"].get(feature["id"])
+    props = feature["properties"]
+    if (not entry or entry["status"] != "accepted" or entry.get("floors") != props.get("floors")
+            or entry.get("year") != props.get("year_built") or entry.get("height_m") != props.get("height_m")
+            or entry["outline"] != outline_id(feature["geometry"])):
+        return None
+    meta = survey["exports"][entry["area"]]
+    reference = dict(name=CREDIT + " · automatically estimated from aerial imagery", url=SOURCE,
+                     licence=LICENCE, sha256=meta["sha256"])
+    return entry, reference
 
 
 def main(argv=None):

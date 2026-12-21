@@ -8,11 +8,11 @@ from pathlib import Path
 
 if __package__:
     from .panel_equipment import apply_equipment
-    from .panel_roofs import FIXTURES, REVIEW, apply_roof
+    from .panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from .panel_series import apply_series, review
 else:
     from panel_equipment import apply_equipment
-    from panel_roofs import FIXTURES, REVIEW, apply_roof
+    from panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from panel_series import apply_series, review
 
 
@@ -57,7 +57,7 @@ def _tones(feature):
     return dict(feature, properties=dict(props, fabric=updated))
 
 
-def generate_panels(scene, *, origin_lat=None):
+def generate_panels(scene, *, origin_lat=None, survey=None):
     """Update an untiled scene after ownership resolution. Keep input survey facts intact."""
     buildings = (scene.get("buildings") or {}).get("features")
     if not isinstance(buildings, list):
@@ -70,6 +70,10 @@ def generate_panels(scene, *, origin_lat=None):
             origin_lat = (scene["bbox"][1] + scene["bbox"][3]) / 2
         else:
             origin_lat = 54.7
+    if survey is not None:
+        validate_survey(survey)
+        if abs(survey["origin_lat"] - origin_lat) > 1e-8:
+            raise ValueError("Roof survey and scene use different origin latitudes")
     protected = {model["target"] for model in scene.get("architecture", [])}
     roofs = json.loads(REVIEW.read_bytes())
     layouts = json.loads(FIXTURES.read_bytes())
@@ -89,16 +93,22 @@ def generate_panels(scene, *, origin_lat=None):
         reviewed = apply_roof(updated, roofs, layouts)
         # A changed survey invalidates the alignment of the whole review.
         # Do not silently substitute synthetic equipment on a reviewed address.
-        if original["id"] not in roofs["buildings"]:
-            reviewed = apply_equipment(reviewed, origin_lat=origin_lat)
+        manual = original["id"] in roofs["buildings"]
+        measurement = None
+        if not manual:
+            measurement = survey_entry(updated, survey) if survey is not None else None
+            reviewed = apply_equipment(reviewed, origin_lat=origin_lat, measurement=measurement)
         buildings[i] = _tones(reviewed)
         result = buildings[i]["properties"]["fabric"]
         totals["matched"] += 1
         totals[result["family"]] += 1
         totals["register_storeys"] += int(candidate is not original)
         totals["photo_facades"] += int("colour_reference" in result)
-        totals["reviewed_roofs"] += int("roof_colour_reference" in result)
-        totals["reviewed_layouts"] += int("roof_fixture_reference" in result)
+        totals["reviewed_roofs"] += int(manual and "roof_colour_reference" in result)
+        totals["reviewed_layouts"] += int(manual and "roof_fixture_reference" in result)
+        if measurement:
+            totals["survey_roofs"] += int("roof_colour_reference" in result)
+            totals["survey_layouts"] += int("roof_fixture_reference" in result)
         totals["generated_layouts"] += int("roof_fixture_method" in result)
         totals["units"] += len(result.get("roof_fixtures", []))
         totals["caps"] += len(result.get("roof_caps", []))
@@ -117,12 +127,14 @@ def generate_panels(scene, *, origin_lat=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene", type=Path, help="Full untiled scene with register facts")
+    parser.add_argument("--roof-survey", type=Path, help="Optional offline ORT10LT measurements")
     parser.add_argument("--output", type=Path, help="Write a new scene file. Omit for a coverage report only.")
     args = parser.parse_args(argv)
     scene = json.loads(args.scene.read_bytes())
     try:
-        report = generate_panels(scene)
-    except ValueError as exc:
+        survey = json.loads(args.roof_survey.read_bytes()) if args.roof_survey else None
+        report = generate_panels(scene, survey=survey)
+    except (OSError, ValueError) as exc:
         parser.error(str(exc))
     if args.output:
         with args.output.open("x", encoding="utf-8") as output:

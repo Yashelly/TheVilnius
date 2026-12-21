@@ -89,6 +89,21 @@ class PanelEquipment(unittest.TestCase):
             item["properties"]["fabric"].update(changes)
             self.assertIs(apply_equipment(item), item)
 
+    def test_register_concrete_keeps_the_profile_note_when_adding_equipment(self):
+        feature = home(box(0, 0, 46, 15), floors=9)
+        concrete = dict(value="concrete", source="lt-ntr-register", status="Observed", unread=True)
+        fabric = feature["properties"]["fabric"]
+        fabric["facts"] = dict(finish=concrete)
+        before = deepcopy(fabric["facts"])
+        result = apply_equipment(feature)["properties"]["fabric"]
+        self.assertIn("roof_fixtures", result)
+        self.assertEqual(result["facts"], before)
+        for facts in (dict(wall=concrete), dict(finish=dict(concrete, value="stone")),
+                      dict(finish=dict(concrete, conflict=True)), dict(finish=concrete, roof={"unread": True})):
+            with self.subTest(facts=facts):
+                fabric["facts"] = facts
+                self.assertIs(apply_equipment(feature), feature)
+
     def test_unknown_family_and_unsafe_outlines_are_unchanged(self):
         for feature in (home(box(0, 0, 35, 12), "timber"), home(box(0, 0, 48, 4)),
                         home(Polygon([(0, 0), (17, 15), (0, 15), (17, 0)])),

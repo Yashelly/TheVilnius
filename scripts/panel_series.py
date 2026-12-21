@@ -115,6 +115,22 @@ def _residential(kind, activity):
             and bool(activity.get("premises")))
 
 
+def compatible_panel_facts(facts):
+    """Keep the original register facts, including the base profile's vocabulary notes."""
+    if not isinstance(facts, dict):
+        return False
+    for key, fact in facts.items():
+        if not isinstance(fact, dict) or fact.get("conflict"):
+            return False
+        # The base profile marks finishes absent from its vocabulary as unread.
+        # This classifier already understands concrete on an unrenovated panel shell.
+        if fact.get("unread") and not (key == "finish" and fact["unread"] is True
+                                       and fact.get("source") == "lt-ntr-register"
+                                       and fact.get("status") == "Observed" and fact.get("value") == "concrete"):
+            return False
+    return True
+
+
 def _observed(props):
     fabric = props.get("fabric") or {}
     facts = fabric.get("facts") or {}
@@ -135,7 +151,7 @@ def _observed(props):
     if any(key in source for key in ("renovated", "renovated_year", "renovation", "renovation_year")
            for source in (props, fabric, activity)) or "renovation" in facts or "renovation_year" in facts:
         return False
-    if any(not isinstance(f, dict) or f.get("conflict") or f.get("unread") for f in facts.values()):
+    if not compatible_panel_facts(facts):
         return False
     for key in ("year_built", "floors", "wall"):
         record = facts.get(key) or {}
