@@ -583,8 +583,8 @@ def _build_atlas(context, args, *, survey=None):
                                             fabric_configured=fabric_configured(context, cfg, key)))
             del component
         if panel_ways:
-            from scripts.entrance_source import read_entrances
-            panel_options["entrances"] = read_entrances(paths["osm"], panel_ways, verified_only=True)
+            from scripts.panel_city import entrance_inputs
+            panel_options.update(entrance_inputs(paths["osm"], panel_ways))
         # One owner scene per building, decided here, before any district scene is stored (detail_owners); the
         # owner keeps the best-evidenced description of each attribute group among the copies, and reviewed
         # restorations bring back the part of a removed copy that no other building covers.
@@ -619,7 +619,8 @@ def _build_atlas(context, args, *, survey=None):
             if getattr(args, "panel_details", False):
                 from scripts.panel_city import generate_panels
                 panel_report = generate_panels(local_scene, origin_lat=frame.lat0, **panel_options)
-            details_changed = panel_report and (panel_report["matched"] or panel_report.get("entrance_buildings"))
+            details_changed = panel_report and (panel_report["matched"] or panel_report.get("entrance_buildings")
+                                                or panel_report.get("estimated_entrance_walks"))
             if changed or details_changed:
                 summaries[config["details"].index(key)] = detail_summary(key, local_scene, cfg["bbox"])
             for lamp in local_scene.get("street_lighting", {}).get("features", []):

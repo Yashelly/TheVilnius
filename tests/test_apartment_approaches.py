@@ -156,7 +156,7 @@ class Approaches(unittest.TestCase):
         self.assertEqual(panel_city.generate_panels(source, entrances={}), {"matched": 0})
         report = panel_city.generate_panels(source, entrances={KEY: []})
         self.assertEqual(report, dict(matched=0, mapped_entrances=0, approach_buildings=1, ordinary_entrance_buildings=1,
-                                      entrance_buildings=1, estimated_entrances=4))
+                                      entrance_buildings=1, estimated_entrances=4, estimated_entrance_walks=4))
         self.assertEqual(source["buildings"]["features"][0]["properties"]["fabric"]["roof"], "gabled")
         before = deepcopy(source)
         self.assertEqual(panel_city.generate_panels(source, entrances={KEY: []}), {"matched": 0})

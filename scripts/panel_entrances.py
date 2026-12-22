@@ -204,6 +204,17 @@ def _complete_stairs(walls, ccw, floors, mapped, stairs):
     return choices[0] if len(choices) == 1 else []
 
 
+def public_frontage(props):
+    """Keep the same access rules for finding doors and their possible approaches."""
+    return (props.get("kind") in ("path", "road")
+            and props.get("highway") in ("footway", "path", "pedestrian", "service", "living_street")
+            and props.get("service") in (None, "driveway", "alley")
+            and props.get("footway") != "crossing" and not props.get("access:conditional") and not props.get("foot:conditional")
+            and props.get("layer") in (None, 0, "0") and props.get("level") in (None, 0, "0")
+            and all(props.get(k) in (None, False, "no") for k in ("bridge", "tunnel", "indoor", "area"))
+            and all(props.get(k) in (None, "yes", "public", "permissive", "designated") for k in ("access", "foot")))
+
+
 def access_index(features):
     """Index public ground-level frontages once per district, in WGS84."""
     lines, driveways = [], []
@@ -211,14 +222,7 @@ def access_index(features):
         props = feature.get("properties") or {}
         geometry = feature.get("geometry") or {}
         highway = props.get("highway")
-        if (geometry.get("type") != "LineString" or props.get("kind") not in ("path", "road")
-                or highway not in ("footway", "path", "pedestrian", "service", "living_street")
-                or props.get("service") not in (None, "driveway", "alley")
-                or props.get("footway") == "crossing" or props.get("access:conditional") or props.get("foot:conditional")
-                or props.get("layer") not in (None, 0, "0") or props.get("level") not in (None, 0, "0")
-                or any(props.get(k) not in (None, False, "no") for k in ("bridge", "tunnel", "indoor", "area"))
-                or any(props.get(k) not in (None, "yes", "public", "permissive", "designated")
-                       for k in ("access", "foot"))):
+        if geometry.get("type") != "LineString" or not public_frontage(props):
             continue
         coords = geometry.get("coordinates") or []
         if len(coords) >= 2 and coords[0] != coords[-1]:

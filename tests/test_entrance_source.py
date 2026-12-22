@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from xml.etree import ElementTree as ET
 
-from scripts.entrance_source import read_entrances
+from scripts.entrance_source import read_entrances, read_walk_obstacles
 
 
 BUILDING = "building-osm-way-100"
@@ -50,6 +50,13 @@ class EntranceSource(unittest.TestCase):
     def read(self, *args, **kwargs):
         extract(self.path, *args, **kwargs)
         return read_entrances(self.path, iter([BUILDING, BUILDING]))[BUILDING]
+
+    def test_walk_obstacles_keep_ground_level_benches_and_fences_only(self):
+        extract(self.path, [{"amenity": "bench"}, {"power": "pole", "layer": "1"}],
+                [([54, 55], {"barrier": "fence"})])
+        obstacles = read_walk_obstacles(self.path)
+        self.assertCountEqual([list(g.coords) for g in obstacles.geometries],
+                              [[(25.0001, 54.)], [(25.0001, 53.9999), (25.0002, 53.9999)]])
 
     def test_allowed_node_metadata_and_private_residential_staircase(self):
         doors = [{"entrance": "staircase", "access": "private", "addr:flats": "1-12",

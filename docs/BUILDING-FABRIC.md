@@ -107,8 +107,8 @@ PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json -
 Use the second command on an ordinary scene before panel details have been applied.
 Without an extract the district and standalone commands retain the automatic layout.
 Use a paired engine that supports `fabric.panel_entrances` for the five panel
-series and `fabric.apartment_entrances` for other apartments. Only coordinates travel
-in the render tile. Inspect `entrance_reference` and `entrance_basis` for the
+series and `fabric.apartment_entrances` for other apartments. Render tiles carry
+door positions and optional walk geometry. Inspect `entrance_reference` and `entrance_basis` for the
 building way and the evidence behind each door. The source is
 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL.
 
@@ -139,6 +139,13 @@ building way and the evidence behind each door. The source is
   `ordinary_entrance_buildings` count covers all ordinary buildings with new
   layouts, including those with mapped entrances. The two counts can overlap.
   Neither the mowing inventory nor a parallel road records a door.
+- For mapped doors and doors inferred from lawn gaps, try a straight walk to
+  the near edge of a public footpath or driveway 2.4–12 m away. The full width
+  must meet the pavement. Reject crossings, obstructions and strips that cut
+  through mapped lawns. Require another clear approach on the same side.
+  `fabric.entrance_walks` stores visual estimates. The viewer can skip a walk
+  where it does not fit. These estimates add no routes. Inspect
+  `entrance_walk_sources` and `entrance_walk_basis` for the target IDs and method.
 - At Vydūno g. 19 and 21, marked stairs face the shallow projections opposite deeper
   bays. Estimate missing centres on this repeated nine-storey plan only where both
   profiles recur at a 21–23.5 m pitch. Conflicting mapped stairs veto this inference.
