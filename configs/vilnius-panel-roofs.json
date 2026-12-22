@@ -1,0 +1,962 @@
+{
+  "source": {
+    "name": "ORT10LT © NŽT, © VšĮ SSVA · 2025-06-15 · derived roof colour",
+    "url": "https://data.gov.lt/datasets/2564/?resource_version=1276"
+  },
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "service": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer",
+  "method": "Median interior sRGB after edge alignment and outlier filtering. Subtract the area bias below.",
+  "areas": {
+    "taikos": {
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2806999.753628%2C7307181.499913%2C2807930.537738%2C7308112.284023&bboxSR=3857&imageSR=3857&size=2688%2C2688&format=png32&layers=show%3A6&f=image",
+      "retrieved": "2026-12-21",
+      "sha256": "87169dbb2404b0ce516b2bfeeba32e1312bd6e7ce33b6822ffa353892eb3bcb8",
+      "bias_rgb": [
+        -9,
+        -2,
+        11
+      ]
+    },
+    "gedvydziu": {
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2808723.368771%2C7310360.641659%2C2809654.531753%2C7311291.804641&bboxSR=3857&imageSR=3857&size=2688%2C2688&format=png32&layers=show%3A6&f=image",
+      "retrieved": "2026-12-21",
+      "sha256": "f48e0ac2228c1eff33066ae98d19ad7edbced5692af7306f5c5a73ec777fb18f",
+      "bias_rgb": [
+        -11,
+        -2,
+        13
+      ]
+    },
+    "vaduvos": {
+      "url": "https://www.geoportal.lt/mapproxy/rest/services/nzt_ort10lt_2024_2026/MapServer/export?bbox=2805297.389194%2C7291460.085706%2C2806226.303115%2C7292388.999627&bboxSR=3857&imageSR=3857&size=2688%2C2688&format=png32&layers=show%3A6&f=image",
+      "retrieved": "2026-12-21",
+      "sha256": "b2ab432d8af6f0530f4b165a0046a7367530c80cc7a46de2b97e0703eff7166f",
+      "bias_rgb": [
+        -11,
+        -3,
+        14
+      ]
+    }
+  },
+  "buildings": {
+    "building-osm-way-126111255": {
+      "address": "Taikos g. 46",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "b9210ba7935f7e70f114ed93ae4b63404f51897511ac4a080713e9cbcf3a4c6f",
+      "color": "#949597",
+      "offset_px": [
+        -13,
+        40
+      ],
+      "median_rgb": [
+        139,
+        147,
+        162
+      ]
+    },
+    "building-osm-way-126111346": {
+      "address": "Taikos g. 42",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "3c479858f81cf24184ee480c0b71662485af0d44cac18deacf2c7ba7d90bd1df",
+      "color": "#8c8d91",
+      "offset_px": [
+        -7,
+        21
+      ],
+      "median_rgb": [
+        131,
+        139,
+        156
+      ]
+    },
+    "building-osm-way-126112855": {
+      "address": "Taikos g. 56",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "26c9242e9e62536fd18393f1e231d4585b0579b4b23d75df1e9a3f39635a83f9",
+      "color": "#828488",
+      "offset_px": [
+        -9,
+        23
+      ],
+      "median_rgb": [
+        121,
+        130,
+        147
+      ]
+    },
+    "building-osm-way-126112857": {
+      "address": "Taikos g. 60",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "61ff829b4f4b924ea549ec67ecfa078d04fc9a597864d19bb7e31e3bcdde9b77",
+      "color": "#86888d",
+      "offset_px": [
+        -16,
+        38
+      ],
+      "median_rgb": [
+        125,
+        134,
+        152
+      ]
+    },
+    "building-osm-way-126112860": {
+      "address": "Taikos g. 66",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 9,
+      "outline": "abf4f5b545a5188b26f1d65ef05e2b49765f1f90a2232091a8a11776afbcad25",
+      "color": "#939496",
+      "offset_px": [
+        -17,
+        35
+      ],
+      "median_rgb": [
+        138,
+        146,
+        161
+      ]
+    },
+    "building-osm-way-126112861": {
+      "address": "Taikos g. 62",
+      "area": "taikos",
+      "family": "panel-renovated",
+      "year": 1984,
+      "floors": 9,
+      "outline": "3d7e8e0a09f8a0ff4c9152cfefa1e0f0bd1ebba80a608b3744dd6119642247c0",
+      "color": "#878b92",
+      "offset_px": [
+        -16,
+        35
+      ],
+      "median_rgb": [
+        126,
+        137,
+        157
+      ],
+      "renovated_year": 2016
+    },
+    "building-osm-way-126112862": {
+      "address": "Taikos g. 52",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "049d9b463ffc6bca5a89247f7222807d803e6df8b6a25beb53d2b777736fddd8",
+      "color": "#8f9093",
+      "offset_px": [
+        -9,
+        20
+      ],
+      "median_rgb": [
+        134,
+        142,
+        158
+      ]
+    },
+    "building-osm-way-126112864": {
+      "address": "Taikos g. 58",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 5,
+      "outline": "4d97e3031fa741d1fe6782c11a99f9552b61d70e0442734769f88d8533133fc0",
+      "color": "#8c9095",
+      "offset_px": [
+        -8,
+        23
+      ],
+      "median_rgb": [
+        131,
+        142,
+        160
+      ]
+    },
+    "building-osm-way-126112866": {
+      "address": "Taikos g. 54",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "9fb18ea18f4108ab41b96f843d3d94dfc028cfb1a00d5b9b3d19f48cc07735c8",
+      "color": "#7f8186",
+      "offset_px": [
+        -9,
+        22
+      ],
+      "median_rgb": [
+        118,
+        127,
+        145
+      ]
+    },
+    "building-osm-way-126112868": {
+      "address": "Taikos g. 64",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 9,
+      "outline": "e4ae913282bcb6c18900d92d84f20ad7dbc7b557fed63255c623bdc091011e8e",
+      "color": "#8a8b90",
+      "offset_px": [
+        -17,
+        35
+      ],
+      "median_rgb": [
+        129,
+        137,
+        155
+      ]
+    },
+    "building-osm-way-126176889": {
+      "address": "Rygos g. 31",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "182bc45a3f14a9233a68005d6871951a879380d141cd4e7bd272a7da728c68f0",
+      "color": "#909195",
+      "offset_px": [
+        -11,
+        25
+      ],
+      "median_rgb": [
+        135,
+        143,
+        160
+      ]
+    },
+    "building-osm-way-126176890": {
+      "address": "Rygos g. 29",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "2fb3dddf3fad72c6ac4214988e5b0ee2e71796341b9fee6bcacdbfc3dc940cac",
+      "color": "#86868c",
+      "offset_px": [
+        -18,
+        39
+      ],
+      "median_rgb": [
+        125,
+        132,
+        151
+      ]
+    },
+    "building-osm-way-126176893": {
+      "address": "Taikos g. 78",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "320cfe40b572873ec6f71f9ed263115a29e3b568c9fc0ef4c46ff06184444c20",
+      "color": "#989da1",
+      "offset_px": [
+        9,
+        23
+      ],
+      "median_rgb": [
+        143,
+        155,
+        172
+      ]
+    },
+    "building-osm-way-126176895": {
+      "address": "Taikos g. 70",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "388a378a21a1292ec70626bd682ae91535487749f199614748f83757777d298c",
+      "color": "#81868b",
+      "offset_px": [
+        -12,
+        21
+      ],
+      "median_rgb": [
+        120,
+        132,
+        150
+      ]
+    },
+    "building-osm-way-126176901": {
+      "address": "Rygos g. 27",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 9,
+      "outline": "968731017c5153b9337e3fa8e3a7a13c8d8ef8de643a897412f000fe64d6280b",
+      "color": "#7a7d83",
+      "offset_px": [
+        -18,
+        41
+      ],
+      "median_rgb": [
+        113,
+        123,
+        142
+      ]
+    },
+    "building-osm-way-126176903": {
+      "address": "Taikos g. 74",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "25e2ab9c1f67c7e9084618b546706f1c1c6e74fed1703ca6899835b83d3a0631",
+      "color": "#8f9193",
+      "offset_px": [
+        9,
+        24
+      ],
+      "median_rgb": [
+        134,
+        143,
+        158
+      ]
+    },
+    "building-osm-way-126176907": {
+      "address": "Rygos g. 39",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "a141b68f94a74ae9f91fb81621ea11f454dd7b6c1aba3d9d232e4d7b230b0157",
+      "color": "#7c7f84",
+      "offset_px": [
+        -19,
+        41
+      ],
+      "median_rgb": [
+        115,
+        125,
+        143
+      ]
+    },
+    "building-osm-way-126176911": {
+      "address": "Rygos g. 33",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "26a16d492463021fa381c9932fa65124813499abdf8c4b4af0f9ad06faa5834b",
+      "color": "#87878c",
+      "offset_px": [
+        -21,
+        44
+      ],
+      "median_rgb": [
+        126,
+        133,
+        151
+      ]
+    },
+    "building-osm-way-126176912": {
+      "address": "Taikos g. 68",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "0e0c26c6d1161bbbb91efaf6fe2a24e840c02b5d9b762546915fea0e71843193",
+      "color": "#828189",
+      "offset_px": [
+        -12,
+        22
+      ],
+      "median_rgb": [
+        121,
+        127,
+        148
+      ]
+    },
+    "building-osm-way-126176915": {
+      "address": "Rygos g. 23",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 9,
+      "outline": "ac6a6c07cc23348c3c441767fef1cc4f8b75fb0ca8831c693a5fba46dd3f95d6",
+      "color": "#96979a",
+      "offset_px": [
+        -18,
+        43
+      ],
+      "median_rgb": [
+        141,
+        149,
+        165
+      ]
+    },
+    "building-osm-way-126176916": {
+      "address": "Rygos g. 37",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "3cc93c3a2c547b2467e3aa4d1c9fccb8a2cecab0bbf437c097c5172fbb2033bc",
+      "color": "#87878b",
+      "offset_px": [
+        -21,
+        42
+      ],
+      "median_rgb": [
+        126,
+        133,
+        150
+      ]
+    },
+    "building-osm-way-126176920": {
+      "address": "Taikos g. 76",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "3f4eb367dd0f01cbce7449aa050771773cf4b11b2847f67ae38baf238c0bb577",
+      "color": "#9a9c9e",
+      "offset_px": [
+        10,
+        23
+      ],
+      "median_rgb": [
+        145,
+        154,
+        169
+      ]
+    },
+    "building-osm-way-126184287": {
+      "address": "Justiniškių g. 72",
+      "area": "taikos",
+      "family": "panel-renovated",
+      "year": 1984,
+      "floors": 9,
+      "outline": "ce726094a86a1332bc65a5813644001a79cb62c18f8a0050010467eff23a05df",
+      "color": "#909499",
+      "offset_px": [
+        -11,
+        30
+      ],
+      "median_rgb": [
+        135,
+        146,
+        164
+      ]
+    },
+    "building-osm-way-484533099": {
+      "address": "Taikos g. 48",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 9,
+      "outline": "758f79627b6ff98d90206e3e8eb605c2476353e8053f7f2cf3ae943cfca8d2ac",
+      "color": "#7f8186",
+      "offset_px": [
+        -13,
+        41
+      ],
+      "median_rgb": [
+        118,
+        127,
+        145
+      ]
+    },
+    "building-osm-way-126179694": {
+      "address": "Justiniškių g. 105",
+      "area": "taikos",
+      "family": "panel-relief",
+      "year": 1983,
+      "floors": 9,
+      "outline": "6eac545298a41a955a241bce85ec8291a9a73f10ebeecd199498d478591d9669",
+      "color": "#85868b",
+      "offset_px": [
+        -6,
+        43
+      ],
+      "median_rgb": [
+        124,
+        132,
+        150
+      ]
+    },
+    "building-osm-way-62224428": {
+      "address": "Vėtrungių g. 43",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "b9689953106096878188b3b109eae12e94a96900294c5f34ea64df3138917215",
+      "color": "#a0a0a0",
+      "offset_px": [
+        19,
+        -24
+      ],
+      "median_rgb": [
+        149,
+        158,
+        173
+      ]
+    },
+    "building-osm-way-62224432": {
+      "address": "Gedvydžių g. 4",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "2eaa1a30ebedef09c80a7d09ca05e0990ba3dc5b978ba95af26f7920d4188270",
+      "color": "#7e8289",
+      "offset_px": [
+        -18,
+        -26
+      ],
+      "median_rgb": [
+        115,
+        128,
+        150
+      ]
+    },
+    "building-osm-way-62224443": {
+      "address": "Gedvydžių g. 6",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "f63b6e9934243fe5f1919cbae2e904f6c0ca2361ba56cade79bb57d8a25ae772",
+      "color": "#84878c",
+      "offset_px": [
+        -16,
+        -27
+      ],
+      "median_rgb": [
+        121,
+        133,
+        153
+      ]
+    },
+    "building-osm-way-62224456": {
+      "address": "Vėtrungių g. 55",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "3db0f96f8cc92e18a7aa9e38c39e0911b014c5e41e8f2143e5cb7519730eee6e",
+      "color": "#8b8c8f",
+      "offset_px": [
+        8,
+        -18
+      ],
+      "median_rgb": [
+        128,
+        138,
+        156
+      ]
+    },
+    "building-osm-way-62224460": {
+      "address": "Vėtrungių g. 49",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "66bfa6f42549510e227cbc79fbd4ca9f0b642fc5515013f4916e83cd7b6df143",
+      "color": "#85898f",
+      "offset_px": [
+        11,
+        -19
+      ],
+      "median_rgb": [
+        122,
+        135,
+        156
+      ]
+    },
+    "building-osm-way-62224462": {
+      "address": "Vėtrungių g. 51",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "5bb28fe6eca87d09bdab19fe2eedce3d9aa6121b44fa6103053f95c8a6fa2f2d",
+      "color": "#8d8f96",
+      "offset_px": [
+        9,
+        -17
+      ],
+      "median_rgb": [
+        130,
+        141,
+        163
+      ]
+    },
+    "building-osm-way-61789477": {
+      "address": "Gedvydžių g. 7",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "271ef5010b4a2eb7bea3e67b0a1a6553811409926397fa5c62b9a631911cbd70",
+      "color": "#8d8e92",
+      "offset_px": [
+        -10,
+        -25
+      ],
+      "median_rgb": [
+        130,
+        140,
+        159
+      ]
+    },
+    "building-osm-way-61789479": {
+      "address": "Gedvydžių g. 5",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "3523f1e8c3d11f7169c1947ff96f68267cfb6c7e30b9210fb30864f828bff92e",
+      "color": "#80838b",
+      "offset_px": [
+        -8,
+        -12
+      ],
+      "median_rgb": [
+        117,
+        129,
+        152
+      ]
+    },
+    "building-osm-way-61789488": {
+      "address": "Vėtrungių g. 23",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "999172117e8dcb5c99c500fbe21f48416e9eebf52320769e7d4fc133a7e2a87d",
+      "color": "#888b91",
+      "offset_px": [
+        -8,
+        -10
+      ],
+      "median_rgb": [
+        125,
+        137,
+        158
+      ]
+    },
+    "building-osm-way-61789494": {
+      "address": "Gedvydžių g. 1",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "9941fa3758139199beee342a22ee40c5d8cce18ba86a68361c18be75041a1522",
+      "color": "#85888c",
+      "offset_px": [
+        -13,
+        -25
+      ],
+      "median_rgb": [
+        122,
+        134,
+        153
+      ]
+    },
+    "building-osm-way-61789495": {
+      "address": "Vėtrungių g. 29",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "c0a740edea50ac4a97b6ec7751198def95f6fafc4802400cdacfe8b14644055b",
+      "color": "#868990",
+      "offset_px": [
+        -9,
+        -12
+      ],
+      "median_rgb": [
+        123,
+        135,
+        157
+      ]
+    },
+    "building-osm-way-61789502": {
+      "address": "Gedvydžių g. 3",
+      "area": "gedvydziu",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "78737e1c77cebde17d1895e9c4e89190ee958037c70b6162875182c9b2b65f4d",
+      "color": "#8e9095",
+      "offset_px": [
+        -8,
+        -12
+      ],
+      "median_rgb": [
+        131,
+        142,
+        162
+      ]
+    },
+    "building-osm-way-62224447": {
+      "address": "Vėtrungių g. 41",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "9087a5339b7305497fa754ed45c75eb0aa5524405ba53b6c3d89f4e0c9538460",
+      "color": "#7a7c80",
+      "offset_px": [
+        -20,
+        -24
+      ],
+      "median_rgb": [
+        111,
+        122,
+        141
+      ]
+    },
+    "building-osm-way-62224458": {
+      "address": "Gedvydžių g. 2",
+      "area": "gedvydziu",
+      "family": "panel-tower",
+      "year": 1990,
+      "floors": 10,
+      "outline": "046a6daf1b1b7cdf38d0b54fdecb1a7cc4127f84edb3ce2929e84d9b045fee4f",
+      "color": "#8f898a",
+      "offset_px": [
+        -17,
+        -24
+      ],
+      "median_rgb": [
+        132,
+        135,
+        151
+      ]
+    },
+    "building-osm-way-101264092": {
+      "address": "Vaduvos g. 25",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1985,
+      "floors": 5,
+      "outline": "060ca6637ad9aee11cc916d712edc3bf30a516d776d319df61b95d642cfa267c",
+      "color": "#7b7f83",
+      "offset_px": [
+        10,
+        -24
+      ],
+      "median_rgb": [
+        112,
+        124,
+        145
+      ]
+    },
+    "building-osm-way-101413578": {
+      "address": "Vaduvos g. 14",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1988,
+      "floors": 5,
+      "outline": "f34b6f9b6eea168b53445a4f8d3bdd53aebaeb78b5bc81e3ec6e986c0561f009",
+      "color": "#8f8c8e",
+      "offset_px": [
+        13,
+        -15
+      ],
+      "median_rgb": [
+        132,
+        137,
+        156
+      ]
+    },
+    "building-osm-way-101413597": {
+      "address": "Vaduvos g. 22",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1987,
+      "floors": 5,
+      "outline": "5a50ad15a720435fc9228ce18d7b37436fa093e1f31b2861399455dc0c146727",
+      "color": "#797d84",
+      "offset_px": [
+        6,
+        -22
+      ],
+      "median_rgb": [
+        110,
+        122,
+        146
+      ]
+    },
+    "building-osm-way-101413641": {
+      "address": "Vaduvos g. 16",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1986,
+      "floors": 5,
+      "outline": "23466f0f1d238a62058472a5622e93934d969d5e4f1bf49d475aa1bc5fa65e75",
+      "color": "#8d8f93",
+      "offset_px": [
+        5,
+        -20
+      ],
+      "median_rgb": [
+        130,
+        140,
+        161
+      ]
+    },
+    "building-osm-way-101413711": {
+      "address": "Vaduvos g. 20",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1984,
+      "floors": 5,
+      "outline": "fb9c9a66e3c4130d6fa80ae02de3592bd4b6ca3bac9e61c6c9f05f21e2c35d3b",
+      "color": "#858a8f",
+      "offset_px": [
+        6,
+        -22
+      ],
+      "median_rgb": [
+        122,
+        135,
+        157
+      ]
+    },
+    "building-osm-way-101413742": {
+      "address": "Vaduvos g. 36",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "96fcd1a53e97b9f97a11d05d104d002dd0b81b829bddd0bf96fd81f2bda6aae1",
+      "color": "#6e7379",
+      "offset_px": [
+        9,
+        -18
+      ],
+      "median_rgb": [
+        99,
+        112,
+        135
+      ]
+    },
+    "building-osm-way-101413774": {
+      "address": "Vaduvos g. 12",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1988,
+      "floors": 5,
+      "outline": "6498e335a413f80955196960e5d5d00c863a73fdac5daefd898ceaca675596c3",
+      "color": "#757a80",
+      "offset_px": [
+        11,
+        -19
+      ],
+      "median_rgb": [
+        106,
+        119,
+        142
+      ]
+    },
+    "building-osm-way-101413833": {
+      "address": "Vaduvos g. 18",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1986,
+      "floors": 5,
+      "outline": "40e7960b4be77d849e250d65f3c8d490728ceae3063ebc8c47d1c7c015b57049",
+      "color": "#80848a",
+      "offset_px": [
+        7,
+        -21
+      ],
+      "median_rgb": [
+        117,
+        129,
+        152
+      ]
+    },
+    "building-osm-way-101413850": {
+      "address": "Vaduvos g. 10",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "38f164fb79a7a92e09dbfa3d9a5276a2696d23089df10e067333d324dfe07f35",
+      "color": "#73767c",
+      "offset_px": [
+        8,
+        -19
+      ],
+      "median_rgb": [
+        104,
+        115,
+        138
+      ]
+    },
+    "building-osm-way-101413859": {
+      "address": "Vaduvos g. 24",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "04aa9595f0ed436e8e32c12baebfe0c6fb8805a0458994688d241b0cbb661ec1",
+      "color": "#797c81",
+      "offset_px": [
+        5,
+        -20
+      ],
+      "median_rgb": [
+        110,
+        121,
+        143
+      ]
+    },
+    "building-osm-way-101413653": {
+      "address": "Vaduvos g. 38",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1990,
+      "floors": 5,
+      "outline": "46f43b109d7b084f175349d4d6749a760438b6df801608dfc6707bb1fe86f3d8",
+      "color": "#6f737a",
+      "offset_px": [
+        3,
+        -18
+      ],
+      "median_rgb": [
+        100,
+        112,
+        136
+      ]
+    },
+    "building-osm-way-101413694": {
+      "address": "Vaduvos g. 30",
+      "area": "vaduvos",
+      "family": "panel-relief",
+      "year": 1989,
+      "floors": 5,
+      "outline": "1962314bac08263df837588507fc4aab70f53edeaf1a214afa32a888b9c8da47",
+      "color": "#908b8b",
+      "offset_px": [
+        9,
+        -13
+      ],
+      "median_rgb": [
+        133,
+        136,
+        153
+      ]
+    }
+  }
+}

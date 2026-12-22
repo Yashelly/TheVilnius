@@ -466,14 +466,15 @@ def detail_seams_gate(config, summaries, rows):
                 allowed=len(allowed), removed_copies=dict(sorted(removed.items())), reasons=dict(sorted(reasons.items())))
 
 
-def build_atlas(context, args):
+def build_atlas(context, args, *, survey=None):
     with atlas_writer(Path(args.output) / context.config["id"]):
-        _build_atlas(context, args)
+        _build_atlas(context, args, survey=survey)
 
 
-def _build_atlas(context, args):
+def _build_atlas(context, args, *, survey=None):
     from .cli import build
 
+    panel_options = {"survey": survey} if survey is not None else {}
     config = context.config
     inventory = json.loads(context.reference(config["inventory"]).read_text())
     sources = inventory["sources"]
@@ -561,6 +562,7 @@ def _build_atlas(context, args):
     shelter_catalog = creative_catalog(context) if config.get("outdoor_advertising_file") else {}
     with TemporaryDirectory(prefix="detail-build-", dir=directory) as staging:
         configs, summaries = {}, []
+        panel_ways = set()
         for key in config["details"]:
             config_path = context.reference(f"{key}.json")
             cfg = configs[key] = area(str(config_path))
@@ -573,8 +575,16 @@ def _build_atlas(context, args):
                           stage_cache=getattr(args, "stage_cache", None), no_stage_cache=getattr(args, "no_stage_cache", False),
                           stage_prune=False)
             )
-            summaries.append(detail_summary(key, json.loads((Path(staging) / key / "scene.json").read_text()), cfg["bbox"],
+            component = json.loads((Path(staging) / key / "scene.json").read_text())
+            if getattr(args, "panel_details", False):
+                from scripts.panel_city import panel_ids
+                panel_ways.update(panel_ids(component))
+            summaries.append(detail_summary(key, component, cfg["bbox"],
                                             fabric_configured=fabric_configured(context, cfg, key)))
+            del component
+        if panel_ways:
+            from scripts.entrance_source import read_entrances
+            panel_options["entrances"] = read_entrances(paths["osm"], panel_ways, verified_only=True)
         # One owner scene per building, decided here, before any district scene is stored (detail_owners); the
         # owner keeps the best-evidenced description of each attribute group among the copies, and reviewed
         # restorations bring back the part of a removed copy that no other building covers.
@@ -605,6 +615,12 @@ def _build_atlas(context, args):
                         props, geometry = merged[key][feature["id"]]
                         updates[feature["id"]] = dict(feature, geometry=geometry, properties=props)
                 local_scene = apply_owners(local_scene, removed.get(key, {}), updates, restored.get(key))
+            panel_report = None
+            if getattr(args, "panel_details", False):
+                from scripts.panel_city import generate_panels
+                panel_report = generate_panels(local_scene, origin_lat=frame.lat0, **panel_options)
+            details_changed = panel_report and (panel_report["matched"] or panel_report.get("entrance_buildings"))
+            if changed or details_changed:
                 summaries[config["details"].index(key)] = detail_summary(key, local_scene, cfg["bbox"])
             for lamp in local_scene.get("street_lighting", {}).get("features", []):
                 if lamp["properties"].get("buildingConflict"):
@@ -619,12 +635,13 @@ def _build_atlas(context, args):
                                               missing_only=True)
             detail = store(directory, "detail-" + key, local_scene)
             manifest = json.loads((local / "sources.json").read_text())
-            if changed:
-                # The district build's receipt names the scene it wrote; the atlas stores it without the buildings
-                # another scene owns, so the receipt records both checksums and every building left out.
+            if changed or panels or panel_report is not None:
                 unfiltered = digest(local / "scene.json")
                 if manifest["scene_sha256"] != unfiltered:
                     raise ValueError(f"Detailed scene checksum mismatch: {key}")
+            if changed:
+                # The district build's receipt names the scene it wrote; the atlas stores it without the buildings
+                # another scene owns, so the receipt records both checksums and every building left out.
                 manifest = dict(manifest, scene_sha256=detail["sha256"], building_ownership=dict(
                     rule="detail_owners: centroid owner scene, reviewed shells, overlapping twins",
                     district_scene_sha256=unfiltered,
@@ -634,10 +651,12 @@ def _build_atlas(context, args):
                             if r["scene"] == key and r["id"] in merged.get(key, {})],
                     restored=[{k: v for k, v in r.items() if k != "scene"} for r in restore_records if r["scene"] == key]))
             if panels:
-                if not changed and manifest["scene_sha256"] != digest(local / "scene.json"):
-                    raise ValueError(f"Detailed scene checksum mismatch: {key}")
                 manifest = dict(manifest, scene_sha256=detail["sha256"], shelter_creatives=dict(
-                    added=panels, district_scene_sha256=digest(local / "scene.json")))
+                    added=panels, district_scene_sha256=unfiltered))
+            if panel_report is not None:
+                manifest["panel_details"] = dict(panel_report, district_scene_sha256=unfiltered)
+                if details_changed:
+                    manifest["scene_sha256"] = detail["sha256"]
             if manifest["scene_sha256"] != detail["sha256"]:
                 raise ValueError(f"Detailed scene checksum mismatch: {key}")
             receipts = store(directory, "sources-" + key, manifest)

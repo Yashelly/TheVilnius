@@ -35,7 +35,9 @@ def write_json(path, value):
     with tempfile.NamedTemporaryFile("w", dir=path.parent, delete=False, encoding="utf-8") as stream:
         temp = Path(stream.name)
     try:
-        with temp.open("w", encoding="utf-8") as stream:
+        # Match scene_tiles.encode on Windows as well as POSIX. Tile names
+        # and manifest sizes are computed from the bytes with one final LF.
+        with temp.open("w", encoding="utf-8", newline="\n") as stream:
             json.dump(value, stream, ensure_ascii=False, allow_nan=False, sort_keys=True,
                       separators=(",", ":"))
             stream.write("\n")

@@ -73,15 +73,46 @@ def validate_scene(scene):
         raise ValueError("Terrain contains invalid elevations.")
 
 
+def _panel_options(args):
+    """Read the survey once, before running stages or opening an atlas for writing."""
+    path = getattr(args, "roof_survey", None)
+    if path is None:
+        return {}
+    if not getattr(args, "panel_details", False):
+        raise ValueError("--roof-survey requires --panel-details")
+
+    from scripts.panel_roofs import validate_survey
+
+    try:
+        survey = json.loads(Path(path).read_bytes())
+        validate_survey(survey)
+    except (OSError, ValueError) as exc:
+        raise ValueError(f"Invalid --roof-survey file {path}: {exc}") from exc
+    return {"survey": survey}
+
+
 def build(args):
+    panel_options = _panel_options(args)
+    panel_details = getattr(args, "panel_details", False)
+    entrance_osm = getattr(args, "entrance_osm", None)
+    if entrance_osm is not None and not panel_details:
+        raise ValueError("--entrance-osm requires --panel-details")
+    if panel_details:
+        from scripts.panel_city import generate_panels, require_panel_engine
+        require_panel_engine()
     if getattr(args, "source_root", None):  # every context of this run, nested ones included, reads the roots
         os.environ["CITY_SOURCE_ROOTS"] = os.pathsep.join(
             [*filter(None, os.environ.get("CITY_SOURCE_ROOTS", "").split(os.pathsep)), *map(str, args.source_root)])
     config = area(args.config)
+    if entrance_osm is not None:
+        if config.get("kind") == "municipal_streets":
+            raise ValueError("An atlas uses its inventory OSM extract. Omit --entrance-osm.")
+        if not entrance_osm.is_file():
+            raise ValueError(f"Missing --entrance-osm file {entrance_osm}")
     context = BuildContext(config, args.cache, args.offline)
     if config.get("kind") == "municipal_streets":
         from .street_atlas import build_atlas
-        return build_atlas(context, args)
+        return build_atlas(context, args, **panel_options)
 
     # The area build is a sequence of registered stages (harness/area_pipeline.py, docs/TILE-PIPELINE.md).
     from .area_pipeline import AREA, scene_of
@@ -94,11 +125,22 @@ def build(args):
     state = {}
     rows = AREA.run(context, state, args, store=store)
     scene = scene_of(state)
+    # Keep the stage cache independent of the optional review. Atlas districts
+    # receive the same treatment only after ownership has been resolved.
+    if panel_details:
+        if entrance_osm is not None:
+            from scripts.panel_city import panel_ids, read_entrances
+            panel_options["entrances"] = read_entrances(entrance_osm, panel_ids(scene), verified_only=True)
+        report = generate_panels(scene, **panel_options)
+        if entrance_osm is not None:
+            report["entrance_osm_sha256"] = digest(entrance_osm)
     directory = Path(args.output).resolve() / config["id"]
     write_json(directory / "scene.json", scene)
     checksum = digest(directory / "scene.json")
     manifest = {"area": config["id"], "bbox": config["bbox"], "scene_sha256": checksum,
                 "inputs": [context.records[k] for k in sorted(context.records)]}
+    if panel_details:
+        manifest["panel_details"] = report
     write_json(directory / "sources.json", manifest)
     # Stage keys, hits, timings and load averages: provenance, outside the hashed scene.
     hits = write_manifest(directory / "stages.json", AREA, config["id"], rows, store)
@@ -331,6 +373,13 @@ def main():
     builder = commands.add_parser("build", help="Acquire data and generate a versioned scene.")
     builder.add_argument("config", help="Area configuration path or a bundled area ID.")
     builder.add_argument("--offline", action="store_true", help="Require locally cached sources.")
+    builder.add_argument("--panel-details", action="store_true",
+                         help="Apply reviewed panel facades and rooftop details with a compatible engine.")
+    builder.add_argument("--roof-survey", type=Path, metavar="FILE",
+                         help="Use a local roof survey JSON file with --panel-details.")
+    builder.add_argument("--entrance-osm", type=Path, metavar="FILE",
+                         help="Use a local OSM extract for a single district with --panel-details. "
+                              "A municipal atlas already uses its inventory extract.")
     builder.add_argument("--cache", default=os.environ.get("CITY_CACHE", DEFAULT_CACHE))
     builder.add_argument("--source-root", action="append", default=[], type=Path,
                          help="Another source cache to read, never write: a source missing from --cache is taken "

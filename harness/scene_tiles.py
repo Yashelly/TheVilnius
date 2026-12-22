@@ -48,9 +48,16 @@ NAME_LINK_M = 50
 # geography.pavingFinish is narrowed to what plaza-material.js reads so its sourceUrl and status fields stay
 # in the properties file.
 FEATURE_TOP = ("type", "id", "geometry")
+PANEL_FAMILIES = {"panel-balcony", "panel-loggia", "panel-relief", "panel-renovated", "panel-tower"}
+PANEL_FIELDS = ("fabric.wall_color", "fabric.roof_color", "fabric.roof_fixtures", "fabric.roof_caps",
+                "fabric.roof_housings", "fabric.roof_muted_lids",
+                "fabric.gable_color", "fabric.balcony_color", "fabric.entrance_color", "fabric.panel_entrances",
+                "fabric.wall_finish",
+                "fabric.roof_finish", "fabric.chimney", "fabric.storey_m")
 RENDER_ALLOWLIST = {
     "buildings": (
         "height_m", "height_status", "floors", "buildingLight", "roof_shape", "fabric.family", "fabric.roof",
+        *PANEL_FIELDS, "fabric.apartment_entrances",
         "finish.roof_material", "finish.roof_color", "finish.wall_color", "roof_plan.finish",
         "roof_plan.color", "roof_plan.runs", "roof_plan.zones", "vacant_treatment", "wall_art",
     ),
@@ -114,6 +121,8 @@ def allow_tree(paths):
 
 
 ALLOW_TREES = {section: allow_tree(paths) for section, paths in RENDER_ALLOWLIST.items()}
+# Keep the existing render/inspection split for all other families.
+ORDINARY_BUILDING_TREE = allow_tree(path for path in RENDER_ALLOWLIST["buildings"] if path not in PANEL_FIELDS)
 GEOGRAPHY_NAMED_TREE = {**ALLOW_TREES["geography"], "name": True}
 # road-flow.js keys traffic junctions on road name || osmId: both stay in render files for kind=road only.
 ROAD_IDENTITY_KINDS = {"road"}
@@ -156,7 +165,18 @@ def split_feature(section, feature):
         tree = GEOGRAPHY_ROAD_TREE
     elif section == "geography" and (props.get("kind") in NAMED_KINDS or props.get("structure") in NAMED_STRUCTURES):
         tree = GEOGRAPHY_NAMED_TREE
+    elif section == "buildings":
+        fabric = props.get("fabric")
+        if not isinstance(fabric, dict) or fabric.get("family") not in PANEL_FAMILIES:
+            tree = ORDINARY_BUILDING_TREE
     render_props, rest_props = split(props, tree)
+    if tree is ALLOW_TREES["buildings"] and props.get("roof_plan") is not None:
+        # A plan can consist entirely of inspection metadata. Suppress the
+        # competing estimates even when the render tile omits the plan.
+        fabric = render_props.get("fabric") or {}
+        for key in ("roof_color", "roof_fixtures", "roof_caps", "roof_housings", "roof_muted_lids"):
+            if key in fabric:
+                rest_props.setdefault("fabric", {})[key] = fabric.pop(key)
     render = {k: feature[k] for k in FEATURE_TOP if k in feature}
     render["properties"] = render_props
     rest = {k: v for k, v in feature.items() if k not in FEATURE_TOP and k != "properties"}

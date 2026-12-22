@@ -1,0 +1,53 @@
+{
+  "source": "https://amiestas.lt/igyvendinti-projektai/renovuoti-daugiabuciai/105",
+  "projects": {
+    "building-osm-way-38883677": {
+      "address": "Naugarduko g. 55",
+      "completed": "2025-10-01",
+      "design_reference": "AE-2023-235965-TDP-SA.B-6, light grey tile near RAL 7035",
+      "design_wall_color": "#c6c8c5"
+    },
+    "building-osm-way-49047076": {
+      "address": "Minties g. 12",
+      "completed": "2025-06-11"
+    },
+    "building-osm-way-49047083": {
+      "address": "Minties g. 38",
+      "completed": "2025-10-21"
+    },
+    "building-osm-way-52755333": {
+      "address": "Žirmūnų g. 46",
+      "completed": "2025-07-11"
+    },
+    "building-osm-way-53090209": {
+      "address": "Tuskulėnų g. 23",
+      "completed": "2025-08-27"
+    },
+    "building-osm-way-96820278": {
+      "address": "Minties g. 20",
+      "completed": "2025-08-26"
+    },
+    "building-osm-way-99299436": {
+      "address": "Didlaukio g. 60",
+      "completed": "2025-09-26"
+    },
+    "building-osm-way-137228358": {
+      "address": "Ozo g. 28",
+      "completed": "2025-06-26"
+    },
+    "building-osm-way-149145295": {
+      "address": "Laisvės pr. 39",
+      "completed": "2025-12-20"
+    },
+    "building-osm-way-38884072": {
+      "address": "Birželio 23-iosios g. 11",
+      "completed": "2026-05-21",
+      "source": "https://renomap.apva.lt/project-VIJ81168/"
+    },
+    "building-osm-way-52091520": {
+      "address": "Žirmūnų g. 91",
+      "completed": "2026-08-26",
+      "source": "https://renomap.apva.lt/project-VIJ81230/"
+    }
+  }
+}
