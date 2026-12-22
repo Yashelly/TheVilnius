@@ -133,6 +133,66 @@ class Approaches(unittest.TestCase):
         self.assertEqual(layouts(source, nodes[1:]), [])
         self.assertEqual(layouts(source, [connected(8, offset=12), *nodes[1:]]), [])
 
+    def test_tight_end_only_omits_that_linked_stair_and_preserves_marker_centres(self):
+        marked = dict(connected(40, kind="yes"), flats=True, lat=LAT + .012 / 111132)
+        nodes = [marked, connected(.9, kind="staircase"), connected(24, kind="staircase")]
+        outline = [(0, 0), (.9, 0), (24, 0), (40, .012), (64, 0), (64, 12), (0, 12)]
+        for reverse in (False, True):
+            source = scene()
+            source["buildings"]["features"][0]["geometry"] = mapping(affine_transform(
+                Polygon(outline[::-1] if reverse else outline),
+                (1 / (111320 * cos(radians(LAT))), 0, 0, 1 / 111132, 25.3, LAT)))
+            row, = layouts(source, nodes)
+            self.assertEqual(row["apartment_entrances"], [[-8, -6], [8, -5.988]])
+            self.assertEqual(row["entrance_basis"], ["Mapped staircase", "Mapped entrance with apartment ranges"])
+            self.assertEqual(layouts(source, nodes[::-1]), [row])
+            self.assertEqual(layouts(source, nodes[:2]), [])
+
+    def test_short_wall_does_not_move_a_marker_to_the_long_wall_behind_it(self):
+        source = scene()
+        outline = Polygon([(0, 0), (31, 0), (31, -1), (33, -1), (33, 0), (64, 0), (64, 12), (0, 12)])
+        source["buildings"]["features"][0]["geometry"] = mapping(affine_transform(
+            outline, (1 / (111320 * cos(radians(LAT))), 0, 0, 1 / 111132, 25.3, LAT)))
+        nodes = [connected(x, kind="staircase") for x in (8, 32, 56)]
+        nodes[1]["lat"] -= 1 / 111132
+        row, = layouts(source, nodes)
+        self.assertEqual(row["apartment_entrances"], [[-24, -5.5], [24, -5.5]])
+
+    def test_tight_ends_never_hide_a_missing_link_bad_direction_or_another_conflict(self):
+        stairs = [connected(x, kind="staircase") for x in (0, 24, 40)]
+        for i, patch in ((0, dict(connected=False)), (0, dict(approach_from=None)), (2, dict(kind="yes")),
+                         (0, dict(approach_from=[25.3, LAT + 3 / 111132])),
+                         (2, dict(kind="approach")), (0, dict(lat=LAT + .1 / 111132)),
+                         (2, dict(lat=LAT + .1 / 111132)), (2, connected(25, kind="staircase")),
+                         (1, connected(24, kind="staircase", offset=9)),
+                         (1, dict(approach_from=[stairs[1]["lon"], LAT + 3 / 111132]))):
+            with self.subTest(i=i, patch=patch):
+                nodes = deepcopy(stairs)
+                nodes[i].update(patch)
+                self.assertEqual(layouts(scene(), nodes), [])
+        source = scene()
+        shed = dict(id="shed", geometry=mapping(affine_transform(box(23.9, -1.5, 24.7, -.5),
+                    (1 / (111320 * cos(radians(LAT))), 0, 0, 1 / 111132, 25.3, LAT))))
+        source["buildings"]["features"].append(shed)
+        self.assertEqual(layouts(source, stairs), [])
+
+    def test_linked_stairs_cannot_overlap_around_a_concave_corner(self):
+        source = scene()
+        east = 111320 * cos(radians(LAT))
+        outline = Polygon([(0, 0), (64, 0), (64, 12), (34, 12), (34, 25), (0, 25)])
+        source["buildings"]["features"][0]["geometry"] = mapping(affine_transform(
+            outline, (1 / east, 0, 0, 1 / 111132, 25.3, LAT)))
+
+        def stairs(x, y, dx, dy):
+            return dict(kind="staircase", lon=25.3 + x / east, lat=LAT + y / 111132, connected=True,
+                        approach_from=[25.3 + (x + dx) / east, LAT + (y + dy) / 111132])
+
+        # Both centres fit their own wall and are over 2.21 m apart.
+        pair = [stairs(0, 0, 0, -3), stairs(35.8, 12, 0, 3)]
+        self.assertEqual(layouts(source, pair + [stairs(34, 13.8, 3, 0)]), [])
+        row, = layouts(source, pair + [stairs(34, 20, 3, 0)])
+        self.assertEqual(len(row["apartment_entrances"]), 2)
+
     def test_preserve_manual_custom_and_mapped_layouts_and_skip_blocked_landings(self):
         for name in ("panel_entrances", "apartment_entrances", "entrance_reference", "entrance_basis"):
             source = scene()

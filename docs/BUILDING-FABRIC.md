@@ -122,10 +122,17 @@ building way and the evidence behind each door. The source is
 - Ordinary brick, plaster, rendered and panel blocks of 3–12 floors must have
   a registered multi-apartment use, or an OSM apartments tag where the register
   has no purpose. Place two or more mapped staircases or entrances with apartment
-  ranges even without lawn coverage. Keep the row only if each stair fits the
-  actual wall and clears neighbouring buildings. A public walk ending at a wall
+  ranges even without lawn coverage. Try the full row first. Each stair must
+  fit the wall and clear neighbouring buildings. A public walk ending at a wall
   can identify another entrance if it approaches from outside and completes a
   regular row on that same wall. Unmarked endpoints remain estimates.
+- When every marker is a residential stair or an entrance with apartment ranges
+  and every marker has its own exterior footpath or steps, a wall shorter than
+  2.3 m or less than 1.15 m of end clearance can rule out just that porch.
+  Keep at least two remaining mapped centres at their original positions.
+  Reject this partial layout if any path points the wrong way, a wall fit is
+  ambiguous, markers are too close or landings overlap or hit a building.
+  This exception never applies to estimated doors.
 - Where mapped entrances and the existing layouts leave a block unresolved, check
   for repeated approaches in the [municipal mowing inventory](https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Miesto_tvarkymas_VMSA/MapServer/37).
   A short walk to a stair often shows up as a break between two lawns. Compare
