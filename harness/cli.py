@@ -130,7 +130,7 @@ def build(args):
     if panel_details:
         if entrance_osm is not None:
             from scripts.panel_city import panel_ids, read_entrances
-            panel_options["entrances"] = read_entrances(entrance_osm, panel_ids(scene))
+            panel_options["entrances"] = read_entrances(entrance_osm, panel_ids(scene), verified_only=True)
         report = generate_panels(scene, **panel_options)
         if entrance_osm is not None:
             report["entrance_osm_sha256"] = digest(entrance_osm)

@@ -214,7 +214,7 @@ def access_index(features):
         if (geometry.get("type") != "LineString" or props.get("kind") not in ("path", "road")
                 or highway not in ("footway", "path", "pedestrian", "service", "living_street")
                 or props.get("service") not in (None, "driveway", "alley")
-                or props.get("footway") == "crossing" or props.get("access:conditional")
+                or props.get("footway") == "crossing" or props.get("access:conditional") or props.get("foot:conditional")
                 or props.get("layer") not in (None, 0, "0") or props.get("level") not in (None, 0, "0")
                 or any(props.get(k) not in (None, False, "no") for k in ("bridge", "tunnel", "indoor", "area"))
                 or any(props.get(k) not in (None, "yes", "public", "permissive", "designated")
@@ -388,7 +388,7 @@ def apply_entrances(feature, nodes, *, origin_lat, access=None):
     props = feature["properties"]
     fabric = props["fabric"]
     way = re.fullmatch(r"building-osm-way-([1-9][0-9]*)", feature.get("id", ""))
-    if (not way or "panel_entrances" in fabric or "entrance_reference" in fabric
+    if (not way or "panel_entrances" in fabric or "apartment_entrances" in fabric or "entrance_reference" in fabric
             or feature["geometry"]["type"] != "Polygon"):
         return feature
     floors = props.get("floors")
@@ -461,10 +461,17 @@ def apply_entrances(feature, nodes, *, origin_lat, access=None):
         results = _section_entrances(walls, ccw, floors, props.get("year_built"), access, outline, local, scale)
     if not 1 <= len(results) <= 16:
         return feature
-    results.sort(key=lambda row: (row[0].x, row[0].y))
-    updated = dict(fabric,
-                   panel_entrances=[[round(p.x, 3), round(p.y, 3)] for p, _ in results],
+    return with_entrances(feature, "panel_entrances", results)
+
+
+def with_entrances(feature, field, results):
+    """Keep the per-door evidence aligned with the sorted render coordinates."""
+    props = feature["properties"]
+    way = feature["id"].removeprefix("building-osm-way-")
+    results = sorted(results, key=lambda row: (row[0].x, row[0].y))
+    updated = dict(props["fabric"],
                    entrance_basis=[label for _, label in results],
                    entrance_reference=dict(name="© OpenStreetMap contributors (ODbL)",
-                                           url="https://www.openstreetmap.org/way/" + way[1]))
+                                           url="https://www.openstreetmap.org/way/" + way))
+    updated[field] = [[round(p.x, 3), round(p.y, 3)] for p, _ in results]
     return dict(feature, properties=dict(props, fabric=updated))

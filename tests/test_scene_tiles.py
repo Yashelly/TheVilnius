@@ -238,6 +238,14 @@ class AtlasAdvertising(unittest.TestCase):
 
 
 class Synthetic(unittest.TestCase):
+    def test_stored_tile_matches_its_encoded_bytes_on_all_platforms(self):
+        with tempfile.TemporaryDirectory() as directory:
+            tile = {"name": "Genių", "floors": 5}
+            name, size, _, _ = tiles.store(Path(directory), "tile", tile)
+            data = (Path(directory) / name).read_bytes()
+            self.assertEqual(data, tiles.encode(tile))
+            self.assertEqual(len(data), size)
+
     @classmethod
     def setUpClass(cls):
         cls.temp = tempfile.TemporaryDirectory()

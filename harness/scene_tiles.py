@@ -57,7 +57,7 @@ PANEL_FIELDS = ("fabric.wall_color", "fabric.roof_color", "fabric.roof_fixtures"
 RENDER_ALLOWLIST = {
     "buildings": (
         "height_m", "height_status", "floors", "buildingLight", "roof_shape", "fabric.family", "fabric.roof",
-        *PANEL_FIELDS,
+        *PANEL_FIELDS, "fabric.apartment_entrances",
         "finish.roof_material", "finish.roof_color", "finish.wall_color", "roof_plan.finish",
         "roof_plan.color", "roof_plan.runs", "roof_plan.zones", "vacant_treatment", "wall_art",
     ),

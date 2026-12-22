@@ -65,6 +65,16 @@ class CityDetails(unittest.TestCase):
         self.scene = dict(buildings=dict(features=[self.home]), bbox=[25, 54.6, 25.5, 54.8],
                           metrics=dict(buildings=dict(fabric_families={"panel": 1}, fabric_basis={"structure": 1})))
 
+    def test_reclassification_keeps_supplied_apartment_positions_visible(self):
+        self.home["id"] = "building-osm-way-123"
+        original = self.home["properties"]["fabric"]
+        original.update(apartment_entrances=[[-12, -6], [12, -6]], entrance_basis=["Manual", "Manual"])
+        panel_city.generate_panels(self.scene, entrances={self.home["id"]: []})
+        updated = self.scene["buildings"]["features"][0]["properties"]["fabric"]
+        self.assertEqual(updated["panel_entrances"], original["apartment_entrances"])
+        self.assertNotIn("apartment_entrances", updated)
+        self.assertEqual(updated["entrance_basis"], original["entrance_basis"])
+
     def test_project_entrances_after_classification_and_protect_models(self):
         self.home["id"] = key = "building-osm-way-123"
         a, b = self.home["geometry"]["coordinates"][0][:2]

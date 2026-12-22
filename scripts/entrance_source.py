@@ -64,12 +64,14 @@ def _connections(path, tracker, owners):
     return links, blocked
 
 
-def read_entrances(path, building_ids):
+def read_entrances(path, building_ids, *, verified_only=False):
     """Return one list per requested OSM way. An approach is an estimate.
 
     The timestamp is the node edit date in UTC, blank for undated extracts.
     Connected means a sole public footway or stair ends at the outside wall.
     Only then does approach_from give the adjacent exterior node's [lon, lat].
+    With verified_only, omit absent or incomplete outlines so missing coverage
+    cannot be mistaken for an apartment block with no mapped entrances.
     """
     wanted = {}
     for key in building_ids:
@@ -91,7 +93,7 @@ def read_entrances(path, building_ids):
         owners.update(dict.fromkeys(refs, way.id))
         tracker.add_references(way)
     if not outlines:
-        return result
+        return {} if verified_only else result
 
     # A second native filter sees only ways sharing a requested node. This
     # catches ownership by unrequested buildings as well as adjacent paths.
@@ -129,4 +131,7 @@ def read_entrances(path, building_ids):
                     row["approach_from"] = list(points[neighbors[0]])
         if row["kind"] != "approach" or connected:
             result[wanted[owner]].append(dict(row, connected=connected))
+    if verified_only:
+        return {wanted[key]: result[wanted[key]] for key, refs in sorted(outlines.items())
+                if all(ref in points for ref in refs)}
     return result

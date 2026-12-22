@@ -106,7 +106,8 @@ PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json -
 
 Use the second command on an ordinary scene before panel details have been applied.
 Without an extract the district and standalone commands retain the automatic layout.
-Use a paired engine that supports `fabric.panel_entrances`. Only coordinates travel
+Use a paired engine that supports `fabric.panel_entrances` for the five panel
+series and `fabric.apartment_entrances` for other apartments. Only coordinates travel
 in the render tile. Inspect `entrance_reference` and `entrance_basis` for the
 building way and the evidence behind each door. The source is
 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL.
@@ -118,6 +119,26 @@ building way and the evidence behind each door. The source is
 - Check the direction of a connected outside path at a corner. A small shift along
   the wall to clear a return counts as an estimate. A single unlabelled footpath
   cannot replace an automatic layout.
+- Ordinary brick, plaster, rendered and panel blocks of 3–12 floors must have
+  a registered multi-apartment use, or an OSM apartments tag where the register
+  has no purpose. Place two or more mapped staircases or entrances with apartment
+  ranges even without lawn coverage. Keep the row only if each stair fits the
+  actual wall and clears neighbouring buildings. A public walk ending at a wall
+  can identify another entrance if it approaches from outside and completes a
+  regular row on that same wall. Unmarked endpoints remain estimates.
+- Where mapped entrances and the existing layouts leave a block unresolved, check
+  for repeated approaches in the [municipal mowing inventory](https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Miesto_tvarkymas_VMSA/MapServer/37).
+  A short walk to a stair often shows up as a break between two lawns. Compare
+  both long sides at 2 m from the outline and check that each gap persists on
+  a nearby parallel line. Require a regular row, plausible end sections and
+  a public footpath or driveway serving most of the row. A single break on
+  the back can coexist with three or more walks on the front. Two competing
+  rows, a conflicting walking endpoint or an obstructed landing veto the estimate.
+- Skip custom models, missing or incomplete OSM ways and existing door layouts.
+  The report counts rows inferred from lawns in `approach_buildings`. The
+  `ordinary_entrance_buildings` count covers all ordinary buildings with new
+  layouts, including those with mapped entrances. The two counts can overlap.
+  Neither the mowing inventory nor a parallel road records a door.
 - At Vydūno g. 19 and 21, marked stairs face the shallow projections opposite deeper
   bays. Estimate missing centres on this repeated nine-storey plan only where both
   profiles recur at a 21–23.5 m pitch. Conflicting mapped stairs veto this inference.

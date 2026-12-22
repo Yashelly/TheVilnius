@@ -136,7 +136,7 @@ class PanelBuild(unittest.TestCase):
                 cli.build(args)
             path.write_text("<osm/>", encoding="utf-8")
             cli.build(args)
-            reader.assert_called_once_with(path, {key})
+            reader.assert_called_once_with(path, {key}, verified_only=True)
             self.assertEqual(generator.call_args.kwargs, {"entrances": {key: []}})
             receipt = json.loads((Path(output) / "sample" / "sources.json").read_bytes())
             self.assertEqual(receipt["panel_details"]["entrance_osm_sha256"], digest(path))
@@ -201,6 +201,16 @@ class PanelBuild(unittest.TestCase):
                 expected = {**base, **details} if family in families else base
                 self.assertEqual(render["properties"]["fabric"], expected)
                 self.assertEqual(tiles.merge_feature(render, rest), feature)
+
+    def test_ordinary_entrances_reach_tiles_without_their_evidence(self):
+        from harness import scene_tiles as tiles
+
+        base = dict(family="brick", roof="gabled", apartment_entrances=[[-8, 6], [8, 6]])
+        fabric = dict(base, entrance_basis=["Estimated"] * 2, entrance_reference=dict(name="Map"))
+        feature = dict(id="block", properties=dict(fabric=fabric))
+        render, rest = tiles.split_feature("buildings", feature)
+        self.assertEqual(render["properties"]["fabric"], base)
+        self.assertEqual(tiles.merge_feature(render, rest), feature)
 
     def test_roof_plans_suppress_derived_details_even_if_only_the_inspector_reads_them(self):
         from harness import scene_tiles as tiles

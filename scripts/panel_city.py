@@ -7,12 +7,14 @@ import json
 from pathlib import Path
 
 if __package__:
+    from .apartment_approaches import approach_layouts, entrance_field
     from .entrance_source import read_entrances
     from .panel_entrances import access_index, apply_entrances
     from .panel_equipment import apply_equipment
     from .panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from .panel_series import apply_series, review
 else:
+    from apartment_approaches import approach_layouts, entrance_field
     from entrance_source import read_entrances
     from panel_entrances import access_index, apply_entrances
     from panel_equipment import apply_equipment
@@ -69,7 +71,15 @@ def _panel_wall(feature):
 
 def panel_ids(scene):
     """Collect candidate ways across districts before scanning the atlas extract once."""
-    return {f["id"] for f in scene["buildings"]["features"] if _panel_wall(f)}
+    return {f["id"] for f in scene["buildings"]["features"]
+            if _panel_wall(f) or entrance_field(f)}
+
+
+def _count_entrances(totals, fabric):
+    basis = fabric["entrance_basis"]
+    totals["entrance_buildings"] += 1
+    totals["mapped_entrances"] += sum(label.startswith("Mapped") for label in basis)
+    totals["estimated_entrances"] += sum(label.startswith("Estimated") for label in basis)
 
 
 def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
@@ -93,8 +103,8 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
     roofs = json.loads(REVIEW.read_bytes())
     layouts = json.loads(FIXTURES.read_bytes())
     totals = Counter(matched=0)
-    streets = (scene.get("geography") or {}).get("features")
-    access = None
+    streets = (scene.get("geography") or {}).get("features") or []
+    access = access_index(streets) if entrances else None
     for i, original in enumerate(buildings):
         if original.get("id") in protected:
             continue
@@ -114,15 +124,9 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
             reviewed = apply_equipment(reviewed, origin_lat=origin_lat, measurement=measurement)
         buildings[i] = _tones(reviewed)
         if entrances is not None and original["id"] in entrances:
-            if streets:
-                access = access_index(streets)
-                streets = None
             placed = apply_entrances(buildings[i], entrances[original["id"]], origin_lat=origin_lat, access=access)
             if placed is not buildings[i]:
-                basis = placed["properties"]["fabric"]["entrance_basis"]
-                totals["entrance_buildings"] += 1
-                totals["mapped_entrances"] += sum(label.startswith("Mapped") for label in basis)
-                totals["estimated_entrances"] += sum(label.startswith("Estimated") for label in basis)
+                _count_entrances(totals, placed["properties"]["fabric"])
                 buildings[i] = placed
         result = buildings[i]["properties"]["fabric"]
         totals["matched"] += 1
@@ -142,6 +146,16 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
             totals["housing_roofs"] += 1
             totals["housings"] += len(result["roof_housings"])
         totals["caps"] += len(result.get("roof_caps", []))
+
+    if entrances:
+        for i, updated in approach_layouts(scene, entrances, origin_lat, access):
+            fabric = updated["properties"]["fabric"]
+            if "apartment_entrances" in fabric:
+                totals["ordinary_entrance_buildings"] += 1
+            if fabric["entrance_basis"][0].startswith("Estimated from lawn gaps"):
+                totals["approach_buildings"] += 1
+            _count_entrances(totals, fabric)
+            buildings[i] = updated
 
     metrics = (scene.get("metrics") or {}).get("buildings")
     if totals["matched"] and isinstance(metrics, dict):
@@ -164,7 +178,7 @@ def main(argv=None):
     scene = json.loads(args.scene.read_bytes())
     try:
         survey = json.loads(args.roof_survey.read_bytes()) if args.roof_survey else None
-        entrances = read_entrances(args.entrance_osm, panel_ids(scene)) if args.entrance_osm else None
+        entrances = read_entrances(args.entrance_osm, panel_ids(scene), verified_only=True) if args.entrance_osm else None
         report = generate_panels(scene, survey=survey, entrances=entrances)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))

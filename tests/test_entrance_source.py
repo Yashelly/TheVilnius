@@ -107,3 +107,6 @@ class EntranceSource(unittest.TestCase):
             self.assertEqual(read_entrances(self.path, ids), {})
         extract(self.path, [{"entrance": "main"}])
         self.assertEqual(read_entrances(self.path, ["building-osm-way-500"]), {"building-osm-way-500": []})
+        verified = read_entrances(self.path, [BUILDING, "building-osm-way-500"], verified_only=True)
+        self.assertEqual(list(verified), [BUILDING])
+        self.assertEqual(verified[BUILDING][0]["kind"], "main")

@@ -504,6 +504,8 @@ def apply_series(feature, match):
         color = palette[seed_for(key) % len(palette)]
     fabric = dict(props["fabric"], family=family, label=match["label"], wall_color=color,
                   evidence="Estimated", rule=f"vilnius-{family}", variant=family)
+    if "apartment_entrances" in fabric and "panel_entrances" not in fabric:
+        fabric["panel_entrances"] = fabric.pop("apartment_entrances")
     if "completion" in match:
         # Keep external evidence in the inspection record, separate from the register.
         fabric["renovation_project"] = dict(match["completion"])
