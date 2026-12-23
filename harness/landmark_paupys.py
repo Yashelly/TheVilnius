@@ -1,6 +1,6 @@
 """A detailed market hall tied to its mapped courtyard footprint."""
 
-from math import ceil
+from math import ceil, isfinite
 
 from shapely import constrained_delaunay_triangles
 from shapely.geometry import LineString, Polygon
@@ -11,6 +11,37 @@ from .landmark_next import _Surfaces, _glazing, _sides
 
 _GLASS = ("#7d9595", "#91a7a5", "#a3b4ae", "#788f91")
 _STEEL = "#465453"
+# OpenStreetMap contributors, ODbL 1.0. The historical inner ring survives in
+# the verified Vilnius render tile. Only this review can supply a missing ring.
+_ARCHIVE = {
+    "source": "https://www.openstreetmap.org/relation/10546998/history",
+    "tile_sha256": "b45e82ff9aad9ab2451971753f3b6811d7cff81b3e69a9953ede89ff4efcdb26",
+}
+
+
+def _archived_courtyard(frame, envelope):
+    """Use a reviewed canopy boundary only in the model of the replacement way."""
+    names = [f"courtyard{i}" for i in range(4)]
+    anchors = frame.get("anchors")
+    params = frame.get("params")
+    if (frame.get("id") != "building-osm-way-761015593" or frame.get("floors") != 3
+            or frame.get("interior_rings") or not isinstance(params, dict)
+            or params.get("archived_courtyard") != _ARCHIVE
+            or not isinstance(anchors, dict) or set(anchors) != set(names)):
+        raise ValueError("Paupys Market needs the reviewed courtyard anchors and historical OSM source")
+    corners = [anchors[name] for name in names]
+    if any(not isinstance(p, (list, tuple)) or len(p) != 2 or
+           any(type(v) not in (int, float) or not isfinite(v) for v in p) for p in corners):
+        raise ValueError("Paupys Market courtyard anchors must be finite local points")
+    court = Polygon(corners)
+    # The reviewed way covers about 2,080 m² and surrounds the 571 m² canopy
+    # by at least 6.8 m. A changed shell or displaced corner needs a new review.
+    if (not envelope.is_valid or not 2050 <= envelope.area <= 2130 or not court.is_valid
+            or len(court.convex_hull.exterior.coords) != 5 or not 565 <= court.area <= 580
+            or not envelope.contains(court) or envelope.boundary.distance(court) < 6):
+        raise ValueError("Paupys Market archived courtyard does not fit the current outline")
+    # Polygon and _sides close the ring. The support loop needs each corner once.
+    return corners
 
 
 def paupys_market(model, frame):
@@ -18,10 +49,15 @@ def paupys_market(model, frame):
     outer = frame["ring"]
     holes = frame.get("interior_rings", [])
     height = frame["height"]
-    if height < 7 or len(outer) < 4 or len(holes) != 1:
+    if height < 7 or len(outer) < 4:
         raise ValueError("Paupys Market needs its mapped multi-storey courtyard footprint")
 
     envelope = Polygon(outer)
+    params = frame.get("params")
+    if frame.get("anchors") or (isinstance(params, dict) and "archived_courtyard" in params):
+        holes = [_archived_courtyard(frame, envelope)]
+    if len(holes) != 1:
+        raise ValueError("Paupys Market needs its mapped multi-storey courtyard footprint")
     footprint = Polygon(outer, holes)
     courtyard = Polygon(holes[0])
     if not footprint.is_valid or not courtyard.is_valid or not envelope.covers(courtyard):

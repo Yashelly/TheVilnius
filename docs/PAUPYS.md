@@ -25,6 +25,27 @@ Sources:
 
 The area’s market/office transition is an approximate WGS84 zone in [the local configuration](../configs/vilnius-neighbourhood-building-fabric.json), not an administrative boundary. All 26 shared ordinary buildings use matching fabric families. The 27th shared footprint is Paupys Market, which uses its custom courtyard-roof model instead of ordinary building fabric.
 
+## Building from the replacement market outline
+
+The default catalog uses the December 5 relation. In the reviewed December 20 extract,
+[way 761015593](https://www.openstreetmap.org/way/761015593) replaces that relation
+and has no inner ring. For a district build with that extract, replace just the market
+entry in a copy of [the catalog](../configs/vilnius-paupys-architecture.json) with
+the single entry in [the alternate recipe](references/paupys-market-way.json).
+Keep the other entries and point the district's `architecture_file` at the copy.
+
+The four corners estimate the canopy from [the historical relation](https://www.openstreetmap.org/relation/10546998/history)
+as preserved in the scene tile identified by `tile_sha256`. The original relation
+version is unknown. The compiler checks the building ID, storey count, shell area,
+corner count and clearance. It leaves the source polygon intact. Review a new
+outline before using the alternate entry again.
+
+For an atlas built entirely from the replacement outline, also update the market
+host in `vilnius-cards.json` and remove the old fragment restoration for this way
+from `detail_seams.restore_uncovered` in the matching city profile. Verify that only
+Paupys owns the building across the adjoining districts. Keep the existing host
+and restoration rule when rebuilding the original snapshot.
+
 ## Camera and roof review
 
 The normal market-roof camera keeps the glass canopy and its surrounding block in view. A separate residential preset shows the mapped brick apartment court southeast of the market. Review roof outline and adjoining blocks with labels hidden, following the [roof recognition procedure](BUILDING-FABRIC.md#roof-recognition-review).
