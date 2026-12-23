@@ -2,7 +2,7 @@
 """Place mapped apartment stairs first, then infer missing rows from approaches."""
 
 from itertools import pairwise
-from math import cos, dist, inf, radians
+from math import cos, dist, hypot, inf, radians
 import re
 
 from shapely import STRtree, union_all
@@ -79,34 +79,58 @@ def _scan(lawn, project, length):
     return gaps, all(any(abs(x - y) < .75 for y in nearby) for x in gaps)
 
 
-def _fit(footprint, axes, normal, world, neighbours):
-    """Keep the entire layout only if every door has a wall and a clear landing."""
+def _fit(footprint, axes, normal, world, neighbours, *, approaches=None):
+    """Return indexed placements. Only independently linked stairs can skip a tight end."""
     walls = _fronts(list(footprint.exterior.coords)[:-1])
     # Mapped nodes must fall on the actual outline. A lawn transect follows
     # the enclosing rectangle, so a walk may lead into a shallow recess.
     tolerance = .245 if normal is None else 1.8
-    centres = []
-    for axis in axes:
+    centres, landings = [], []
+    for i, axis in enumerate(axes):
         hits = []
+        linked = False
+        if approaches is not None:
+            x, y = approaches[i]
+            dx, dy = x - axis.x, y - axis.y
+            if any(axis.distance(other) < 2.21 for other in axes[:i]):
+                return []
         for wall in walls:
-            if wall.length < 2.3 or axis.distance(wall) > tolerance:
+            gap = axis.distance(wall)
+            if gap > tolerance or not wall.length:
                 continue
             nx, ny = _outward(wall, footprint.exterior.is_ccw)
+            # A skipped corner still needs a path from outside and a
+            # marker on the outline, within the straight-front tolerance.
+            aligned = approaches is None or (gap <= .02 and dx * nx + dy * ny > .6 * hypot(dx, dy))
+            linked = linked or aligned
+            if wall.length < 2.3:
+                continue
             if normal and nx * normal[0] + ny * normal[1] <= .995:
                 continue
             t = wall.project(axis)
             if 1.15 <= t <= wall.length - 1.15:
+                if not aligned:
+                    return []
                 hits.append((wall.interpolate(t), nx, ny))
+        if approaches is not None:
+            if not linked:
+                return []
+            if not hits:
+                continue
         if len(hits) != 1:
             return []
         p, nx, ny = hits[0]
-        if any(p.distance(q) < 2.21 for q in centres):
+        if any(p.distance(q) < 2.21 for _, q in centres):
             return []
         landing = Polygon([world(p.x + u * ny + d * nx, p.y - u * nx + d * ny)
                            for u, d in ((-1.1, .05), (1.1, .05), (1.1, 2.2), (-1.1, 2.2))])
         if len(neighbours.query(landing, predicate="intersects")):
             return []
-        centres.append(p)
+        if approaches is not None:
+            if any(landing.intersects(other) for other in landings):
+                return []
+            landings.append(landing)
+        centres.append((i, p))
     return centres
 
 
@@ -166,7 +190,16 @@ def _layout(outline, neighbours, scale, access, lawns, nodes, field):
                 axes = [Point(local(n["lon"], n["lat"])) for n in row]
                 centres = _fit(footprint, axes, None, world, neighbours)
                 if centres:
-                    return [(p, _basis(n)) for p, n in zip(centres, row)]
+                    return [(p, _basis(row[i])) for i, p in centres]
+        # A corner can leave too little room for one porch. Preserve the other
+        # mapped centres only when every stair has its own exterior path.
+        if 3 <= len(nodes) <= 16 and all(n["kind"] != "approach" and _stair(n)
+                                        and n.get("connected") and n.get("approach_from") for n in nodes):
+            axes = [Point(local(n["lon"], n["lat"])) for n in nodes]
+            approaches = [local(*n["approach_from"]) for n in nodes]
+            centres = _fit(footprint, axes, None, world, neighbours, approaches=approaches)
+            if len(centres) >= 2:
+                return [(axes[i], _basis(nodes[i])) for i, _ in centres]
     if not access or not len(lawns) or any(n["kind"] != "approach" for n in nodes):
         return None
 
@@ -213,13 +246,13 @@ def _layout(outline, neighbours, scale, access, lawns, nodes, field):
     if not centres:
         return None
     for node in nodes:
-        if not any(p.distance(Point(local(node["lon"], node["lat"]))) <= 1.5 for p in centres):
+        if not any(p.distance(Point(local(node["lon"], node["lat"]))) <= 1.5 for _, p in centres):
             return None
-    return [(p, basis) for p in centres]
+    return [(p, basis) for _, p in centres]
 
 
 def approach_layouts(scene, entrances, origin_lat, access):
-    """Yield a replacement only for a complete row with no conflicting markers."""
+    """Place mapped stairs or infer a complete row where the evidence agrees."""
     buildings = scene["buildings"]["features"]
     protected = {m["target"] for m in scene.get("architecture", [])}
     candidates = []

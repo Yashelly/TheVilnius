@@ -8,14 +8,16 @@ from pathlib import Path
 
 if __package__:
     from .apartment_approaches import approach_layouts, entrance_field
-    from .entrance_source import read_entrances
+    from .entrance_source import read_entrances, read_walk_obstacles
+    from .entrance_walks import add_entrance_walks
     from .panel_entrances import access_index, apply_entrances
     from .panel_equipment import apply_equipment
     from .panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
     from .panel_series import apply_series, review
 else:
     from apartment_approaches import approach_layouts, entrance_field
-    from entrance_source import read_entrances
+    from entrance_source import read_entrances, read_walk_obstacles
+    from entrance_walks import add_entrance_walks
     from panel_entrances import access_index, apply_entrances
     from panel_equipment import apply_equipment
     from panel_roofs import FIXTURES, REVIEW, apply_roof, survey_entry, validate_survey
@@ -82,7 +84,16 @@ def _count_entrances(totals, fabric):
     totals["estimated_entrances"] += sum(label.startswith("Estimated") for label in basis)
 
 
-def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
+def entrance_inputs(path, building_ids):
+    """Scan once per atlas. Reuse the obstacle index across all owner districts."""
+    entrances = read_entrances(path, building_ids, verified_only=True)
+    options = dict(entrances=entrances)
+    if entrances:
+        options["walk_obstacles"] = read_walk_obstacles(path)
+    return options
+
+
+def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None, walk_obstacles=None):
     """Update an untiled scene after ownership resolution. Keep input survey facts intact."""
     buildings = (scene.get("buildings") or {}).get("features")
     if not isinstance(buildings, list):
@@ -156,6 +167,10 @@ def generate_panels(scene, *, origin_lat=None, survey=None, entrances=None):
                 totals["approach_buildings"] += 1
             _count_entrances(totals, fabric)
             buildings[i] = updated
+        if access:
+            walks = add_entrance_walks(scene, entrances, origin_lat, walk_obstacles)
+            if walks:
+                totals["estimated_entrance_walks"] = walks
 
     metrics = (scene.get("metrics") or {}).get("buildings")
     if totals["matched"] and isinstance(metrics, dict):
@@ -178,8 +193,8 @@ def main(argv=None):
     scene = json.loads(args.scene.read_bytes())
     try:
         survey = json.loads(args.roof_survey.read_bytes()) if args.roof_survey else None
-        entrances = read_entrances(args.entrance_osm, panel_ids(scene), verified_only=True) if args.entrance_osm else None
-        report = generate_panels(scene, survey=survey, entrances=entrances)
+        options = entrance_inputs(args.entrance_osm, panel_ids(scene)) if args.entrance_osm else {}
+        report = generate_panels(scene, survey=survey, **options)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
     if args.output:

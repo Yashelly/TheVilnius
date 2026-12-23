@@ -107,8 +107,8 @@ PYTHONPATH=../Tyaicoon python3 scripts/panel_city.py generated/AREA/scene.json -
 Use the second command on an ordinary scene before panel details have been applied.
 Without an extract the district and standalone commands retain the automatic layout.
 Use a paired engine that supports `fabric.panel_entrances` for the five panel
-series and `fabric.apartment_entrances` for other apartments. Only coordinates travel
-in the render tile. Inspect `entrance_reference` and `entrance_basis` for the
+series and `fabric.apartment_entrances` for other apartments. Render tiles carry
+door positions and optional walk geometry. Inspect `entrance_reference` and `entrance_basis` for the
 building way and the evidence behind each door. The source is
 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under ODbL.
 
@@ -122,10 +122,17 @@ building way and the evidence behind each door. The source is
 - Ordinary brick, plaster, rendered and panel blocks of 3–12 floors must have
   a registered multi-apartment use, or an OSM apartments tag where the register
   has no purpose. Place two or more mapped staircases or entrances with apartment
-  ranges even without lawn coverage. Keep the row only if each stair fits the
-  actual wall and clears neighbouring buildings. A public walk ending at a wall
+  ranges even without lawn coverage. Try the full row first. Each stair must
+  fit the wall and clear neighbouring buildings. A public walk ending at a wall
   can identify another entrance if it approaches from outside and completes a
   regular row on that same wall. Unmarked endpoints remain estimates.
+- When every marker is a residential stair or an entrance with apartment ranges
+  and every marker has its own exterior footpath or steps, a wall shorter than
+  2.3 m or less than 1.15 m of end clearance can rule out just that porch.
+  Keep at least two remaining mapped centres at their original positions.
+  Reject this partial layout if any path points the wrong way, a wall fit is
+  ambiguous, markers are too close or landings overlap or hit a building.
+  This exception never applies to estimated doors.
 - Where mapped entrances and the existing layouts leave a block unresolved, check
   for repeated approaches in the [municipal mowing inventory](https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Miesto_tvarkymas_VMSA/MapServer/37).
   A short walk to a stair often shows up as a break between two lawns. Compare
@@ -139,6 +146,13 @@ building way and the evidence behind each door. The source is
   `ordinary_entrance_buildings` count covers all ordinary buildings with new
   layouts, including those with mapped entrances. The two counts can overlap.
   Neither the mowing inventory nor a parallel road records a door.
+- For mapped doors and doors inferred from lawn gaps, try a straight walk to
+  the near edge of a public footpath or driveway 2.4–12 m away. The full width
+  must meet the pavement. Reject crossings, obstructions and strips that cut
+  through mapped lawns. Require another clear approach on the same side.
+  `fabric.entrance_walks` stores visual estimates. The viewer can skip a walk
+  where it does not fit. These estimates add no routes. Inspect
+  `entrance_walk_sources` and `entrance_walk_basis` for the target IDs and method.
 - At Vydūno g. 19 and 21, marked stairs face the shallow projections opposite deeper
   bays. Estimate missing centres on this repeated nine-storey plan only where both
   profiles recur at a 21–23.5 m pitch. Conflicting mapped stairs veto this inference.

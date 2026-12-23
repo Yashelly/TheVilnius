@@ -4,6 +4,7 @@
 from collections import defaultdict
 import re
 
+from shapely import STRtree
 from shapely.geometry import LineString, Point, Polygon
 
 
@@ -17,6 +18,40 @@ def _ground(tags):
     return (tags.get("level") in (None, "0") and tags.get("layer") in (None, "0")
             and tags.get("location") not in ("underground", "overground", "roof")
             and all(tags.get(k) in (None, "no") for k in ("tunnel", "bridge", "indoor")))
+
+
+def read_walk_obstacles(path):
+    """Keep local geometry for barriers and street furniture missing from render layers."""
+    import osmium
+
+    obstacles = []
+    kinds = ("barrier", "railway", "waterway", "water", "natural", "amenity", "leisure", "power")
+    objects = osmium.FileProcessor(str(path), osmium.osm.NODE | osmium.osm.WAY).with_locations("flex_mem")
+    for obj in objects.with_filter(osmium.filter.KeyFilter(*kinds)):
+        tags = obj.tags
+        if not _ground(tags):
+            continue
+        area = ("water" in tags or tags.get("natural") in ("water", "wetland")
+                or tags.get("leisure") in ("pitch", "playground", "swimming_pool")
+                or tags.get("power") == "substation"
+                or tags.get("amenity") in ("recycling", "waste_basket", "waste_disposal", "bench",
+                                           "bicycle_parking", "fountain"))
+        if not (area or tags.get("barrier") not in (None, "no", "entrance", "opening")
+                or tags.get("railway") in ("rail", "tram", "light_rail", "narrow_gauge")
+                or tags.get("waterway") in ("river", "canal", "stream", "ditch", "drain")
+                or tags.get("power") in ("pole", "tower", "transformer")):
+            continue
+        if obj.is_node():
+            if obj.location.valid():
+                obstacles.append(Point(obj.location.lon, obj.location.lat))
+        elif obj.is_way() and len(obj.nodes) >= 2 and all(n.location.valid() for n in obj.nodes):
+            coords = [(n.lon, n.lat) for n in obj.nodes]
+            if (area or tags.get("area") == "yes") and len(coords) >= 4 and obj.is_closed():
+                polygon = Polygon(coords)
+                obstacles.append(polygon if polygon.is_valid else polygon.buffer(0))
+            else:
+                obstacles.append(LineString(coords))
+    return STRtree(obstacles)
 
 
 def _kind(tags):

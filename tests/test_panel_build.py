@@ -125,6 +125,7 @@ class PanelBuild(unittest.TestCase):
               patch.object(AREA, "run", side_effect=stages),
               patch.object(panel_city, "require_panel_engine"),
               patch.object(panel_city, "read_entrances", return_value={key: []}) as reader,
+              patch.object(panel_city, "read_walk_obstacles", return_value="regional index") as obstacles,
               patch.object(panel_city, "generate_panels", return_value=dict(matched=0)) as generator):
             path = Path(output) / "district.osm"
             args = Namespace(config="sample", cache="unused", offline=True, no_stage_cache=True,
@@ -137,7 +138,8 @@ class PanelBuild(unittest.TestCase):
             path.write_text("<osm/>", encoding="utf-8")
             cli.build(args)
             reader.assert_called_once_with(path, {key}, verified_only=True)
-            self.assertEqual(generator.call_args.kwargs, {"entrances": {key: []}})
+            obstacles.assert_called_once_with(path)
+            self.assertEqual(generator.call_args.kwargs, {"entrances": {key: []}, "walk_obstacles": "regional index"})
             receipt = json.loads((Path(output) / "sample" / "sources.json").read_bytes())
             self.assertEqual(receipt["panel_details"]["entrance_osm_sha256"], digest(path))
             config["kind"] = "municipal_streets"
@@ -205,8 +207,10 @@ class PanelBuild(unittest.TestCase):
     def test_ordinary_entrances_reach_tiles_without_their_evidence(self):
         from harness import scene_tiles as tiles
 
-        base = dict(family="brick", roof="gabled", apartment_entrances=[[-8, 6], [8, 6]])
-        fabric = dict(base, entrance_basis=["Estimated"] * 2, entrance_reference=dict(name="Map"))
+        base = dict(family="brick", roof="gabled", apartment_entrances=[[-8, 6], [8, 6]],
+                    entrance_walks=[[0, 0, 4, 2, 0, "path"]])
+        fabric = dict(base, entrance_basis=["Estimated"] * 2, entrance_reference=dict(name="Map"),
+                      entrance_walk_sources=["osm-way-101-path-0"], entrance_walk_basis="Estimated")
         feature = dict(id="block", properties=dict(fabric=fabric))
         render, rest = tiles.split_feature("buildings", feature)
         self.assertEqual(render["properties"]["fabric"], base)
