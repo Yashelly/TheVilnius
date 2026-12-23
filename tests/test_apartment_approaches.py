@@ -57,7 +57,7 @@ def connected(x, *, kind="approach", offset=0):
 
 class Approaches(unittest.TestCase):
     def test_regular_walks_face_the_driveway_despite_a_shorter_wall_or_a_single_back_gap(self):
-        for family in ("panel-renovated", "panel-balcony", "brick", "rendered", "panel", "plaster"):
+        for family in ("panel-renovated", "panel-balcony", "brick", "rendered", "panel", "plaster", "contemporary"):
             with self.subTest(family=family):
                 source = scene(family=family, opposite=(31,), perturb=.01)
                 before = deepcopy(source)

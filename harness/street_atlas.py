@@ -494,9 +494,11 @@ def build_atlas(context, args, *, survey=None):
 
 def _build_atlas(context, args, *, survey=None):
     from .cli import build
+    from .modern_residential import atlas_profile, load_profile, refine_apartments
 
     panel_options = {"survey": survey} if survey is not None else {}
     config = context.config
+    apartments = load_profile(context, config.get("modern_residential_file"), config.get("modern_finishes_file"))
     inventory = json.loads(context.reference(config["inventory"]).read_text())
     sources = inventory["sources"]
     paths = {k: context.fetch(v["key"], v["url"]) for k, v in sources.items()}
@@ -593,7 +595,7 @@ def _build_atlas(context, args, *, survey=None):
                           education_profile=context.reference(config["education_file"]) if config.get("education_file") else None,
                           fuel_profile=context.reference(config["fuel_stations_file"]) if config.get("fuel_stations_file") else None,
                           stage_cache=getattr(args, "stage_cache", None), no_stage_cache=getattr(args, "no_stage_cache", False),
-                          stage_prune=False)
+                          defer_modern_residential=True, stage_prune=False)
             )
             component = json.loads((Path(staging) / key / "scene.json").read_text())
             if getattr(args, "panel_details", False):
@@ -615,6 +617,7 @@ def _build_atlas(context, args, *, survey=None):
         merged, merge_records = merge_copies(summaries, ownership_rows, frame.cell, seam_config.get("facade_fit"))
         restored, restore_records = restore_uncovered(summaries, removed, seam_config.get("restore_uncovered", []),
                                                       kept_outlines(summaries, removed, merged))
+        apartments = atlas_profile(apartments, summaries, removed, restored)
         open_ground = uncovered(summaries, {k: {i: r for i, r in v.items() if i not in restored.get(k, {})}
                                             for k, v in removed.items()},
                                 kept_outlines(summaries, removed, merged)
@@ -635,13 +638,15 @@ def _build_atlas(context, args, *, survey=None):
                         props, geometry = merged[key][feature["id"]]
                         updates[feature["id"]] = dict(feature, geometry=geometry, properties=props)
                 local_scene = apply_owners(local_scene, removed.get(key, {}), updates, restored.get(key))
+            # Classify only surviving owners. Keep the entrance pass after the change of family.
+            refined = refine_apartments(local_scene, apartments, cfg)
             panel_report = None
             if getattr(args, "panel_details", False):
                 from scripts.panel_city import generate_panels
                 panel_report = generate_panels(local_scene, origin_lat=frame.lat0, **panel_options)
             details_changed = panel_report and (panel_report["matched"] or panel_report.get("entrance_buildings")
                                                 or panel_report.get("estimated_entrance_walks"))
-            if changed or details_changed:
+            if changed or refined or details_changed:
                 summaries[config["details"].index(key)] = detail_summary(key, local_scene, cfg["bbox"])
             for lamp in local_scene.get("street_lighting", {}).get("features", []):
                 if lamp["properties"].get("buildingConflict"):
@@ -656,7 +661,7 @@ def _build_atlas(context, args, *, survey=None):
                                               missing_only=True)
             detail = store(directory, "detail-" + key, local_scene)
             manifest = json.loads((local / "sources.json").read_text())
-            if changed or panels or panel_report is not None:
+            if changed or refined or panels or panel_report is not None:
                 unfiltered = digest(local / "scene.json")
                 if manifest["scene_sha256"] != unfiltered:
                     raise ValueError(f"Detailed scene checksum mismatch: {key}")
@@ -674,6 +679,11 @@ def _build_atlas(context, args, *, survey=None):
             if panels:
                 manifest = dict(manifest, scene_sha256=detail["sha256"], shelter_creatives=dict(
                     added=panels, district_scene_sha256=unfiltered))
+            if refined:
+                manifest["scene_sha256"] = detail["sha256"]
+                manifest["modern_residential"] = dict(
+                    changed=refined, district_scene_sha256=unfiltered,
+                    data_sha256=apartments["source"]["sha256"])
             if panel_report is not None:
                 manifest["panel_details"] = dict(panel_report, district_scene_sha256=unfiltered)
                 if details_changed:

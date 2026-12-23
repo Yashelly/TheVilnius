@@ -1,5 +1,7 @@
 {
   "registry_municipality": 13,
+  "modern_residential_file": "vilnius-modern-residential.json",
+  "modern_finishes_file": "vilnius-modern-finishes.json",
   "clock": {
     "timeZone": "Europe/Vilnius",
     "date": "2026-12-04",

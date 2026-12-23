@@ -1,0 +1,62 @@
+{
+  "note": "Illustrative colours and openings for reviewed projects. Preserve registered structural and finish facts.",
+  "projects": {
+    "clinker": {
+      "label": "Apartments with a contrasting balcony recess",
+      "colour": "#654944",
+      "reference": "https://www.statybunaujienos.lt/naujiena/YIT-LIETUVA-uzbaige-ketvirtaji-Naujojo-Skanseno-pletros-etapa-liko-vos-keli-butai/20434"
+    },
+    "ribs": {
+      "label": "Apartments with vertical screens",
+      "colour": "#423d39",
+      "reference": "https://www.statybunaujienos.lt/naujiena/YIT-LIETUVA-uzbaige-ketvirtaji-Naujojo-Skanseno-pletros-etapa-liko-vos-keli-butai/20434"
+    },
+    "light": {
+      "label": "Apartments with dark window reveals",
+      "colour": "#eceef0",
+      "reference": "https://www.api.infra.lt/Estates/new-construction/kernaves-aveniu-ll/"
+    },
+    "warm": {
+      "label": "Apartments with warm balcony recesses",
+      "colour": "#e9e4da",
+      "reference": "https://www.n9.lt/3-kambariu-butas-snipiskes-daugeliskio-g-33/"
+    },
+    "court": {
+      "label": "Courtyard apartments",
+      "colour": "#c3cacd",
+      "reference": null
+    }
+  },
+  "buildings": {
+    "building-osm-relation-17915930": {
+      "address": "Karaliaučiaus g. 28",
+      "record": "440052986613",
+      "project": "court"
+    },
+    "building-osm-way-1103386981": {
+      "address": "Daugėliškio g. 33",
+      "record": "440052944277",
+      "project": "warm"
+    },
+    "building-osm-way-1110960253": {
+      "address": "Šatrijos g. 16",
+      "record": "440053036089",
+      "project": "ribs"
+    },
+    "building-osm-way-1110960254": {
+      "address": "Šatrijos g. 12",
+      "record": "440053036090",
+      "project": "light"
+    },
+    "building-osm-way-1172339421": {
+      "address": "Šatrijos g. 8",
+      "record": "440053036112",
+      "project": "clinker"
+    },
+    "building-osm-way-1183440250": {
+      "address": "Kernavės g. 14",
+      "record": "440057548779",
+      "project": "light"
+    }
+  }
+}

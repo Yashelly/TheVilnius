@@ -179,9 +179,9 @@ def classify(context, s, args):
         wall_hex, wall_status = wall_color(props, family, record["id"])
         # An observed colour is paint; the far mass shows the facade's average (city_classify.far_tone).
         roof_hex = far_tone(roof_hex) if roof_status == "Observed" else roof_hex
-        # A panel estimate also describes paint. Match the average used by the
-        # paired engine, so a change of distance does not brighten the facade.
-        if wall_status == "Observed" or (family in PANEL_FAMILIES and wall_status == "Derived"):
+        # Match the average paint used by the paired engine at distance.
+        painted = family in PANEL_FAMILIES or family == "contemporary"
+        if wall_status == "Observed" or (painted and wall_status == "Derived"):
             wall_hex = far_tone(wall_hex)
         out.append(dict(family=family, roof=roof, roof_class=ROOF_CLASS.get(roof, 0), finish=finish,
                         roof_rgb=rgb(roof_hex, roof_tone.get(finish, 1.0)), wall_rgb=rgb(wall_hex, facade),

@@ -123,6 +123,10 @@ def allow_tree(paths):
 ALLOW_TREES = {section: allow_tree(paths) for section, paths in RENDER_ALLOWLIST.items()}
 # Keep the existing render/inspection split for all other families.
 ORDINARY_BUILDING_TREE = allow_tree(path for path in RENDER_ALLOWLIST["buildings"] if path not in PANEL_FIELDS)
+# Contemporary blocks keep their selected wall paint. Registry details and
+# links to project photographs stay with the inspection record.
+CONTEMPORARY_TREE = allow_tree(path for path in RENDER_ALLOWLIST["buildings"]
+                               if path not in PANEL_FIELDS or path == "fabric.wall_color")
 GEOGRAPHY_NAMED_TREE = {**ALLOW_TREES["geography"], "name": True}
 # road-flow.js keys traffic junctions on road name || osmId: both stay in render files for kind=road only.
 ROAD_IDENTITY_KINDS = {"road"}
@@ -167,8 +171,9 @@ def split_feature(section, feature):
         tree = GEOGRAPHY_NAMED_TREE
     elif section == "buildings":
         fabric = props.get("fabric")
-        if not isinstance(fabric, dict) or fabric.get("family") not in PANEL_FAMILIES:
-            tree = ORDINARY_BUILDING_TREE
+        family = fabric.get("family") if isinstance(fabric, dict) else None
+        if family not in PANEL_FAMILIES:
+            tree = CONTEMPORARY_TREE if family == "contemporary" else ORDINARY_BUILDING_TREE
     render_props, rest_props = split(props, tree)
     if tree is ALLOW_TREES["buildings"] and props.get("roof_plan") is not None:
         # A plan can consist entirely of inspection metadata. Suppress the
