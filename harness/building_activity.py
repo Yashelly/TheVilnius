@@ -353,3 +353,4 @@ def compile_activity(context, scene):
         scene["window_profiles"] = config["window_profiles"]
     if "clock" not in scene and config.get("clock"):
         scene["clock"] = config["clock"]
+    return config.get("modern_residential_file"), config.get("modern_finishes_file")

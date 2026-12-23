@@ -9,6 +9,8 @@
     "map_credit": "© Nacionalinė žemės tarnyba prie Aplinkos ministerijos, © VšĮ SSVA; CC BY 4.0"
   },
   "massing_file": "vilnius-massing.json",
+  "modern_residential_file": "vilnius-modern-residential.json",
+  "modern_finishes_file": "vilnius-modern-finishes.json",
   "education_file": "vilnius-education-profiles.json",
   "fuel_stations_file": "vilnius-fuel-stations.json",
   "fountains_file": "vilnius-fountains.json",
@@ -63,8 +65,8 @@
       "status": "Estimated",
       "always_fit": ["kindergarten", "school", "university", "academic-court", "canopy"],
       "use_families": {
-        "residential": ["brick", "plaster", "timber", "panel"],
-        "mixed": ["brick", "plaster", "timber", "panel", "office"],
+        "residential": ["brick", "plaster", "timber", "panel", "contemporary"],
+        "mixed": ["brick", "plaster", "timber", "panel", "contemporary", "office"],
         "hotel": ["brick", "plaster", "panel", "office"],
         "office": ["office", "brick", "plaster", "panel", "hall"],
         "retail": ["office", "brick", "plaster", "panel", "hall"],

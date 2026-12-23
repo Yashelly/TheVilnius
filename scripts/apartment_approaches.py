@@ -32,7 +32,7 @@ def entrance_field(feature):
     purposes = (props.get("activity") or {}).get("registeredPurposes") or []
     apartment = (any(p.get("code") in (140, "140") for p in purposes)
                  if purposes else props.get("building_type") == "apartments")
-    if apartment and family in ("brick", "rendered", "plaster", "panel"):
+    if apartment and family in ("brick", "rendered", "plaster", "panel", "contemporary"):
         return "apartment_entrances"
     return None
 

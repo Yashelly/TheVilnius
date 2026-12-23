@@ -350,11 +350,16 @@ def education(context, s, args):
     s.absorb(scene)
 
 
-@stage("activity", version=1, reads=("buildings", "sources", "architecture", "metrics", "clock"),
-       writes=("buildings", "sources", "architecture", "metrics", "window_profiles", "clock"))
+@stage("activity", version=2, reads=("buildings", "sources", "architecture", "business_signs", "metrics", "clock"),
+       code_modules=("city_classify",),
+       writes=("buildings", "sources", "architecture", "metrics", "window_profiles", "clock"),
+       attributes={"fabric.modernReview": ("Synthetic", "Illustrative design based on recorded completion, use and storeys")})
 def activity(context, s, args):
     from .building_activity import compile_activity
-    compile_activity(context, s)
+    filename, finishes = compile_activity(context, s)
+    if filename and not getattr(args, "defer_modern_residential", False):
+        from .modern_residential import load_profile, refine_apartments
+        refine_apartments(s, load_profile(context, filename, finishes), context.config)
 
 
 @stage("views", version=1, reads=("geography",), writes=("street_views", "road_views", "atlas_join", "vehicleFleet"))

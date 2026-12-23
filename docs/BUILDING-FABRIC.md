@@ -418,6 +418,39 @@ recesses in the mapped outline. The 0.75 m diameter, height and colour are illus
 predate the 2025 aerial survey and do not establish the present condition, material or function.
 The rectangular units retain their separate footprints. No grille pattern was visible.
 
+## Recent apartment buildings
+
+The [finish list](../configs/vilnius-modern-finishes.json) gives six reviewed projects an illustrative palette.
+Each entry requires an exact footprint ID, register number and address. The linked project references informed the
+colours and window shapes. They do not establish the layout of every elevation. Retain the original building facts,
+including mapped finishes and entrance rows. A renovation or a conflicting observation blocks the change.
+
+The city can give recent apartment buildings taller windows and contrasting balcony bays. The two registers
+provide evidence for age, use and floor count. The glazing, projecting balconies and colours are synthetic.
+The feature stays off when the linked engine lacks the `contemporary` palette. Update the linked engine
+and viewer together before building scenes with this family.
+
+The index in `configs/vilnius-modern-residential.json` credits both extracts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It joins [DataLab residential buildings](https://data.gov.lt/datasets/3916/)
+to [Registrų centras building points](https://data.gov.lt/datasets/2838/) by unique object number. It records
+the public extract dates, SHA-256 values and endpoints. Download those two extracts locally, preserving
+the Vilnius municipality filter on the CSV. To check the index, run
+
+```sh
+python3 scripts/modern_residential.py --residential /path/to/gyvenamieji.csv --points /path/to/points.zip --check
+```
+
+Omit `--check` to regenerate the index. Review changes in the source dates and the matched records.
+The index requires a completed building from 2010 onward with at least four storeys, matching object type
+and floor counts, apartment use 140 and no recorded reconstruction. The build rechecks the point and storeys
+against the current registry cache. Each eligible flat-roof panel or generic recent-apartment footprint must contain just one registry point
+at least two metres from its boundary, cover at least 80 m² and have 2.4 to 4.5 metres of height per storey.
+Authored designs, fitted signs and conflicting activity take precedence.
+
+Standalone builds run this check after assigning uses. The Vilnius atlas waits for duplicate removal and
+restoration across district boundaries. Shared register records keep their previous treatment. Inspect
+`fabric.modernReview` in the building details for the record, completion year and source. The render tile carries the family and optional paint. Compare the three blocks on Šatrijos from
+`?intro=0&cam=25.272316,54.702884,188,317,49&time=14:30&speed=0&season=summer`.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.
