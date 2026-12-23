@@ -7,7 +7,9 @@ import unittest
 
 from shapely.geometry import Polygon, box
 
-from harness.city_classify import ROOF_FELT, ROOF_SHEET, ROOF_TILE, WALL_PALETTES, mapped_color, roof_color, seed_for
+from harness.city_classify import (
+    ROOF_FELT, ROOF_SHEET, ROOF_TILE, WALL_PALETTES, mapped_color, roof_color, roof_finish, seed_for,
+)
 from harness.city_massing_encode import Chunk, LAYERS
 from harness.city_roofs import Frame, rise_for, roof_mesh
 from harness.context import ROOT
@@ -38,7 +40,19 @@ class PortedRuleTests(unittest.TestCase):
     def test_roof_rule_text_is_the_one_ported(self):
         fabric = FABRIC_JS.read_text()
         self.assertIn("finish.roof_material === 'roof_tiles' ? 'tile' : finish.roof_material ? 'metal'", fabric)
-        self.assertIn("(family === 'academic-court' || ['plaster', 'brick'].includes(family) && (seed >>> 12) % 6) ? 'tile' : 'metal'", fabric)
+        # A newer paired renderer adds shopfront to the tile candidates and accepts a family default.
+        shopfront = "shopfront" in WALL_PALETTES
+        candidates = "['plaster', 'brick', 'shopfront']" if shopfront else "['plaster', 'brick']"
+        self.assertIn(f"(family === 'academic-court' || {candidates}.includes(family) && (seed >>> 12) % 6) ? 'tile' : 'metal'", fabric)
+        self.assertEqual("fabric.roof_finish ??" in fabric, shopfront)
+        self.assertEqual(roof_finish({}, "shopfront", "gabled", 1 << 12), "tile" if shopfront else "metal")
+        self.assertEqual(roof_finish({}, "shopfront", "gabled", 0), "metal")
+        props = {"fabric": {"roof_finish": "tile"}}
+        self.assertEqual(roof_finish(props, "brick", "flat", 0), "tile" if shopfront else "felt")
+        props["finish"] = {"roof_material": "steel"}
+        self.assertEqual(roof_finish(props, "brick", "flat", 0), "metal")
+        props["roof_plan"] = {"finish": "felt"}
+        self.assertEqual(roof_finish(props, "brick", "flat", 0), "felt")
         self.assertIn("palette[(seed >>> 8) % palette.length]", fabric)
 
     @unittest.skipUnless(shutil.which("node"), "Node.js compares the seed with the JavaScript function.")

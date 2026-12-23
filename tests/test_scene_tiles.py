@@ -36,9 +36,24 @@ PROPERTY_FALSE_POSITIVES = {
     ("fleet-demo.js", "family"): "p is a fleet palette entry in fleet.palette.forEach(p => ...)",
     ("tile-build.js", "role"): "scene.hydrography layer (manifest passthrough), not a tiled section",
     ("tile-build.js", "underground"): "scene.hydrography layer (manifest passthrough), not a tiled section",
+    # Airfield masts create these light sources at runtime in airfield-objects.js, after tile loading.
+    **{(name, key): "runtime mastPools lamp"
+       for name in ("flight-apron.js", "street-lighting.js")
+       for key in ("poolOnly", "poolAhead", "poolRadius", "poolStrength")},
+    **{("flight-apron.js", key): "p is a practiceMastPools result"
+       for key in ("x", "z", "radius", "strength")},
 }
 ORIGIN = [25.0, 54.0]
 FRAME = tiles.Frame(ORIGIN)
+
+
+def destructured_properties(source):
+    # A destructuring assignment from feature.properties.fabric reads the named children of fabric.
+    for fields, parent in re.findall(r"\{([^{}]*)\}\s*=\s*[\w.]*properties\b(?:\??\.(\w+))?", source):
+        for field in fields.split(","):
+            key = field.split(":")[0].strip()
+            if key:
+                yield (parent, key) if parent else (key, "")
 
 
 def at(x, z):
@@ -158,6 +173,15 @@ def by_feature(directory):
 
 
 class AllowList(unittest.TestCase):
+    def test_nested_aliases_still_require_the_exact_render_key(self):
+        source = """const {height_m: height} = feature.properties;
+                    const {entrance_walks: rows, missing} = feature.properties.fabric;"""
+        self.assertEqual(list(destructured_properties(source)),
+                         [("height_m", ""), ("fabric", "entrance_walks"), ("fabric", "missing")])
+        tree = tiles.ALLOW_TREES["buildings"]["fabric"]
+        self.assertIn("entrance_walks", tree)
+        self.assertNotIn("missing", tree)
+
     def test_matches_research_allowlist(self):
         research = json.loads((ROOT / "docs/evidence/performance/render-allowlist.json").read_text())["render_allowlist"]
         clean = lambda items: {re.sub(r"\s*\(.*\)$", "", item) for item in items}
@@ -184,12 +208,14 @@ class AllowList(unittest.TestCase):
             if path.name in GENERATOR_IGNORE:
                 continue
             source = path.read_text()
+            if path.name == "fabric-materials.js":
+                # Only this selection-card function reads the reassembled inspection record.
+                source = re.sub(r"^export function factRows\(properties\) \{.*?^\}", "", source, flags=re.M | re.S)
             # renderer.properties is three's WebGLProperties (internal GPU state), not feature properties.
             chains = re.findall(r"(?<!renderer\.)properties\??\.(\w+)(?:\??\.(\w+))?", source)
             if re.search(r"\bp\s*=\s*[\w.]*properties\b", source):  # files that alias properties as p
                 chains += re.findall(r"(?<![\w.])p\??\.(\w+)(?:\??\.(\w+))?", source)
-            for names in re.findall(r"\{([^{}]*)\}\s*=\s*[\w.]*properties\b", source):
-                chains += [(name.split(":")[0].strip(), "") for name in names.split(",") if name.strip()]
+            chains.extend(destructured_properties(source))
             for root, child in chains:
                 reads.add((path.name, root, child if child not in methods else ""))
         missing = []
@@ -238,6 +264,29 @@ class AtlasAdvertising(unittest.TestCase):
 
 
 class Synthetic(unittest.TestCase):
+    def test_render_transfer_preserves_file_format_and_bytes(self):
+        tile = {"column": 0, "row": 1, "buildings": []}
+        data = tiles.render_file(tile)
+        self.assertEqual(data, tiles.encode(tile))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            original = tiles.store(path, "tile-0-1", tile)
+            self.assertEqual((path / original[0]).read_bytes(), data)
+            if (ROOT / "harness/tile_binary.py").is_file():
+                from harness import tile_binary, tile_files
+                self.assertEqual(tiles.store_file(path, "tile-0-1", data), original)
+                binary = tiles.render_file(tile, {"mesh_units_per_m": tile_binary.DEFAULT_MESH_UNITS})
+                name, size, _, _ = tiles.store_file(path, "tile-0-1", binary)
+                self.assertTrue(name.endswith(tile_binary.SUFFIX))
+                self.assertEqual((path / name).read_bytes(), binary)
+                self.assertEqual(len(binary), size)
+                self.assertEqual(tile_files.load(path / name), tile)
+                sparse = dict(tile, terrain={"rows": 2, "columns": 17, "absent": 32,
+                                             "elevations": [None] * 16 + [4] + [None] * 16 + [5]})
+                record = tiles.render_file(sparse)
+                self.assertEqual(json.loads(record)["terrain"]["elevations"], [4, 5])
+                self.assertEqual(tile_files.loads(record), sparse)
+
     def test_stored_tile_matches_its_encoded_bytes_on_all_platforms(self):
         with tempfile.TemporaryDirectory() as directory:
             tile = {"name": "Genių", "floors": 5}

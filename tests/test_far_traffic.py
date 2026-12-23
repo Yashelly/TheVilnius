@@ -7,15 +7,16 @@ import unittest
 import numpy as np
 
 from harness import far_traffic as ft
+from harness.scene_tiles import Frame
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = json.loads((ROOT / "configs/vilnius-far-traffic.json").read_text())
 ORIGIN = [25.0, 54.7]
-FRAME = ft.Frame(ORIGIN)
+FRAME = Frame(ORIGIN)
 
 
 def lonlat(x, z):
-    return [ORIGIN[0] + x / FRAME.metres_lon, ORIGIN[1] - z / ft.METRES_LAT]
+    return list(FRAME.unproject(x, z))
 
 
 def profile(minutes_at_8=17):

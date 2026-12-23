@@ -20,7 +20,7 @@ from shapely.geometry import LineString, Point, box, mapping, shape
 
 from .atlas_io import read_detail
 from .buildings import _as_polygon
-from .context import ROOT, area, write_json
+from .context import ROOT, area, write_bytes, write_json
 
 VERSION = 3
 KIND = "city-tiles"
@@ -688,14 +688,35 @@ def encode(value):
     return json.dumps(value, ensure_ascii=False, allow_nan=False, sort_keys=True, separators=(",", ":")).encode() + b"\n"
 
 
-def store(directory, prefix, value):
-    data = encode(value)
+def render_file(value, binary=None):
+    """Keep the original render format when the paired engine transfers ground between bundles."""
+    # The pinned engine predates binary tiles and sparse terrain.
+    if binary:
+        from . import tile_binary
+        return tile_binary.encode(value, binary["mesh_units_per_m"])
+    if (value.get("terrain") or {}).get("absent"):
+        from .tile_trim import compact
+        value = compact(value)
+    return encode(value)
+
+
+def _store_bytes(directory, prefix, data, suffix):
     checksum = hashlib.sha256(data).hexdigest()
-    name = f"{prefix}-{checksum[:16]}.json"
+    name = f"{prefix}-{checksum[:16]}{suffix}"
     path = directory / name
-    if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
-        write_json(path, value)
+    if path.is_symlink() or not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
+        write_bytes(path, data)
     return name, len(data), len(gzip.compress(data, compresslevel=6, mtime=0)), checksum
+
+
+def store_file(directory, prefix, data):
+    """Store a render file that the paired ground transfer has already encoded."""
+    from . import tile_binary
+    return _store_bytes(directory, prefix, data, tile_binary.SUFFIX if tile_binary.is_binary(data) else ".json")
+
+
+def store(directory, prefix, value):
+    return _store_bytes(directory, prefix, encode(value), ".json")
 
 
 class Source:
