@@ -14,9 +14,14 @@ harness/city_massing_encode.py
 harness/cli.py
 harness/context.py
 harness/geography_lidar.py
+harness/inventory.py
 harness/inventory_transit.py
 harness/land_cover.py
+harness/landmark_community_pitch.py
+harness/landmark_facades.py
+harness/landmark_halls.py
 harness/landmark_next.py
+harness/landmark_perimeter.py
 harness/lighting_footprints.py
 harness/massing_preview.html
 harness/monument_inventory.py
@@ -35,6 +40,7 @@ harness/transit_junctions.py
 harness/transit_lanes.py
 harness/transit_setbacks.py
 harness/transport_stops.py
+harness/unity_advertising.py
 harness/vegetation.py
 harness/visible_city.py
 harness/visible_heritage.py

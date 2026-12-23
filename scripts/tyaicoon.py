@@ -22,16 +22,25 @@ def require(condition, message):
         raise SystemExit(message)
 
 
-def materialize(source):
-    # The same list declares local links and keeps them out of Git archives.
-    rules = (ROOT / ".gitignore").read_text().splitlines()
+def shared_paths(rules, sources, development):
+    # Keep the published engine pin independent of the additional modules in the paired viewer.
     start = next(i for i, line in enumerate(rules) if line.startswith("# Tyaicoon links ("))
     paths = rules[start + 1 : rules.index("# End Tyaicoon links")]
+    if development and "game/src/contemporary.js" in sources:
+        first = rules.index("# Development viewer links")
+        paths += rules[first + 1 : rules.index("# End development viewer links")]
     require(paths and len(paths) == len(set(paths)), "Expected a unique list of local Tyaicoon links")
     shared = {path.removeprefix("/") for path in paths}
-    for name in git(source, "ls-files", "game/src").splitlines():
+    for name in sources:
         if name != "game/src/city-settings.js":
             require(name in shared, f"Add /{name} to the Tyaicoon links in .gitignore")
+    return shared
+
+
+def materialize(source, development=False):
+    rules = (ROOT / ".gitignore").read_text().splitlines()
+    sources = git(source, "ls-files", "game/src").splitlines()
+    shared = shared_paths(rules, sources, development)
     local = set((ROOT / "scripts/city-adapters.txt").read_text().splitlines())
     for name in git(source, "ls-files", "harness").splitlines():
         if (ROOT / name).exists() and name not in local:
@@ -109,7 +118,7 @@ def main():
             require(
                 head == revision, f"Tyaicoon is at {head}. The city pins {revision}. See docs/SHARED-CORE.md."
             )
-    materialize(source)
+    materialize(source, development=args.dev)
     if args.pin and head != revision:
         LOCK.write_text(head + "\n")
     print(f"Tyaicoon {head}" + (" (development)" if args.dev else ""))

@@ -2,6 +2,22 @@
 
 [Tyaicoon](https://github.com/shalenchanka/Tyaicoon) owns the browser engine, shared scene builders, traffic, timetable simulation and related tests. Vilnius provides the local landmark catalogue, service adapters and site integrations. Setup creates relative links locally. Git tracks the pin and list of required paths. Follow a link such as `game/src/camera-rig.js` or `harness/traffic_network.py` to edit its single source. The local [settings](../game/src/city-settings.js) supply the city name, review walk and consent hook.
 
+## Test the combined branches
+
+Use fresh checkouts of `codex/ship-vilnius` and the engine's `codex/ship-viewer` side by side.
+On a filesystem with symlink support, run this from TheVilnius.
+
+```sh
+python3 scripts/tyaicoon.py --dev --source ../Tyaicoon
+```
+
+This links the extra viewer modules and their Python dependencies for local builds.
+The published pin stays unchanged. Use a separate checkout to test the pinned engine.
+The additional city adapters retain the Vilnius inventory, advertising and landmark recipes.
+Shared paths still require explicit review in the two link lists in `.gitignore`.
+Regenerate the scene with the paired generator to see recent apartments and courtyard paths.
+The WebGPU traffic comparison runs separately from the main viewer.
+
 ## Connect a checkout
 
 On macOS or Linux place the repositories side by side and run `python3 scripts/tyaicoon.py`. Alternatively use `--source /path/to/Tyaicoon`. The ignored `.tyaicoon` link points at that checkout. Its revision must match [tyaicoon.lock](../tyaicoon.lock). The script never switches branches, stashes edits or resets your shared work.
