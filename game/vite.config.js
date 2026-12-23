@@ -1,8 +1,8 @@
 import {socialPages} from './scripts/social-pages.mjs';
 import {execSync} from 'node:child_process';
-import {readdirSync, readFileSync} from 'node:fs';
+import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {dirname, join} from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {fileURLToPath, pathToFileURL} from 'node:url';
 import {defineConfig} from 'vite';
 import {generatorHash} from './scripts/lib/generator-hash.mjs';
 
@@ -103,13 +103,26 @@ function startPageScript(postcard) {
   };
 }
 
-export default defineConfig(({command}) => {
+// The pinned viewer reads the city's credit cards directly. A paired development
+// checkout also uses the engine's verified contributor rows. Keep this build offline.
+async function viewerCredits() {
+  const core = join(dirname(fileURLToPath(import.meta.url)), '..', '.tyaicoon');
+  const file = join(core, 'game/scripts/lib/credit-build.mjs');
+  if (!existsSync(file)) return {city: [], engine: []};
+  const {buildCredits} = await import(pathToFileURL(file).href);
+  return buildCredits(core, {refresh: false});
+}
+
+export default defineConfig(async ({command}) => {
   const build = command === 'build' ? buildId() : null;
   return {
     // Resolve shared files against the host so workers, local catalogues and Three.js use this app.
     resolve: {preserveSymlinks:true},
     optimizeDeps: {exclude:['three-mesh-bvh'],esbuildOptions:{preserveSymlinks:true}},
-    define: build ? {__TILE_GENERATOR__: JSON.stringify(generatorHash()), __BUILD__: JSON.stringify(build)} : {},
+    // The tile worker imports the roof simplifier lazily. Its classic worker bundle must be self-contained.
+    worker: {rollupOptions: {output: {inlineDynamicImports: true}}},
+    define: {__CREDIT_PEOPLE__: JSON.stringify(await viewerCredits()),
+      ...(build ? {__TILE_GENERATOR__: JSON.stringify(generatorHash()), __BUILD__: JSON.stringify(build)} : {})},
     plugins: [socialPages(), startPageScript(build && postcardSettings(process.env.OPENING_BOARD, process.env.VITE_DEFAULT_SCENE)), ...(build ? [{
       name: 'version-file',
       generateBundle() { this.emitFile({type: 'asset', fileName: 'version.json', source: JSON.stringify(build) + '\n'}); },
