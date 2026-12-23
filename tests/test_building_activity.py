@@ -116,8 +116,8 @@ class BuildingActivityTest(unittest.TestCase):
             path.write_text(json.dumps({"_data": [
                 {"pask_tipas":110,"pask_pav_i_en":"Single-family","pask_pav":"Vienbučių"},
                 {"pask_tipas":210,"pask_pav_i_en":"Administrative","pask_pav":"Administracinių"}]}))
-            inputs = [(1,1,110,"unique","2026-12-01"),(2,1,110,"house","2026-12-01"),
-                      (2,1,210,"office","2026-12-01"),(3,1,210,"different","2026-12-01")]
+            inputs = [(1,1,110,"unique","2026-12-01",2),(2,1,110,"house","2026-12-01",1),
+                      (2,1,210,"office","2026-12-01",1),(3,1,210,"different","2026-12-01",None)]
             activities = [{"use":"unknown"},{"use":"unknown"},{"use":"retail"}]
             ctx = SimpleNamespace(bbox=(0,0,4,4),fetch=lambda *args: path)
             scene = {"sources":[],"buildings":{"features":[{"properties":{"activity":a}} for a in activities]}}

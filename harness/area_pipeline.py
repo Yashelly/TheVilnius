@@ -350,8 +350,9 @@ def education(context, s, args):
     s.absorb(scene)
 
 
-@stage("activity", version=1, reads=("buildings", "sources", "architecture", "metrics", "clock"),
-       writes=("buildings", "sources", "architecture", "metrics", "window_profiles", "clock"))
+@stage("activity", version=2, reads=("buildings", "sources", "architecture", "metrics", "clock"),
+       writes=("buildings", "sources", "architecture", "metrics", "window_profiles", "clock"),
+       attributes={"fabric.residentialReview": ("Derived", "Photographic review and unique registered apartment use")})
 def activity(context, s, args):
     from .building_activity import compile_activity
     compile_activity(context, s)

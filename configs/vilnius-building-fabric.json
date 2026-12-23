@@ -14,7 +14,20 @@
       ]
     },
     "neighbor": {"default": "historic"},
-    "old-town": {"default": "historic"},
+    "old-town": {
+      "default": "historic",
+      "residential_facades": {
+        "building-osm-relation-15097700": {
+          "address": "Pilies g. 32",
+          "record": "109402844011",
+          "floors": 2,
+          "footprint_area_m2": 479.4,
+          "family": "plaster",
+          "source": "https://paveldas.vilnius.lt/statiniai/%7B400F98C7-9B7D-4A96-9C02-0173E0FAA7D5%7D",
+          "evidence": "The 2024 street photograph shows a light rendered upper floor above the shops."
+        }
+      }
+    },
     "composers-house": {
       "default": "mixed",
       "zones": [
@@ -30,7 +43,30 @@
       ]
     },
     "snipiskes": {"default": "timber"},
-    "stotis": {"default": "station"},
+    "stotis": {
+      "default": "station",
+      "residential_facades": {
+        "building-osm-way-229892396": {
+          "address": "V. Šopeno g. 1",
+          "record": "109400724056",
+          "floors": 4,
+          "footprint_area_m2": 474.0,
+          "family": "plaster",
+          "source": "https://paveldas.vilnius.lt/statiniai/%7B4D2BDA00-0CA4-4ABA-917A-FAC8A4C5549C%7D",
+          "photo": "https://nuotraukos.vilnius21.lt/namai/95/vsopeno1-759531.jpg",
+          "evidence": "The undated corner view shows a smooth light finish with individual window openings."
+        },
+        "building-osm-way-84203330": {
+          "address": "V. Šopeno g. 12",
+          "record": "109400730016",
+          "floors": 3,
+          "footprint_area_m2": 720.0,
+          "family": "brick",
+          "source": "https://paveldas.vilnius.lt/statiniai/%7BB7F7350F-B00B-445E-8D35-63E101C56FDF%7D",
+          "evidence": "The 2026 corner view shows exposed pale brick around tall windows."
+        }
+      }
+    },
     "taxi-park": {"default": "station"},
     "west": {"default": "estate"},
     "pilaite-parish": {"default": "estate"},

@@ -185,11 +185,11 @@ def registered_points(path, modified_ns):
         if not isinstance(code, int) or not 100 <= code < 300:
             continue
         lon, lat = TO_WGS84(*feature["geometry"]["coordinates"][:2])
-        result.append((lon, lat, code, props["unikalus_nr"], props["formavimo_data"]))
+        result.append((lon, lat, code, props["unikalus_nr"], props["formavimo_data"], props.get("aukstu_skaicius")))
     return result
 
 
-def attach_registered_uses(context, scene, mapping, owner):
+def attach_registered_uses(context, scene, mapping, owner, reviewed_records=()):
     from .buildings import REGISTRY_CATALOG, REGISTRY_ZIP, REGISTRY as BUILDING_REGISTER
     path = context.fetch("buildings/registru-centras-vilnius-points.zip", REGISTRY_ZIP)
     codes = context.fetch("buildings/ntr-purpose-types.json", PURPOSE_API)
@@ -197,7 +197,10 @@ def attach_registered_uses(context, scene, mapping, owner):
               for row in json.loads(codes.read_bytes())["_data"]}
     profiles = {code: use for use, codes in mapping.items() for code in codes}
     west, south, east, north = context.bbox
-    for lon, lat, code, key, date in registered_points(path, path.stat().st_mtime_ns):
+    storeys = {key: [] for key in reviewed_records}
+    for lon, lat, code, key, date, floors in registered_points(path, path.stat().st_mtime_ns):
+        if storeys and key in storeys:
+            storeys[key].append(floors)
         if not (west <= lon <= east and south <= lat <= north):
             continue
         activity = owner(Point(lon, lat), "NTR " + str(key))
@@ -217,6 +220,44 @@ def attach_registered_uses(context, scene, mapping, owner):
         uses = {profiles.get(r["code"]) if r["label"] else None for r in records}
         if activity["use"] == "unknown" and len(uses) == 1 and None not in uses:
             activity.update(use=uses.pop(), useEvidence="Derived from registered purpose and unique footprint containment")
+    return storeys
+
+
+def apply_residential_facades(scene, reviews, storeys, ambiguous):
+    """Revisit ordinary hall defaults after the register has identified the host building."""
+    excluded = {item["target"] for item in scene.get("architecture", [])}
+    for item in ambiguous:
+        if item["record"].startswith("NTR "):
+            excluded.update(item["candidates"])
+    features = scene["buildings"]["features"]
+    changed = False
+    for feature in features:
+        review = reviews.get(feature["id"])
+        if not review or feature["id"] in excluded:
+            continue
+        props = feature["properties"]
+        fabric = props.get("fabric", {})
+        if (fabric.get("family") != "hall" or props.get("education")
+                or props.get("finish", {}).get("wall_material")
+                or (fabric.get("context"), props.get("building_type")) not in {
+                    ("historic", "retail"), ("station", "yes")}):
+            continue
+        records = props["activity"].get("registeredPurposes", [])
+        if (len(records) != 1 or records[0]["code"] != 140 or not records[0].get("label")
+                or records[0]["record"] != review["record"]):
+            continue
+        floors = review["floors"]
+        if (floors < 2 or props.get("floors") != floors or storeys.get(review["record"]) != [floors]
+                or props.get("footprint_area_m2") != review["footprint_area_m2"]):
+            continue
+        if review["family"] not in {"brick", "plaster"} or not review.get("source") or not review.get("evidence"):
+            raise ValueError(f"Invalid residential facade review for {feature['id']}")
+        fabric.update(family=review["family"], residentialReview=review)
+        changed = True
+    if changed:
+        scene["metrics"]["buildings"]["fabric_families"] = dict(
+            Counter(f["properties"]["fabric"]["family"] for f in features if f["properties"].get("fabric"))
+        )
 
 
 def compile_activity(context, scene):
@@ -226,9 +267,14 @@ def compile_activity(context, scene):
     info = {}
     review = []
     config = {}
+    facades = {}
     fabric = context.config.get("building_fabric_file")
     if fabric:
         spec = json.loads(context.reference(fabric).read_text())
+        # Sign layouts already use the earlier fabric preview. Leave signed areas unchanged.
+        if not context.config.get("business_signs"):
+            area = spec.get("areas", {}).get(context.config.get("id"), {})
+            facades = area.get("residential_facades", {})
         if spec.get("activity_file"):
             config = json.loads(context.reference(spec["activity_file"]).read_text())
     key = bbox_key(context.bbox)
@@ -298,7 +344,9 @@ def compile_activity(context, scene):
         scene["sources"].append(dict(name="Registrų centras · Address Register", url=REGISTRY, license="CC BY 4.0",
                                      endpoint=RAW + f"adr_gra_{municipality}.json"))
     if mapping := config.get("registered_uses"):
-        attach_registered_uses(context, scene, mapping, owner)
+        storeys = attach_registered_uses(context, scene, mapping, owner, (r["record"] for r in facades.values()))
+        if facades and 140 in mapping.get("residential", ()):
+            apply_residential_facades(scene, facades, storeys, review)
     for spec in scene.get("architecture", []):
         target = spec["target"]
         if target not in info:

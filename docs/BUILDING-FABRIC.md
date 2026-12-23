@@ -432,6 +432,25 @@ recesses in the mapped outline. The 0.75 m diameter, height and colour are illus
 predate the 2025 aerial survey and do not establish the present condition, material or function.
 The rectangular units retain their separate footprints. No grille pattern was visible.
 
+## Apartment buildings with a hall facade
+
+The retail tag at Pilies g. 32 and the size of two buildings near the station led to industrial windows on
+residential streets. The [area profiles](../configs/vilnius-building-fabric.json) record the street photographs
+and the surface chosen for each building. Pilies g. 32 and V. Šopeno g. 1 use plaster. V. Šopeno g. 12 uses
+exposed brick. A masonry record alone cannot distinguish the two finishes.
+
+The activity stage checks each `residential_facades` entry against the current footprint and the existing
+Registrų centras import. It needs one unambiguous multi-apartment record (140), the reviewed identifiers,
+the same footprint area in square metres and matching storey counts. It only revisits the historic retail
+and generic station `hall` defaults. Explicit wall materials, custom architecture, education and areas with
+business sign layouts take precedence. Check Geležinkelio g. 8 as a control. Its warehouse should keep
+the hall treatment.
+
+The review travels in the building details. The renderer reads the existing family field. Roof shape, height,
+premises and lighting inputs stay in place, though the family can change generated eaves, chimneys and
+rooftop equipment. These families approximate the street view. They do not model individual shop windows
+or decorative masonry.
+
 ## Roof recognition review
 
 Apply this check when adding or revising a landmark, a frontage or a district building family.
