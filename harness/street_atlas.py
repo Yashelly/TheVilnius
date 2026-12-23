@@ -413,8 +413,8 @@ def rebuild_traffic_network(args):
     context = BuildContext(config, args.cache, args.offline)
     inventory = json.loads(context.reference(config["inventory"]).read_text())
     paths = {k: context.fetch(v["key"], v["url"]) for k, v in inventory["sources"].items()}
-    districts = json.loads(paths["districts"].read_text())["features"]
-    boundary = municipal_boundary(shape(f["geometry"]) for f in districts)
+    regions = district_regions(paths["districts"], inventory["sources"]["districts"])
+    boundary = municipal_boundary(p for _, p in regions)
     atlas, _, _, _ = city_streets(context, boundary, paths)
     with osmium.io.Reader(str(paths["osm"])) as reader:
         snapshot = reader.header().get("osmosis_replication_timestamp")
@@ -466,6 +466,27 @@ def detail_seams_gate(config, summaries, rows):
                 allowed=len(allowed), removed_copies=dict(sorted(removed.items())), reasons=dict(sorted(reasons.items())))
 
 
+def district_regions(path, source):
+    """Read the identity field named by the inventory before building the street graph."""
+    field = source.get("id_field", "NR")
+    try:
+        data = json.loads(path.read_bytes())
+    except ValueError as error:
+        raise ValueError(f"Expected district GeoJSON in {path}") from error
+    if not isinstance(data, dict) or not isinstance(data.get("features"), list) or not data["features"]:
+        raise ValueError(f"Missing district features in {path}")
+    regions = []
+    seen = set()
+    for feature in data["features"]:
+        props = feature.get("properties") or {}
+        key = props.get(field)
+        if not isinstance(key, (int, str)) or isinstance(key, bool) or not str(key).strip() or str(key) in seen:
+            raise ValueError(f"Missing or duplicate district identifier {field}={key!r} in {path}")
+        seen.add(str(key))
+        regions.append(({**props, "NR": key}, shape(feature["geometry"]).buffer(0)))
+    return regions
+
+
 def build_atlas(context, args, *, survey=None):
     with atlas_writer(Path(args.output) / context.config["id"]):
         _build_atlas(context, args, survey=survey)
@@ -479,8 +500,7 @@ def _build_atlas(context, args, *, survey=None):
     inventory = json.loads(context.reference(config["inventory"]).read_text())
     sources = inventory["sources"]
     paths = {k: context.fetch(v["key"], v["url"]) for k, v in sources.items()}
-    districts = json.loads(paths["districts"].read_text())["features"]
-    regions = [(f["properties"], shape(f["geometry"]).buffer(0)) for f in districts]
+    regions = district_regions(paths["districts"], sources["districts"])
     boundary = municipal_boundary(p for _, p in regions)
     if not box(*config["bbox"]).covers(boundary):
         raise ValueError("City bounds do not contain all districts")

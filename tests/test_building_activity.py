@@ -12,6 +12,23 @@ from harness.context import digest
 
 
 class BuildingActivityTest(unittest.TestCase):
+    def test_local_extract_uses_the_snapshot_date_and_requires_no_request(self):
+        building = dict(id="home", geometry=mapping(box(0, 0, 2, 2)),
+                        properties=dict(_activity_tags={"building": "apartments"}, footprint_source="fixture"))
+        scene = dict(sources=[], metrics={}, buildings=dict(features=[building]))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "area.osm"
+            path.write_text('<osm><node id="1" lon="1" lat="1"><tag k="shop" v="bakery"/></node></osm>')
+            config = dict(osm_file=path.name, source={"date": "2026-12-20"})
+            ctx = SimpleNamespace(config=config, reference=lambda name: Path(tmp) / name)
+            compile_activity(ctx, scene)
+            self.assertEqual(scene["metrics"]["building_activity"]["osm_snapshot"], "2026-12-20")
+            self.assertEqual(building["properties"]["activity"]["date"], "2026-12-20")
+            self.assertEqual(len(building["properties"]["activity"]["premises"]), 1)
+            del config["source"]
+            with self.assertRaisesRegex(ValueError, "source.date"):
+                compile_activity(ctx, scene)
+
     def test_explicit_lifecycle_geometry(self):
         self.assertEqual(standing_building({"disused:building": "office"}), "office")
         self.assertIsNone(standing_building({"demolished:building": "retail"}))

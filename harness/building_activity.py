@@ -1,6 +1,7 @@
 """Building identity, premises and lighting inputs for a dated offline scene."""
 from collections import Counter
 import csv
+import datetime
 import json
 import pickle
 from functools import lru_cache
@@ -277,9 +278,17 @@ def compile_activity(context, scene):
             facades = area.get("residential_facades", {})
         if spec.get("activity_file"):
             config = json.loads(context.reference(spec["activity_file"]).read_text())
-    key = bbox_key(context.bbox)
-    osm = context.fetch(f"osm-{key}.xml", f"{OSM_API}/map?bbox={','.join(map(str,context.bbox))}")
-    snapshot = context.records[f"osm-{key}.xml"]["cached_at_utc"][:10]
+    if local := context.config.get("osm_file"):
+        osm = context.reference(local)
+        stamp = (context.config.get("source") or {}).get("date")
+        try:
+            snapshot = datetime.date.fromisoformat(str(stamp)[:10]).isoformat()
+        except ValueError as error:
+            raise ValueError("A local osm_file requires a valid source.date (YYYY-MM-DD)") from error
+    else:
+        key = bbox_key(context.bbox)
+        osm = context.fetch(f"osm-{key}.xml", f"{OSM_API}/map?bbox={','.join(map(str,context.bbox))}")
+        snapshot = context.records[f"osm-{key}.xml"]["cached_at_utc"][:10]
 
     former_sites = {
         f"https://www.openstreetmap.org/{site}": record
