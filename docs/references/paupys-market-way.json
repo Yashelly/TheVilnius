@@ -1,0 +1,38 @@
+[
+  {
+    "target": "building-osm-way-761015593",
+    "name": "Paupys Market courtyard glass roof",
+    "recipe": "paupys_market",
+    "evidence": "Version 3 of way 761015593 describes a three-storey building without a courtyard ring. The four anchors estimate the glass canopy from the historical inner ring of relation 10546998 in the archived Vilnius scene. The exterior footprint stays intact. The roof slope, supports and colours are estimates.",
+    "sources": [
+      {
+        "name": "Building outline · OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/way/761015593"
+      },
+      {
+        "name": "Historical courtyard · OpenStreetMap contributors, ODbL 1.0",
+        "url": "https://www.openstreetmap.org/relation/10546998/history"
+      },
+      {
+        "name": "OpenStreetMap attribution and licence",
+        "url": "https://www.openstreetmap.org/copyright"
+      },
+      {
+        "name": "Glass roof installer · Structum, September 2020, p. 44",
+        "url": "https://structum.lt/wp-content/uploads/2022/09/Structum_2020_rugsejis_WEB.pdf#page=44"
+      }
+    ],
+    "anchors": {
+      "courtyard0": [25.3026302, 54.6785266],
+      "courtyard1": [25.3031841, 54.6784696],
+      "courtyard2": [25.3032639, 54.6786312],
+      "courtyard3": [25.3026691, 54.6786366]
+    },
+    "params": {
+      "archived_courtyard": {
+        "source": "https://www.openstreetmap.org/relation/10546998/history",
+        "tile_sha256": "b45e82ff9aad9ab2451971753f3b6811d7cff81b3e69a9953ede89ff4efcdb26"
+      }
+    }
+  }
+]

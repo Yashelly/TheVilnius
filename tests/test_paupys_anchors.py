@@ -1,12 +1,14 @@
 """Exercise the explicit historical canopy separately from mapped courtyard rings."""
 
 from copy import deepcopy
+from pathlib import Path
+from types import SimpleNamespace
 import unittest
 
-from shapely.geometry import Polygon
+from shapely.geometry import Polygon, box, mapping
 from shapely.ops import unary_union
 
-from harness.architecture import Model
+from harness.architecture import Model, compile_architecture
 from harness.landmark_paupys import _ARCHIVE, _GLASS, paupys_market
 
 
@@ -30,6 +32,22 @@ def projected(model, colors):
 
 
 class PaupysAnchors(unittest.TestCase):
+    def test_alternate_catalog_projects_the_archived_anchors(self):
+        refs = Path(__file__).resolve().parents[1] / "docs" / "references"
+        context = SimpleNamespace(config={"id": "paupys", "architecture_file": "paupys-market-way.json"},
+                                  bbox=(25.292, 54.6745, 25.309, 54.6791), reference=refs.joinpath)
+        # A synthetic rectangular shell around the four geographic anchors.
+        shell = box(25.302528, 54.678396, 25.303414, 54.678724)
+        feature = dict(id="building-osm-way-761015593", geometry=mapping(shell),
+                       properties={"floors": 3, "height_m": 9.6})
+        original = deepcopy(feature)
+        [model] = compile_architecture(context, {"features": [feature]}, {"features": []})
+        self.assertEqual(feature, original)
+        self.assertEqual(model["target"], feature["id"])
+        self.assertIn(_ARCHIVE["source"], [s["url"] for s in model["sources"]])
+        glass = projected(SimpleNamespace(parts=model["parts"]), _GLASS)
+        self.assertAlmostEqual(glass.area, 571.15, delta=.1)
+
     def test_only_the_model_gets_a_courtyard(self):
         frame = reviewed_frame()
         original = deepcopy(frame)
